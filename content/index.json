@@ -8,7 +8,7 @@
    "title": "BATNA: quyền lực nằm ở cánh cửa thoát",
    "hook": "Hai người cùng ngồi xuống hỏi tăng lương, cùng năng lực, cùng câu chữ. Một người có thư mời làm việc trong túi. Sếp không hề biết lá thư đó tồn tại, vậy mà người này vẫn ra về với nhiều tiền hơn. Lá thư làm việc của nó trước khi ai kịp nói câu nào.",
    "minutes": 14,
-   "version": 3,
+   "version": 4,
    "outcome": "Trước bất kỳ cuộc nói chuyện nào có thứ bạn muốn, bạn viết ra được trong 3 phút: cửa thoát của mình, điểm bỏ đi, và cửa thoát của người kia.",
    "verified": "2026-12-31",
    "expires": null,
@@ -17,6 +17,9 @@
     "calc",
     "dialogue",
     "write"
+   ],
+   "tn": [
+    "phim"
    ],
    "n": 4,
    "city": [
@@ -44,6 +47,7 @@
     "dialogue",
     "calc"
    ],
+   "tn": [],
    "n": 5,
    "city": [
     "cho",
@@ -70,6 +74,7 @@
     "dialogue",
     "write"
    ],
+   "tn": [],
    "n": 5,
    "city": [
     "cau",
@@ -96,6 +101,7 @@
     "dialogue",
     "write"
    ],
+   "tn": [],
    "n": 5,
    "city": [
     "quan",
@@ -122,6 +128,7 @@
     "write",
     "calc"
    ],
+   "tn": [],
    "n": 5,
    "city": [
     "haidang",
@@ -147,6 +154,7 @@
     "dialogue",
     "write"
    ],
+   "tn": [],
    "n": 4,
    "city": [
     "thuongquan",
@@ -173,6 +181,7 @@
     "dialogue",
     "write"
    ],
+   "tn": [],
    "n": 5,
    "city": [
     "kho",
@@ -199,6 +208,7 @@
     "write",
     "spot"
    ],
+   "tn": [],
    "n": 5,
    "city": [
     "dongho",
@@ -225,6 +235,7 @@
     "dialogue",
     "write"
    ],
+   "tn": [],
    "n": 5,
    "city": [
     "daugia",
@@ -251,6 +262,7 @@
     "write",
     "dialogue"
    ],
+   "tn": [],
    "n": 5,
    "city": [
     "kinh",
@@ -277,6 +289,7 @@
     "write",
     "spot"
    ],
+   "tn": [],
    "n": 5,
    "city": [
     "rap",
@@ -302,6 +315,7 @@
     "dialogue",
     "write"
    ],
+   "tn": [],
    "n": 4,
    "city": [
     "nhapho",
@@ -328,6 +342,7 @@
     "write",
     "dialogue"
    ],
+   "tn": [],
    "n": 5,
    "city": [
     "thuongquan",
@@ -343,8 +358,8 @@
    "module": "Đọc tiền",
    "title": "Phễu chỉ kẹt ở một chỗ, và hiếm khi là quảng cáo",
    "hook": "Giả sử một văn phòng chi $6,000 quảng cáo một tháng, thu 480 lead, chốt 21 khách. Cả phòng họp cãi nhau suốt một tiếng về màu nút và ảnh quảng cáo. Không ai nhắc tới con số nằm giữa bảng: 65% lead chưa từng nghe máy.",
-   "minutes": 15,
-   "version": 5,
+   "minutes": 18,
+   "version": 6,
    "outcome": "Sau bài này bạn làm được: nhìn một phễu bất kỳ, chỉ ra khâu đáng sửa trước nhất và nói được sửa nó thì mỗi khách rẻ đi bao nhiêu đô.",
    "verified": "2026-12-31",
    "expires": null,
@@ -352,9 +367,13 @@
     "dialogue",
     "calc",
     "choice",
+    "tudo",
     "write"
    ],
-   "n": 4,
+   "tn": [
+    "tudo"
+   ],
+   "n": 5,
    "city": [
     "congquan",
     "Cổng Soát Phễu"
@@ -379,6 +398,7 @@
     "calc",
     "choice"
    ],
+   "tn": [],
    "n": 4,
    "city": [
     "dudu",
@@ -403,6 +423,7 @@
     "spot",
     "choice"
    ],
+   "tn": [],
    "n": 4,
    "city": [
     "kinh",
@@ -429,6 +450,7 @@
     "calc",
     "write"
    ],
+   "tn": [],
    "n": 5,
    "city": [
     "studio",
@@ -453,6 +475,7 @@
     "calc",
     "spot"
    ],
+   "tn": [],
    "n": 4,
    "city": [
     "rap",
@@ -477,6 +500,7 @@
     "calc",
     "dialogue"
    ],
+   "tn": [],
    "n": 4,
    "city": [
     "guong",
@@ -502,6 +526,7 @@
     "sort",
     "write"
    ],
+   "tn": [],
    "n": 4,
    "city": [
     "bien",
@@ -527,6 +552,7 @@
     "calc",
     "write"
    ],
+   "tn": [],
    "n": 4,
    "city": [
     "dai",
@@ -552,6 +578,7 @@
     "choice",
     "write"
    ],
+   "tn": [],
    "n": 4,
    "city": [
     "daugia",
@@ -577,6 +604,7 @@
     "calc",
     "choice"
    ],
+   "tn": [],
    "n": 4,
    "city": [
     "xuong",
@@ -602,6 +630,7 @@
     "calc",
     "write"
    ],
+   "tn": [],
    "n": 4,
    "city": [
     "buudien",
@@ -627,6 +656,7 @@
     "dialogue",
     "choice"
    ],
+   "tn": [],
    "n": 4,
    "city": [
     "dongho",
@@ -653,6 +683,7 @@
     "calc",
     "dialogue"
    ],
+   "tn": [],
    "n": 5,
    "city": [
     "studio",
@@ -668,18 +699,22 @@
    "module": "Bản đồ tiền thuế",
    "title": "Tăng lương có bao giờ lỗ? Bậc thuế và vách đá",
    "hook": "Sếp mời nhận thêm $2,000 một năm, và câu trả lời là không. Minh, nhân vật minh hoạ của bài này, độc thân, lương $66,000, sợ 'nhảy bậc 22% là lỗ'. Đúng là $2,000 đó vượt vạch 22% của năm 2026. Nhưng nếu nhận, anh vẫn bỏ túi $1,271. Từ chối là trả $1,271 để giữ một niềm tin sai.",
-   "minutes": 14,
-   "version": 2,
+   "minutes": 17,
+   "version": 3,
    "outcome": "Nhìn một khoản thu nhập thêm bất kỳ, bạn nói được trong 1 phút: nó chịu những lớp thuế nào, và bạn thật sự giữ lại bao nhiêu.",
    "verified": "2026-12-31",
    "expires": "2027-12-31",
    "types": [
     "choice",
+    "tudo",
     "calc",
     "sort",
     "write"
    ],
-   "n": 5,
+   "tn": [
+    "tudo"
+   ],
+   "n": 6,
    "city": [
     "thapbac",
     "Tháp Bậc Thuế"
@@ -704,6 +739,7 @@
     "spot",
     "choice"
    ],
+   "tn": [],
    "n": 5,
    "city": [
     "luutru",
@@ -728,6 +764,7 @@
     "choice",
     "dialogue"
    ],
+   "tn": [],
    "n": 4,
    "city": [
     "congquan",
@@ -753,6 +790,7 @@
     "sort",
     "write"
    ],
+   "tn": [],
    "n": 5,
    "city": [
     "ketsat",
@@ -779,6 +817,7 @@
     "dialogue",
     "choice"
    ],
+   "tn": [],
    "n": 5,
    "city": [
     "thapbut",
@@ -805,6 +844,7 @@
     "spot",
     "write"
    ],
+   "tn": [],
    "n": 5,
    "city": [
     "kinh",
@@ -830,6 +870,7 @@
     "choice",
     "write"
    ],
+   "tn": [],
    "n": 5,
    "city": [
     "dongho",
@@ -855,6 +896,7 @@
     "choice",
     "sort"
    ],
+   "tn": [],
    "n": 4,
    "city": [
     "nhapho",
@@ -880,6 +922,7 @@
     "order",
     "write"
    ],
+   "tn": [],
    "n": 5,
    "city": [
     "xuong",
@@ -905,6 +948,7 @@
     "sort",
     "spot"
    ],
+   "tn": [],
    "n": 5,
    "city": [
     "kho",
@@ -931,6 +975,7 @@
     "order",
     "choice"
    ],
+   "tn": [],
    "n": 5,
    "city": [
     "buudien",
@@ -957,6 +1002,7 @@
     "dialogue",
     "sort"
    ],
+   "tn": [],
    "n": 5,
    "city": [
     "toaan",
@@ -982,6 +1028,7 @@
     "write",
     "choice"
    ],
+   "tn": [],
    "n": 5,
    "city": [
     "nganhang",
@@ -1008,6 +1055,7 @@
     "dialogue",
     "choice"
    ],
+   "tn": [],
    "n": 5,
    "city": [
     "haidang",
@@ -1023,7 +1071,7 @@
    "title": "Họ thích bạn hơn bạn tưởng",
    "hook": "Tiệc tan, bạn lái xe về và tua lại câu đùa bị hụt lúc 8 giờ 40. Ở làn bên cạnh, người vừa ngồi cùng bàn với bạn cũng đang lái xe về. Họ cũng đang tua lại một câu hụt. Của họ, không phải của bạn.",
    "minutes": 13,
-   "version": 4,
+   "version": 5,
    "outcome": "Sau bài này bạn làm được: sau mỗi cuộc gặp, tách được dữ kiện khỏi cuốn phim tự quay trong đầu, rồi gửi một tin nhắn trong 24 giờ dựa trên dữ kiện.",
    "verified": "2026-12-31",
    "expires": null,
@@ -1032,6 +1080,9 @@
     "choice",
     "dialogue",
     "write"
+   ],
+   "tn": [
+    "phim"
    ],
    "n": 4,
    "city": [
@@ -1058,6 +1109,7 @@
     "write",
     "dialogue"
    ],
+   "tn": [],
    "n": 4,
    "city": [
     "congquan",
@@ -1083,6 +1135,7 @@
     "dialogue",
     "spot"
    ],
+   "tn": [],
    "n": 4,
    "city": [
     "cauvong",
@@ -1108,6 +1161,7 @@
     "dialogue",
     "write"
    ],
+   "tn": [],
    "n": 4,
    "city": [
     "congvien",
@@ -1133,6 +1187,7 @@
     "dialogue",
     "write"
    ],
+   "tn": [],
    "n": 4,
    "city": [
     "khinhkhi",
@@ -1159,6 +1214,7 @@
     "dialogue",
     "write"
    ],
+   "tn": [],
    "n": 5,
    "city": [
     "quan",
@@ -1185,6 +1241,7 @@
     "write",
     "order"
    ],
+   "tn": [],
    "n": 5,
    "city": [
     "thuongquan",
@@ -1210,6 +1267,7 @@
     "dialogue",
     "write"
    ],
+   "tn": [],
    "n": 4,
    "city": [
     "dai",
@@ -1235,6 +1293,7 @@
     "dialogue",
     "write"
    ],
+   "tn": [],
    "n": 4,
    "city": [
     "nhahat",
@@ -1260,6 +1319,7 @@
     "write",
     "choice"
    ],
+   "tn": [],
    "n": 4,
    "city": [
     "coixay",
@@ -1286,6 +1346,7 @@
     "write",
     "spot"
    ],
+   "tn": [],
    "n": 5,
    "city": [
     "guong",
@@ -1311,6 +1372,7 @@
     "choice",
     "write"
    ],
+   "tn": [],
    "n": 5,
    "city": [
     "thuvien",

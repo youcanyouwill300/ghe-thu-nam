@@ -4,8 +4,8 @@
   "order": 1,
   "module": "Bản đồ tiền thuế",
   "title": "Tăng lương có bao giờ lỗ? Bậc thuế và vách đá",
-  "minutes": 14,
-  "version": 2,
+  "minutes": 17,
+  "version": 3,
   "verified": "2026-12-31",
   "expires": "2027-12-31",
   "hook": "Sếp mời nhận thêm $2,000 một năm, và câu trả lời là không. Minh, nhân vật minh hoạ của bài này, độc thân, lương $66,000, sợ 'nhảy bậc 22% là lỗ'. Đúng là $2,000 đó vượt vạch 22% của năm 2026. Nhưng nếu nhận, anh vẫn bỏ túi $1,271. Từ chối là trả $1,271 để giữ một niềm tin sai.",
@@ -139,6 +139,65 @@
           "t": "$360, vì bậc của năm nay đã chốt ở mức 12%",
           "ok": false,
           "why": "Không có chuyện 'chốt bậc'. Mỗi đồng thêm được xếp tiếp lên thang."
+        }
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "tudo",
+      "title": "Đổ lương vào bậc thang",
+      "hint": "Bảng thuế tính trên taxable income, tức lương đã trừ $16,100.",
+      "q": "Kéo mức lương và nhìn tiền thuế đổ vào từng bậc. Ba câu đố, mỗi câu hai lần thử.",
+      "src": "bac-thang.js",
+      "so": {
+        "tru": 16100,
+        "bac": [
+          [
+            12400,
+            0.1
+          ],
+          [
+            50400,
+            0.12
+          ],
+          [
+            105700,
+            0.22
+          ],
+          [
+            201775,
+            0.24
+          ]
+        ],
+        "max": 140000
+      },
+      "thay": "Độc thân, năm 2026, trừ $16,100 trước. $12,400 đầu chịu 10%, tới $50,400 chịu 12%, tới $105,700 chịu 22%. Vậy lương $66,500 mới chạm vạch 22%. Từ $66,000 lên $68,000, thuế liên bang thêm $390. Ở lương khoảng $73,600, thuế bằng 10% cả lương dù đồng tiếp theo chịu 22%.",
+      "rut": "Lên bậc chỉ đổi màu của **đồng mới**. Muốn quyết định có nhận thêm tiền không thì nhìn bậc của đồng tiếp theo, muốn biết mình đang gánh bao nhiêu thì nhìn đường trung bình.",
+      "key": [
+        {
+          "t": "Vạch 22% nằm ở lương $66,500",
+          "ok": true,
+          "why": "$50,400 trong bảng cộng $16,100 standard deduction."
+        },
+        {
+          "t": "Vạch 22% nằm ở lương $50,400",
+          "ok": false,
+          "why": "Đó là taxable income, chưa cộng lại phần đã trừ."
+        },
+        {
+          "t": "Từ $66,000 lên $68,000: thêm $390",
+          "ok": true,
+          "why": "$500 chịu 12% là $60, $1,500 chịu 22% là $330."
+        },
+        {
+          "t": "Từ $66,000 lên $68,000: thêm $5,678",
+          "ok": false,
+          "why": "Con số này chỉ đúng nếu cả thu nhập bị tính lại ở 22%. Luật không làm vậy."
+        },
+        {
+          "t": "Trung bình chạm 10% ở lương khoảng $73,600",
+          "ok": true,
+          "why": "Lúc này đồng tiếp theo đã chịu 22%. Hai con số cách nhau hơn gấp đôi."
         }
       ]
     },
@@ -357,6 +416,11 @@
     {
       "date": "2026-12-31",
       "note": "Viết lại phần mở bài."
+    },
+    {
+      "v": 3,
+      "date": "2026-12-31",
+      "note": "Thêm bài thử tay: kéo mức lương và nhìn thuế đổ vào từng bậc."
     }
   ]
 }

@@ -66,6 +66,7 @@ const EX = {
   order: [0, 1, 2].map(i => `<g class="xep" style="--i:${i}"><circle cx="24" cy="${20 + i * 25}" r="9" fill="${i ? 'var(--nen2)' : 'var(--c)'}"/><rect x="42" y="${14 + i * 25}" width="${[62, 46, 56][i]}" height="12" rx="6" fill="var(--nen2)"/></g>`).join('') + '<path d="M24,29V36M24,54V61" stroke="var(--c)" stroke-width="3"/>',
   sort: `<path d="M8,46V82H54V46M66,46V82H112V46" fill="none" stroke="var(--vat)" stroke-width="3"/><g class="rot1">${vat('xu', 30, 24, .8)}</g><g class="rot2">${vat('giay', 88, 24, .8)}</g>`,
   spot: `<path d="M14,18H104M14,34H88M14,50H104M14,66H72" class="chu"/><rect x="44" y="43" width="34" height="14" rx="3" fill="var(--gold)"/><g class="soi">${vat('kinh', 62, 50, 1.3)}</g>`,
+  tudo: `<path d="M14,66H106" stroke="var(--nen2)" stroke-width="8" stroke-linecap="round"/><path d="M14,66H58" stroke="var(--c)" stroke-width="8" stroke-linecap="round"/><rect x="18" y="34" width="18" height="20" fill="var(--nen2)"/><rect x="42" y="22" width="18" height="32" fill="var(--gold)"/><rect x="66" y="10" width="18" height="44" fill="var(--c)"/><g class="tro"><circle cx="58" cy="66" r="10" fill="var(--giay1)" stroke="var(--vat)" stroke-width="3"/></g>`,
 };
 export const exArt = t => `<svg class="exart" viewBox="0 0 120 90" aria-hidden="true">${EX[t] || ''}</svg>`;
 export const dung = (seed, o = {}) => `<svg class="dung" viewBox="-60 -34 130 176" aria-hidden="true"><ellipse cx="0" cy="134" rx="46" ry="7" fill="var(--bongd)"/>${nguoi(seed, 0, 0, { m: 3, tay: 'chao', ...o })}</svg>`;

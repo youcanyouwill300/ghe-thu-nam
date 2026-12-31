@@ -1,0 +1,375 @@
+{
+ "ten": "Hai người, một câu xin tăng lương",
+ "gio": 15.2,
+ "nguoi": {
+  "khai": {
+   "ten": "Khải",
+   "ao": "#4d7290",
+   "quan": "#2b2f38",
+   "co": 1,
+   "da": "#efc3a0"
+  },
+  "thao": {
+   "ten": "Thảo",
+   "nu": 1,
+   "ao": "#e6ddcd",
+   "quan": "#33323c",
+   "kieu": "bui",
+   "da": "#efc3a0"
+  },
+  "dung": {
+   "ten": "Anh Dũng, sếp",
+   "ao": "#2c3440",
+   "vest": 1,
+   "kieu": "hoi",
+   "kinh": 1,
+   "toc": "#4a4644",
+   "da": "#dca67c"
+  }
+ },
+ "doan": [
+  {
+   "canh": "vanphong",
+   "ai": {
+    "dung": {
+     "o": "ban",
+     "nhin": "khai"
+    },
+    "khai": {
+     "o": "cua"
+    }
+   },
+   "may": {
+    "tu": [
+     2.7,
+     1.75,
+     2.2
+    ],
+    "den": [
+     2.3,
+     1.65,
+     1.9
+    ],
+    "nhin": [
+     -0.7,
+     0.95,
+     -0.5
+    ]
+   },
+   "ke": "Giả sử cùng một công ty, cùng một tuần. Khải vào xin tăng lương trước.",
+   "lau": 2.6
+  },
+  {
+   "ai": {
+    "khai": {
+     "o": "khach",
+     "nhin": "dung"
+    }
+   },
+   "may": {
+    "tu": [
+     2.3,
+     1.65,
+     1.9
+    ],
+    "den": [
+     2.0,
+     1.55,
+     1.6
+    ],
+    "nhin": [
+     -0.7,
+     0.95,
+     -0.5
+    ]
+   },
+   "ke": "Lương hiện tại $85,000. Anh chuẩn bị kỹ.",
+   "lau": 3.6
+  },
+  {
+   "ai": {
+    "khai": {
+     "mat": "thuong"
+    }
+   },
+   "may": {
+    "k": "vai",
+    "v": "khai",
+    "qua": "dung"
+   },
+   "noi": "khai",
+   "loi": "Em muốn mức $95,000. Năm nay em giữ được hai khách lớn nhất của team."
+  },
+  {
+   "ai": {
+    "dung": {
+     "mat": "nghi",
+     "dang": "nga"
+    }
+   },
+   "may": {
+    "k": "vai",
+    "v": "dung",
+    "qua": "khai",
+    "ben": 1
+   },
+   "noi": "dung",
+   "loi": "Ngân sách năm nay kẹt lắm. $88,000 là hết cỡ rồi em."
+  },
+  {
+   "ai": {
+    "khai": {
+     "mat": "lo"
+    }
+   },
+   "may": {
+    "k": "can",
+    "v": "khai",
+    "lech": -0.35
+   },
+   "noi": "khai",
+   "nghi": "Không nhận thì mình biết đi đâu bây giờ?"
+  },
+  {
+   "ai": {
+    "khai": {
+     "mat": "buon",
+     "cui": 1
+    }
+   },
+   "may": {
+    "k": "trung",
+    "v": "khai"
+   },
+   "noi": "khai",
+   "loi": "Dạ... vậy cũng được anh."
+  },
+  {
+   "ai": {
+    "khai": null,
+    "thao": {
+     "o": "khach",
+     "nhin": "dung",
+     "mat": "thuong"
+    },
+    "dung": {
+     "nhin": "thao",
+     "dang": "ngoi",
+     "mat": "thuong"
+    }
+   },
+   "may": {
+    "tu": [
+     -2.5,
+     1.6,
+     1.7
+    ],
+    "den": [
+     -2.1,
+     1.5,
+     1.4
+    ],
+    "nhin": [
+     0.1,
+     0.95,
+     -0.6
+    ]
+   },
+   "ke": "Hôm sau tới Thảo. Cùng thành tích, cùng mức lương, cùng câu mở đầu."
+  },
+  {
+   "may": {
+    "k": "vai",
+    "v": "thao",
+    "qua": "dung"
+   },
+   "noi": "thao",
+   "loi": "Em muốn mức $95,000. Năm nay em giữ được hai khách lớn nhất của team."
+  },
+  {
+   "ai": {
+    "dung": {
+     "mat": "nghi",
+     "dang": "nga"
+    }
+   },
+   "may": {
+    "k": "vai",
+    "v": "dung",
+    "qua": "thao",
+    "ben": 1
+   },
+   "noi": "dung",
+   "loi": "Ngân sách năm nay kẹt lắm. $88,000 là hết cỡ rồi em."
+  },
+  {
+   "may": {
+    "k": "can",
+    "v": "thao",
+    "lech": -0.35
+   },
+   "noi": "thao",
+   "nghi": "Bên kia đã gửi thư mời $94,000. Thứ Sáu mới là hạn trả lời."
+  },
+  {
+   "may": {
+    "k": "can",
+    "v": "thao",
+    "lech": -0.35
+   },
+   "hoi": {
+    "q": "Thảo nên nói gì tiếp?",
+    "chon": [
+     {
+      "t": "Bên khác trả em $94,000 rồi, anh tính sao thì tính.",
+      "why": "Lá thư có thật, nhưng ném ra lúc này thì nghe như tối hậu thư. Câu chuyện đổi từ giá trị của cô sang chuyện ai doạ ai."
+     },
+     {
+      "t": "Mức đó em chưa nhận được. Cần gì để tới $95,000 hả anh?",
+      "ok": 1,
+      "why": "Cô nói không, mà không đóng cửa. Người phải nghĩ cách bây giờ là sếp."
+     },
+     {
+      "t": "Dạ em hiểu, vậy anh cho em $90,000 thôi cũng được ạ.",
+      "why": "Cô vừa tự hạ giá xuống dưới cả lá thư đang có. Sếp chưa phải làm gì cả."
+     }
+    ]
+   }
+  },
+  {
+   "ai": {
+    "thao": {
+     "mat": "thuong"
+    }
+   },
+   "may": {
+    "k": "trung",
+    "v": "thao",
+    "lech": -0.3
+   },
+   "noi": "thao",
+   "loi": "Mức đó em chưa nhận được. Cần gì để tới $95,000 hả anh?"
+  },
+  {
+   "ai": {
+    "dung": {
+     "mat": "lo",
+     "dang": "chom"
+    },
+    "thao": {
+     "mat": "vui"
+    }
+   },
+   "may": {
+    "tu": [
+     -2.5,
+     1.45,
+     0.1
+    ],
+    "den": [
+     -2.25,
+     1.4,
+     0.05
+    ],
+    "nhin": [
+     0.1,
+     0.98,
+     -0.55
+    ]
+   },
+   "ke": "Cô im. Năm giây. Cô chịu được sự im lặng đó, vì sáng mai cô có chỗ để đi."
+  },
+  {
+   "ai": {
+    "dung": {
+     "mat": "thuong"
+    }
+   },
+   "may": {
+    "k": "vai",
+    "v": "dung",
+    "qua": "thao",
+    "ben": 1
+   },
+   "noi": "dung",
+   "loi": "Để anh nói với tài chính. $95,000, tính từ tháng Ba, được không em?"
+  },
+  {
+   "may": {
+    "k": "trung",
+    "v": "thao",
+    "lech": -0.5
+   },
+   "so": {
+    "t": "$7,000 mỗi năm",
+    "n": "Cùng câu mở đầu, cùng ông sếp. Khác nhau ở thứ không ai nhắc tới trong phòng."
+   },
+   "lau": 5
+  },
+  {
+   "may": {
+    "k": "toan",
+    "v": "thao"
+   },
+   "hinh": {
+    "type": "range",
+    "title": "Vì sao có chỗ để đi lên",
+    "unit": "$",
+    "min": 84000,
+    "max": 100000,
+    "spans": [
+     {
+      "label": "Công ty chịu trả (giả sử tới $96,000)",
+      "from": 84000,
+      "to": 96000,
+      "tone": "b"
+     },
+     {
+      "label": "Thảo chịu ở lại (từ $94,000)",
+      "from": 94000,
+      "to": 100000,
+      "tone": "a"
+     }
+    ],
+    "marks": [
+     {
+      "label": "Chốt",
+      "at": 95000
+     }
+    ],
+    "note": "Khải không có mức nào để giữ, nên $88,000 hay $86,000 anh đều gật."
+   },
+   "lau": 9
+  },
+  {
+   "ai": {
+    "dung": null,
+    "thao": {
+     "o": "cuaso",
+     "huong": 0.7,
+     "mat": "vui",
+     "nhin": [
+      1.2,
+      1.5,
+      2
+     ]
+    }
+   },
+   "may": {
+    "k": "trung",
+    "v": "thao",
+    "lech": 0.35
+   },
+   "ke": "Lá thư đó gọi là **BATNA**: việc tốt nhất bạn làm được vào sáng mai nếu cuộc này đổ."
+  },
+  {
+   "may": {
+    "k": "can",
+    "v": "thao",
+    "lech": 0.35
+   },
+   "ke": "Cuộc nói chuyện sắp tới của bạn, nếu nó đổ, sáng mai bạn làm gì?",
+   "lau": 5
+  }
+ ]
+}

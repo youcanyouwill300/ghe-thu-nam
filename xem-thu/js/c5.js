@@ -1,8 +1,8 @@
 // Concept 5. Tự Tay Xây: mỗi bài học xong là một toà nhà nằm trong khay. Kéo ra đất, công nhân và cần cẩu dựng lên, dân dọn tới.
-import { San, T, U, R, kep, tron, muot, bam } from './nen.js';
+import { San, T, U, R, kep, tron, muot, bam } from '../../js/ba-d/nen.js';
 import { DS, KHU, xoa } from './pho.js';
-import { Khoi, VL, VL1, HAM, trongCay, DamDong, DoiXe, vungSang, vlNuoc } from './do.js';
-import { xayNha, nhaDan, nho } from './nha.js';
+import { Khoi, VL, VL1, HAM, trongCay, DamDong, DoiXe, vungSang, vlNuoc } from '../../js/ba-d/do.js';
+import { xayNha, nhaDan, nho } from '../../js/ba-d/nha.js';
 import { khung, the, el, IC, esc } from './giao-dien.js';
 const luoi = { value: 0 }, tro = { value: new T.Vector4() };
 const O = 11, NX = 20, NZ = 15, X0 = -(NX / 2) * O, Z0 = -(NZ / 2) * O, KEY = 'xt:c5:1';

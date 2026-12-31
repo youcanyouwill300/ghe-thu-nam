@@ -20,6 +20,7 @@ import * as may from './dongbo.js';
 import * as tk from './taikhoan.js';
 import * as qt from './quantri.js';
 import { chep } from './tay.js';
+import * as tn from './tn.js';
 
 const LIMIT = 5, SUBJ = ['sales', 'marketing', 'taxes', 'social'];
 const app = $('#app');
@@ -168,8 +169,9 @@ function doneScreen(L, r) {
   const p = P[L.subject], ch = (L.changelog || []).slice(r[0].v || 1).filter(c => c.fix);
   app.innerHTML = `<section class="shead ${L.subject}"><div><p>Bạn đã học bài này ${r.length} lần, gần nhất ${viDate(r[0].day).toLowerCase()}</p><h1>${esc(L.title)}</h1><p class="line">${r[0].score} điểm</p></div>${fig(L.subject)}</section>
     <section class="wrap ${L.subject}">${ch.length ? `<div class="lim"><b>Số liệu trong bài đã sửa từ lần bạn học.</b> ${esc(ch.map(c => c.note).join(' '))}</div>` : ''}<p class="row"><button class="main" id="again">${icon('xoay')}Luyện lại từ đầu</button>${live.co() ? `<button class="ghost" id="mix">${icon('sao')}Ra đề mới, cảnh khác</button>` : ''}</p>${hoi.nut(L.subject, 'bài này')}<div id="mixbox"></div>
-    <details open><summary>Ý chính</summary>${scene(L)}${paras(L.idea)}${visual(L.visual)}</details><details><summary>Các bước và biến thể</summary><ol>${L.steps.map(s => `<li>${md(s)}</li>`).join('')}</ol>${twist(L)}</details><details open><summary>Mọi bài luyện, mọi đáp án và lý do</summary>${allKeys(L)}</details><details><summary>Căn cứ</summary>${evidence(L)}</details>
+    ${(L.media || []).map((m, i) => `<div class="trai" data-tn="${i}"></div>`).join('')}<details open><summary>Ý chính</summary>${scene(L)}${paras(L.idea)}${visual(L.visual)}</details><details><summary>Các bước và biến thể</summary><ol>${L.steps.map(s => `<li>${md(s)}</li>`).join('')}</ol>${twist(L)}</details><details open><summary>Mọi bài luyện, mọi đáp án và lý do</summary>${allKeys(L)}</details><details><summary>Căn cứ</summary>${evidence(L)}</details>
     ${L.changelog?.length > 1 ? `<details><summary>Bài này đã được sửa ${L.changelog.length - 1} lần</summary><ul>${L.changelog.slice().reverse().map(c => `<li>${esc(c.date)}: ${esc(c.note)}</li>`).join('')}</ul></details>` : ''}</section>`;
+  const tnb = $$('[data-tn]', app); tnb.forEach(b => tn.ve(b, L.media[b.dataset.tn], L, meta(L.id)?.canh)); cleanup?.(); cleanup = () => tnb.forEach(b => b.tn?.dong?.());
   $('#again').onclick = () => { hoi.dong(true); play(L, p, true); };
   $('[data-hoi]', app).onclick = e => hoi.mo({ id: L.id, s: L.subject, L, ten: L.title, goi: hoi.GOI1.hoc, tu: `Xem lại cả bài đã học, lần gần nhất ${r[0].score} điểm.` }, e.currentTarget);
   const mx = $('#mix');
@@ -191,8 +193,9 @@ function play(L, p, redo) {
     else st.push({ k: o });
   }
   exs.forEach(ex => st.push({ k: 'ex', ex })); st.push({ k: 'close' });
+  for (const m of L.media || []) { const i = m.truoc === 'practice' ? st.findIndex(x => x.k === 'ex' && !x.cold) : st.findIndex(x => x.k.replace('+', '') === m.truoc); st.splice(i > 0 ? i : 1, 0, { k: 'tn', m }); }
   if (L.minutes >= 18) { const e = st.map((x, i) => (x.k === 'ex' && !x.cold ? i : 0)).filter(Boolean); if (e.length > 2) st.splice(e[Math.floor(e.length / 2)], 0, { k: 'nghi' }); }
-  st.forEach(x => (x.ten = x.ex ? (x.cold ? 'Thử sức' : TYPE[x.ex.type]) : TEN[x.k]));
+  st.forEach(x => (x.ten = x.ex ? (x.cold ? 'Thử sức' : TYPE[x.ex.type]) : x.m ? tn.TEN[x.m.type] : TEN[x.k]));
   const d = readDraft(L.id), cu = d && d.v !== L.version && d.at > 0; if (cu) toast('Bài vừa được sửa nên bắt đầu lại từ đầu.');
   const S = d && d.v === L.version ? d : { v: L.version, at: 0, parts: [], t0: Date.now(), day: dayKey(), notes: '' };
   S.at = clamp(S.at, 0, st.length - 1);
@@ -201,7 +204,8 @@ function play(L, p, redo) {
   let last = Date.now(), seen = last; const alive = () => { seen = Date.now(); }, EV = ['pointerdown', 'keydown', 'scroll', 'touchstart'];
   const tick = () => { const t = Date.now(); if (!document.hidden && t - seen < 18e4) S.ms = (S.ms || 0) + Math.min(t - last, 2e4); last = t; };
   EV.forEach(e => addEventListener(e, alive, { passive: true })); const clock = setInterval(tick, 1e4);
-  cleanup?.(); cleanup = () => { clearInterval(clock); EV.forEach(e => removeEventListener(e, alive)); U.offPlay?.(); };
+  const thoat = h => $$('.trai', app).forEach(b => b.tn?.[h]?.());
+  cleanup?.(); cleanup = () => { thoat('dong'); clearInterval(clock); EV.forEach(e => removeEventListener(e, alive)); U.offPlay?.(); };
   app.innerHTML = `<div class="player ${L.subject}">${U.player({ L, p, st, mask: mask(L.subject) })}</div>`;
   const stage = $('#stage'), back = $('#back'); if (back) back.onclick = () => { if (S.at) { hoi.dong(true); S.at--; draw(); } };
   const nextBtn = t => `<p class="nav"><button class="main nx">${t}${icon('di')}</button></p>`;
@@ -220,6 +224,7 @@ function play(L, p, redo) {
       nghi: () => `<div class="giua">${mask('boss', 'xl')}<div><h2>${W().giua}</h2><p>Phần còn lại khoảng ${Math.max(5, Math.round(L.minutes * (1 - i / st.length)))} phút. Dừng ở đây cũng được: máy nào mở ra cũng học tiếp đúng chỗ này.</p>${old ? '' : `<p class="nav"><a class="btn alt" href="#ban">Để sau</a><button class="main nx">${W().nx}${icon('di')}</button></p>`}</div></div>`,
     };
     if (H[s.k]) box.innerHTML = H[s.k]();
+    if (s.k === 'tn') { box.innerHTML = `<h2>${esc(s.m.title)}</h2>${s.m.dan ? `<p>${md(s.m.dan)}</p>` : ''}<div class="trai"></div>${nx(W().nx)}`; tn.ve($('.trai', box), s.m, L, meta(L.id)?.canh, () => $('.nx', box) && alive()); }
     if (s.k === 'ex') {
       const done = S.parts.find(x => x.id === s.ex.id);
       if (done) box.innerHTML = `<h2>${esc(s.ex.title)}</h2><p>Bạn đã làm bài này: <b>${done.score} điểm</b>. Đáp án và lý do ở ngay dưới.</p>${keyBox(s.ex, !old)}${nx(W().nx)}`;
@@ -242,16 +247,16 @@ function play(L, p, redo) {
     if (s.k !== 'nghi') {
       const dx = s.k === 'ex' && S.parts.find(x => x.id === s.ex.id);
       const h = document.createElement('div'); h.innerHTML = hoi.nut(L.subject, s.k === 'ex' ? 'bài tập này' : s.k === 'close' ? 'cả bài' : 'phần này'); const nv = $('.nav', box); nv ? nv.before(h.firstChild) : box.append(h.firstChild);
-      $('[data-hoi]', box).onclick = e => hoi.mo({ id: L.id, s: L.subject, L, ...(s.k === 'ex' ? hoi.canhBaiTap(s.ex, box, dx ? dx.score : undefined) : { ten: s.ten, goi: hoi.GOI1.hoc, tu: s.k === 'close' ? 'Kết bài. Người học vừa xong cả bài.' : s.k === 'hook' ? 'Mở đầu: ' + L.hook : s.ten }) }, e.currentTarget);
+      $('[data-hoi]', box).onclick = e => hoi.mo({ id: L.id, s: L.subject, L, ...(s.k === 'ex' ? hoi.canhBaiTap(s.ex, box, dx ? dx.score : undefined) : { ten: s.ten, goi: hoi.GOI1.hoc, tu: s.m ? `${s.ten} "${s.m.title}". ${s.m.thay}` : s.k === 'close' ? 'Kết bài. Người học vừa xong cả bài.' : s.k === 'hook' ? 'Mở đầu: ' + L.hook : s.ten }) }, e.currentTarget);
     }
     const b = $('.nx', box); if (b) b.onclick = () => fwd(b.textContent);
     $$('.vis', box).forEach(v => { const io = new IntersectionObserver(e => { if (e[0].isIntersecting) { v.classList.add('xem'); io.disconnect(); } }, { threshold: .3 }); io.observe(v); });
     return box;
   };
   const mark = () => { tick(); keep(); $$('[data-buoc]', app).forEach((x, i) => { const a = +(x.dataset.buoc || i); x.className = `${x.dataset.c || ''} ${a < S.at ? 'past' : a === S.at ? 'now' : ''}`; a === S.at ? x.setAttribute('aria-current', 'step') : x.removeAttribute('aria-current'); }); const c = $('#pos'); if (c) c.textContent = `${S.at + 1}/${st.length}`; if (back) back.hidden = !S.at || !!U.feed; app.firstElementChild.dataset.k = st[S.at].k; app.firstElementChild.style.setProperty('--at', S.at); app.firstElementChild.style.setProperty('--n', st.length - 1); U.onStep?.(app, S.at, st); };
-  const draw = () => { stage.replaceChildren(render(S.at)); mark(); scrollTo(0, 0); app.focus({ preventScroll: true }); };
+  const draw = () => { thoat('dong'); stage.replaceChildren(render(S.at)); mark(); scrollTo(0, 0); app.focus({ preventScroll: true }); };
   const fwd = said => {
-    hoi.dong(true); S.at++; if (!U.feed) return draw();
+    hoi.dong(true); thoat('dung'); S.at++; if (!U.feed) return draw();
     $$('.nav', stage).at(-1)?.remove(); if (U.reply && said) stage.insertAdjacentHTML('beforeend', U.reply(said));
     const b = render(S.at); stage.append(b); mark(); requestAnimationFrame(() => { const y = b.getBoundingClientRect().top + scrollY - (U.feedTop || 90); scrollTo({ top: y, behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' }); }); b.tabIndex = -1; b.focus({ preventScroll: true });
   };

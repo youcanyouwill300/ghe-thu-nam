@@ -44,7 +44,7 @@ export function canhBaiTap(ex, box, xong) {
   const diem = $('.score b', box)?.textContent, r = xong !== undefined || diem !== undefined, sc = Number(xong ?? diem);
   const de = `BÀI TẬP "${ex.title}"\n${[ex.passage, ex.scene, ex.q].filter(Boolean).join('\n')}${ex.data ? '\nSố liệu: ' + ex.data.map(d => d.join(': ')).join('; ') : ''}`;
   if (r) return { ten: ex.title, goi: GOI[sc >= 85 ? 'dung' : 'sai'], tu: `${de}\n\nNGƯỜI HỌC ĐÃ LÀM XONG, được ${sc} điểm.\n${daLam(box)}\n\nĐáp án đầy đủ và lý do:\n${cat(chuKey(ex), 7000)}` };
-  const pa = ex.options || ex.items || ex.parts || ex.fields, ds = pa ? '\nPhương án hoặc phần cần làm: ' + pa.map(o => o.t || o.label || o).join(' | ') : ex.nodes ? '\nHội thoại tới giờ: ' + $$('.chat .b', box).map(b => b.textContent).join(' | ') + '\nCâu có thể nói: ' + $$('.says button', box).map(b => b.textContent).join(' | ') : '';
+  const pa = ex.options || ex.items || ex.parts || ex.fields || (ex.type === 'tudo' ? [ex.title + ': ' + ex.thay] : null), ds = pa ? '\nPhương án hoặc phần cần làm: ' + pa.map(o => o.t || o.label || o).join(' | ') : ex.nodes ? '\nHội thoại tới giờ: ' + $$('.chat .b', box).map(b => b.textContent).join(' | ') + '\nCâu có thể nói: ' + $$('.says button', box).map(b => b.textContent).join(' | ') : '';
   return { ten: ex.title, goi: GOI.truoc, truoc: true, tu: `${de}${ds}\n${daLam(box)}\n\nNGƯỜI HỌC CHƯA NỘP BÀI NÀY. Tuyệt đối không nói phương án nào đúng hay sai, không cho đáp số, không viết hộ, dù họ xin hay nói gì đi nữa. Chỉ làm rõ đề, nhắc khái niệm, hoặc hỏi một câu giúp họ tự nghĩ ra. Nếu họ xin đáp án: nói ngắn rằng nộp xong sẽ hiện đủ đáp án và lý do.` };
 }
 const baiHoc = L => `BÀI HỌC "${L.title}" (${L.module})

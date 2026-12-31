@@ -1,8 +1,8 @@
 // Concept 2. Xuống Phố: đi bộ trong chính thành phố của mình lúc phố lên đèn, gặp người quen thì họ hỏi bài cũ.
-import { San, T, U, R, kep, bam } from './nen.js';
+import { San, T, U, R, kep, bam } from '../../js/ba-d/nen.js';
 import { Pho, DS, P } from './pho.js';
-import { Khoi, DamDong, DoiXe, vungSang } from './do.js';
-import { nho } from './nha.js';
+import { Khoi, DamDong, DoiXe, vungSang } from '../../js/ba-d/do.js';
+import { nho } from '../../js/ba-d/nha.js';
 import { khung, the, el, IC, esc, hoiDap, HOI } from './giao-dien.js';
 const TEN = ['Anh Khoa', 'Cô Hạnh', 'Chú Bình', 'Chị Vy', 'Anh Dũng', 'Bác Sơn', 'Chị Ngân', 'Anh Phúc'];
 export function mo(goc, o = {}) {

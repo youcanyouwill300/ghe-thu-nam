@@ -1,8 +1,8 @@
 // Concept 4. Hành Tinh: mỗi môn là một vùng đất trên quả cầu. Xoay để đổi ngày đêm, lăn để hạ xuống mặt đất.
-import { San, T, U, R, kep, tron, muot, bam, itChuyenDong } from './nen.js';
+import { San, T, U, R, kep, tron, muot, bam, itChuyenDong } from '../../js/ba-d/nen.js';
 import { DS, KHU, bac, BAC } from './pho.js';
-import { Khoi, VL, VL1, HAM, trongCay, DamDong } from './do.js';
-import { xayNha, nhaDan } from './nha.js';
+import { Khoi, VL, VL1, HAM, trongCay, DamDong } from '../../js/ba-d/do.js';
+import { xayNha, nhaDan } from '../../js/ba-d/nha.js';
 import { khung, the, thanhBai, el, esc, IC } from './giao-dien.js';
 const RR = 100, TAM = { sales: [.62, .1], marketing: [2.2, .34], taxes: [3.8, -.08], social: [5.35, .3] }, huong = (lo, la) => new T.Vector3(Math.cos(la) * Math.cos(lo), Math.sin(la), Math.cos(la) * Math.sin(lo)), Y = new T.Vector3(0, 1, 0);
 const nh3 = (() => { const h = (x, y, z) => { const s = Math.sin(x * 127.1 + y * 311.7 + z * 74.7) * 43758.5453; return s - Math.floor(s); }, n = (x, y, z) => { const a = Math.floor(x), b = Math.floor(y), c = Math.floor(z), f = muot(x - a), g = muot(y - b), k = muot(z - c); const L = (d) => tron(tron(h(a, b, c + d), h(a + 1, b, c + d), f), tron(h(a, b + 1, c + d), h(a + 1, b + 1, c + d), f), g); return tron(L(0), L(1), k); }; return v => n(v.x * 3 + 9, v.y * 3 + 9, v.z * 3 + 9) * .5 + n(v.x * 6.3 + 5, v.y * 6.3 + 5, v.z * 6.3 + 5) * .3 + n(v.x * 13 + 2, v.y * 13 + 2, v.z * 13 + 2) * .2; })();

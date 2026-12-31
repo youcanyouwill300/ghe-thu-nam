@@ -1,9 +1,10 @@
-// Bảy dạng bài tập. mount(el, ex, ctx, done): vẽ bài, gọi done({score, detail}) đúng một lần.
+// Tám dạng bài tập. mount(el, ex, ctx, done): vẽ bài, gọi done({score, detail}) đúng một lần.
 import { $, $$, esc, md, fmt, clamp, words, shuffle } from './util.js';
 import * as live from './live.js';
 import { W } from './words.js';
 import { exArt, face } from './scenes.js';
 import { icon } from './icons.js';
+import { baiTap } from './tn.js';
 
 const HINT_COST = 15;
 const VI = ['Mất thế', 'Hơi yếu', 'Ổn', 'Nắm thế'], li = (ok, t, why, tag = '') => `<li class="${ok ? 'y' : 'n'}"><b>${tag || (ok ? 'Đúng' : 'Sai')}</b><div><p>${md(t)}</p>${why ? `<small>${md(why)}</small>` : ''}</div></li>`;
@@ -18,12 +19,13 @@ export function key(ex) {
     order: () => `<ol class="thu">${ex.items.map(t => `<li>${md(t)}</li>`).join('')}</ol><p>${md(ex.why)}</p>`,
     sort: () => `<ul class="key">${ex.items.map(i => li(1, i.t, i.why, esc(ex.buckets[i.b]))).join('')}</ul>`,
     spot: () => `<ul class="key">${ex.parts.filter(p => p.t.trim()).map(p => li(!p.hit, p.t.trim(), p.why || (p.hit ? '' : 'Câu này không có vấn đề.'), p.hit ? 'Có lỗi' : 'Ổn')).join('')}</ul>${ex.why ? `<p>${md(ex.why)}</p>` : ''}`,
+    tudo: () => `<ul class="key">${ex.key.map(k => li(k.ok, k.t, k.why)).join('')}</ul><p><b>Rút ra:</b> ${md(ex.rut)}</p>`,
   };
   return K[ex.type]();
 }
 export const keyBox = (ex, open) => `<details class="keyb" ${open ? 'open' : ''}><summary>${esc(ex.title)}</summary>${ex.passage ? `<blockquote>${md(ex.passage)}</blockquote>` : ''}${ex.q ? `<p>${md(ex.q)}</p>` : ''}${key(ex)}</details>`;
 const NUDGE = ['Tự làm trước, đừng hỏi AI khác. Cảm giác khó lúc này chính là phần đang học.', 'Đoán sai rồi sửa vẫn nhớ lâu hơn nhìn đáp án ngay. Cứ thử trước.', 'Lấy đáp án từ AI thì xong bài nhưng không giữ lại được gì.', 'Chưa chắc cũng trả lời. Não ghi nhớ lúc nó phải lục tìm.'];
-export const TYPE = { choice: 'Chọn nước đi', calc: 'Tính', dialogue: 'Hội thoại', write: 'Tự viết', order: 'Xếp thứ tự', sort: 'Phân loại', spot: 'Bắt lỗi' };
+export const TYPE = { choice: 'Chọn nước đi', calc: 'Tính', dialogue: 'Hội thoại', write: 'Tự viết', order: 'Xếp thứ tự', sort: 'Phân loại', spot: 'Bắt lỗi', tudo: 'Thử tay' };
 
 export function mount(el, ex, ctx, done) {
   let hinted = false, over = false;
@@ -50,6 +52,12 @@ export function mount(el, ex, ctx, done) {
 // Con số đầu tiên bạn điền đặt cạnh đáp số, cùng một thước
 const soSanh = (ex, mine) => { if (ex.fields.some(f => f.answer < 0) || mine.some(n => n < 0)) return ''; return `<div class="v-bars ss">${ex.fields.map((f, i) => { const m = Math.max(f.answer, mine[i]) || 1; return `<p>${esc(f.label)}</p><div><span>Bạn</span><i><b style="width:${100 * mine[i] / m}%"></b></i><em>${unit(f, mine[i])}</em></div><div class="hot"><span>Đáp số</span><i><b style="width:${100 * f.answer / m}%"></b></i><em>${unit(f, f.answer)}</em></div>`; }).join('')}</div>`; };
 const T = {
+  // Thực hành tự do: giáo sư viết mô-đun riêng trong _tn/, tự vẽ, tự chấm. Xem docs/HINH-THUC.md
+  tudo({ ex, ctx, body, fb, go, finish }) {
+    go.hidden = true;
+    baiTap(body, ex, ctx.lesson, (d, o = {}) => { fb.innerHTML = `${o.html || ''}<details class="keyb" open><summary>Mọi cách làm và lý do</summary>${key(ex)}</details>`; go.hidden = false; if (d === null) { go.textContent = 'Bài tiếp theo'; go.disabled = false; return finish(60, { self: true }); } finish(d, { answer: o.answer }); });
+  },
+
   choice({ ex, body, fb, go, finish }) {
     const kind = ex.multi ? 'checkbox' : 'radio'; let tries = 0;
     body.innerHTML = `${ex.multi ? '<p class="note">Chọn tất cả ý đúng.</p>' : ''}<div class="opts">${ex.options.map((o, i) => `<label data-k="${'ABCDEFG'[i]}"><input type="${kind}" name="o" value="${i}"><span>${md(o.t)}</span></label>`).join('')}</div>`;

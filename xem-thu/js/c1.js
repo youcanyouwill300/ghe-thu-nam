@@ -1,5 +1,5 @@
 // Concept 1. Đô Thị Sống: nhìn từ trên cao, thành phố có giờ giấc, bấm người và xe để đi theo.
-import { San, T, U, itChuyenDong } from './nen.js';
+import { San, T, U, itChuyenDong } from '../../js/ba-d/nen.js';
 import { Pho, DS, bac, KHU } from './pho.js';
 import { khung, the, thanhBai, el, IC, esc, BAI } from './giao-dien.js';
 const NAM = ['Minh', 'Tuấn', 'Phúc', 'Dũng', 'Khoa', 'Sơn', 'Bình', 'Hải'], NU = ['Hạnh', 'Lan', 'Quyên', 'Thảo', 'Vy', 'Trâm', 'Ngân', 'Mai'], VIEC = ['chủ tiệm cà phê', 'môi giới nhà', 'làm quảng cáo', 'kế toán tự do', 'thợ điện', 'bán hàng', 'chủ xưởng', 'dược sĩ', 'giáo viên', 'lái xe giao hàng'];

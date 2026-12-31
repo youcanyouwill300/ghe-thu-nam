@@ -4,8 +4,8 @@
   "order": 1,
   "module": "Đọc tiền",
   "title": "Phễu chỉ kẹt ở một chỗ, và hiếm khi là quảng cáo",
-  "minutes": 15,
-  "version": 5,
+  "minutes": 18,
+  "version": 6,
   "verified": "2026-12-31",
   "hook": "Giả sử một văn phòng chi $6,000 quảng cáo một tháng, thu 480 lead, chốt 21 khách. Cả phòng họp cãi nhau suốt một tiếng về màu nút và ảnh quảng cáo. Không ai nhắc tới con số nằm giữa bảng: 65% lead chưa từng nghe máy.",
   "outcome": "Sau bài này bạn làm được: nhìn một phễu bất kỳ, chỉ ra khâu đáng sửa trước nhất và nói được sửa nó thì mỗi khách rẻ đi bao nhiêu đô.",
@@ -289,6 +289,43 @@
       ]
     },
     {
+      "id": "e6",
+      "type": "tudo",
+      "title": "Ba tháng, mỗi tháng $800",
+      "hint": "Nhìn cửa nào có nhiều người rơi nhất mà vẫn còn nâng lên được. Sửa xong thì nhìn lại, nút thắt dời chỗ.",
+      "q": "Bạn cầm cái phễu này ba tháng. Mỗi tháng có $800 để sửa đúng một khâu. Tổng khách sau ba tháng càng nhiều càng cao điểm. Mức cải thiện ở mỗi nút là giả sử.",
+      "src": "nut-that.js",
+      "thay": "Phễu 480 lead, nghe máy 35%, hẹn 50%, chốt 25%, đội gọi nổi 500 lead một tháng. Gọi lại nhanh đưa nghe máy lên 60% và khách từ 21 lên 36. Sau đó nhắc hẹn đưa lên 43, rồi tập lại buổi tư vấn đưa lên 48. Thêm quảng cáo thì gần như không đổi, vì đội gọi đã hết sức.",
+      "rut": "Sửa đúng chỗ kẹt thì chỗ kẹt **dời đi**. Tháng nào cũng phải nhìn lại phễu, đừng sửa mãi một khâu vì tháng trước nó hiệu quả.",
+      "key": [
+        {
+          "t": "Gọi lại trong 5 phút trước tiên",
+          "ok": true,
+          "why": "312 lead rơi ở cửa này, và 35% lên 60% là bước nhảy lớn nhất trong bảng. Một mình nó thêm 15 khách mỗi tháng."
+        },
+        {
+          "t": "Rồi nhắc hẹn, rồi tập lại buổi tư vấn",
+          "ok": true,
+          "why": "Khi nghe máy đã 60%, hai cửa sau mới đáng tiền: 36 lên 43, rồi lên 48 khách. Tổng ba tháng khoảng 128 khách."
+        },
+        {
+          "t": "Thêm quảng cáo",
+          "ok": false,
+          "why": "544 lead mà đội chỉ gọi nổi 500. Bạn mua thêm lead để chúng nằm trong bảng tính. Cả ba tháng chỉ được khoảng 66 khách."
+        },
+        {
+          "t": "Sửa trang đích trước",
+          "ok": false,
+          "why": "Cũng đụng trần công suất gọi như quảng cáo. Nó chỉ đáng làm sau khi đội gọi được nhiều hơn."
+        },
+        {
+          "t": "Thêm người gọi ngay sau khi sửa tốc độ",
+          "ok": false,
+          "why": "Lúc đó mới có 480 lead, chưa chạm 500. Trả tiền cho công suất chưa cần tới."
+        }
+      ]
+    },
+    {
       "id": "e5",
       "type": "write",
       "title": "Phễu thật của bạn",
@@ -361,6 +398,11 @@
       "v": 5,
       "date": "2026-12-31",
       "note": "Câu dở viết như lời người khá nghề, để không đoán được theo hình thức."
+    },
+    {
+      "v": 6,
+      "date": "2026-12-31",
+      "note": "Thêm bài thử tay: đám đông đi qua ba cửa của phễu, sửa từng khâu trong ba tháng."
     }
   ]
 }

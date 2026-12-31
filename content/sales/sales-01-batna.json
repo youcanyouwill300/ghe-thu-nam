@@ -5,7 +5,7 @@
   "module": "Nền móng thế mạnh",
   "title": "BATNA: quyền lực nằm ở cánh cửa thoát",
   "minutes": 14,
-  "version": 3,
+  "version": 4,
   "verified": "2026-12-31",
   "hook": "Hai người cùng ngồi xuống hỏi tăng lương, cùng năng lực, cùng câu chữ. Một người có thư mời làm việc trong túi. Sếp không hề biết lá thư đó tồn tại, vậy mà người này vẫn ra về với nhiều tiền hơn. Lá thư làm việc của nó trước khi ai kịp nói câu nào.",
   "outcome": "Trước bất kỳ cuộc nói chuyện nào có thứ bạn muốn, bạn viết ra được trong 3 phút: cửa thoát của mình, điểm bỏ đi, và cửa thoát của người kia.",
@@ -43,6 +43,18 @@
     ],
     "note": "ZOPA từ $9,200 tới $10,800. Chốt ở $9,400 hay $10,700 đều là 'thành công', nhưng lệch nhau $1,300."
   },
+  "media": [
+    {
+      "id": "m1",
+      "type": "phim",
+      "title": "Hai người, một câu xin tăng lương",
+      "truoc": "idea",
+      "src": "sales-01-hai-nguoi.json",
+      "giay": 83,
+      "dan": "Cùng ông sếp, cùng câu mở đầu, hai kết quả. Xem người thứ hai có gì mà người đầu không có.",
+      "thay": "Khải và Thảo cùng lương $85,000, cùng thành tích, cùng xin $95,000 và cùng nghe câu $88,000 là hết cỡ. Khải không có chỗ nào khác để đi nên gật. Thảo đã có thư mời $94,000, nên cô nói mức đó chưa nhận được, hỏi cần gì để tới $95,000, rồi im. Sếp đi hỏi tài chính và đồng ý $95,000. Chênh nhau $7,000 mỗi năm nhờ BATNA. Các con số là giả sử."
+    }
+  ],
   "example": {
     "title": "Đàm phán hoa hồng với một công ty đối tác",
     "body": [
@@ -366,6 +378,11 @@
       "v": 3,
       "date": "2026-12-31",
       "note": "Thêm câu hỏi dở làm nhiễu, để không đoán được theo dấu hỏi."
+    },
+    {
+      "v": 4,
+      "date": "2026-12-31",
+      "note": "Thêm phim ngắn: hai người cùng xin tăng lương, có chỗ dừng để đoán."
     }
   ]
 }

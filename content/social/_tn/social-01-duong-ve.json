@@ -1,0 +1,378 @@
+{
+ "ten": "Hai chiếc xe trên đường về",
+ "nguoi": {
+  "tu": {
+   "ten": "Tú",
+   "ao": "#3e6d6a",
+   "quan": "#2b2f38",
+   "kieu": "ngan",
+   "kinh": 1,
+   "co": 1,
+   "da": "#e6b48c"
+  },
+  "vy": {
+   "ten": "Vy",
+   "nu": 1,
+   "ao": "#b9553f",
+   "quan": "#2d2a33",
+   "kieu": "dai",
+   "da": "#efc3a0"
+  },
+  "hung": {
+   "ten": "Hùng",
+   "ao": "#66705a",
+   "quan": "#2b2f38",
+   "da": "#dca67c"
+  },
+  "loan": {
+   "ten": "Loan",
+   "nu": 1,
+   "ao": "#d9cbb4",
+   "quan": "#33323c",
+   "kieu": "bui",
+   "da": "#e6b48c"
+  }
+ },
+ "doan": [
+  {
+   "canh": "quanan",
+   "ai": {
+    "tu": {
+     "o": "c",
+     "nhin": "vy",
+     "mat": "vui"
+    },
+    "vy": {
+     "o": "b",
+     "nhin": "tu"
+    },
+    "hung": {
+     "o": "a",
+     "nhin": "tu"
+    },
+    "loan": {
+     "o": "d",
+     "nhin": "tu"
+    }
+   },
+   "may": {
+    "tu": [
+     2.7,
+     1.75,
+     2.5
+    ],
+    "den": [
+     2.3,
+     1.62,
+     2.1
+    ],
+    "nhin": [
+     -0.1,
+     0.95,
+     -0.1
+    ]
+   },
+   "ke": "8 giờ 40 tối, một bàn bốn người. Tú đang kể một câu đùa."
+  },
+  {
+   "ai": {
+    "tu": {
+     "mat": "lo"
+    }
+   },
+   "may": {
+    "k": "trung",
+    "v": "tu",
+    "lech": 0.25
+   },
+   "noi": "tu",
+   "loi": "Rồi ông khách mới nói là... à... ờ... thôi, mình quên mất đoạn cuối."
+  },
+  {
+   "ai": {
+    "tu": {
+     "mat": "buon",
+     "cui": 1
+    },
+    "hung": {
+     "nhin": "loan"
+    },
+    "loan": {
+     "nhin": "hung"
+    }
+   },
+   "may": {
+    "tu": [
+     -2.2,
+     1.5,
+     1.7
+    ],
+    "den": [
+     -2.0,
+     1.42,
+     1.5
+    ],
+    "nhin": [
+     0,
+     0.95,
+     0
+    ]
+   },
+   "ke": "Bàn im hai giây. Rồi câu chuyện đi tiếp."
+  },
+  {
+   "ai": {
+    "vy": {
+     "mat": "vui",
+     "dang": "chom"
+    },
+    "tu": {
+     "cui": 0,
+     "mat": "thuong"
+    }
+   },
+   "may": {
+    "k": "vai",
+    "v": "vy",
+    "qua": "tu",
+    "ben": 1
+   },
+   "noi": "vy",
+   "loi": "Mà bạn làm việc này lâu chưa? Kể tiếp đi, đoạn khách gọi lúc nửa đêm đó."
+  },
+  {
+   "ai": {
+    "tu": {
+     "mat": "ngo"
+    }
+   },
+   "may": {
+    "k": "trung",
+    "v": "vy",
+    "lech": -0.3
+   },
+   "noi": "vy",
+   "loi": "Chỗ mình cũng vậy. Hôm thứ Hai lịch hẹn của phòng khám sập, gọi khách muốn khản giọng."
+  },
+  {
+   "canh": "xaloo",
+   "ai": {
+    "tu": {
+     "o": "xe1"
+    },
+    "vy": {
+     "o": "xe2"
+    }
+   },
+   "may": {
+    "tu": [
+     -3.2,
+     2.5,
+     9.5
+    ],
+    "den": [
+     -2.4,
+     2.2,
+     8.4
+    ],
+    "nhin": [
+     1.7,
+     0.8,
+     0
+    ]
+   },
+   "ke": "10 giờ 15. Hai chiếc xe chạy cạnh nhau. Không ai biết người kia ở làn bên."
+  },
+  {
+   "ai": {
+    "tu": {
+     "mat": "buon"
+    }
+   },
+   "may": {
+    "k": "trung",
+    "v": "tu",
+    "lech": 0.25,
+    "cao": 0.04
+   },
+   "noi": "tu",
+   "nghi": "Câu đùa hụt. Cả bàn im. Chắc họ thấy mình chán lắm."
+  },
+  {
+   "may": {
+    "tu": [
+     -3.2,
+     2.2,
+     6.4
+    ],
+    "den": [
+     -2.9,
+     2.1,
+     6.1
+    ],
+    "nhin": [
+     1.9,
+     0.9,
+     -0.4
+    ]
+   },
+   "hoi": {
+    "q": "Làn bên cạnh, Vy đang nghĩ gì?",
+    "khong": 1,
+    "chon": [
+     {
+      "t": "Tú kể chuyện nhạt thật, lần sau ngồi chỗ khác.",
+      "why": "Đây là điều Tú sợ. Nhưng Vy đã hỏi lại một câu, và xin nghe tiếp."
+     },
+     {
+      "t": "Hồi nãy mình hỏi dồn quá, chắc Tú thấy phiền.",
+      "ok": 1,
+      "why": "Vy cũng đang tua lại lỗi của chính mình, không phải của Tú."
+     },
+     {
+      "t": "Không nghĩ gì, vừa ra khỏi quán là quên hết rồi.",
+      "why": "Người ta nhớ buổi tối đó, nhưng nhớ đoạn hụt của chính họ."
+     }
+    ]
+   }
+  },
+  {
+   "ai": {
+    "vy": {
+     "mat": "lo"
+    }
+   },
+   "may": {
+    "k": "trung",
+    "v": "vy",
+    "lech": -0.25,
+    "cao": 0.04
+   },
+   "noi": "vy",
+   "nghi": "Mình hỏi dồn quá, lại còn than chuyện phòng khám. Chắc Tú thấy phiền."
+  },
+  {
+   "may": {
+    "tu": [
+     1.9,
+     3.4,
+     11
+    ],
+    "den": [
+     1.9,
+     4.4,
+     14
+    ],
+    "nhin": [
+     1.9,
+     0.9,
+     -1
+    ]
+   },
+   "ke": "Hai người, cùng một buổi tối, cùng đoán hụt. Nghiên cứu gọi khoảng hụt đó là **liking gap**."
+  },
+  {
+   "may": {
+    "tu": [
+     1.9,
+     4.4,
+     14
+    ],
+    "den": [
+     1.9,
+     4.8,
+     15
+    ],
+    "nhin": [
+     1.9,
+     0.9,
+     -1
+    ]
+   },
+   "hinh": {
+    "type": "compare",
+    "title": "Tú có gì trong tay?",
+    "left": {
+     "head": "Phim Tú tự quay",
+     "items": [
+      "Cả bàn thấy mình chán",
+      "Câu đùa hụt làm hỏng buổi tối"
+     ]
+    },
+    "right": {
+     "head": "Camera quay được",
+     "items": [
+      "Vy hỏi lại một câu",
+      "Vy xin nghe tiếp",
+      "Vy kể chuyện phòng khám của mình"
+     ]
+    }
+   },
+   "lau": 8
+  },
+  {
+   "canh": "via",
+   "ai": {
+    "tu": {
+     "o": "ghe1",
+     "mat": "thuong",
+     "dang": "camgiay",
+     "cui": 1,
+     "cam": "dt"
+    }
+   },
+   "may": {
+    "k": "trung",
+    "v": "tu",
+    "lech": 0.5
+   },
+   "ke": "Sáng hôm sau, Tú nhắn theo camera, không theo phim."
+  },
+  {
+   "ai": {
+    "tu": {
+     "mat": "vui"
+    }
+   },
+   "may": {
+    "k": "can",
+    "v": "tu",
+    "lech": 0.4
+   },
+   "noi": "tu",
+   "loi": "Vy ơi, tối qua vui lắm. Cái lịch hẹn bị sập hôm thứ Hai, cuối cùng cứu được không?"
+  },
+  {
+   "canh": "vanphong",
+   "ai": {
+    "vy": {
+     "o": "ban",
+     "mat": "cuoi",
+     "dang": "camgiay",
+     "cam": "dt"
+    }
+   },
+   "may": {
+    "k": "trung",
+    "v": "vy",
+    "lech": 0.4
+   },
+   "noi": "vy",
+   "loi": "Bạn còn nhớ chuyện đó luôn hả? Cứu được, mà mất nguyên buổi trưa."
+  },
+  {
+   "ai": {
+    "vy": {
+     "mat": "vui"
+    }
+   },
+   "may": {
+    "k": "can",
+    "v": "vy",
+    "lech": 0.3
+   },
+   "ke": "Tối nay, sau một cuộc gặp: ghi ba điều camera quay được. Rồi mới quyết định nhắn hay không.",
+   "lau": 6.5
+  }
+ ]
+}

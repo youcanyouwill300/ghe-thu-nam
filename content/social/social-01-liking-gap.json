@@ -5,7 +5,7 @@
   "module": "Mở cửa",
   "title": "Họ thích bạn hơn bạn tưởng",
   "minutes": 13,
-  "version": 4,
+  "version": 5,
   "verified": "2026-12-31",
   "hook": "Tiệc tan, bạn lái xe về và tua lại câu đùa bị hụt lúc 8 giờ 40. Ở làn bên cạnh, người vừa ngồi cùng bàn với bạn cũng đang lái xe về. Họ cũng đang tua lại một câu hụt. Của họ, không phải của bạn.",
   "outcome": "Sau bài này bạn làm được: sau mỗi cuộc gặp, tách được dữ kiện khỏi cuốn phim tự quay trong đầu, rồi gửi một tin nhắn trong 24 giờ dựa trên dữ kiện.",
@@ -36,6 +36,18 @@
     ],
     "note": "Khoảng cách giữa mức được thích thật và mức tự đoán, thang 7 điểm (Boothby 2018, thí nghiệm 1a). Nhóm rất nhỏ, mỗi nhóm 10 người. Mức 0.25 không có ý nghĩa thống kê."
   },
+  "media": [
+    {
+      "id": "m1",
+      "type": "phim",
+      "title": "Hai chiếc xe trên đường về",
+      "truoc": "idea",
+      "src": "social-01-duong-ve.json",
+      "giay": 76,
+      "dan": "Tối thứ Sáu, một bàn bốn người. Xem xong bữa tối rồi đoán người ở làn bên đang nghĩ gì.",
+      "thay": "Tú kể hụt một câu đùa và cả bàn im hai giây. Vy hỏi lại một câu và kể chuyện phòng khám của mình. Trên đường về, Tú tin mọi người thấy mình chán, còn Vy tin mình đã hỏi dồn làm Tú phiền. Cả hai cùng đoán hụt mức mình được thích. Sáng hôm sau Tú dựa vào điều camera quay được, nhắn hỏi về lịch hẹn bị sập, và Vy trả lời vui vẻ. Chuyện dựng để minh hoạ."
+    }
+  ],
   "example": {
     "title": "Tin nhắn suýt không được gửi",
     "body": [
@@ -357,6 +369,11 @@
       "v": 4,
       "date": "2026-12-31",
       "note": "Câu dở viết như lời người khéo, để không đoán được theo hình thức."
+    },
+    {
+      "v": 5,
+      "date": "2026-12-31",
+      "note": "Thêm phim ngắn: hai chiếc xe trên đường về, có chỗ dừng để đoán."
     }
   ]
 }

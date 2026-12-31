@@ -1,7 +1,7 @@
 // Thành phố: đất đồi biển, lưới phố, nhà bài học, nhà dân, xe cộ có đèn đỏ, người đi vỉa hè.
-import { T, U, R, bam, kep, tron, muot } from './nen.js';
-import { Khoi, VL, VL1, HAM, bangChu, trongCay, DamDong, DoiXe, vungSang, vlNuoc } from './do.js';
-import { xayNha, nhaDan, nho } from './nha.js';
+import { T, U, R, bam, kep, tron, muot } from '../../js/ba-d/nen.js';
+import { Khoi, VL, VL1, HAM, bangChu, trongCay, DamDong, DoiXe, vungSang, vlNuoc } from '../../js/ba-d/do.js';
+import { xayNha, nhaDan, nho } from '../../js/ba-d/nha.js';
 import { BAI } from './du-lieu.js';
 export const P = 64, KHU = { sales: ['Thương Cảng', '#c8503a'], marketing: ['Phố Đèn', '#2f7fb0'], taxes: ['Phố Kho Bạc', '#4d8a55'], social: ['Phố Bạn Hữu', '#a3568f'] };
 export const BAC = [[0, 'Khu trại'], [1, 'Xóm nhỏ'], [4, 'Làng'], [9, 'Thị trấn'], [16, 'Thành phố'], [28, 'Thủ phủ'], [45, 'Vương quốc'], [75, 'Đế chế']], bac = n => BAC.findLastIndex(b => n >= b[0]);

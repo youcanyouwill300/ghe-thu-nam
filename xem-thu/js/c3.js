@@ -1,8 +1,8 @@
 // Concept 3. Nhà Mở Lớp: sa bàn trên bàn gỗ. Bấm một căn thì mặt tiền trượt xuống, các tầng tách ra, thấy người bên trong.
-import { San, T, U, R, kep, tron, muot, bam } from './nen.js';
+import { San, T, U, R, kep, tron, muot, bam } from '../../js/ba-d/nen.js';
 import { DS, KHU } from './pho.js';
-import { Khoi, VL, VL1, HAM, trongCay, DamDong, DoiXe, vungSang, bangChu } from './do.js';
-import { nho } from './nha.js';
+import { Khoi, VL, VL1, HAM, trongCay, DamDong, DoiXe, vungSang, bangChu } from '../../js/ba-d/do.js';
+import { nho } from '../../js/ba-d/nha.js';
 import { khung, el, IC, esc, BAI } from './giao-dien.js';
 const W = 11, D = 8, H = 3.5, CHON = ['caphe', 'thuongquan', 'buudien', 'thuvien', 'studio', 'cho', 'luutru', 'rap'];
 const TG = [['Tầng trệt', 'Ý chính', 'Khách ghé, chủ tiệm kể đúng một ý. Xong khi bạn đọc hết phần mở bài.'], ['Tầng hai', 'Bài tập', 'Hai người ngồi thử từng tình huống. Xong khi bạn làm hết các bài tập.'], ['Tầng ba', 'Dùng thật', 'Người này gọi điện và ghi lại kết quả. Xong khi bạn báo đã dùng ngoài đời.']];
