@@ -21,11 +21,12 @@ export const active = d => !!d && !!(Object.keys(d.lessons || {}).length || d.re
 // Một ngày góp bao nhiêu công sửa chữa: mỗi bài, mỗi lượt ôn từ 5 thẻ, mỗi ván đấu, mỗi đề mới là một công
 const cong = d => Object.keys(d.lessons || {}).length + ((d.review?.n || 0) >= 5 ? 1 : 0) + Object.keys(d.spar || {}).length + Object.keys(d.remix || {}).length;
 
-const BAC = [[0, 'Khu trại', 'Người mở đất'], [1, 'Xóm nhỏ', 'Trưởng xóm'], [4, 'Làng', 'Trưởng làng'], [9, 'Thị trấn', 'Trấn trưởng'], [16, 'Thành phố', 'Thị trưởng'], [28, 'Thủ phủ', 'Tổng trấn'], [45, 'Vương quốc', 'Người trị vì'], [75, 'Đế chế', 'Đại đế']];
+export const BAC = [[0, 'Khu trại', 'Người mở đất'], [1, 'Xóm nhỏ', 'Trưởng xóm'], [4, 'Làng', 'Trưởng làng'], [9, 'Thị trấn', 'Trấn trưởng'], [16, 'Thành phố', 'Thị trưởng'], [28, 'Thủ phủ', 'Tổng trấn'], [45, 'Vương quốc', 'Người trị vì'], [75, 'Đế chế', 'Đại đế']];
 export const bac = n => { const i = BAC.findLastIndex(b => n >= b[0]); return { i, ten: BAC[i][1], ban: BAC[i][2], sau: BAC[i + 1] ? { ten: BAC[i + 1][1], con: BAC[i + 1][0] - n } : null }; };
 
-export function build(INDEX, today = dayKey()) {
-  const days = store.days().slice().reverse(), info = Object.fromEntries(INDEX.map(l => [l.id, l])), nha = {}, slot = {}, log = [];
+// ngay: ngày học của người khác (trang quản trị), xếp từ cũ tới mới; bỏ trống là của chính người đang học
+export function build(INDEX, today = dayKey(), ngay) {
+  const days = ngay || store.days().slice().reverse(), info = Object.fromEntries(INDEX.map(l => [l.id, l])), nha = {}, slot = {}, log = [];
   let the = 0, tau = 0, tuong = 0, prev = null, last = '';
   const cho = [];   // sự cố đang chờ xử lý
   const xay = (from, gap, on) => {

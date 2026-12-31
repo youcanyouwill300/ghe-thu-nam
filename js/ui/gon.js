@@ -34,7 +34,7 @@ function phim(e) {
 }
 export default {
   feed: true, feedTop: 72,
-  shell: N => { NV = N; return `<header class="g0"><a class="brand" href="#ban">Ghế Thứ Năm</a><nav aria-label="Chính">${N.slice(0, 7).map(n => link(n)).join('')}</nav><button type="button" class="timk">${icon('tim')}<span>Tìm</span><kbd>Ctrl K</kbd></button><a class="mt2" href="#giao-dien" aria-label="Đổi giao diện">${icon('gd')}</a><button type="button" class="mnu" aria-label="Mở danh mục" aria-expanded="false">${icon('menu')}</button></header>`; },
+  shell: N => { NV = N; return `<header class="g0"><a class="brand" href="#ban">Ghế Thứ Năm</a><nav aria-label="Chính">${N.filter(n => !['giao-dien', 'tai-khoan'].includes(n[0])).map(n => link(n)).join('')}</nav><button type="button" class="timk">${icon('tim')}<span>Tìm</span><kbd>Ctrl K</kbd></button><a class="mt2" href="#giao-dien" aria-label="Đổi giao diện">${icon('gd')}</a>${N.some(n => n[0] === 'tai-khoan') ? `<a class="mt2" href="#tai-khoan" aria-label="Tài khoản">${icon('tk')}</a>` : ''}<button type="button" class="mnu" aria-label="Mở danh mục" aria-expanded="false">${icon('menu')}</button></header>`; },
   bind: s => { s.querySelector('.timk').onclick = mo; const m = s.querySelector('.mnu'), g = s.querySelector('.g0'), dat = v => { g.classList.toggle('hien', v); m.setAttribute('aria-expanded', v); }; m.onclick = () => dat(!g.classList.contains('hien')); g.querySelector('nav').onclick = () => dat(false); document.addEventListener('keydown', phim); off = [() => document.removeEventListener('keydown', phim)]; },
   leave: () => { off.forEach(f => f()); off = []; dlg?.close(); },
   onRoute: (h, { index }) => { IX = index; },

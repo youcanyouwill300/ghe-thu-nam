@@ -1,6 +1,6 @@
 // Năm giao diện. Mỗi cái là một mô-đun trong js/ui/ và một file CSS trong ui/: tự vẽ thanh điều hướng, trang chính, trình học, thẻ ôn và màn kết.
 import { $, $$, esc, md, getJSON, web } from './util.js';
-import { KHO, ma } from './dongbo.js';
+import { phien, laAdmin } from './dongbo.js';
 import { icon } from './icons.js';
 import * as store from './store.js';
 import { setArt } from './visuals.js';
@@ -17,6 +17,9 @@ let U = null;
 export const cur = () => U;
 export const current = () => root.dataset.ui;
 export const NAV = [['ban', 'Học', 'hoc'], ['on', 'Ôn', 'on'], ['dau', 'Đấu tập', 'dau'], ['thanh-pho', 'Thành phố', 'city'], ['nhat-ky', 'Nhật ký', 'nk'], ['thuat-ngu', 'Thuật ngữ', 'tn'], ['huong-dan', 'Hướng dẫn', 'hd'], ['giao-dien', 'Giao diện', 'gd']];
+// Có tài khoản thì thêm xếp hạng, tài khoản, và quản trị nếu là quản trị viên
+export const nav = () => (phien() ? [...NAV.slice(0, 5), ['xep-hang', 'Xếp hạng', 'hang'], ...(laAdmin() ? [['quan-tri', 'Quản trị', 'qt']] : []), ...NAV.slice(5), ['tai-khoan', 'Tài khoản', 'tk']] : NAV);
+export const khung = () => { $('#shell').innerHTML = U.shell(nav()); U.bind?.($('#shell')); };
 export const link = ([h, t, i], c = '') => `<a href="#${h}" data-nav="${h}" class="${c}">${icon(i)}<span>${t}</span>${h === 'on' ? '<b data-due hidden></b>' : ''}</a>`;
 
 export async function apply(id) {
@@ -26,7 +29,7 @@ export async function apply(id) {
   const f = `https://fonts.googleapis.com/css2?family=${THEMES[id].font}&display=swap`; if ($('#uifont').getAttribute('href') !== f) $('#uifont').href = f;
   U?.leave?.(); U = (await m).default; root.dataset.ui = id; setArt(U);
   try { localStorage.setItem(LS, id); } catch { /* bỏ qua */ }
-  $('#shell').innerHTML = U.shell(NAV); U.bind?.($('#shell'));
+  khung();
 }
 export const saved = () => { try { return localStorage.getItem(LS); } catch { return null; } };
 export async function choose(id) { await apply(id); return store.patch('cfg', { k: 'cfg', ui: id }); }
@@ -44,7 +47,7 @@ export const plan = D => (D.plan.length ? `<ol class="plan">${D.plan.map(x => `<
 export const cta = (D, c = '') => (D.todo ? `<a class="btn go1 ${c}" href="${D.todo.href}">${D.go}${icon('di')}</a>${D.quick ? '<a class="lnk" href="#nam-phut">Chỉ có 5 phút</a>' : ''}` : `<a class="btn go1 ${c}" href="#thanh-pho">Xem thành phố${icon('di')}</a>`);
 export const news = D => (D.nu ? `<h2>${esc(D.nu.title)}</h2><p>${md(D.nu.body)}</p><p class="use">${md(D.nu.use)}</p><p class="src">${/^https:\/\//.test(D.nu.url || '') ? `<a href="${esc(D.nu.url)}" target="_blank" rel="noopener">${esc(D.nu.src)}</a>` : ''}${D.nu.live ? '<span>Tin tìm tự động, nên mở nguồn đọc lại trước khi dùng.</span>' : D.search ? '<button class="ghost" id="fresh">Tìm tin mới trên mạng</button>' : ''}</p>` : '');
 export const miss = D => D.ms.slice(0, 4).map(m => `<div class="viec ${esc(m.subject)}"><p><b>${esc(m.do)}</b><small>${esc(m.title)}, giao ${m.when}</small></p><span class="row"><button class="ghost" data-m="${esc(m.id)}" data-d="${m.day}">${icon('viec')}Kể lại</button><button class="lnk" data-bo="${esc(m.id)}" data-d="${m.day}">Không làm, bỏ qua</button></span></div>`).join('');
-export const notes = D => [D.fresh && `<p><b>Lần đầu tới đây?</b> Xem cách dùng bằng hình trong hai phút, hoặc chọn giao diện hợp mắt. <a href="#huong-dan">Cách dùng</a> <a href="#giao-dien">Giao diện</a>${web() && KHO && !ma() ? ' <a href="#sao-luu">Đã học ở máy khác</a>' : ''}</p>`, D.fixed.length && `<p><b>Bài bạn đã học vừa được sửa số liệu:</b> ${D.fixed.map(x => `<a href="#hoc-${x.id}">${esc(x.title)}</a>`).join(', ')}</p>`, D.low.length && `<p><b>Sắp hết bài:</b> ${D.low.map(x => `${esc(x.subject)} còn ${x.left}`).join(', ')}. Giáo sư đang soạn thêm mỗi ngày.</p>`, D.recap && `<p><b>Tuần qua:</b> ${D.recap}</p>`].filter(Boolean).map(x => `<div class="tbao">${x}</div>`).join('');
+export const notes = D => [D.fresh && `<p><b>Lần đầu tới đây?</b> Xem cách dùng bằng hình trong hai phút, hoặc chọn giao diện hợp mắt. <a href="#huong-dan">Cách dùng</a> <a href="#giao-dien">Giao diện</a></p>`, D.fixed.length && `<p><b>Bài bạn đã học vừa được sửa số liệu:</b> ${D.fixed.map(x => `<a href="#hoc-${x.id}">${esc(x.title)}</a>`).join(', ')}</p>`, D.low.length && `<p><b>Sắp hết bài:</b> ${D.low.map(x => `${esc(x.subject)} còn ${x.left}`).join(', ')}. Giáo sư đang soạn thêm mỗi ngày.</p>`, D.recap && `<p><b>Tuần qua:</b> ${D.recap}</p>`].filter(Boolean).map(x => `<div class="tbao">${x}</div>`).join('');
 export const event = D => (D.K.cho.length ? `<a class="suco" href="#thanh-pho">${icon('bao')}<span><b>${D.K.cho[0].ten}${D.K.cho.length > 1 ? ` và ${D.K.cho.length - 1} chuyện khác` : ''}</b><small>${esc(D.K.cho[0].ke)}</small></span></a>` : '');
 export const them = N => `<details class="mth"><summary aria-label="Thuật ngữ, hướng dẫn, giao diện">${icon('menu')}<span>Thêm</span></summary><nav aria-label="Thêm">${N.slice(5).map(n => link(n)).join('')}</nav></details>`;
 export const muc = n => `<span class="muc" role="img" aria-label="Mức ${n} trên 3">${[1, 2, 3].map(i => `<i class="${i <= n ? 'on' : ''}"></i>`).join('')}</span>`;

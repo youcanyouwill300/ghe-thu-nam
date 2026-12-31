@@ -1,5 +1,5 @@
 // Nơi lưu tiến độ.
-// Web riêng (state.mode 'web'): lưu ngay trong trình duyệt; có mã học thì gửi thêm lên kho đồng bộ (dongbo.js).
+// Web riêng (state.mode 'web'): lưu ngay trong trình duyệt; đã đăng nhập thì gửi thêm lên kho (dongbo.js).
 // Trong claude.ai có hai chỗ:
 //   chung/…            kho chung cho các tài khoản Claude của cùng một người (chủ trang và người được mời làm Editor)
 //   data/users/<id>/…  kho riêng của từng tài khoản; `noi` ghi tài khoản này đang dùng kho nào
@@ -68,39 +68,55 @@ function openWeb() {
   addEventListener('storage', e => { if (e.key === LS && e.newValue) { for (const [k, v] of Object.entries(docLS())) docs.set(k, v); emit(); } });   // thẻ khác vừa ghi
   navigator.storage?.persist?.().catch(() => {});
   state.mode = 'web'; saveLocal();
-  if (may.KHO && may.ma()) { qkey = QK + may.ma() + ':'; pickUp(); keo().catch(() => {}); }
+  const p = may.phien();
+  if (p) { qkey = QK + p.id + ':'; pickUp(); for (const q of queue) docs.set(q.id, merge(docs.get(q.id) || {}, q.part)); keo().then(song).catch(() => {}); }
   addEventListener('online', () => guiWeb().catch(() => {}));
-  addEventListener('visibilitychange', () => { if (!document.hidden && may.ma() && Date.now() - (state.luc || 0) > 20000) keo().catch(() => {}); });
+  addEventListener('visibilitychange', () => { if (document.hidden) guiWeb().catch(() => {}); else if (may.phien() && Date.now() - (state.luc || 0) > 20000) keo().then(song).catch(() => {}); });
   setInterval(() => { if (state.failed) guiWeb().catch(() => {}); }, 60000);
+  setInterval(() => { if (!document.hidden) song(); }, 150000);
   resolveReady(); emit();
 }
+// Báo còn đang mở app (trang quản trị thấy ai đang vào), và nhận lại tên, quyền nếu vừa đổi
+export const song = () => (may.phien() ? may.goi('song').then(r => { may.capNhat(r.toi); emit(); }).catch(loiPhien) : Promise.resolve());
+function loiPhien(e) { if (e?.code === 'het_phien' && may.phien()) { may.datPhien(null); state.hetPhien = true; emit(); } }
 // Gửi cả hàng chờ trong một lần. Máy chủ trộn từng phần, và trả lại toàn bộ khi có máy khác đã ghi thêm từ lần trước.
-let rev = -1, dang = null;
+let rev = -1, dang = null, hen = 0;
 function guiWeb(luon) {
-  if (!may.KHO || !may.ma()) return Promise.resolve();
+  clearTimeout(hen); const p = may.phien(); if (!p) return Promise.resolve();
   return (dang ||= (async () => {
-    const m = may.ma(), lo = queue.filter(q => !q.bad).slice(0, 60);
+    const lo = queue.filter(q => !q.bad).slice(0, 60);
     if (!lo.length && !luon) return;
     try {
-      const r = await may.goi('ghi', { ma: m, rev, muc: lo.map(q => ({ id: q.id, part: q.part })) }); if (may.ma() !== m) return;
+      const r = await may.goi('ghi', { rev, muc: lo.map(q => ({ id: q.id, part: q.part })) }); if (may.phien()?.id !== p.id) return;
       lo.forEach(drop); rev = r.rev;
       if (r.docs) { for (const [id, d] of Object.entries(r.docs)) docs.set(id, overlay(id, d)); saveLocal(); }
-      state.failed = false; state.luc = Date.now(); state.maHong = false;
-    } catch (e) { state.failed = queue.some(q => !q.bad); state.maHong = e.code === 'khong_co_ma'; throw e; } finally { emit(); }
+      state.failed = false; state.luc = Date.now();
+    } catch (e) { state.failed = queue.some(q => !q.bad); loiPhien(e); throw e; } finally { emit(); }
   })().finally(() => { dang = null; if (!state.failed && queue.some(q => !q.bad)) guiWeb().catch(() => {}); }));
 }
 const keo = () => guiWeb(true);
 const xep = (id, part) => { const q = { n: Date.now() + Math.random(), id, part }; queue.push(q); state.held = hold(q); };
-// Bật đồng bộ: mã mới thì đưa hết lên; mã đã có thì lấy về trước, rồi chỉ góp thêm phần kho chưa có
-export async function vaoMa(m, moi) {
-  const r = await may.goi(moi ? 'tao' : 'doc', { ma: m });
-  may.datMa(m); qkey = QK + m + ':'; queue = []; rev = r.rev; pickUp();
-  for (const [id, d] of [...docs]) { const p = r.docs?.[id] ? missing(d, r.docs[id]) : d; if (Object.keys(p).length) xep(id, JSON.parse(JSON.stringify(p))); }
-  for (const [id, d] of Object.entries(r.docs || {})) docs.set(id, overlay(id, d));
-  saveLocal(); state.luc = Date.now(); state.maHong = false; emit(); await guiWeb().catch(() => {});
+
+/* Đăng nhập: phần đã học trên trình duyệt này chỉ nhập vào tài khoản khi nó là của chính người đó. */
+const CHU = 'ghe5:nguoi', chuMay = () => { try { return localStorage.getItem(CHU) || ''; } catch { return ''; } };
+const donMay = () => { try { for (const k of Object.keys(localStorage)) if (k === LS || k === CHU || k === 'ghe5:that' || k.startsWith('ghe5:draft:')) localStorage.removeItem(k); } catch { /* trình duyệt chặn kho máy */ } };
+export const coSan = () => { const c = chuMay(), n = Object.values(docLS()).filter(d => d?.k === 'day' && Object.keys(d.lessons || {}).length).length; return n && !c ? n : 0; };   // tiến độ chưa thuộc tài khoản nào
+export function nhanPhien(r, giu) {
+  const c = chuMay(), cua = c === r.toi.id || (!c && giu), cu = cua ? docLS() : {};
+  if (!cua) donMay();
+  if (!may.datPhien({ ...r.toi, tk: r.tk })) throw { code: 'chan_luu' };
+  qkey = QK + r.toi.id + ':'; queue = []; docs.clear(); pickUp();
+  for (const [id, d] of Object.entries(cu)) { const p = r.docs[id] ? missing(d, r.docs[id]) : d; if (Object.keys(p).length) xep(id, JSON.parse(JSON.stringify(p))); }
+  for (const [id, d] of [...Object.entries(cu), ...Object.entries(r.docs)]) docs.set(id, overlay(id, d));
+  saveLocal(); try { localStorage.setItem(CHU, r.toi.id); } catch { /* đã báo ở trên */ }
+  state.hetPhien = false;
 }
-export const raMa = () => { may.datMa(''); qkey = ''; queue = []; rev = -1; state.failed = false; emit(); };
-export const dongBo = () => (state.mode === 'web' && may.ma() ? { luc: state.luc, cho: waiting(), hong: state.maHong } : null);
+// Đăng xuất: gửi nốt rồi dọn sạch máy này, để người dùng chung máy không thấy bài của nhau. Trả về số mục chưa gửi được
+export async function dangXuat(luon) {
+  await guiWeb().catch(() => {}); if (waiting() && !luon) return waiting();
+  await may.goi('ra').catch(() => {}); may.datPhien(null); donMay(); return 0;
+}
+export const dongBo = () => (may.phien() ? { luc: state.luc, cho: waiting() } : null);
 
 let rieng = null;
 // Lần đầu vào kho chung: chép phần kho riêng đã có sang, chỉ điền chỗ còn thiếu, không đè và không xoá bản gốc
@@ -155,7 +171,7 @@ export async function open(chon) {
 // Trộn một phần vào tài liệu. Ghi lần lượt, không ghi chồng nhau; ghi hỏng thì nằm lại hàng chờ và tự gửi lại.
 export function patch(id, part) {
   docs.set(id, merge(docs.get(id) || {}, part)); emit();
-  if (state.mode === 'web') { saveLocal(); if (may.KHO && may.ma()) { xep(id, JSON.parse(JSON.stringify(part))); guiWeb().catch(() => {}); } return state.khongGiu && !may.ma() ? Promise.reject({ code: 'unavailable' }) : Promise.resolve(); }
+  if (state.mode === 'web') { saveLocal(); if (may.phien()) { xep(id, JSON.parse(JSON.stringify(part))); clearTimeout(hen); hen = setTimeout(() => guiWeb().catch(() => {}), 900); } return state.khongGiu && !may.phien() ? Promise.reject({ code: 'unavailable' }) : Promise.resolve(); }
   if (state.mode === 'local') { saveLocal(); return Promise.resolve(); }
   const q = { n: Date.now() + Math.random(), id, part: JSON.parse(JSON.stringify(part)) };
   queue.push(q); state.held = hold(q);
