@@ -3,6 +3,7 @@
 export const KHO = (location.hostname === 'localhost' && localStorage.getItem('thu:kho')) || '';
 const K = 'ghe5:ma', CHU = 'ABCDEFGHJKMNPQRSTUVWXYZ23456789';
 export const ma = () => { try { return localStorage.getItem(K) || ''; } catch { return ''; } };
+export const gui = () => !!window.claude?.use || !!(KHO && ma());   // góp ý có tới được giáo sư không
 export const datMa = m => { try { m ? localStorage.setItem(K, m) : localStorage.removeItem(K); } catch { /* trình duyệt chặn kho máy */ } };
 export const taoMa = () => { const o = []; while (o.length < 16) for (const b of crypto.getRandomValues(new Uint8Array(24))) if (b < 248 && o.length < 16) o.push(CHU[b % 31]); return o.join('').replace(/(.{4})(?=.)/g, '$1-'); };
 export const chuanMa = t => { const s = String(t || '').toUpperCase().replace(/[^A-Z0-9]/g, ''); return s.length === 16 && [...s].every(c => CHU.includes(c)) ? s.replace(/(.{4})(?=.)/g, '$1-') : ''; };
