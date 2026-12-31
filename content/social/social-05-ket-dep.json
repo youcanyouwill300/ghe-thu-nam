@@ -1,0 +1,335 @@
+{
+  "id": "social-05-ket-dep",
+  "subject": "social",
+  "order": 5,
+  "module": "Đi sâu, rời đẹp",
+  "title": "Rời đi lúc còn hay, và được nhớ",
+  "minutes": 13,
+  "version": 4,
+  "verified": "2026-12-31",
+  "hook": "Người ta cho 126 cặp người lạ ngồi nói chuyện, muốn dừng lúc nào thì dừng. Số cặp dừng đúng lúc cả hai cùng muốn: hai. Hai cặp. Phần còn lại có người ngồi cố, có người bị cắt ngang lúc đang hứng, và gần như không ai biết người kia muốn gì.",
+  "outcome": "Sau bài này bạn làm được: kết thúc bất kỳ cuộc trò chuyện nào trong 15 giây bằng ba nhịp Nhắc, Lý do, Nối, mà người kia thấy vui chứ không thấy bị bỏ.",
+  "idea": [
+    "Không ai kết thúc được đúng lúc vì cả hai **giấu** cùng một thông tin. Bạn sợ thô nên không nói muốn đi. Họ sợ thô nên không nói muốn đi. Và ta đoán ý nhau rất tệ, theo cả hai chiều: có khi bạn vội đi trong lúc họ còn muốn nói thêm.",
+    "Vậy người dám kết thúc trước đang làm ơn cho cả hai, miễn là kết cho đẹp. Kết đẹp có **ba nhịp**. **Nhắc**: một chi tiết họ đã nói. **Lý do**: thật và ngắn, một câu. **Nối**: việc tiếp theo, hoặc một lời chúc riêng cho họ.",
+    "Kết đáng để đầu tư, vì khi nhớ lại một trải nghiệm, người ta dựa nhiều vào **lúc đỉnh và lúc cuối**. Kéo dài thêm thì gần như không cộng điểm. Mười phút hay rồi đi, thường đáng nhớ hơn bốn mươi phút lê.",
+    "Muốn được nhớ, đừng lo mình nói gì cho ấn tượng. Hãy **nhớ họ**. Bị quên làm người ta thấy mình không quan trọng, được nhớ thì ngược lại. Một dòng ghi chú trong điện thoại thắng mọi câu nói hay."
+  ],
+  "visual": {
+    "type": "bars",
+    "title": "Trò chuyện có kết thúc đúng lúc không? (126 cặp người lạ)",
+    "unit": "%",
+    "rows": [
+      {
+        "label": "Đúng lúc cả hai muốn",
+        "value": 1.6,
+        "hot": true
+      },
+      {
+        "label": "Đúng lúc ít nhất một người muốn",
+        "value": 29.4
+      }
+    ],
+    "note": "Mastroianni và cộng sự 2021, nghiên cứu 2, sau khi bỏ 57 cặp nói hết 45 phút cho phép. Độ lệch trung bình so với độ dài mong muốn: gần một nửa cuộc trò chuyện."
+  },
+  "example": {
+    "title": "Rời một người mà không cần 'đi vệ sinh'",
+    "body": [
+      "Giả sử ở tiệc khu phố, bạn nói chuyện với Nancy, hàng xóm cuối đường. Mười hai phút, vui, và bắt đầu lặp lại. Cớ đi vệ sinh thì ai cũng hiểu, nhất là khi năm phút sau bạn đứng ở bàn nước.",
+      "Ba nhịp thì không phải trốn. Và nhịp Nhắc làm Nancy nhớ bạn là người đã nghe."
+    ],
+    "script": [
+      {
+        "who": "Bạn",
+        "say": "Nancy, I'm trying your coffee-grounds trick on my lemon tree tonight. (Nhắc)"
+      },
+      {
+        "who": "Bạn",
+        "say": "I promised to bring ice back ten minutes ago, so I'm in trouble. (Lý do)"
+      },
+      {
+        "who": "Bạn",
+        "say": "I'll knock next Sunday and tell you if the tree survived. (Nối)"
+      },
+      {
+        "who": "Nancy",
+        "say": "If it does, you owe me a lemon."
+      }
+    ]
+  },
+  "steps": [
+    "Đi lúc còn hay: khi vừa có một tràng cười hoặc một ý trọn vẹn, đừng đợi tới lúc im.",
+    "Nhắc một chi tiết của họ, càng nhỏ càng tốt.",
+    "Nói lý do thật trong một câu. Không xin lỗi quá một lần.",
+    "Nối: một việc bạn sẽ làm trong 24 giờ, hoặc một lời chúc chỉ hợp với họ.",
+    "Ra tới xe, ghi vào điện thoại: tên, một chi tiết, một việc đã hứa."
+  ],
+  "twist": [
+    {
+      "when": "Người nói không ngừng",
+      "do": "Đừng chờ khoảng lặng, sẽ không có. Chen vào bằng sự đồng tình: 'Chú nói đúng đoạn đó đó', rồi vào ngay nhịp Lý do. Người quay hướng khác, chân bước nửa bước."
+    },
+    {
+      "when": "Điện thoại hoặc cuộc gọi video",
+      "do": "Báo giờ từ đầu: 'Mình có tới 4 giờ kém 10 nha.' Kết không còn là lời từ chối, nó là cái đồng hồ."
+    },
+    {
+      "when": "Tin nhắn",
+      "do": "Không cần kết cũng được. Nhưng nếu đang dở chuyện nặng: 'Mình phải ngủ, mai mình đọc lại đoạn này.' Rồi mai đọc lại thật."
+    },
+    {
+      "when": "Bạn muốn đi chỉ vì sợ hết chuyện",
+      "do": "Nghiên cứu thấy người ta đoán sẽ chán dần, mà thật ra niềm vui giữ nguyên hoặc tăng. Còn thích thì ở thêm năm phút nữa, kéo lại một sợi cũ."
+    }
+  ],
+  "line": "Nhịp Nối là một lời hứa. 'Bữa nào cà phê nha' nói với mười người mà không nhắn ai thì mười người đó học được rằng lời bạn nói không có nghĩa.",
+  "evidence": {
+    "strength": "moderate",
+    "finding": "Mastroianni và cộng sự (2021) phân tích 932 cuộc trò chuyện: chúng gần như không bao giờ dừng khi cả hai cùng muốn, lệch trung bình khoảng nửa thời lượng, và người ta đoán rất kém ý người kia. Phân tích gộp 174 hệ số về quy tắc đỉnh–cuối (2022) thấy lúc đỉnh và lúc cuối ảnh hưởng lớn tới đánh giá về sau, còn thời lượng gần như không.",
+    "limits": "Quy tắc đỉnh–cuối được đo trên rất nhiều loại trải nghiệm. Áp vào chuyện trò là suy ra của tôi. Nghiên cứu với người lạ dùng mẫu trẻ, quanh Harvard. Ba nhịp Nhắc, Lý do, Nối là kinh nghiệm nghề.",
+    "sources": [
+      {
+        "title": "Mastroianni và cộng sự: Do conversations end when people want them to?",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7958231",
+        "year": 2021
+      },
+      {
+        "title": "Alaybek và cộng sự: A meta-analysis of the peak-end rule and duration neglect",
+        "url": "https://ideas.repec.org/a/eee/jobhdp/v170y2022ics0749597822000334.html",
+        "year": 2022
+      },
+      {
+        "title": "On being forgotten: Memory and forgetting serve as signals of interpersonal importance",
+        "url": "https://europepmc.org/article/MED/30113192",
+        "year": 2019
+      },
+      {
+        "title": "Keep talking: (Mis)understanding the hedonic trajectory of conversation",
+        "url": "https://europepmc.org/article/MED/34941334",
+        "year": 2022
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "choice",
+      "title": "Lúc nào là lúc đi?",
+      "hint": "Lúc cuối nặng ký. Bạn muốn lúc cuối là cảnh nào?",
+      "passage": "Tiệc sinh nhật ở Tustin. Bạn nói chuyện với Kim được 15 phút. Kim vừa kể xong vụ con mèo ăn trộm cá hồi, cả hai cười chảy nước mắt. Bạn còn muốn chào thêm vài người.",
+      "q": "Bạn làm gì?",
+      "options": [
+        {
+          "t": "Ở thêm chừng mười phút nữa cho phải phép rồi kiếm cớ đi lấy nước.",
+          "ok": false,
+          "why": "Bạn đang đổi một lúc cuối tuyệt vời lấy một lúc cuối nhạt cộng một cái cớ. Mười phút thêm không cộng điểm."
+        },
+        {
+          "t": "Im một chút cho câu chuyện tự lắng, để Kim muốn đi thì đi trước.",
+          "ok": false,
+          "why": "Có ý tứ, nhưng Kim cũng đang chờ bạn y như vậy. Đó là cách hai người cùng kẹt."
+        },
+        {
+          "t": "Cười xong, nói mình phải nhớ tên con mèo, xin đi chào chủ nhà, hẹn gửi hình mèo của mình.",
+          "ok": true,
+          "why": "Đi ngay sau đỉnh, đủ ba nhịp. Kim sẽ nhớ bạn cùng với tiếng cười đó."
+        },
+        {
+          "t": "Nói 'vui quá, để mình đi vòng vòng chút nha' rồi chuyển qua nhóm khác.",
+          "ok": false,
+          "why": "Đúng lúc, đủ lịch sự, nhưng không có gì của Kim trong đó. Câu này nói với ai cũng được, nên Kim không giữ lại được gì."
+        }
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "order",
+      "title": "Mười lăm giây cuối",
+      "hint": "Người nghe cần thấy mình được nghe trước khi biết bạn đi.",
+      "q": "Xếp lại lời chào kết của bạn với chị Hiền, người vừa tư vấn cho bạn 20 phút ở một buổi hội thảo.",
+      "items": [
+        "Khoan chị, câu 'đừng xin việc, xin một bài toán' em phải ghi lại.",
+        "Em phải chạy vô phiên 3 giờ, em là người canh giờ phòng đó.",
+        "Tối nay em thử viết lại email theo kiểu chị chỉ.",
+        "Mai em gửi chị đúng một dòng kể nó ra sao, chị khỏi cần trả lời.",
+        "Chúc bé Bon thứ Bảy đá banh thắng nha chị."
+      ],
+      "why": "Nhắc trước để chị biết 20 phút vừa rồi có giá. Rồi lý do, để việc đi không thành câu đố. Nối gồm việc bạn sẽ làm, cách bạn báo lại, và cuối cùng là lời chúc chỉ có chị mới nhận được. Đảo lý do lên đầu thì cả đoạn sau nghe như phần đền bù."
+    },
+    {
+      "id": "e3",
+      "type": "dialogue",
+      "title": "Greg và câu chuyện thứ tư",
+      "hint": "Đừng chờ khoảng lặng. Chen vào bằng một câu khen đúng chỗ.",
+      "scene": "Mixer ở Newport Beach. Greg dễ thương, nói nhiều, đang kể chuyện thứ tư về đội sales cũ. Đã 25 phút. Bạn còn muốn gặp diễn giả trước khi cô ấy về, chừng mười phút nữa.",
+      "them": "Greg, former sales director",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "say": "...and that's when I told the whole team, no more slides! Oh, that reminds me of Phoenix, 2019...",
+          "options": [
+            {
+              "t": "Ha, that's great. I'm not in a hurry, and you tell these stories so well. So what happened in Phoenix in 2019?",
+              "pts": 0,
+              "react": "Tử tế với Greg, không tử tế với bạn. Sau Phoenix sẽ là Dallas.",
+              "next": "n2b"
+            },
+            {
+              "t": "Hold Phoenix for one second. 'No more slides', did people actually stop? And how did the team take it, relieved or mad?",
+              "pts": 2,
+              "react": "Chen được, lại bằng sự quan tâm. Nhưng bạn vừa mở thêm một sợi trong lúc cần khép.",
+              "next": "n2b"
+            },
+            {
+              "t": "Greg, 'no more slides' is going straight into my Monday meeting. I have to catch the speaker before she leaves.",
+              "pts": 3,
+              "react": "Nhắc rồi Lý do, trong một hơi. Anh ấy được khen đúng câu tâm đắc nhất.",
+              "next": "n2a"
+            }
+          ]
+        },
+        "n2a": {
+          "say": "Ha, use it! Oh, the speaker? I know her actually, we worked together back in...",
+          "options": [
+            {
+              "t": "You two worked together? Small world. How did you meet her?",
+              "pts": 1,
+              "react": "Tò mò là thật, nhưng năm phút nữa cô ấy lên xe. Bạn vừa mở lại cửa.",
+              "next": "n3"
+            },
+            {
+              "t": "Then you're the best person to walk me over. Can you introduce us?",
+              "pts": 3,
+              "react": "Biến thứ đang giữ bạn lại thành thứ đưa bạn đi. Greg vui vì có ích, bạn tới nơi có người giới thiệu.",
+              "next": "n3"
+            },
+            {
+              "t": "Sorry, I really have to go. Sorry, it's not you. So sorry, can we finish this later?",
+              "pts": 1,
+              "react": "Đi được, nhưng ba lần sorry biến một kết đẹp thành cuộc tẩu thoát.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n2b": {
+          "say": "So Phoenix. 110 degrees, the AC dies, and the client walks in...",
+          "options": [
+            {
+              "t": "I need the end of Phoenix, so let me grab your card. I have to catch the speaker in five minutes.",
+              "pts": 3,
+              "react": "Chuyện dang dở thành lý do gặp lại. Không ai mất mặt.",
+              "next": "n3"
+            },
+            {
+              "t": "Mm-hmm. Wow. (nhìn đồng hồ)",
+              "pts": 0,
+              "react": "Tín hiệu câm. Greg không thấy, người đứng cạnh thì thấy, và bạn vẫn ở nguyên đó.",
+              "next": "n3"
+            },
+            {
+              "t": "Sorry to cut you off, I just need the restroom real quick. Hold that thought, I'll be right back and you can finish.",
+              "pts": 1,
+              "react": "Thoát được, nhưng lát nữa anh ấy thấy bạn đứng cười với diễn giả. Cái cớ nhỏ làm bẩn 25 phút tử tế.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "say": "Sure, sure, go! Hey, it was great talking to you.",
+          "options": [
+            {
+              "t": "You too, Greg. I had such a great time. We should totally grab coffee sometime, don't you think?",
+              "pts": 1,
+              "react": "Câu mà cả phòng nói với nhau tối nay. 'Sometime' là tên khác của không bao giờ.",
+              "next": "end"
+            },
+            {
+              "t": "You too, Greg. I'll text you Tuesday to hear how Phoenix ends.",
+              "pts": 3,
+              "react": "Có ngày, có chuyện, có lý do cười. Giờ thì phải nhắn thật.",
+              "next": "end"
+            },
+            {
+              "t": "OK, I really have to run. She's leaving in 5 minutes. Enjoy the rest of the party, bye.",
+              "pts": 1,
+              "react": "Nhanh, sạch, và lúc cuối trống rỗng. Greg vừa cho bạn một câu tử tế để đáp lại.",
+              "next": "end"
+            }
+          ]
+        }
+      },
+      "debrief": "Người nói nhiều thường biết mình nói nhiều, và quen với việc người ta lẻn đi. Người ra về có câu nhắc và lời hẹn thật là người họ nhớ."
+    },
+    {
+      "id": "e4",
+      "type": "write",
+      "title": "Ba lối ra, nói thành tiếng",
+      "hint": "Bắt đầu bằng 'Khoan' hoặc tên người đó, rồi tới chi tiết của họ.",
+      "q": "Viết rồi nói to ba câu kết đủ Nhắc, Lý do, Nối cho ba cảnh: (a) dì bên họ xa hỏi chuyện cưới xin 20 phút ở đám cưới, (b) someone interesting at a mixer, bằng tiếng Anh, (c) cuộc gọi với bạn cũ đã một tiếng. Mỗi câu nói trong khoảng 15 giây.",
+      "voice": true,
+      "minWords": 60,
+      "rubric": [
+        {
+          "c": "Cả ba đều nhắc một chi tiết cụ thể của người kia",
+          "pts": 3
+        },
+        {
+          "c": "Lý do thật, một câu, không quá một lần xin lỗi",
+          "pts": 2
+        },
+        {
+          "c": "Nhịp Nối là việc hoặc ngày cụ thể, bạn làm được thật",
+          "pts": 3
+        },
+        {
+          "c": "Cảnh (a) vẫn đúng phép với người lớn",
+          "pts": 2
+        }
+      ],
+      "model": "(a) 'Dạ dì nói câu cưới sớm hay muộn cũng phải cưới đúng người, con ghi nhớ. Để con ra phụ ba tiếp bàn bên kia. Lát con đem chè qua cho dì nha.' (b) 'I'm going to be thinking about that zero-meeting Friday idea. I want to say hi to the host before she's swamped. I'll email you the article tomorrow morning.' (c) 'Ông bỏ ghế giám đốc đi học làm gốm, tôi phải kể cả nhà nghe. Giờ tôi đi đón cháu. Chủ nhật tuần sau tôi gọi, ông nhớ cho xem cái chén đầu tiên.'"
+    }
+  ],
+  "cards": [
+    {
+      "id": "c1",
+      "q": "Cuộc nói chuyện đang vui nhất. Ở lại hay đi?",
+      "a": "Nếu trước sau gì cũng phải đi thì đi ngay sau đỉnh, đủ ba nhịp Nhắc, Lý do, Nối. Lúc cuối nặng ký hơn thời lượng."
+    },
+    {
+      "id": "c2",
+      "q": "Bạn thấy người kia 'chắc muốn đi rồi'. Tin được bao nhiêu?",
+      "a": "Rất ít. Người ta đoán ý này kém, sai cả hai chiều. Đưa lối ra và để họ chọn: 'Bạn còn thời gian không?'"
+    },
+    {
+      "id": "c3",
+      "q": "Vừa ra xe sau một buổi gặp. Ghi ba thứ gì?",
+      "a": "Tên, một chi tiết của họ, một việc mình đã hứa. Được nhớ làm người ta thấy mình quan trọng."
+    }
+  ],
+  "mission": {
+    "do": "Hôm nay kết thúc một cuộc nói chuyện hoặc cuộc gọi trước khi nó nguội, đủ ba nhịp. Nếu có hứa thì làm trong 24 giờ.",
+    "report": "Câu Nhắc của bạn là gì? Mặt hoặc giọng người kia đổi thế nào ở nhịp đó?"
+  },
+  "changelog": [
+    {
+      "v": 1,
+      "date": "2026-12-31",
+      "note": "Bản đầu"
+    },
+    {
+      "v": 2,
+      "date": "2026-12-31",
+      "note": "Viết lại câu nhiễu cho dài và hợp lý ngang câu hay, để không đoán được theo độ dài."
+    },
+    {
+      "v": 3,
+      "date": "2026-12-31",
+      "note": "Câu dở viết như lời người khéo, để không đoán được theo hình thức."
+    },
+    {
+      "v": 4,
+      "date": "2026-12-31",
+      "note": "Câu dở viết như lời người khéo, để không đoán được theo hình thức."
+    }
+  ]
+}

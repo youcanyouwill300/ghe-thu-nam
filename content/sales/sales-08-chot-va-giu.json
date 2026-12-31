@@ -1,0 +1,442 @@
+{
+  "id": "sales-08-chot-va-giu",
+  "subject": "sales",
+  "order": 8,
+  "module": "Bán thứ người ta sợ",
+  "title": "Chốt êm, giữ chắc: trị hối hận trước khi nó tới",
+  "minutes": 16,
+  "version": 6,
+  "verified": "2026-12-31",
+  "expires": "2027-12-31",
+  "hook": "Hồ sơ ký thứ Ba. Thứ Sáu khách nhắn: \"Thôi em ơi, chị đổi ý.\" Giữa hai ngày đó không có đối thủ nào gọi cho chị. Chỉ có ông anh rể, một bữa cơm, và câu \"coi chừng bị gạt đó\".",
+  "outcome": "Sau bài này bạn làm được: chốt bằng một kế hoạch có ngày giờ, để khách tập trả lời ông anh rể trước, và xử một cuộc gọi đòi huỷ mà vẫn giữ được tên mình.",
+  "idea": [
+    "Chữ ký không phải vạch đích. Hợp đồng bị huỷ thì bạn mất hoa hồng, mất công, và mất luôn người giới thiệu. Nên tính theo **hồ sơ còn sống sau 90 ngày**.",
+    "Chốt êm gồm hai phần: **tóm lại lý do bằng lời của họ**, rồi **một bước nhỏ có kế hoạch**. Một thử nghiệm trên 287,228 người ở Mỹ: gọi điện chỉ để cổ vũ đi bầu thì không tăng gì rõ. Gọi và giúp họ nói ra **mấy giờ đi, đi từ đâu, trước đó làm gì** thì số người đi bầu tăng 4.1 điểm phần trăm trong nhóm nghe máy. Ý muốn không thiếu. Thiếu cái lịch.",
+    "Rồi tới **chích ngừa**. Hỏi trước khi chia tay: \"Tối nay ai trong nhà sẽ nói chị khoan đã? Họ nói gì?\" Để chị tự trả lời một lần, lúc còn bình tĩnh. Bữa cơm tối nay sẽ là lần thứ hai, không phải lần đầu.",
+    "Với debt settlement ở California, bạn **không được** chốt trong một cuộc gọi: hợp đồng chưa ký phải tới tay khách ít nhất ba ngày lịch trước khi ký. Ba ngày đó là chỗ kế hoạch và mũi chích ngừa làm việc."
+  ],
+  "visual": {
+    "type": "flow",
+    "title": "Bốn cái chạm giữ một hồ sơ",
+    "steps": [
+      {
+        "t": "Ngày 0",
+        "d": "Tóm bằng lời khách, gửi hợp đồng, hẹn giờ đọc."
+      },
+      {
+        "t": "Ngày 1",
+        "d": "Nhắn: \"Tối qua ai hỏi gì chị?\" Một câu thôi."
+      },
+      {
+        "t": "Ngày 3 trở đi",
+        "d": "Cùng đọc hợp đồng. Khách tự nói phần xấu. Ký nếu vẫn muốn."
+      },
+      {
+        "t": "Ngày 10",
+        "d": "Gọi báo chuyện gì sẽ xảy ra kế tiếp, kể cả chuyện khó chịu."
+      }
+    ],
+    "note": "Khách ít hoảng vì cái họ đã được báo trước. Khách huỷ vì cái họ phải tự phát hiện."
+  },
+  "example": {
+    "title": "Chích ngừa ông anh rể",
+    "body": [
+      "Giả sử chị Ngân đã hiểu chương trình, muốn làm. Bạn thấy yên rồi. Đó là lúc phải hỏi thêm một câu."
+    ],
+    "script": [
+      {
+        "who": "Bạn",
+        "say": "Chị nói chị muốn khỏi phải trả lời \"gần xong\" với chồng nữa. Em hiểu đúng không?"
+      },
+      {
+        "who": "Chị Ngân",
+        "say": "Ừa, đúng đó."
+      },
+      {
+        "who": "Bạn",
+        "say": "Tối nay ai trong nhà dễ nói \"coi chừng\" nhất?"
+      },
+      {
+        "who": "Chị Ngân",
+        "say": "Ông anh rể. Ổng cái gì cũng nói lừa đảo."
+      },
+      {
+        "who": "Bạn",
+        "say": "Ổng nói vậy thì chị trả lời sao?"
+      },
+      {
+        "who": "Chị Ngân",
+        "say": "Thì... nói là chưa đóng đồng nào, có ba ngày đọc, bỏ lúc nào cũng được."
+      }
+    ]
+  },
+  "steps": [
+    "Tóm: \"Chị muốn ___, vì ___.\" Chỗ trống điền chữ của họ.",
+    "Đề nghị một bước, không phải cả con đường: \"Tối mai 7 giờ mình đọc trang 1 tới 4.\"",
+    "Hỏi ba câu lịch: mấy giờ, ở đâu, làm xong việc gì thì tới việc đó.",
+    "Chích ngừa: ai sẽ phản đối, họ nói gì, chị trả lời sao.",
+    "Nói trước ngày khó: \"Tháng đầu chị vẫn sẽ bị gọi. Lúc đó nhắn em.\"",
+    "Nếu họ muốn huỷ: hỏi một câu, giúp huỷ cho đúng, để cửa mở."
+  ],
+  "twist": [
+    {
+      "when": "Người quyết nhanh, vui vẻ",
+      "do": "Rủi ro huỷ cao nhất vì chưa nghĩ tới phần xấu. Làm chậm lại: \"Chị nói em nghe chỗ nào chị không thích nhất?\""
+    },
+    {
+      "when": "Người hỏi mãi không quyết",
+      "do": "Đừng thêm thông tin. Cắt nhỏ quyết định: \"Hôm nay chỉ quyết một chuyện: có đáng đọc hợp đồng không.\""
+    },
+    {
+      "when": "Khách Mỹ",
+      "do": "\"What would you need to see to feel good about this next month, not just today?\" Hỏi về tháng sau, không hỏi về hôm nay."
+    },
+    {
+      "when": "Bạn bè mua của bạn",
+      "do": "Hẹn trước chuyện chia tay: \"Không hợp thì nói mình liền, đừng ngại.\" Mất một hồ sơ rẻ hơn mất một người bạn."
+    }
+  ],
+  "line": "Giữ khách bằng cách làm họ rõ hơn là nghề. Giữ bằng cách làm việc huỷ khó hơn, giấu quyền huỷ, hay né điện thoại là phạm luật trong ngành này: khách giảm nợ có quyền rút bất cứ lúc nào, không bị phạt.",
+  "evidence": {
+    "strength": "moderate",
+    "finding": "Nickerson và Rogers (2010), thử nghiệm thực địa 287,228 người: cuộc gọi giúp lập kế hoạch tăng tỷ lệ đi bầu 4.1 điểm phần trăm ở người được liên lạc, cuộc gọi cổ vũ thông thường không tạo khác biệt đáng kể. TSR 310.4: khách giảm nợ được rút bất cứ lúc nào không bị phạt và nhận lại tiền trong tài khoản, trừ phí đã được thu đúng luật, trong bảy ngày làm việc.",
+    "limits": "Đi bầu không phải mua hàng, đây là suy ra. Hiệu ứng chỉ rõ ở hộ một cử tri (9.1 điểm), hộ nhiều người không thấy gì. \"Chích ngừa\" và lịch bốn lần chạm là thông lệ nghề. Quyền huỷ ba ngày của FTC (Cooling-Off Rule) không áp dụng cho bán hoàn toàn qua điện thoại hoặc online.",
+    "sources": [
+      {
+        "title": "Nickerson & Rogers: Do you have a voting plan?",
+        "url": "https://europepmc.org/article/MED/20424044",
+        "year": 2010
+      },
+      {
+        "title": "16 CFR 310.4 (Cornell LII)",
+        "url": "https://www.law.cornell.edu/cfr/text/16/310.4",
+        "year": 2024
+      },
+      {
+        "title": "California Civil Code 1788.302",
+        "url": "https://california.public.law/codes/ca_civ_code_section_1788.302",
+        "year": 2022
+      },
+      {
+        "title": "FTC: Buyer's Remorse, the Cooling-Off Rule",
+        "url": "https://consumer.ftc.gov/articles/buyers-remorse-ftcs-cooling-rule-may-help",
+        "year": 2026
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "calc",
+      "title": "Bán thêm hay giữ thêm?",
+      "hint": "Hồ sơ sống = số ký × (1 − tỷ lệ huỷ).",
+      "q": "Giả sử mỗi tháng bạn ký 40 hồ sơ, 30% huỷ trước khi có hoa hồng. Mỗi hồ sơ sống trả $300. Bạn có một tháng để tập: (A) ký thêm 10%, hoặc (B) kéo tỷ lệ huỷ từ 30% xuống 20%.",
+      "data": [
+        [
+          "Hồ sơ ký",
+          "40"
+        ],
+        [
+          "Tỷ lệ huỷ",
+          "30%"
+        ],
+        [
+          "Hoa hồng mỗi hồ sơ sống",
+          "$300"
+        ]
+      ],
+      "fields": [
+        {
+          "label": "Thu nhập hiện tại",
+          "unit": "$",
+          "answer": 8400,
+          "tol": 1
+        },
+        {
+          "label": "Phương án A",
+          "unit": "$",
+          "answer": 9240,
+          "tol": 1
+        },
+        {
+          "label": "Phương án B",
+          "unit": "$",
+          "answer": 9600,
+          "tol": 1
+        }
+      ],
+      "solution": [
+        "Hiện tại: 40 × 70% = 28 hồ sơ × 300 = $8,400.",
+        "A: 44 × 70% = 30.8 × 300 = $9,240.",
+        "B: 40 × 80% = 32 × 300 = $9,600."
+      ],
+      "meaning": "B hơn A $360 một tháng mà không cần thêm một cuộc gọi mới nào. Và 4 người không huỷ đó là 4 người có thể giới thiệu. Đa số người bán đi học chốt trong khi tiền đang rỉ ở khúc sau."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "title": "Câu chốt nào còn sống tới thứ Sáu?",
+      "hint": "Tìm câu có lịch cụ thể và do khách tự nói.",
+      "passage": "Anh Hải đã hiểu gói dịch vụ, nói \"ừ chắc làm\". Hôm nay thứ Hai, 6 giờ chiều.",
+      "q": "Bạn nói gì?",
+      "options": [
+        {
+          "t": "\"Dạ tuyệt quá, vậy em gửi hợp đồng qua liền tối nay, anh coi lại rồi rảnh thì ký giúp em nha.\"",
+          "ok": false,
+          "why": "\"Rảnh thì\" là hẹn với hư không. Anh Hải có thiện ý và không có lịch."
+        },
+        {
+          "t": "\"Dạ tối mai cơm nước xong mấy giờ anh ngồi được? Em gọi đúng giờ đó mình đọc chung.\"",
+          "ok": true,
+          "why": "Gắn vào một việc có sẵn (cơm tối), có giờ, có người cùng làm. Đúng kiểu kế hoạch trong thử nghiệm đi bầu."
+        },
+        {
+          "t": "\"Dạ anh quyết sớm giùm em, gần cuối tháng rồi, sợ hết suất giá này. Em giữ cho anh tới mai thôi.\"",
+          "ok": false,
+          "why": "Nếu suất đó không có thật thì là nói dối. Có thật thì vẫn chỉ tạo ra chữ ký vội, loại dễ huỷ nhất."
+        },
+        {
+          "t": "\"Dạ anh làm là quá đúng rồi, bao nhiêu người giống anh đều cảm ơn em. Anh cứ yên tâm nha anh.\"",
+          "ok": false,
+          "why": "Cổ vũ. Trong thử nghiệm, cuộc gọi cổ vũ không tạo ra khác biệt đáng kể."
+        }
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "dialogue",
+      "title": "Chị Ngân đòi huỷ",
+      "hint": "Một câu hỏi, không phải ba lời thuyết phục.",
+      "scene": "Thứ Sáu. Chị Ngân đã ký hôm qua, sau khi có đủ ba ngày đọc. Bạn muốn biết chuyện gì thật sự xảy ra. Giữ được hay không để sau.",
+      "them": "Chị Ngân, 47 tuổi",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "say": "Em ơi thôi chị không làm nữa đâu. Huỷ giùm chị.",
+          "options": [
+            {
+              "t": "Hôm qua chị nói chị thích lắm mà. Chị đọc đủ ba ngày rồi mới ký. Giờ sao lại huỷ vậy chị?",
+              "pts": 0,
+              "react": "Dùng lời cũ của chị để bắt lỗi chị. Chị sẽ phải tìm thêm lý do để khỏi mất mặt.",
+              "next": "n2b"
+            },
+            {
+              "t": "Dạ chuyện huỷ là bên phụ trách lo chị ơi. Tuần sau họ gọi lại cho chị, chị tiện sáng hay chiều?",
+              "pts": 0,
+              "react": "Kéo dài một quyền mà luật cho chị dùng ngay. Kiểu này là khiếu nại đang viết dở.",
+              "next": "n2b"
+            },
+            {
+              "t": "Dạ huỷ được chị, chị có quyền đó. Trước khi em làm, tối qua có chuyện gì vậy chị?",
+              "pts": 3,
+              "react": "Trao quyền ngay câu đầu nên chị hết phải thủ. Câu hỏi về \"tối qua\" chứ không hỏi \"tại sao\".",
+              "next": "n2a"
+            }
+          ]
+        },
+        "n2a": {
+          "say": "Ông anh rể nói mấy chỗ này toàn lừa đảo. Rồi ông xã chị cũng rối theo.",
+          "options": [
+            {
+              "t": "Anh rể chị đâu có đọc hợp đồng. Chị đọc đủ ba ngày rồi. Chị tin ảnh, hay tin em?",
+              "pts": 0,
+              "react": "Bắt chị chọn giữa bạn và gia đình. Bạn sẽ thua, và nên thua.",
+              "next": "n3"
+            },
+            {
+              "t": "Dạ em có giấy phép của công ty, gửi chị liền. Chị đưa ảnh coi cho yên tâm nha?",
+              "pts": 2,
+              "react": "Bằng chứng tốt, nhưng chưa biết chị lo cái gì. Có thể chuyện không nằm ở giấy phép.",
+              "next": "n3"
+            },
+            {
+              "t": "Anh nói vậy là thương chị. Trong mấy điều anh nói, điều nào làm chị thấy đúng nhất?",
+              "pts": 3,
+              "react": "Bênh anh rể một câu, rồi hỏi về nỗi lo của chính chị. Giờ là chuyện giữa chị với chị.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n2b": {
+          "say": "Thôi chị nói huỷ là huỷ, đừng có giữ chị.",
+          "options": [
+            {
+              "t": "Dạ em xin lỗi, em huỷ cho chị liền bây giờ. Chị chỉ giùm em một điều là chỗ nào em nói chưa rõ.",
+              "pts": 3,
+              "react": "Xin lỗi, làm theo, rồi hỏi một câu về lỗi của mình. Cách duy nhất còn lại để nghe được sự thật.",
+              "next": "n3"
+            },
+            {
+              "t": "Dạ mà huỷ rồi thì nợ vẫn còn đó chị. Tiền lời tháng nào cũng chồng lên, chị nghĩ lại một ngày được không?",
+              "pts": 0,
+              "react": "Chị vừa nói đừng giữ. Bạn giữ. Lần này còn kèm hù.",
+              "next": "n3"
+            },
+            {
+              "t": "Dạ, em huỷ. Chào chị.",
+              "pts": 2,
+              "react": "Đúng quyền của chị và gọn. Chỉ mất một thông tin quý: vì sao.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "say": "Thì... hồi sáng chủ nợ gọi, họ nói chị không trả là họ kiện. Em đâu có nói vụ đó.",
+          "options": [
+            {
+              "t": "Dạ cái đó có ghi ở trang hai đó chị. Hôm đọc chung mình có qua rồi. Chị mở ra đọc lại giùm em nha?",
+              "pts": 0,
+              "react": "Đúng giấy, thua người. Có ghi mà chị không nhớ nghĩa là lúc đọc chung bạn đi quá nhanh.",
+              "next": "end"
+            },
+            {
+              "t": "Chị nói đúng, em phải nói rõ hơn. Họ có thể kiện thật. Giờ em nói rõ các đường, kể cả không làm với em, rồi huỷ hay không là chị quyết.",
+              "pts": 3,
+              "react": "Nhận lỗi, nói thật, đặt cả đường không có bạn lên bàn. Chị ở lại hay đi thì cũng sẽ nhắc tên bạn tử tế.",
+              "next": "end"
+            },
+            {
+              "t": "Họ doạ vậy thôi chị, ít khi kiện lắm. Chủ nợ nào cũng nói câu đó hết. Chị lo làm gì cho mệt?",
+              "pts": 0,
+              "react": "Hứa điều bạn không kiểm soát được. Nếu tháng sau có giấy toà, chị sẽ nhớ nguyên văn câu này.",
+              "next": "end"
+            }
+          ]
+        }
+      },
+      "debrief": "Chị không huỷ vì anh rể. Chị huỷ vì một cú điện thoại không ai báo trước. Mũi chích ngừa đáng lẽ phải là: \"Tuần tới họ có thể gọi và doạ kiện, chuyện đó có thật, đây là việc mình làm khi đó.\""
+    },
+    {
+      "id": "e5",
+      "type": "write",
+      "title": "Kế hoạch bốn câu",
+      "hint": "Câu 2 phải có giờ, nơi, và việc liền trước.",
+      "q": "Chọn một khách (hoặc một người thân) đang \"ừ chắc làm\". Viết bốn câu: (1) tóm lý do bằng lời của họ, (2) bước nhỏ có giờ, nơi, và việc đi liền trước, (3) câu hỏi chích ngừa, (4) một chuyện khó sẽ xảy ra và nói trước cho họ biết.",
+      "voice": false,
+      "minWords": 50,
+      "rubric": [
+        {
+          "c": "Câu 1 dùng lời của người đó, không phải lời quảng cáo",
+          "pts": 2
+        },
+        {
+          "c": "Câu 2 có đủ giờ, nơi, và việc liền trước",
+          "pts": 3
+        },
+        {
+          "c": "Câu 3 hỏi ai sẽ phản đối và để họ tự trả lời",
+          "pts": 2
+        },
+        {
+          "c": "Câu 4 là một khó chịu có thật và kèm việc phải làm khi nó tới",
+          "pts": 3
+        }
+      ],
+      "model": "(1) \"Má muốn đi khám mà không phải nghỉ bán, đúng không má?\" (2) \"Sáng thứ Năm má dọn hàng xong 11 giờ, con đứng ngay cửa chợ chở má đi.\" (3) \"Tới lúc đó dì Sáu rủ má ở lại nói chuyện thì má trả lời sao?\" (4) \"Họ sẽ rút máu và bắt nhịn ăn sáng, má sẽ mệt. Con để sẵn ổ bánh mì trong xe.\""
+    },
+    {
+      "id": "e6",
+      "type": "spot",
+      "title": "Mổ một cuộc gọi đã chết",
+      "hint": "Mỗi chỗ hỏng ứng với một việc bị bỏ qua: lý do của khách, cái lịch, mũi chích ngừa, chuyện khó.",
+      "q": "Khách này gật đầu lúc 4 giờ chiều và nhắn huỷ lúc 9 giờ tối. Đây là phần cuối cuộc gọi, chỉ có lời của nhân viên. Tìm 4 câu đã giết nó.",
+      "parts": [
+        {
+          "t": "Dạ chị gửi em hình ba tờ bill là đủ rồi. "
+        },
+        {
+          "t": "Chương trình này tốt nhất thị trường nên chị yên tâm nha. ",
+          "hit": true,
+          "why": "Lý do của công ty, không phải của chị. Tối nay chồng hỏi \"sao làm?\", chị không có câu nào của mình để trả lời. Sửa: \"Chị muốn khỏi phải nói 'gần xong' với chồng nữa, đúng không chị?\""
+        },
+        {
+          "t": "Em gửi hợp đồng qua email rồi đó chị. "
+        },
+        {
+          "t": "Khi nào rảnh thì chị đọc rồi ký giùm em. ",
+          "hit": true,
+          "why": "Không giờ, không chỗ, không việc liền trước. \"Khi nào rảnh\" thường là không khi nào. Sửa: \"Tối mai rửa chén xong, tầm 8 giờ, mình đọc chung trang 1 tới 4.\""
+        },
+        {
+          "t": "Luật cho chị ít nhất ba ngày đọc trước khi ký nên không có gì gấp. "
+        },
+        {
+          "t": "Mà chị khoan nói với ai trong nhà, họ không rành lại bàn ra. ",
+          "hit": true,
+          "why": "Bỏ mũi chích ngừa, và tệ hơn: dạy khách giấu người nhà. Khi họ biết, họ chống cả bạn. Sửa: \"Ai trong nhà dễ nói 'coi chừng' nhất? Người đó nói vậy thì chị trả lời sao?\""
+        },
+        {
+          "t": "Số em đây, chị lưu lại giùm em. "
+        },
+        {
+          "t": "Ký xong là chị khoẻ re, không ai làm phiền chị nữa đâu. ",
+          "hit": true,
+          "why": "Vừa sai vừa hại. Chủ nợ vẫn có thể gọi, có thể kiện. Cú gọi đầu tiên sẽ biến bạn thành người nói dối. Sửa: nói trước chuyện khó, dặn lúc đó gọi ai, và nhắc rằng chị rút lúc nào cũng được."
+        },
+        {
+          "t": "Chúc chị buổi chiều vui."
+        }
+      ],
+      "why": "Không câu nào nghe tệ lúc 4 giờ chiều. Cả bốn chỉ lộ ra lúc 9 giờ tối, khi bạn không có mặt. Đọc lại bốn câu bạn vừa tự viết: câu nào trong đó sẽ đứng vững ở bàn ăn mà không cần bạn?"
+    }
+  ],
+  "cards": [
+    {
+      "id": "c1",
+      "q": "Khách nói \"ừ chắc làm\". Hỏi ba điều gì để ý muốn thành hành động?",
+      "a": "Mấy giờ, ở đâu, sau việc gì. Cổ vũ không thay được cái lịch."
+    },
+    {
+      "id": "c2",
+      "q": "Mũi chích ngừa trước khi khách về nhà là câu gì?",
+      "a": "\"Tối nay ai sẽ kêu chị khoan? Họ nói gì? Chị trả lời sao?\" Để họ tập trả lời với bạn trước."
+    },
+    {
+      "id": "c3",
+      "q": "Khách giảm nợ gọi đòi huỷ. Câu đầu tiên của bạn?",
+      "a": "\"Dạ huỷ được, chị có quyền đó.\" Rồi mới hỏi một câu: \"Có chuyện gì vậy chị?\""
+    },
+    {
+      "id": "c4",
+      "q": "Ký 40, huỷ 30%. Ký thêm 10% hay giảm huỷ còn 20%, cái nào hơn?",
+      "a": "Giảm huỷ: 32 hồ sơ sống so với 30.8. Và người ở lại còn giới thiệu thêm."
+    }
+  ],
+  "mission": {
+    "do": "Lấy một việc ai đó đã hứa với bạn mà chưa làm. Đừng nhắc. Hỏi: \"Bạn tính làm lúc mấy giờ, sau việc gì?\"",
+    "report": "Họ có đưa ra được giờ cụ thể không? Sau đó họ có làm không?"
+  },
+  "changelog": [
+    {
+      "v": 1,
+      "date": "2026-12-31",
+      "note": "Bản đầu"
+    },
+    {
+      "v": 2,
+      "date": "2026-12-31",
+      "note": "Kết bằng bài dựng mười phút cuối của cuộc gọi: thấy vì sao chị Ngân huỷ, tự viết câu của mình, rồi ghép lại thành kế hoạch. Thêm câu báo trước cú gọi doạ kiện, đúng chỗ chị Ngân bị bất ngờ."
+    },
+    {
+      "v": 3,
+      "date": "2026-12-31",
+      "note": "Bài cuối đổi từ xếp thứ tự sang mổ một cuộc gọi hỏng. Bài cũ gần như chép lại đáp án của phần tự viết ngay trước nó."
+    },
+    {
+      "v": 4,
+      "date": "2026-12-31",
+      "note": "Viết lại câu nhiễu cho dài và hợp lý ngang câu hay, để không đoán được theo độ dài."
+    },
+    {
+      "v": 5,
+      "date": "2026-12-31",
+      "note": "Thêm câu hỏi dở làm nhiễu, để không đoán được theo dấu hỏi."
+    },
+    {
+      "v": 6,
+      "date": "2026-12-31",
+      "note": "Câu dở viết như lời người khá nghề, để không đoán được theo hình thức."
+    }
+  ]
+}

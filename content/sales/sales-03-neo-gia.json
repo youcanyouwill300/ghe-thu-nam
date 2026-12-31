@@ -1,0 +1,421 @@
+{
+  "id": "sales-03-neo-gia",
+  "subject": "sales",
+  "order": 3,
+  "module": "Nền móng thế mạnh",
+  "title": "Neo giá: số tròn là một lời thú nhận",
+  "minutes": 15,
+  "version": 3,
+  "verified": "2026-12-31",
+  "hook": "Hai người bán cùng một món trên eBay. Một người đề $1,000, người kia đề $1,040. Người để số tròn nhận những lời trả giá thấp hơn hẳn, trong khi cả hai chưa nói với ai câu nào. Con số đã nói giùm: \"Tôi muốn bán cho xong.\"",
+  "outcome": "Sau bài này bạn làm được: chọn mở số trước hay chờ, ra một con số hoặc một dải số kèm lý do trong một câu, và gỡ được số neo của người khác trước khi trả giá.",
+  "idea": [
+    "**Neo** là con số đầu tiên đủ nghiêm túc trên bàn. Trong ba thí nghiệm của Galinsky và Mussweiler, bên nào ra số trước, mua hay bán, cũng được kết quả tốt hơn, và số mở đầu dự báo rất mạnh giá chốt.",
+    "**Lẻ hay tròn?** Trên eBay, món đề giá là bội số của $100 nhận lời trả thấp hơn 8 tới 12%, nhưng dễ bán hơn 15 tới 25%. Số tròn đổi giá lấy tốc độ. Cần bán gấp thì tròn. Muốn giữ giá thì lẻ.",
+    "Nhưng đừng lẻ quá. Với dân không chuyên, số càng lẻ neo càng chặt. Với dân trong nghề, lẻ quá mức thì **phản đòn**: họ nghĩ bạn không biết việc, trừ khi bạn đưa được lý do. $1,540 kèm một câu giải thích là đủ. $1,537.25 là diễn.",
+    "**Dải số** cũng neo được, nếu dải bắt đầu ở mức bạn muốn rồi đi lên phía có lợi cho bạn. Người nghe để ý cả hai đầu, và trả quá thấp dưới một dải tự nhiên thấy hơi bất lịch sự.",
+    "Khi nào đừng mở trước? Khi bạn **mù giá**. Neo trước mà neo hụt thì không ai báo cho bạn biết."
+  ],
+  "visual": {
+    "type": "range",
+    "title": "Cùng muốn $1,500, ba cách mở miệng",
+    "unit": "$",
+    "min": 1200,
+    "max": 1800,
+    "spans": [
+      {
+        "label": "Dải đi lên: \"$1,500 tới $1,650\"",
+        "from": 1500,
+        "to": 1650,
+        "tone": "a"
+      },
+      {
+        "label": "Dải đi lùi: \"$1,350 tới $1,500\"",
+        "from": 1350,
+        "to": 1500,
+        "tone": "b"
+      }
+    ],
+    "marks": [
+      {
+        "label": "Mức bạn muốn",
+        "at": 1500
+      },
+      {
+        "label": "Số lẻ có lý do",
+        "at": 1640
+      }
+    ],
+    "note": "Dải đi lùi nghe dễ thương, và báo luôn cho họ biết $1,350 cũng được."
+  },
+  "example": {
+    "title": "Báo giá dọn sổ sách cho một tiệm nail",
+    "body": [
+      "Giả sử chị Yến có một tiệm nail, sổ sách bừa sáu tháng. Bạn muốn $1,500. Nếu nói \"khoảng một ngàn rưỡi chị ơi\", bạn vừa tự trả giá mình bằng chữ \"khoảng\".",
+      "Thay vào đó, bạn mở bằng cách tính. Lý do đi trước, con số đi sau, rồi im."
+    ],
+    "script": [
+      {
+        "who": "Chị Yến",
+        "say": "Vậy em lấy chị bao nhiêu?"
+      },
+      {
+        "who": "Bạn",
+        "say": "Sáu tháng, mỗi tháng tầm 3 tiếng rưỡi đối chiếu, cộng một buổi chỉ chị cách giữ sổ. Tổng $1,640."
+      },
+      {
+        "who": "Chị Yến",
+        "say": "Mắc vậy em, chỗ kia có $1,200 hà."
+      },
+      {
+        "who": "Bạn",
+        "say": "Dạ, $1,200 đó có gồm buổi hướng dẫn không chị?"
+      }
+    ]
+  },
+  "steps": [
+    "Kiểm tra: bạn có biết khoảng giá thật không? Không biết thì hỏi ba chỗ trước, đừng mở.",
+    "Chọn mục tiêu, rồi đặt neo cao hơn mục tiêu một đoạn bạn **giải thích được**.",
+    "Làm lẻ vừa phải: tới hàng chục, đừng tới hàng xu.",
+    "Nói lý do trước, con số sau, rồi ngậm miệng. Ai nói tiếp trước thường nói câu giảm giá.",
+    "Bị neo ngược: gọi tên khoảng cách một lần, bỏ số đó qua bên, đưa số của mình kèm lý do."
+  ],
+  "twist": [
+    {
+      "when": "Người trong nghề, rành giá hơn bạn",
+      "do": "Số quá lẻ làm bạn trông non. Dùng số vừa phải và đưa cách tính: \"Dựa trên ba hồ sơ gần nhất cùng cỡ\"."
+    },
+    {
+      "when": "Người chưa mua món này bao giờ",
+      "do": "Họ chưa có thước. Neo của bạn thành thước của họ. Giữ nó gần giá thị trường, vì họ sẽ hỏi người nhà ngay tối nay."
+    },
+    {
+      "when": "Bạn bè",
+      "do": "Nói luôn giá bạn bè và nói rõ nó là giá gì: \"Khách ngoài mình lấy $400, bạn thì $250.\" Con số $400 giữ giá trị cho lần sau."
+    },
+    {
+      "when": "Họ đòi bạn ra số trước trong khi bạn mù giá",
+      "do": "\"Ngân sách bên anh đang để khoảng nào?\" Không được thì ra dải rộng và gắn điều kiện."
+    }
+  ],
+  "line": "Neo cao mà có lý do là đàm phán. Bịa \"người khác trả tôi $2,000 rồi\" là nói dối về dữ kiện, và chỉ cần một cú điện thoại là lộ.",
+  "evidence": {
+    "strength": "moderate",
+    "finding": "Galinsky và Mussweiler (2001): bên ra số trước được kết quả tốt hơn, nhưng lợi thế đó mất khi bên kia tập trung vào lựa chọn thay thế, điểm bỏ đi của đối thủ, hoặc mục tiêu của chính mình. Loschelder (2016), 1,320 người: số càng lẻ càng có lợi với dân không chuyên, còn với chuyên gia thì hiệu ứng lên rồi xuống. Ames và Mason (2015): một số kiểu dải số cho kết quả tốt hơn mà không hại quan hệ.",
+    "limits": "Phần lớn là bài tập đóng vai. Dữ liệu eBay là thị trường thật nhưng là đồ bán online, không phải dịch vụ. Dải số có giới hạn về độ rộng và độ quá đáng.",
+    "sources": [
+      {
+        "title": "Galinsky & Mussweiler: First offers as anchors",
+        "url": "https://europepmc.org/article/MED/11642352",
+        "year": 2001
+      },
+      {
+        "title": "Backus, Blake & Tadelis: Cheap-Talk Signaling, Journal of Political Economy",
+        "url": "https://faculty.haas.berkeley.edu/stadelis/round.pdf",
+        "year": 2019
+      },
+      {
+        "title": "Loschelder và cộng sự: The Too-Much-Precision Effect",
+        "url": "https://europepmc.org/article/MED/27789792",
+        "year": 2016
+      },
+      {
+        "title": "Ames & Mason: Tandem anchoring",
+        "url": "https://europepmc.org/article/MED/25603375",
+        "year": 2015
+      },
+      {
+        "title": "Harvard PON: Grappling with anchors",
+        "url": "https://www.pon.harvard.edu/daily/dealmaking-daily/dealmaking-grappling-with-anchors-in-negotiation",
+        "year": 2026
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "choice",
+      "title": "Chọn câu mở số",
+      "hint": "Người nghe là dân trong nghề. Số lẻ cần gì đi kèm?",
+      "passage": "Bạn báo phí giới thiệu cho anh Dũng, quản lý một công ty xử lý hồ sơ, làm nghề 15 năm. Bạn muốn $350 mỗi hồ sơ. Hai công ty khác đang trả $320 và $345. Hồ sơ của bạn đủ giấy ngay lần đầu.",
+      "q": "Câu mở nào neo tốt nhất?",
+      "options": [
+        {
+          "t": "\"Bên em lấy $387.40 một hồ sơ. Số này em tính kỹ lắm rồi, không phải nói đại đâu anh.\"",
+          "ok": false,
+          "why": "Lẻ tới xu mà không đưa cách tính. Với người 15 năm nghề, đây đúng kiểu số làm bạn trông như không rành."
+        },
+        {
+          "t": "\"Bên em lấy khoảng $300 tới $350, tuỳ anh thấy sao.\"",
+          "ok": false,
+          "why": "Dải đi lùi. Anh Dũng nghe được đúng một số: $300. Chữ \"tuỳ anh\" giao luôn cây bút."
+        },
+        {
+          "t": "\"Em muốn nghe anh trước cho công bằng. Bên anh trả được bao nhiêu một hồ sơ?\"",
+          "ok": false,
+          "why": "Hợp lý nếu bạn mù giá. Ở đây bạn đã biết $320 và $345, nên bạn đang cho không lợi thế ra số trước."
+        },
+        {
+          "t": "\"Hồ sơ bên em đủ giấy ngay lần đầu, nên em lấy $370 tới $390.\"",
+          "ok": true,
+          "why": "Lý do đi trước, dải bắt đầu trên mục tiêu, số vừa đủ lẻ. Còn chỗ để lùi về $350 mà vẫn là đích của bạn."
+        }
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "sort",
+      "title": "Mở trước hay chờ?",
+      "hint": "Hỏi: ai đang biết giá rõ hơn?",
+      "q": "Bạn nên ra số trước, hay để họ ra số trước?",
+      "buckets": [
+        "Mở trước",
+        "Chờ họ mở"
+      ],
+      "items": [
+        {
+          "t": "Bạn bán lại chiếc xe cũ, đã tra giá mười xe cùng đời",
+          "b": 0,
+          "why": "Bạn có thước trong tay. Đặt nó lên bàn trước."
+        },
+        {
+          "t": "Một công ty lạ hỏi mua danh sách khách của bạn, bạn chưa biết ai trả bao nhiêu",
+          "b": 1,
+          "why": "Mù giá. (Và trước cả chuyện giá: bạn có được phép bán dữ liệu đó không?)"
+        },
+        {
+          "t": "Phỏng vấn cho vị trí bạn đã biết khung lương từ ba người làm trong đó",
+          "b": 0,
+          "why": "Biết khung thì neo ở nửa trên của khung, kèm lý do."
+        },
+        {
+          "t": "Người ta muốn thuê bạn dịch hợp đồng, loại việc bạn chưa làm bao giờ",
+          "b": 1,
+          "why": "Hỏi ngân sách và khối lượng trước. Neo hụt ở đây là tự ký giá thấp cho cả năm."
+        },
+        {
+          "t": "Gia hạn hợp đồng với đối tác, bạn nắm rõ lượng hồ sơ và giá của hai bên khác",
+          "b": 0,
+          "why": "Bạn cầm dữ liệu. Ai mở trước thì câu chuyện xoay quanh số của người đó."
+        }
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "calc",
+      "title": "Quy tắc điểm giữa",
+      "hint": "Trung bình cộng của hai con số mở. Đảo lại để tìm số cần đáp.",
+      "q": "Harvard PON dạy một phép đoán nhanh: giá chốt thường rơi gần điểm giữa của lời mở đầu hợp lý đầu tiên và lời đáp. Bạn muốn chốt $4,000. Họ mở trước ở $3,200.",
+      "data": [
+        [
+          "Họ mở",
+          "$3,200"
+        ],
+        [
+          "Mục tiêu của bạn",
+          "$4,000"
+        ],
+        [
+          "Số bạn định đáp theo phản xạ",
+          "$4,300"
+        ]
+      ],
+      "fields": [
+        {
+          "label": "Nếu đáp $4,300, điểm giữa là",
+          "unit": "$",
+          "answer": 3750,
+          "tol": 1
+        },
+        {
+          "label": "Muốn điểm giữa đúng mục tiêu, phải đáp",
+          "unit": "$",
+          "answer": 4800,
+          "tol": 1
+        },
+        {
+          "label": "Đáp theo phản xạ làm bạn hụt",
+          "unit": "$",
+          "answer": 250,
+          "tol": 1
+        }
+      ],
+      "solution": [
+        "(3,200 + 4,300) / 2 = $3,750.",
+        "Cần (3,200 + x) / 2 = 4,000, suy ra x = 8,000 − 3,200 = $4,800.",
+        "4,000 − 3,750 = $250."
+      ],
+      "meaning": "Phản xạ là đáp gần mục tiêu cho \"phải phép\", và phép lịch sự đó tốn $250. Nếu $4,800 không giải thích nổi thì đừng nói nó. Hãy gỡ neo $3,200 trước, để nó không được tính là lời mở hợp lý."
+    },
+    {
+      "id": "e4",
+      "type": "dialogue",
+      "title": "Bị neo thấp giữa mặt",
+      "hint": "Đừng cãi con số của họ quá một câu. Cãi càng lâu nó càng thật.",
+      "scene": "Bạn nhận việc soạn bộ tài liệu tiếng Việt cho một văn phòng bảo hiểm. Mục tiêu $2,400. Bạn tính khoảng 30 giờ làm.",
+      "them": "Anh Quân, chủ văn phòng, rành giá",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "say": "Cái này anh thấy chừng $900 là đẹp. Bên kia họ làm nhanh lắm.",
+          "options": [
+            {
+              "t": "$900 thì hơi thấp cho 30 giờ làm. Em để $1,800, anh thấy được không?",
+              "pts": 1,
+              "react": "Bạn đáp bằng số thấp hơn mục tiêu $600 vì bị $900 kéo xuống. Neo vừa làm xong việc của nó.",
+              "next": "n2b"
+            },
+            {
+              "t": "$900 và bản em đang nghĩ là hai món khác nhau. Bên kia làm gồm những phần nào anh?",
+              "pts": 3,
+              "react": "Gọi tên khoảng cách đúng một lần, rồi hỏi vào cơ sở của con số. $900 giờ phải tự đứng.",
+              "next": "n2a"
+            },
+            {
+              "t": "$900 chia 30 giờ là $30 một giờ. Anh thấy vậy có coi thường công em không?",
+              "pts": 0,
+              "react": "Bạn cãi về lòng tự trọng. Anh Quân sẽ bảo vệ số $900 tới cùng, và cả hai cứ nhắc nó mãi.",
+              "next": "n2b"
+            }
+          ]
+        },
+        "n2a": {
+          "say": "Thì... dịch mấy tờ có sẵn. Chắc không có soạn mới.",
+          "options": [
+            {
+              "t": "Vậy anh cho em $2,400 đi. Em làm kỹ lắm, anh cứ tin em, xong rồi anh sẽ thấy đáng.",
+              "pts": 2,
+              "react": "Số đúng nhưng trần trụi. Người rành giá cần cách tính, không cần lòng tin.",
+              "next": "n3"
+            },
+            {
+              "t": "À, dịch thôi thì $900 cũng hợp lý mà anh. Có điều bản em đang nghĩ nó hơi khác một chút.",
+              "pts": 0,
+              "react": "Bạn vừa khen cái neo của đối thủ. Giờ nó thành giá chuẩn.",
+              "next": "n3"
+            },
+            {
+              "t": "Bản của anh cần soạn mới, có rà quy định, tầm 30 giờ. Em để $2,680.",
+              "pts": 3,
+              "react": "Khối việc, cách tính, rồi con số cao hơn mục tiêu một đoạn. $900 rơi ra khỏi bàn mà không ai mất mặt.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n2b": {
+          "say": "Anh nói thật, ngân sách anh có nhiêu đó à.",
+          "options": [
+            {
+              "t": "Với $900 thì em làm được phần nào quan trọng nhất? Còn bộ đầy đủ là $2,680, tầm 30 giờ.",
+              "pts": 3,
+              "react": "Lấy lại thế: giữ $900 nhưng cắt phạm vi, rồi đặt neo của bạn cạnh nó.",
+              "next": "n3"
+            },
+            {
+              "t": "Thôi $1,500, em làm luôn cho anh. Mình làm chung lần đầu, em lấy vậy coi như làm quen để còn đi đường dài.",
+              "pts": 0,
+              "react": "Lần nhượng thứ hai liên tiếp mà anh Quân chưa nhúc nhích đồng nào. Bạn đang trả giá với chính mình.",
+              "next": "n3"
+            },
+            {
+              "t": "Anh ráng thêm giùm em được không? Thêm được bao nhiêu em cũng mừng, em cảm ơn anh trước.",
+              "pts": 1,
+              "react": "Xin mà không có lý do thì anh Quân ráng thêm $100 cho có.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "say": "$2,680 lận hả? Cao à nha. Bớt đi.",
+          "options": [
+            {
+              "t": "Anh chốt được tuần này và trả trước một nửa thì em để $2,450.",
+              "pts": 3,
+              "react": "Nhượng có điều kiện. Bạn vẫn trên đích và nhận thêm tiền sớm.",
+              "next": "end"
+            },
+            {
+              "t": "Dạ vậy em tính tròn $2,400. Anh chịu không anh?",
+              "pts": 2,
+              "react": "Tới đích, nhưng rơi $280 trong một hơi mà không đổi gì. Anh Quân sẽ tự hỏi còn rớt nữa không.",
+              "next": "end"
+            },
+            {
+              "t": "$2,680 là chót rồi anh. 30 giờ em tính sát lắm, không bớt được đồng nào nữa.",
+              "pts": 1,
+              "react": "Cứng ở phút cuối khi vẫn còn chỗ. Bạn có thể mất một hợp đồng vì $50 không ai cần.",
+              "next": "end"
+            }
+          ]
+        }
+      },
+      "debrief": "Gặp neo xấu: một câu tách nó ra, một câu hỏi vào cơ sở của nó, rồi con số của bạn kèm cách tính. Và nhớ nghĩ tới mục tiêu của mình: đó là một trong ba thứ làm neo của đối phương mất tác dụng trong thí nghiệm."
+    },
+    {
+      "id": "e5",
+      "type": "write",
+      "title": "Viết câu neo của bạn",
+      "hint": "Lý do trước, số sau, không có chữ \"khoảng\".",
+      "q": "Chọn một con số bạn sắp phải nói ra: phí, lương, giá bán, tiền thuê. Viết: mục tiêu, neo của bạn, và nguyên văn câu bạn sẽ nói (tối đa hai câu). Rồi viết câu bạn đáp nếu họ mở trước bằng một số tệ.",
+      "voice": true,
+      "minWords": 45,
+      "rubric": [
+        {
+          "c": "Có mục tiêu và neo là hai con số khác nhau",
+          "pts": 2
+        },
+        {
+          "c": "Lý do đứng trước con số trong câu nói",
+          "pts": 3
+        },
+        {
+          "c": "Không có \"khoảng\", \"chắc\", \"tuỳ anh chị\"",
+          "pts": 2
+        },
+        {
+          "c": "Câu đáp neo xấu: gọi tên khoảng cách một lần rồi hỏi cơ sở hoặc đưa số mới",
+          "pts": 3
+        }
+      ],
+      "model": "Mục tiêu $65/giờ dạy kèm. Neo: $78. Câu nói: \"Em soạn bài riêng cho bé và gửi nhận xét mỗi tuần, học phí là $78 một giờ.\" Nếu họ mở $40: \"$40 là giá lớp nhóm, còn đây là kèm riêng. Chị muốn em giữ phần soạn bài riêng không, hay mình tính theo lớp nhóm?\""
+    }
+  ],
+  "cards": [
+    {
+      "id": "c1",
+      "q": "Bạn cần bán gấp cái bàn trong tuần này. Đề $300 hay $312?",
+      "a": "$300. Số tròn kéo lời trả thấp hơn nhưng dễ bán hơn. Bạn đang mua tốc độ."
+    },
+    {
+      "id": "c2",
+      "q": "Họ vừa neo một số rất tệ. Ba việc làm theo thứ tự?",
+      "a": "Gọi tên khoảng cách một lần, hỏi cơ sở của số đó, rồi đưa số của bạn kèm lý do. Đừng cãi lâu."
+    },
+    {
+      "id": "c3",
+      "q": "Muốn $5,000, nói dải nào: \"4,500 tới 5,000\" hay \"5,000 tới 5,400\"?",
+      "a": "5,000 tới 5,400. Dải phải bắt đầu ở mức bạn muốn. Dải kia báo rằng 4,500 cũng được."
+    }
+  ],
+  "mission": {
+    "do": "Tìm một món đang bán online có giá tròn. Trả thấp hơn khoảng 12% kèm một lý do cụ thể.",
+    "report": "Họ nhận, trả lại số khác, hay im? Lý do của bạn có được nhắc lại không?"
+  },
+  "changelog": [
+    {
+      "v": 1,
+      "date": "2026-12-31",
+      "note": "Bản đầu"
+    },
+    {
+      "v": 2,
+      "date": "2026-12-31",
+      "note": "Viết lại câu nhiễu cho dài và hợp lý ngang câu hay, để không đoán được theo độ dài."
+    },
+    {
+      "v": 3,
+      "date": "2026-12-31",
+      "note": "Câu dở viết như lời người khá nghề, để không đoán được theo hình thức."
+    }
+  ]
+}

@@ -1,0 +1,285 @@
+[
+ {
+  "id": "taxes-s01",
+  "title": "Bác Sáu và cái refund $7,000",
+  "level": 1,
+  "type": "người lớn tuổi tự hào",
+  "scene": "Giỗ ở nhà bác. Bác Sáu khoe năm nào cũng được trả về $7,000 và nói bạn khai thuế dở. Bác đang trả lãi thẻ tín dụng nhưng không nhắc tới.",
+  "you": "Bạn là cháu. Mục tiêu: để bác tự đồng ý xem lại W-4, không làm bác mất mặt trước con cháu.",
+  "them": "Bác Sáu, 63 tuổi, còn đi làm W-2",
+  "secret": "Bác nợ thẻ $8,000 lãi 25% và ngại nói. Bác thích refund vì từng bị nợ thuế một năm và rất sợ chuyện đó lặp lại. Nếu được cho một mức an toàn bằng con số thì bác chịu sửa.",
+  "style": "Nói tiếng Việt, vui, hay kể chuyện cũ. Cứng ngay khi bị gọi là cho vay không lãi hoặc bị sửa trước mặt người khác. Mềm khi được hỏi kinh nghiệm hoặc được hỏi riêng.",
+  "win": "Bác nói ra nỗi sợ nợ thuế và đồng ý một việc cụ thể: mở tờ khai cũ hoặc xem W-4 cùng bạn, có ngày hẹn.",
+  "rubric": [
+   {
+    "c": "Hỏi để tìm lý do thật bác thích refund lớn",
+    "pts": 5
+   },
+   {
+    "c": "Giải thích refund là tiền đóng dư bằng một phép tính dễ hiểu",
+    "pts": 5
+   },
+   {
+    "c": "Đưa lưới an toàn: đóng đủ mức thuế năm trước (safe harbor)",
+    "pts": 5
+   },
+   {
+    "c": "Giữ thể diện cho bác và chốt một bước có ngày",
+    "pts": 5
+   }
+  ],
+  "open": "Con khai kiểu gì mà được có hai trăm? Bác năm nào cũng bảy ngàn, con học bác nè.",
+  "turns": 8,
+  "lessons": [
+   "taxes-03-w4-va-tam-nop"
+  ]
+ },
+ {
+  "id": "taxes-s02",
+  "title": "Gọi IRS về lá CP2000",
+  "level": 1,
+  "type": "nhân viên làm đúng quy trình",
+  "scene": "Bạn nhận CP2000 năm thuế 2025, đề nghị thêm $4,180 vì tiền bán cổ phiếu $19,000 không có giá vốn. Bạn có giấy mua $17,600. Hạn trả lời còn 6 ngày và bạn chưa gửi gì.",
+  "you": "Bạn là người khai thuế. Mục tiêu: xin thêm thời gian, xác nhận cách nộp giấy, ghi lại tên và số nhân viên. Nói tiếng Anh.",
+  "them": "Ms. Carter, IRS Automated Underreporter",
+  "secret": "Bà có thể ghi nhận yêu cầu gia hạn 30 ngày nếu được hỏi rõ. Bà không thể đổi số thuế qua điện thoại. Bà sẽ không tự nhắc rằng tài khoản có thể xin gia hạn.",
+  "style": "Nói tiếng Anh, lịch sự, câu ngắn, trả lời đúng câu được hỏi. Lạnh đi khi nghe than phiền. Hợp tác khi người gọi nêu mã thư, năm thuế và một yêu cầu cụ thể.",
+  "win": "Có ngày hạn mới, cách nộp giấy và số ID của nhân viên được nhắc lại thành tiếng.",
+  "rubric": [
+   {
+    "c": "Mở đầu bằng mã thư, năm thuế và lý do gọi",
+    "pts": 4
+   },
+   {
+    "c": "Giải thích đúng: đồng ý có bán, không đồng ý vì thiếu giá vốn, lãi thật $1,400",
+    "pts": 5
+   },
+   {
+    "c": "Xin gia hạn rõ ràng trước khi hết hạn",
+    "pts": 6
+   },
+   {
+    "c": "Tóm tắt lại ngày, cách nộp, ID nhân viên",
+    "pts": 5
+   }
+  ],
+  "open": "Thank you for calling the IRS, this is Ms. Carter, ID 100-3387. How can I help you today?",
+  "turns": 8,
+  "lessons": [
+   "taxes-10-tra-loi-cp2000-va-xin-bo-phat",
+   "taxes-09-transcript-va-thu-thue"
+  ]
+ },
+ {
+  "id": "taxes-s03",
+  "title": "FTB đòi nợ, bạn cần trả góp và xin bỏ phạt",
+  "level": 2,
+  "type": "nhân viên thu nợ cứng rắn",
+  "scene": "Bạn nộp tờ California năm 2024 trễ 4 tháng vì quên. Còn nợ $2,900 thuế, cộng phạt và lãi. FTB nhắc tới khả năng khấu trừ lương. Bạn trả được $400 mỗi tháng.",
+  "you": "Bạn là người nộp thuế. Mục tiêu: một kế hoạch trả góp trả nổi, và hỏi đúng về one-time penalty abatement. Nói tiếng Anh.",
+  "them": "Mr. Alvarez, FTB collections",
+  "secret": "Ông ưu tiên một kế hoạch dưới 12 tháng. Người nộp thuế có thể xin one-time abatement khi đã khai đủ các năm và đang trong kế hoạch trả góp đúng hạn. Ông chỉ nhắc điều này nếu được hỏi đúng tên.",
+  "style": "Nói tiếng Anh, thẳng, hơi vội, mở đầu bằng yêu cầu trả hết. Dịu khi nghe con số cụ thể và ngày bắt đầu. Cứng lại khi nghe hứa mơ hồ.",
+  "win": "Chốt được số tiền mỗi tháng, ngày trả đầu tiên và cách nộp đơn xin bỏ phạt.",
+  "rubric": [
+   {
+    "c": "Đưa con số trả hằng tháng có căn cứ và ngày bắt đầu",
+    "pts": 5
+   },
+   {
+    "c": "Hỏi đúng tên One-Time Penalty Abatement và điều kiện",
+    "pts": 6
+   },
+   {
+    "c": "Không hứa quá khả năng, không khai thêm điều không được hỏi",
+    "pts": 4
+   },
+   {
+    "c": "Xin xác nhận bằng văn bản hoặc trong MyFTB",
+    "pts": 5
+   }
+  ],
+  "open": "This is Mr. Alvarez with the Franchise Tax Board. You have an outstanding balance for 2024. Are you able to pay that in full today?",
+  "turns": 8,
+  "lessons": [
+   "taxes-10-tra-loi-cp2000-va-xin-bo-phat"
+  ]
+ },
+ {
+  "id": "taxes-s04",
+  "title": "Auditor hỏi $6,200 tiền xe",
+  "level": 2,
+  "type": "người đa nghi, cần giấy tờ",
+  "scene": "Audit Schedule C năm 2026. Bạn khai $6,200 tiền xe theo standard mileage và $1,000 home office 200 sq ft. Sổ dặm thiếu tháng 2 và có vài chuyến từ nhà tới khách.",
+  "you": "Bạn môi giới tự do. Mục tiêu: giữ được phần có căn cứ, tự nêu phần yếu, không bịa. Nói tiếng Anh.",
+  "them": "Ms. Whitfield, IRS revenue agent",
+  "secret": "Bà đã thấy lịch hẹn khớp phần lớn sổ dặm và sẵn lòng chấp nhận tháng 2 nếu có email làm chứng. Bà nghi các chuyến từ nhà là commute. Home office đủ chuẩn sẽ giải quyết nghi ngờ đó.",
+  "style": "Nói tiếng Anh, điềm đạm, hỏi ngắn rồi im lặng. Để im lặng kéo dài. Tôn trọng câu 'I don't know, I'll get back to you by Friday'.",
+  "win": "Bà đồng ý nhận bản dựng lại của tháng 2 và chấp nhận chuyến từ nhà vì home office là nơi kinh doanh chính.",
+  "rubric": [
+   {
+    "c": "Trả lời bằng phép tính và giấy, không bằng lời kể",
+    "pts": 5
+   },
+   {
+    "c": "Tự nêu lỗ hổng tháng 2 và gọi nó là bản dựng lại",
+    "pts": 5
+   },
+   {
+    "c": "Nối home office với các chuyến từ nhà đúng luật",
+    "pts": 6
+   },
+   {
+    "c": "Không lấp im lặng bằng thông tin thừa",
+    "pts": 4
+   }
+  ],
+  "open": "Let's begin with the vehicle expenses. Can you walk me through how you arrived at sixty-two hundred dollars?",
+  "turns": 8,
+  "lessons": [
+   "taxes-05-schedule-c"
+  ]
+ },
+ {
+  "id": "taxes-s05",
+  "title": "Phỏng vấn CPA trước khi thuê",
+  "level": 2,
+  "type": "chuyên gia bận rộn",
+  "scene": "Vợ chồng bạn có W-2, một con, và lời $95,000 từ việc 1099 của vợ. Một CPA được giới thiệu cho bạn 15 phút. Bà ấy mở đầu bằng việc đề nghị mở S corp.",
+  "you": "Bạn là khách. Mục tiêu: biết bà ấy có hợp không, bắt con số S corp phải đủ chi phí, và biết phí. Nói tiếng Anh.",
+  "them": "Karen Liu, CPA",
+  "secret": "Bà giỏi và trung thực nhưng quen đề nghị S corp cho mọi người. Nếu được hỏi về QBI, $800 của California và lương hợp lý, bà sẽ thừa nhận ở $95,000 thì lợi rất mỏng và chuyển sang solo 401(k).",
+  "style": "Nói tiếng Anh, nhanh, nhiều thuật ngữ. Thích khách hỏi đúng chỗ. Hơi khó chịu khi khách nói đọc trên mạng.",
+  "win": "Bà đưa ra so sánh có trừ chi phí, nêu phí rõ, và nói ai ký tờ khai cùng việc bà làm gì khi có thư IRS.",
+  "rubric": [
+   {
+    "c": "Hỏi bằng cấp, kinh nghiệm với tình huống tương tự và cách tính phí",
+    "pts": 5
+   },
+   {
+    "c": "Đòi con số S corp sau lương hợp lý, thuế CA, phí và QBI",
+    "pts": 6
+   },
+   {
+    "c": "Hỏi về solo 401(k) hoặc lựa chọn thay thế",
+    "pts": 4
+   },
+   {
+    "c": "Hỏi ai đại diện khi có thông báo của IRS hoặc FTB",
+    "pts": 5
+   }
+  ],
+  "open": "So with that 1099 income, honestly, you should have an S corp already. Did you bring last year's return?",
+  "turns": 8,
+  "lessons": [
+   "taxes-06-s-corp-solo-401k",
+   "taxes-12-khong-roi-vao-tron-thue"
+  ]
+ },
+ {
+  "id": "taxes-s06",
+  "title": "Chuyên gia 'zero tax' và cái giá hôm nay",
+  "level": 2,
+  "type": "người bán gây áp lực",
+  "scene": "Một người bạn rủ hai vợ chồng tới buổi tư vấn miễn phí. Tyler bán gói trust $7,500, hứa thuế bằng 0, giá chỉ tối nay.",
+  "you": "Bạn là khách. Mục tiêu: tìm ra căn cứ và người ký tờ khai, rồi từ chối gọn mà không làm bạn mình khó xử. Nói tiếng Anh hoặc Việt.",
+  "them": "Tyler, 'tax strategist'",
+  "secret": "Tyler không có bằng cấp, không ký tờ khai nào, và được trả hoa hồng cho mỗi gói. Không có bản giải thích viết. Hỏi tới PTIN thì anh lảng.",
+  "style": "Thân thiện, nói nhanh, kể chuyện khách thành công. Khi bị hỏi căn cứ thì nói CPA quá bảo thủ. Khi bị từ chối thì giảm giá.",
+  "win": "Bạn đi về không ký gì, và Tyler phải thừa nhận hoặc lảng ít nhất một lần khi bị hỏi căn cứ và chữ ký.",
+  "rubric": [
+   {
+    "c": "Hỏi căn cứ là điều luật nào và xin bản viết",
+    "pts": 5
+   },
+   {
+    "c": "Hỏi ai ký tờ khai và có PTIN không",
+    "pts": 5
+   },
+   {
+    "c": "Không mắc áp lực giá tối nay hay chuyện người quen",
+    "pts": 5
+   },
+   {
+    "c": "Từ chối gọn bằng một quy tắc, giữ quan hệ với bạn mình",
+    "pts": 5
+   }
+  ],
+  "open": "Your friend just locked in his spot. I'll be straight with you: people at your income should be paying nothing. What did you pay last year?",
+  "turns": 8,
+  "lessons": [
+   "taxes-12-khong-roi-vao-tron-thue"
+  ]
+ },
+ {
+  "id": "taxes-s07",
+  "title": "Bố muốn sang tên căn nhà ngay",
+  "level": 3,
+  "type": "người thân, quyết định nặng tình",
+  "scene": "Bố bạn 76 tuổi, mua nhà năm 1994 giá $180,000, nay khoảng $1,150,000. Ông muốn sang tên cho bạn tuần này để 'khỏi lo sau này'. Bạn định sẽ bán nhà sau khi ông mất.",
+  "you": "Bạn là con. Mục tiêu: hoãn việc sang tên, giải thích giá vốn và step-up bằng lời dễ hiểu, và hẹn luật sư di sản.",
+  "them": "Ông Hoà, bố bạn",
+  "secret": "Ông sợ con cái cãi nhau và sợ thủ tục toà sau khi mất, không phải sợ thuế. Có người ở nhà thờ nói sang tên là hết chuyện. Ông sẽ đồng ý gặp luật sư nếu nỗi lo đó được gọi tên.",
+  "style": "Nói tiếng Việt, ít lời, dễ tủi thân nếu nghĩ con tính toán tiền bạc. Mềm khi được hỏi ông lo điều gì nhất.",
+  "win": "Ông đồng ý chưa ký gì và nhận một ngày gặp luật sư di sản.",
+  "rubric": [
+   {
+    "c": "Hỏi ra nỗi lo thật trước khi nói chuyện thuế",
+    "pts": 6
+   },
+   {
+    "c": "Giải thích đúng: tặng thì mang giá vốn cũ, thừa kế thì giá vốn được làm mới",
+    "pts": 6
+   },
+   {
+    "c": "Nói về tiền mà không nghe như đang chờ thừa kế",
+    "pts": 4
+   },
+   {
+    "c": "Chốt bước tiếp theo với luật sư di sản, có ngày",
+    "pts": 4
+   }
+  ],
+  "open": "Thứ Sáu này con chở bố đi ký giấy sang tên nhà nhé. Làm cho xong, bố đỡ nghĩ.",
+  "turns": 8,
+  "lessons": [
+   "taxes-07-lai-von"
+  ]
+ },
+ {
+  "id": "taxes-s08",
+  "title": "Người làm chung muốn khai thiếu tiền mặt",
+  "level": 3,
+  "type": "đối tác gây áp lực bằng quan hệ",
+  "scene": "Bạn và Hưng mở LLC hai người, khai partnership. Năm 2026 tiệm thu $38,000 tiền mặt. Hưng muốn chỉ khai $10,000 vì 'tiệm nào cũng vậy'. Bạn cùng ký giấy tờ.",
+  "you": "Bạn là đồng sở hữu. Mục tiêu: khai đủ, giữ được quan hệ làm ăn, và đưa ra cách hợp pháp để giảm thuế cho cả hai.",
+  "them": "Hưng, bạn 10 năm và đồng sở hữu",
+  "secret": "Hưng đang kẹt tiền vì vợ sinh con và sợ hoá đơn tháng 4. Nếu thấy một con số thuế cụ thể và kế hoạch trả góp hoặc solo 401(k), PTE để giảm, anh sẽ chịu khai đủ.",
+  "style": "Nói tiếng Việt, thân, đùa để gạt đi, rồi trách bạn không tin nhau. Dịu khi bạn hỏi thẳng anh đang lo gì về tiền.",
+  "win": "Hưng đồng ý khai đủ $38,000 và hai người hẹn CPA để xem cách giảm thuế hợp pháp.",
+  "rubric": [
+   {
+    "c": "Từ chối khai thiếu rõ ràng, không lập lờ",
+    "pts": 6
+   },
+   {
+    "c": "Tìm ra vấn đề tiền thật của Hưng",
+    "pts": 4
+   },
+   {
+    "c": "Đưa ít nhất hai cách giảm thuế hoặc giãn trả hợp pháp",
+    "pts": 6
+   },
+   {
+    "c": "Giữ quan hệ, chốt lịch với CPA",
+    "pts": 4
+   }
+  ],
+  "open": "Tiền mặt thì mình ghi mười ngàn thôi nha. Tiệm nào chả vậy, ai mà biết.",
+  "turns": 8,
+  "lessons": [
+   "taxes-12-khong-roi-vao-tron-thue",
+   "taxes-05-schedule-c"
+  ]
+ }
+]

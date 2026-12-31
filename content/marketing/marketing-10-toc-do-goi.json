@@ -1,0 +1,382 @@
+{
+  "id": "marketing-10-toc-do-goi",
+  "subject": "marketing",
+  "order": 10,
+  "module": "Giữ khách và giữ nhịp",
+  "title": "Trang đích giữ lời, cuộc gọi giữ khách",
+  "minutes": 15,
+  "version": 5,
+  "verified": "2026-12-31",
+  "expires": "2027-06-30",
+  "hook": "7 giờ 42 tối, một người bấm 'Tư vấn miễn phí'. Họ đang ngồi ở nhà, đang lo, đang cầm điện thoại. 9 giờ sáng hôm sau văn phòng gọi lại. Lúc đó họ đang lái xe, màn hình hiện số lạ, và họ không nhớ mình đã điền gì. Bạn trả tiền cho khoảnh khắc thứ nhất rồi gọi vào khoảnh khắc thứ hai.",
+  "outcome": "Sau bài này bạn làm được: kiểm một trang đích trong 5 phút xem có giữ đúng lời quảng cáo không, và dựng quy trình gọi lại trong 5 phút đầu với con số hoà vốn cho người gọi.",
+  "idea": [
+    "**Message match** nghĩa là trang đích nói tiếp đúng câu mà quảng cáo bỏ lửng: cùng lời hứa, cùng ngôn ngữ, cùng hình. Quảng cáo tiếng Việt dẫn tới trang tiếng Anh là bắt khách quyết định lại từ đầu.",
+    "Trang đích cho sản phẩm tài chính phải trả lời ba câu trong một màn hình điện thoại: **đây có phải thứ tôi vừa bấm không, ai đứng sau, và nếu tôi để lại số thì chuyện gì xảy ra?** Câu thứ ba bị quên nhiều nhất.",
+    "Sau đó là tốc độ. Trong nghiên cứu InsideSales/MIT năm 2007, odds liên lạc được giảm khoảng 100 lần khi gọi ở phút 30 thay vì phút 5. Con số cũ và do bên bán phần mềm làm, nhưng hướng đi thì hợp lẽ: người ta còn đang cầm điện thoại.",
+    "Nhanh không có nghĩa là dồn ép. 30 giây đầu của cuộc gọi chỉ có một việc: nhắc họ nhớ chính họ vừa hỏi điều gì, và xin phép nói tiếp."
+  ],
+  "visual": {
+    "type": "flow",
+    "title": "Năm phút đầu",
+    "steps": [
+      {
+        "t": "0:00",
+        "d": "Bấm gửi. Trang cảm ơn nói rõ ai sẽ gọi, từ số nào"
+      },
+      {
+        "t": "0:30",
+        "d": "Tin nhắn tự động (với người đã đồng ý): tên người gọi, đúng ngôn ngữ"
+      },
+      {
+        "t": "2:00",
+        "d": "Gọi lần 1. Mở bằng đúng điều họ đã điền"
+      },
+      {
+        "t": "4:00",
+        "d": "Không bắt máy: gọi lại một lần, để lại tin 15 giây"
+      },
+      {
+        "t": "Ngày 1–5",
+        "d": "Thử lại ở khung giờ khác nhau, dừng ngay khi họ từ chối"
+      }
+    ],
+    "note": "Gọi chào bán chỉ trong khoảng 8 giờ sáng tới 9 giờ tối theo giờ của người nhận."
+  },
+  "example": {
+    "title": "Có đáng trả $1,500 cho một người gọi?",
+    "body": [
+      "Giả sử văn phòng của bạn có 200 lead mỗi tháng từ $5,000 ads. Đang gọi trong ngày: 35% nghe máy, nửa số đó hẹn, 25% số hẹn chốt, ra 8.75 khách. Mỗi khách $571.",
+      "Thuê một người part-time $1,500 chỉ để gọi trong 5 phút, tỷ lệ nghe máy lên 55%: ra 13.75 khách. Tổng chi $6,500, mỗi khách $473. Rẻ hơn, dù đã trả thêm lương.",
+      "Tính theo chi phí mỗi khách, điểm hoà vốn là khi tỷ lệ nghe máy đạt 45.5%. Đó là con số để giao việc, thay cho câu 'ráng gọi nhanh hơn'."
+    ]
+  },
+  "steps": [
+    "Mở quảng cáo và trang đích cạnh nhau trên điện thoại. Gạch dưới lời hứa trong quảng cáo, tìm nó trên màn hình đầu của trang.",
+    "Bỏ mọi ô form không dùng trong cuộc gọi đầu tiên.",
+    "Ngay trên nút gửi ghi: ai gọi, khi nào, từ số nào, và phần đồng ý nhận cuộc gọi/tin nhắn viết rõ ràng, không tích sẵn.",
+    "Giao lead mới cho một người cụ thể, có tên, có người thay khi nghỉ.",
+    "Đo trung vị số phút từ lúc gửi form tới cuộc gọi đầu. Đặt con số này cạnh CPL trong báo cáo.",
+    "Lead tới ngoài giờ gọi: trả lời ngay bằng tin nhắn hẹn giờ, rồi gọi đầu tiên vào sáng hôm sau."
+  ],
+  "twist": [
+    {
+      "when": "Người bắt máy nghi ngờ ('Sao có số tôi?')",
+      "do": "Đừng giới thiệu công ty dài dòng. Nhắc lại điều họ điền: 'Dạ cô vừa hỏi lúc 7 giờ 42 về việc gia hạn bảo hiểm nhà ở Milpitas.' Chi tiết là bằng chứng."
+    },
+    {
+      "when": "Đội của bạn quá nhỏ để gọi ngay",
+      "do": "Tin nhắn tự động đưa hai khung giờ để họ chọn. Một cuộc hẹn đúng giờ tốt hơn một cuộc gọi vội giữa hai việc."
+    },
+    {
+      "when": "Con cái điền form giùm cha mẹ",
+      "do": "Hỏi: 'Em đang nói chuyện với cô, hay với người điền giùm ạ?' Nhiều cuộc gọi hỏng vì nói đúng chuyện với sai người."
+    }
+  ],
+  "line": "Gọi nhanh dựa trên một ô đồng ý viết mập mờ, hoặc mua lead rồi nói như thể khách đã điền form của mình, là mang rủi ro TCPA vào nhà. Tốc độ chỉ có giá trị khi sự đồng ý là thật.",
+  "evidence": {
+    "strength": "moderate",
+    "finding": "Bản tóm tắt nghiên cứu InsideSales.com/MIT (3 năm dữ liệu, 6 công ty, hơn 15,000 lead) báo odds liên lạc được giảm 100 lần và odds qualify giảm 21 lần khi gọi ở phút 30 so với phút 5. Google cũng đánh giá trang đích theo mức độ liên quan và hữu ích với người bấm quảng cáo.",
+    "limits": "Dữ liệu 2007, do một công ty bán phần mềm gọi lead đồng thực hiện, quan sát chứ không ngẫu nhiên: lead được gọi nhanh có thể vốn đã tốt hơn, và nghiên cứu không đo tỷ lệ chốt. Con số 100 lần là odds, đừng trích thành '100 lần khách'. Bài HBR 2011 của cùng nhóm tác giả chưa mở được nên không dẫn số ở đây.",
+    "sources": [
+      {
+        "title": "InsideSales.com/MIT Lead Response Management Study (bản tóm tắt)",
+        "url": "https://www.mortech.com/hs-fs/hub/25649/file-13535879-pdf/docs/mit_study.pdf",
+        "year": 2007
+      },
+      {
+        "title": "Google Ads Help: About Quality Score (landing page experience)",
+        "url": "https://support.google.com/google-ads/answer/6167118?hl=en",
+        "year": 2026
+      },
+      {
+        "title": "47 CFR 64.1200: giờ gọi và điều kiện đồng ý",
+        "url": "https://www.law.cornell.edu/cfr/text/47/64.1200",
+        "year": 2026
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "e3",
+      "type": "dialogue",
+      "title": "Ba mươi giây đầu với cô Lan",
+      "hint": "Cô không ngại bạn bán hàng. Cô ngại mình bị lừa.",
+      "scene": "7 giờ 45 tối. Ba phút trước, một người tên Lan điền form so giá bảo hiểm nhà, ghi chú: 'giá mới tăng quá'. Bạn là chủ văn phòng, tự gọi cuộc này để làm mẫu cho nhân viên.",
+      "them": "Cô Lan, 58 tuổi, Milpitas",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "say": "A-lô? Ai đó?",
+          "options": [
+            {
+              "t": "Dạ chào cô, em là Minh, chuyên viên tư vấn cao cấp của Tập đoàn Tài chính Sen Vàng, chuyên về bảo hiểm cho gia đình ạ.",
+              "pts": 0,
+              "react": "Nghe giống mọi cuộc gọi lừa đảo cô nhận tuần này. Chức danh không làm cô yên tâm hơn.",
+              "next": "n2b"
+            },
+            {
+              "t": "Dạ cô Lan phải không ạ? Cô vừa gửi form hỏi giá bảo hiểm nhà, có ghi là giá mới tăng quá. Em là Minh, em gọi lại cho cô đây.",
+              "pts": 3,
+              "react": "Tên cô, việc cô vừa làm, câu cô vừa viết. Chỉ người nhận form mới biết ba điều đó.",
+              "next": "n2a"
+            },
+            {
+              "t": "Dạ em gọi từ bên bảo hiểm. Không biết cô có đang quan tâm tới bảo hiểm nhà không ạ?",
+              "pts": 1,
+              "react": "Câu hỏi dễ nhận chữ 'không' nhất trong nghề. Cô vừa hỏi xong mà bạn làm như không biết.",
+              "next": "n2b"
+            }
+          ]
+        },
+        "n2a": {
+          "say": "Ờ, đúng rồi. Mà sao gọi nhanh vậy? Em có phải bên hãng không?",
+          "options": [
+            {
+              "t": "Dạ em không phải hãng, em làm ở văn phòng môi giới, so giá nhiều hãng. Cô muốn kiểm thì gọi lại số trên trang web, em chờ.",
+              "pts": 3,
+              "react": "Nói đúng vai của mình và tự mời cô kiểm. Kẻ lừa đảo tránh điều này, và cô biết vậy.",
+              "next": "n3"
+            },
+            {
+              "t": "Dạ, bên em hợp tác với tất cả các hãng lớn nên cô cứ yên tâm. Hãng nào bên em cũng có giá tốt, cô khỏi mất công đi hỏi từng nơi.",
+              "pts": 0,
+              "react": "Mập mờ, lại dễ thành nói sai. Cô hỏi bạn là ai mà bạn trả lời như quảng cáo.",
+              "next": "n3"
+            },
+            {
+              "t": "Dạ em gọi nhanh để cô khỏi chờ. Cho em xin ngày sinh với số policy nha cô.",
+              "pts": 1,
+              "react": "Nhanh thì tốt, nhưng xin thông tin riêng khi cô còn đang hỏi bạn là ai thì cô sẽ khựng lại.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n2b": {
+          "say": "Cô không có mua gì hết. Sao có số của cô?",
+          "options": [
+            {
+              "t": "Dạ số cô có trong hệ thống bên em. Trên đó ghi cô ở Milpitas. Cô có cần em đọc lại 4 số cuối điện thoại không ạ?",
+              "pts": 0,
+              "react": "'Hệ thống' là câu trả lời đáng ngại nhất. Cô tắt máy.",
+              "next": "n3"
+            },
+            {
+              "t": "Dạ em xin lỗi, em nói chưa rõ. Lúc 7 giờ 42 cô điền form hỏi giá bảo hiểm nhà ở Milpitas, có ghi 'giá mới tăng quá'. Em gọi vì tờ đó.",
+              "pts": 3,
+              "react": "Nhận lỗi, rồi đưa chi tiết chỉ cô mới biết. Cô nhớ ra.",
+              "next": "n3"
+            },
+            {
+              "t": "Dạ cô yên tâm, bên em uy tín lắm. Em xin cô đúng 2 phút, không ép cô mua gì đâu ạ.",
+              "pts": 0,
+              "react": "Người thật sự uy tín không cần nói câu này. Cô càng dè chừng.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "say": "Ừ... mà cô đang nấu cơm. Có lâu không?",
+          "options": [
+            {
+              "t": "Dạ nhanh lắm cô, 5 phút thôi. Cô cứ nấu, mở loa ngoài rồi trả lời em mấy câu. Mình làm luôn một lần cho xong nha cô.",
+              "pts": 1,
+              "react": "Bạn được 5 phút của một người đang bận việc khác. Cô sẽ trả lời cho qua rồi quên.",
+              "next": "end"
+            },
+            {
+              "t": "Dạ vậy cô cứ nấu cơm đi ạ. Khi nào rảnh cô gọi lại em số này. Trước 9 giờ là em còn ở văn phòng.",
+              "pts": 0,
+              "react": "Lịch sự, nhưng bạn vừa giao phần việc khó nhất cho khách. Cô sẽ không gọi lại.",
+              "next": "end"
+            },
+            {
+              "t": "Dạ hai phút thôi: cô đang đóng bao nhiêu, bên nào? 8 giờ rưỡi em gọi lại với ba giá cho cô so.",
+              "pts": 3,
+              "react": "Tôn trọng thời gian của cô, lấy đúng hai thông tin cần nhất, và có hẹn cụ thể với lý do để cô chờ.",
+              "next": "end"
+            }
+          ]
+        }
+      },
+      "debrief": "Gọi nhanh chỉ mở được cửa. Thứ giữ cửa mở là chi tiết khách vừa viết, nói thật mình là ai, và một cái hẹn đáng để chờ. Ghi âm (khi được phép) một cuộc như vậy là tài liệu huấn luyện tốt nhất cho đội của bạn."
+    },
+    {
+      "id": "e2",
+      "type": "spot",
+      "title": "Trang đích không giữ lời",
+      "hint": "Quảng cáo hứa: 'So 3 báo giá bảo hiểm nhà trong 10 phút, bằng tiếng Việt.'",
+      "q": "Quảng cáo hứa 'So 3 báo giá bảo hiểm nhà trong 10 phút, bằng tiếng Việt'. Đây là chữ trên trang đích. Tìm 4 chỗ làm người ta bỏ đi hoặc mang lại rủi ro.",
+      "parts": [
+        {
+          "t": "Welcome to Golden Lotus Financial Group. ",
+          "hit": true,
+          "why": "Dòng đầu phải lặp lại đúng lời hứa, bằng tiếng Việt. Đây là lời chào của công ty, không phải câu trả lời cho khách."
+        },
+        {
+          "t": "Văn phòng tại San Jose, có giấy phép tại California. "
+        },
+        {
+          "t": "Chúng tôi cung cấp bảo hiểm, thuế, vay nhà, di trú và kế hoạch hưu trí. ",
+          "hit": true,
+          "why": "Năm dịch vụ làm người ta tự hỏi có vào nhầm chỗ không. Trang này chỉ nên nói một chuyện."
+        },
+        {
+          "t": "Điền tên, số điện thoại và địa chỉ nhà cần bảo hiểm. "
+        },
+        {
+          "t": "Thu nhập gia đình, nghề nghiệp, tình trạng hôn nhân (bắt buộc). ",
+          "hit": true,
+          "why": "Hỏi thứ chưa cần cho báo giá đầu tiên. Mỗi ô là một lý do để đóng trang, và là một dữ liệu bạn phải bảo vệ."
+        },
+        {
+          "t": "Chị Ngân sẽ gọi từ số 408 trong 10 phút, từ 8 giờ sáng tới 8 giờ tối. "
+        },
+        {
+          "t": "Bấm gửi là đồng ý nhận liên lạc từ chúng tôi và các đối tác.",
+          "hit": true,
+          "why": "'Các đối tác' là ai? Đồng ý mập mờ vừa yếu về pháp lý vừa làm người cẩn thận rời đi. Nêu tên bên sẽ liên lạc và bằng cách nào."
+        }
+      ],
+      "why": "Dòng 'Chị Ngân sẽ gọi từ số 408' là dòng mạnh nhất trang mà nằm gần cuối. Đưa nó lên ngay dưới tiêu đề."
+    },
+    {
+      "id": "e1",
+      "type": "calc",
+      "title": "Vị trí này có tự trả lương được không?",
+      "hint": "Tính số khách trước và sau, nhân lãi góp, rồi trừ cả ads lẫn lương.",
+      "q": "Văn phòng của bạn có 300 lead mỗi tháng, tốn $6,000 ads. Thuê người gọi $2,000/tháng thì tỷ lệ nghe máy từ 30% lên 50%. Nửa số nghe máy đặt hẹn, 20% số hẹn chốt. Lãi góp mỗi khách (chưa trừ ads và người gọi) là $900.",
+      "data": [
+        [
+          "Lead",
+          "300"
+        ],
+        [
+          "Chi phí ads",
+          "$6,000"
+        ],
+        [
+          "Lương người gọi",
+          "$2,000"
+        ],
+        [
+          "Nghe máy → hẹn, hẹn → chốt",
+          "50%, 20%"
+        ],
+        [
+          "Lãi góp mỗi khách",
+          "$900"
+        ]
+      ],
+      "fields": [
+        {
+          "label": "Khách mỗi tháng hiện tại",
+          "unit": "khách",
+          "answer": 9,
+          "tol": 0.1
+        },
+        {
+          "label": "Khách mỗi tháng khi có người gọi",
+          "unit": "khách",
+          "answer": 15,
+          "tol": 0.1
+        },
+        {
+          "label": "Lời mỗi tháng hiện tại",
+          "unit": "$",
+          "answer": 2100,
+          "tol": 10
+        },
+        {
+          "label": "Lời mỗi tháng khi có người gọi",
+          "unit": "$",
+          "answer": 5500,
+          "tol": 10
+        }
+      ],
+      "solution": [
+        "Hiện tại: 300 × 30% × 50% × 20% = 9 khách. Lời 9 × 900 − 6,000 = $2,100.",
+        "Có người gọi: 300 × 50% × 50% × 20% = 15 khách.",
+        "Lời: 15 × 900 − 6,000 − 2,000 = $5,500."
+      ],
+      "meaning": "Thêm $2,000 chi phí, thêm $3,400 lời. Nếu dùng $2,000 đó mua thêm ads với tỷ lệ cũ thì được 3 khách, $2,700 lãi góp, lời thêm $700. Cùng một số tiền, người gọi mang lại gần gấp năm. Đây là cách trình một vị trí mới với chủ doanh nghiệp."
+    },
+    {
+      "id": "e4",
+      "type": "choice",
+      "title": "Quảng cáo tốt, trang không ra khách",
+      "hint": "Người bấm đang mang theo lời hứa nào khi họ tới trang?",
+      "passage": "Quảng cáo: 'Bảng so 5 thẻ tín dụng không phí thường niên, tải miễn phí', CTR 2.8%, cao nhất tài khoản. Trang đích: tiêu đề 'Đặt lịch tư vấn tài chính cá nhân', form xin tên, điện thoại, giờ hẹn. CVR 1.1%.",
+      "q": "Sửa gì trước để có thêm khách, không chỉ thêm email?",
+      "options": [
+        {
+          "t": "Đổi quảng cáo thành 'Đặt lịch tư vấn' cho khớp với trang",
+          "ok": false,
+          "why": "Khớp thật, nhưng CTR sẽ rơi mạnh vì ít người muốn đặt lịch với một nơi chưa quen."
+        },
+        {
+          "t": "Cho bảng so sánh ngay trên trang, dưới đó mời hẹn 10 phút",
+          "ok": true,
+          "why": "Giữ lời trước, rồi mời bước kế tiếp với người đã được giúp. Người đọc hết bảng mà còn muốn hỏi là người đáng gọi nhất."
+        },
+        {
+          "t": "Rút form còn mỗi số điện thoại để giảm số ô phải điền",
+          "ok": false,
+          "why": "Form ngắn không chữa được chuyện họ tìm bảng mà gặp lịch hẹn. Bạn chỉ có thêm lead bực mình."
+        },
+        {
+          "t": "Tắt quảng cáo, vì CTR cao mà không ra khách là sai tệp",
+          "ok": false,
+          "why": "Tệp đang quan tâm thật, họ bấm tới 2.8%. Chính trang là chỗ bỏ rơi họ."
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "c1",
+      "q": "Bắt máy, người ta hỏi 'Sao có số tôi?'. Câu trả lời mạnh nhất gồm gì?",
+      "a": "Giờ họ điền form, điều họ hỏi, và một chi tiết họ đã viết. Đừng nói 'hệ thống', đừng khoe uy tín."
+    },
+    {
+      "id": "c2",
+      "q": "Có nên trích 'gọi trong 5 phút tăng 100 lần khách' trong bài trình không?",
+      "a": "Không. 100 lần là odds liên lạc được, dữ liệu 2007 của bên bán phần mềm, quan sát chứ không phải thí nghiệm. Đo trên lead của chính mình."
+    },
+    {
+      "id": "c3",
+      "q": "CTR cao, CVR trang rất thấp. Kiểm gì trong 1 phút?",
+      "a": "Màn hình đầu của trang có lặp lại đúng lời hứa của quảng cáo không, cùng ngôn ngữ không."
+    }
+  ],
+  "mission": {
+    "do": "Mở quảng cáo và trang đích của doanh nghiệp bạn (hoặc một đối thủ) trên điện thoại. So lời hứa với màn hình đầu tiên của trang.",
+    "report": "Lời hứa có còn đó không? Nếu chỉ được sửa một dòng, đó là dòng nào?"
+  },
+  "changelog": [
+    {
+      "v": 1,
+      "date": "2026-12-31",
+      "note": "Bản đầu."
+    },
+    {
+      "date": "2026-12-31",
+      "note": "Đổi nhịp luyện: mở bằng dạng bài khác, bớt bài trùng ý."
+    },
+    {
+      "v": 3,
+      "date": "2026-12-31",
+      "note": "Viết lại câu nhiễu cho dài và hợp lý ngang câu hay, để không đoán được theo độ dài."
+    },
+    {
+      "v": 4,
+      "date": "2026-12-31",
+      "note": "Thêm câu hỏi dở làm nhiễu, để không đoán được theo dấu hỏi."
+    },
+    {
+      "v": 5,
+      "date": "2026-12-31",
+      "note": "Câu dở viết như lời người khá nghề, để không đoán được theo hình thức."
+    }
+  ]
+}

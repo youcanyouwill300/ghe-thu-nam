@@ -1,0 +1,391 @@
+{
+  "id": "marketing-06-incrementality",
+  "subject": "marketing",
+  "order": 6,
+  "module": "Chẩn đoán và đo cho đúng",
+  "title": "Ai nhận công? Attribution không phải tác dụng thật",
+  "minutes": 15,
+  "version": 5,
+  "verified": "2026-12-31",
+  "expires": "2027-06-30",
+  "hook": "eBay từng trả tiền quảng cáo cho chính chữ 'eBay'. Tính theo cách thông thường, lợi nhuận trông rất đẹp. Rồi các nhà kinh tế thử tắt nó đi. Trong ngắn hạn, họ không đo được lợi ích nào từ quảng cáo trên tên thương hiệu. Người ta đằng nào cũng tới.",
+  "outcome": "Sau bài này bạn làm được: tính chi phí cho mỗi khách THÊM (không phải khách được ghi công) từ một phép thử giữ lại, và thiết kế một phép thử tắt quảng cáo theo vùng cho doanh nghiệp nhỏ.",
+  "idea": [
+    "**Attribution** trả lời: trước khi mua, người này đã chạm vào quảng cáo nào? **Incrementality** trả lời: nếu không có quảng cáo, họ có mua không? Câu thứ hai mới là câu về tiền của bạn.",
+    "Nền tảng không nói dối, nó trả lời câu thứ nhất. Meta có thể ghi công cho một đơn hàng xảy ra trong 7 ngày sau khi bấm, hoặc trong 1 ngày sau khi chỉ **nhìn thấy** quảng cáo. Google cũng ghi công theo cách của Google. Cộng hai bảng lại, bạn có thể có nhiều khách hơn số khách thật.",
+    "Quảng cáo càng nhắm trúng người sắp mua thì con số ghi công càng đẹp và càng ít nghĩa. Retargeting và quảng cáo tên thương hiệu là hai chỗ dễ bị ảo nhất.",
+    "Cách biết thật: **giữ lại một nhóm không cho thấy quảng cáo**, rồi so. Nhóm giữ lại cho bạn thấy thế giới không có quảng cáo. Không có ngân sách lớn thì tắt theo vùng cũng dùng được."
+  ],
+  "visual": {
+    "type": "bars",
+    "title": "Cùng $24,000: ba câu trả lời cho 'được bao nhiêu khách?'",
+    "unit": "khách",
+    "rows": [
+      {
+        "label": "Meta ghi công",
+        "value": 400
+      },
+      {
+        "label": "Đằng nào cũng mua (ước từ nhóm giữ lại)",
+        "value": 640
+      },
+      {
+        "label": "Khách THÊM nhờ quảng cáo",
+        "value": 160,
+        "hot": true
+      }
+    ],
+    "note": "Số tự dựng. Chi phí mỗi khách: $60 theo ghi công, $150 theo khách thêm."
+  },
+  "example": {
+    "title": "Tắt quảng cáo tên mình ở một nửa bản đồ",
+    "body": [
+      "Giả sử bạn chạy quảng cáo Google trên tên thương hiệu của mình, $1,800 cho 60 lead mỗi 30 ngày, $30 mỗi lead. Kênh rẻ nhất tài khoản. Bạn tắt nó ở vùng Sacramento 30 ngày, giữ nguyên ở San Diego.",
+      "Trước đó Sacramento 200 lead, San Diego 150. Trong lúc tắt, San Diego còn 135 (giảm 10%, chắc do mùa). Nếu Sacramento cũng chỉ giảm 10% thì phải còn 180. Thực tế còn 171.",
+      "Vậy tắt quảng cáo làm mất khoảng **9 lead**, trong khi tiết kiệm $1,800. Mỗi lead thêm thật sự giá khoảng **$200**, không phải $30. Con số 9 còn rung lắc nhiều vì mẫu nhỏ, nhưng nó xa 60 tới mức đáng chạy lần hai."
+    ]
+  },
+  "steps": [
+    "Khoanh kênh đáng nghi nhất: retargeting, tên thương hiệu, hoặc nơi có ROAS đẹp tới khó tin.",
+    "Chọn cách giữ lại: công cụ lift của nền tảng nếu bạn được cấp, hoặc tắt theo vùng / mã ZIP.",
+    "Viết trước: đo bằng số nào trong CRM (không phải số của nền tảng), bao lâu, ngưỡng nào thì giữ hay cắt.",
+    "Trừ xu hướng chung bằng vùng đối chứng, đừng chỉ so trước với sau.",
+    "Tính chi phí mỗi khách thêm. So với chi phí hoà vốn ở bài 3.",
+    "Chuyển tiền dần theo kết quả và ghi lại. Mỗi năm thử lại một lần, vì thị trường đổi."
+  ],
+  "twist": [
+    {
+      "when": "Agency nói 'ROAS retargeting 12x, tăng thêm đi'",
+      "do": "Hỏi: 'Nếu tắt nó hai tuần ở 10% số người, anh đoán mất bao nhiêu đơn?' Người giỏi sẽ muốn thử cùng bạn. Người né câu này đang bán số ghi công."
+    },
+    {
+      "when": "Doanh nghiệp quá nhỏ để giữ lại nhóm",
+      "do": "Hỏi mỗi khách mới 'Vì đâu anh chị gọi hôm nay?' và ghi lại. Không chính xác, nhưng khi 70% nói 'người quen giới thiệu' thì bảng ghi công cần được nghi ngờ."
+    },
+    {
+      "when": "Đối thủ đang mua tên thương hiệu của bạn",
+      "do": "Kết quả eBay có thể không áp dụng. eBay rất nổi tiếng, bạn thì chưa. Hãy thử tắt ở một vùng nhỏ và xem đối thủ có lấy mất click không."
+    }
+  ],
+  "line": "Khi báo cáo cho khách hàng, nói rõ con số là 'nền tảng ghi công' hay 'đo bằng phép thử'. Biết con số ảo mà vẫn dùng nó để xin thêm ngân sách thì vẫn là lừa, dù mọi ảnh chụp màn hình đều thật.",
+  "evidence": {
+    "strength": "strong",
+    "finding": "Thí nghiệm lớn tại eBay cho thấy lợi nhuận quảng cáo tìm kiếm chỉ bằng một phần các ước tính không qua thí nghiệm, và quảng cáo trên từ khoá thương hiệu không có lợi ích ngắn hạn đo được. So 15 thí nghiệm trên Facebook, các phương pháp quan sát thường ước tính cao hơn thí nghiệm, đôi khi thấp hơn; ở một nửa nghiên cứu, kết quả lệch tới ba lần.",
+    "limits": "eBay là thương hiệu ai cũng biết, doanh nghiệp nhỏ có thể khác. Đo tác dụng quảng cáo rất khó ngay cả khi có thí nghiệm: trong 25 thí nghiệm lớn của Lewis và Rao, khoảng tin cậy trung vị của ROI rộng hơn 100 điểm phần trăm. Một phép thử nhỏ cho bạn hướng đi, không cho bạn con số chắc.",
+    "sources": [
+      {
+        "title": "Blake, Nosko & Tadelis: Consumer Heterogeneity and Paid Search Effectiveness (NBER)",
+        "url": "https://www.nber.org/papers/w20171",
+        "year": 2014
+      },
+      {
+        "title": "Gordon, Zettelmeyer, Bhargava & Chapsky: A Comparison of Approaches to Advertising Measurement",
+        "url": "https://www.kellogg.northwestern.edu/faculty/gordon_b/files/fb_comparison.pdf",
+        "year": 2018
+      },
+      {
+        "title": "Lewis & Rao: The Unfavorable Economics of Measuring the Returns to Advertising",
+        "url": "https://ideas.repec.org/a/oup/qjecon/v130y2015i4p1941-1973.html",
+        "year": 2015
+      },
+      {
+        "title": "Meta Business Help: Attribution models and attribution settings",
+        "url": "https://www.facebook.com/business/help/460276478298895",
+        "year": 2026
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "e2",
+      "type": "choice",
+      "title": "Bảng ghi công dồn về một chỗ",
+      "hint": "Kênh nào đứng gần lúc mua nhất? Đứng gần có nghĩa là gây ra không?",
+      "passage": "Tháng này CRM có 100 khách mới. Meta ghi công 58, Google Search ghi công 49, email ghi công 31. Trong Google, 40 trên 49 đến từ người gõ tên công ty bạn.",
+      "q": "Kết luận nào chắc nhất từ dữ liệu này?",
+      "options": [
+        {
+          "t": "Meta hiệu quả nhất vì được ghi công nhiều khách nhất",
+          "ok": false,
+          "why": "Mỗi nền tảng dùng luật đếm riêng, Meta đếm cả người chỉ nhìn thấy. Số to hơn có thể chỉ là luật rộng hơn."
+        },
+        {
+          "t": "Email nên cắt đầu tiên vì được ghi công ít khách nhất",
+          "ok": false,
+          "why": "Email gần như miễn phí và gửi cho người đã biết bạn. Số ghi công thấp không nói gì về phần thêm."
+        },
+        {
+          "t": "Quảng cáo tên công ty trên Google mang về 40 khách mới",
+          "ok": false,
+          "why": "Có thể, mà cũng có thể 40 người đó sẽ bấm vào kết quả miễn phí ngay bên dưới. Đây chính là bẫy eBay."
+        },
+        {
+          "t": "Các nền tảng đang nhận chung khách, cần thử tắt để biết",
+          "ok": true,
+          "why": "58 + 49 + 31 = 138 trên 100 khách thật. Điều duy nhất chắc chắn là có đếm trùng. Từ khoá tên công ty là chỗ nên thử trước."
+        }
+      ]
+    },
+    {
+      "id": "e1",
+      "type": "calc",
+      "title": "Đọc một phép thử giữ lại",
+      "hint": "Lấy tỷ lệ mua của nhóm giữ lại nhân với cỡ nhóm được xem, đó là số 'đằng nào cũng mua'.",
+      "q": "Một phép thử khác: 240,000 người được chia ngẫu nhiên. 180,000 người thấy quảng cáo, 60,000 người bị giữ lại không thấy. Meta ghi công 360 đơn. Đơn hàng thật lấy từ CRM.",
+      "data": [
+        [
+          "Chi phí",
+          "$18,000"
+        ],
+        [
+          "Nhóm thấy quảng cáo",
+          "180,000 người, 900 đơn"
+        ],
+        [
+          "Nhóm giữ lại",
+          "60,000 người, 240 đơn"
+        ],
+        [
+          "Meta ghi công",
+          "360 đơn"
+        ]
+      ],
+      "fields": [
+        {
+          "label": "Đơn đằng nào cũng có ở nhóm thấy quảng cáo",
+          "unit": "đơn",
+          "answer": 720,
+          "tol": 2
+        },
+        {
+          "label": "Đơn THÊM nhờ quảng cáo",
+          "unit": "đơn",
+          "answer": 180,
+          "tol": 2
+        },
+        {
+          "label": "Chi phí mỗi đơn theo Meta",
+          "unit": "$",
+          "answer": 50,
+          "tol": 0.5
+        },
+        {
+          "label": "Chi phí mỗi đơn thêm",
+          "unit": "$",
+          "answer": 100,
+          "tol": 1
+        }
+      ],
+      "solution": [
+        "Tỷ lệ mua nhóm giữ lại: 240 / 60,000 = 0.4%.",
+        "Đằng nào cũng mua: 180,000 × 0.4% = 720.",
+        "Đơn thêm: 900 − 720 = 180. Lift = 180 / 720 = 25%.",
+        "Theo Meta: 18,000 / 360 = $50. Theo đơn thêm: 18,000 / 180 = $100."
+      ],
+      "meaning": "Nếu lãi góp mỗi đơn là $80 thì Meta nói bạn lời $30 mỗi đơn, còn sự thật là lỗ $20. Kết quả này đủ mạnh để tin là có tác dụng (z khoảng 3.1), nhưng $100 vẫn là ước lượng, con số thật có thể lệch khá xa hai phía."
+    },
+    {
+      "id": "e4",
+      "type": "dialogue",
+      "title": "Agency không muốn thử",
+      "hint": "Bạn không cần thắng cuộc tranh luận về đo lường. Bạn cần họ đồng ý một phép thử nhỏ.",
+      "scene": "Giả sử bạn thuê agency chạy ads cho dịch vụ của mình. Báo cáo ghi ROAS retargeting 11x. Bạn nghi con số này. Hợp đồng còn 4 tháng.",
+      "them": "Ryan, account manager của agency",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "say": "Retargeting is crushing it, 11x ROAS. I'd recommend moving another $5K into it next month.",
+          "options": [
+            {
+              "t": "11x? That number is fake. Retargeting takes credit for sales it had nothing to do with. Everyone knows that, right?",
+              "pts": 0,
+              "react": "Bạn có thể đúng, nhưng vừa gọi anh ta là kẻ nói dối. Từ giờ anh ta sẽ phòng thủ mọi con số.",
+              "next": "n2b"
+            },
+            {
+              "t": "11x is great. How many of those buyers do you think would have bought anyway?",
+              "pts": 3,
+              "react": "Câu hỏi lịch sự và không có đường lùi. Người giỏi nghề sẽ thở phào vì gặp khách hiểu chuyện.",
+              "next": "n2a"
+            },
+            {
+              "t": "OK, let's do it: $5K more next month. Can you send me the numbers every week, broken down by campaign?",
+              "pts": 0,
+              "react": "Bạn sẽ nhận bốn bảng số đẹp mỗi tháng, cùng một cách đếm, cùng một ảo giác.",
+              "next": "n2b"
+            }
+          ]
+        },
+        "n2a": {
+          "say": "Honestly, some of them. It's hard to say how many. Attribution isn't perfect.",
+          "options": [
+            {
+              "t": "So let's find out. Can we pause it in two metro areas for four weeks and watch total orders in our CRM?",
+              "pts": 3,
+              "react": "Cụ thể, nhỏ, có hạn. Và quan trọng nhất: đo bằng số của bạn, không phải số của họ.",
+              "next": "n3"
+            },
+            {
+              "t": "If you can't prove it, we should cut it completely. I'd rather put that money somewhere else than keep guessing every month.",
+              "pts": 1,
+              "react": "Mạnh tay mà mù ngang nhau. Cắt hết thì bạn cũng không biết mình mất gì.",
+              "next": "n3"
+            },
+            {
+              "t": "Can you just switch the report to 1-day click only, then? That should take out most of the inflated numbers.",
+              "pts": 1,
+              "react": "Bớt ảo hơn một chút, nhưng vẫn là ghi công. Vẫn chưa ai biết nếu tắt thì sao.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n2b": {
+          "say": "Look, this is the industry-standard way to report. All our clients see it this way.",
+          "options": [
+            {
+              "t": "I'm the one paying, so I'd like this done my way. Turn it off for 4 weeks, then tell me what happens.",
+              "pts": 0,
+              "react": "Đúng về quyền, sai về đường. Họ sẽ làm phép thử một cách miễn cưỡng, và cẩu thả.",
+              "next": "n3"
+            },
+            {
+              "t": "I trust the report as reported. I just need a second number: what happens to total orders when it's off.",
+              "pts": 3,
+              "react": "Bạn không tấn công báo cáo, bạn xin thêm một con số. Khó mà từ chối.",
+              "next": "n3"
+            },
+            {
+              "t": "Fair. Can you send me the full raw export? I want to see 2 things: every click and every order. I'll go through it myself this week.",
+              "pts": 2,
+              "react": "Quyền xem tài khoản là thứ bạn luôn phải có. Nhưng dữ liệu thô vẫn là dữ liệu ghi công, chưa trả lời câu hỏi.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "say": "If we pause it and sales drop, my boss is going to ask why. Who owns that?",
+          "options": [
+            {
+              "t": "You do. You're the experts, and you brought me the 11x. So the results are yours either way.",
+              "pts": 0,
+              "react": "Vậy thì họ sẽ không bao giờ đồng ý. Bạn vừa làm phép thử thành cái bẫy.",
+              "next": "end"
+            },
+            {
+              "t": "Nobody, for now. Let's run it quietly for 4 weeks and tell your boss after. If it works, we share the good news together.",
+              "pts": 0,
+              "react": "Rủ người ta giấu sếp là cách nhanh nhất để mất một đồng minh, và mất luôn uy tín của mình.",
+              "next": "end"
+            },
+            {
+              "t": "I do. I'll put in writing that it's my call, two areas only, and we stop early if orders fall more than 15%.",
+              "pts": 3,
+              "react": "Bạn gánh rủi ro, đặt ngưỡng dừng, viết ra giấy. Anh ta không còn lý do để nói không.",
+              "next": "end"
+            }
+          ]
+        }
+      },
+      "debrief": "Người ta chống phép thử thường không phải vì gian, mà vì sợ bị quy trách nhiệm. Gánh rủi ro thay họ, giữ phép thử nhỏ, và đo bằng sổ của bạn."
+    },
+    {
+      "id": "e3",
+      "type": "calc",
+      "title": "Thử tắt theo vùng",
+      "hint": "Vùng đối chứng cho biết nếu không làm gì thì số sẽ đổi bao nhiêu phần trăm.",
+      "q": "Giả sử agency đồng ý thử: tắt retargeting ở hai khu metro (gọi chung là vùng A) trong 4 tuần, giữ ở vùng B. Retargeting ở vùng A vốn tốn $2,400 mỗi 4 tuần, và nền tảng ghi công cho nó 80 đơn.",
+      "data": [
+        [
+          "Vùng A, 4 tuần trước",
+          "400 đơn"
+        ],
+        [
+          "Vùng A, lúc tắt",
+          "404 đơn"
+        ],
+        [
+          "Vùng B, 4 tuần trước",
+          "300 đơn"
+        ],
+        [
+          "Vùng B, cùng lúc",
+          "315 đơn"
+        ]
+      ],
+      "fields": [
+        {
+          "label": "Đơn kỳ vọng ở A nếu không tắt",
+          "unit": "đơn",
+          "answer": 420,
+          "tol": 1
+        },
+        {
+          "label": "Đơn mất do tắt",
+          "unit": "đơn",
+          "answer": 16,
+          "tol": 1
+        },
+        {
+          "label": "Chi phí mỗi đơn thêm",
+          "unit": "$",
+          "answer": 150,
+          "tol": 10
+        }
+      ],
+      "solution": [
+        "Vùng B tăng 315 / 300 = 1.05, tức 5%.",
+        "Kỳ vọng ở A: 400 × 1.05 = 420.",
+        "Mất: 420 − 404 = 16 đơn.",
+        "2,400 / 16 = $150 mỗi đơn thêm, trong khi nền tảng báo 2,400 / 80 = $30."
+      ],
+      "meaning": "Nếu chỉ nhìn vùng A trước và sau (400 → 404) bạn sẽ kết luận retargeting vô dụng. Có vùng đối chứng mới thấy nó mang về khoảng 16 đơn. Vừa không ảo như $30, vừa không phải số không. Với vài trăm đơn thì sai số lớn: lặp lại, đổi vai hai vùng rồi hãy cắt hẳn."
+    }
+  ],
+  "cards": [
+    {
+      "id": "c1",
+      "q": "Meta báo $40 mỗi khách, Google báo $35. Tổng khách trên hai bảng nhiều hơn CRM 30%. Nghĩa là gì?",
+      "a": "Hai bên cùng nhận công một khách. Chi phí thật cao hơn cả hai con số. Tính tổng chi / tổng khách trong CRM trước."
+    },
+    {
+      "id": "c2",
+      "q": "Vì sao retargeting và quảng cáo tên thương hiệu luôn có ROAS đẹp?",
+      "a": "Chúng nhắm đúng người đã sắp mua. Đứng gần lúc mua không có nghĩa là gây ra việc mua."
+    },
+    {
+      "id": "c3",
+      "q": "Tắt quảng cáo ở vùng A, đơn giảm 5%. Kết luận được chưa?",
+      "a": "Chưa. Xem vùng B cùng lúc đổi bao nhiêu, rồi lấy phần chênh."
+    }
+  ],
+  "mission": {
+    "do": "Gõ tên một doanh nghiệp bạn biết (hoặc của bạn) lên Google. Xem họ có đang trả tiền cho quảng cáo ngay trên kết quả miễn phí của chính họ không, và có đối thủ nào chen vào không.",
+    "report": "Nếu bạn là chủ, bạn sẽ thử tắt không? Thử ở đâu trước?"
+  },
+  "changelog": [
+    {
+      "v": 1,
+      "date": "2026-12-31",
+      "note": "Bản đầu."
+    },
+    {
+      "date": "2026-12-31",
+      "note": "Đổi nhịp luyện: mở bằng dạng bài khác, bớt bài trùng ý."
+    },
+    {
+      "v": 3,
+      "date": "2026-12-31",
+      "note": "Viết lại câu nhiễu cho dài và hợp lý ngang câu hay, để không đoán được theo độ dài."
+    },
+    {
+      "v": 4,
+      "date": "2026-12-31",
+      "note": "Thêm câu hỏi dở làm nhiễu, để không đoán được theo dấu hỏi."
+    },
+    {
+      "v": 5,
+      "date": "2026-12-31",
+      "note": "Câu dở viết như lời người khá nghề, để không đoán được theo hình thức."
+    }
+  ]
+}

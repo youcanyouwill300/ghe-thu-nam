@@ -1,0 +1,276 @@
+{
+ "id": "social-12-ke-chuyen",
+ "subject": "social",
+ "order": 12,
+ "module": "Giáp và giọng",
+ "title": "Kể chuyện có giọng: viết để nói, nói để nhớ",
+ "minutes": 16,
+ "version": 1,
+ "verified": "2026-12-31",
+ "hook": "Người kể lẫn người nghe đều đoán rằng chuyện lạ thì hay hơn. Thử thật thì ngược: người ta thích nghe chuyện về điều chính họ đã từng trải. Chuyến lặn biển ở Maldives của bạn có thể thua một buổi chiều kẹt xe trên xa lộ 405.",
+ "outcome": "Sau bài này bạn làm được: biến một chuyện nhỏ hôm nay thành bản kể 45 giây có cảnh, có cú lệch, có ý của bạn, dùng được cho cả bàn tiệc lẫn video ngắn.",
+ "idea": [
+  "Chuyện lạ khó kể vì đầy lỗ hổng: người nghe chưa từng tới đó, bạn quên giải thích, họ lạc. Chuyện quen thì họ **tự lấp chỗ trống bằng đời mình**. Nên bắt đầu ở nơi ai cũng từng đứng, rồi mới đưa họ tới chỗ của riêng bạn.",
+  "Khung bốn nhịp. **Cảnh**: ở đâu, ai, một đồ vật. **Lệch**: chỗ mọi thứ không như dự tính. **Nghĩa**: một câu bạn rút ra, chỉ bạn mới nói vậy. **Cửa**: một câu hỏi hoặc một hình ảnh cho người nghe bước vào.",
+  "Dùng **chữ thấy được**. 'Khó khăn tài chính' thì không ai thấy gì. 'Hộp bánh đựng 11 cái thẻ' thì thấy. Phân tích hàng triệu bài đăng cho thấy bài có chữ cụ thể được chia sẻ nhiều hơn. Và giữ một chút **chưa biết**: đọc giả rời đi khi đã đoán được kết.",
+  "**Giọng** không phải là giọng trầm. Giọng là ba thứ gộp lại: chữ bạn dùng ngoài đời, điều bạn dám nghiêng về một phía, và chi tiết chỉ bạn để ý. Cách nhanh nhất để có nó: đừng viết. **Nói vào điện thoại rồi chép lại**, xong mới cắt."
+ ],
+ "visual": {
+  "type": "flow",
+  "title": "Bốn nhịp, một chuyện thật nhỏ",
+  "steps": [
+   {
+    "t": "Cảnh",
+    "d": "'Sáu giờ chiều, xa lộ 405, ghế sau có ổ bánh kem.'"
+   },
+   {
+    "t": "Lệch",
+    "d": "'Mẹ gọi: con ơi, sinh nhật mẹ là tuần sau.'"
+   },
+   {
+    "t": "Nghĩa",
+    "d": "'Tôi nhớ hạn chót của mọi khách hàng, trừ người đẻ ra tôi.'"
+   },
+   {
+    "t": "Cửa",
+    "d": "'Bạn đang nhớ giùm ai, và quên ai?'"
+   }
+  ],
+  "note": "Nhịp Nghĩa chỉ một câu. Câu thứ hai trở đi là bài giảng."
+ },
+ "example": {
+  "title": "Cùng một ý, trước và sau",
+  "body": [
+   "Trước: 'Trong cuộc sống bận rộn, chúng ta thường quên dành thời gian cho gia đình. Hãy trân trọng những người thân yêu.' Đúng, và không ai nhớ được quá một phút.",
+   "Sau: đọc bốn nhịp ở trên. Cùng một ý, 45 chữ, có ổ bánh kem. Người nghe không được dạy phải gọi cho mẹ, họ tự với lấy điện thoại.",
+   "Ở bàn tiệc thì kể y vậy và dừng ở nhịp Lệch để người ta cười. Lên video thì nhịp Lệch dời lên ba giây đầu: 'Tôi mua bánh sinh nhật cho mẹ. Sai tuần.'"
+  ]
+ },
+ "steps": [
+  "Mỗi tối ghi một dòng: 'Hôm nay có gì không như dự tính?' Đây là kho chuyện.",
+  "Chọn một dòng. Mở máy thu, kể cho một người cụ thể mà bạn quý, trong 60 giây, không nhìn giấy.",
+  "Chép lại. Gạch câu mở đầu rào đón. Bắt đầu từ cảnh.",
+  "Đổi mọi chữ trừu tượng thành vật, số, tên, hoặc câu nói thật.",
+  "Đọc to. Chỗ nào bạn vấp hoặc thấy giống người khác thì sửa. Dừng ở 45 giây."
+ ],
+ "twist": [
+  {
+   "when": "Kể ở bàn tiệc, không phải trên mạng",
+   "do": "Ngắn hơn và để hở. Dừng ngay sau cú lệch cho người ta chen vào. Chuyện hay ở bàn tiệc là chuyện làm người khác kể chuyện của họ."
+  },
+  {
+   "when": "LinkedIn, người đọc là đồng nghiệp và khách",
+   "do": "Giữ cảnh và cú lệch, đổi nhịp Nghĩa sang nghề. Bỏ kiểu mỗi câu một dòng và cái kết 'Agree?'. Người trên 30 đã đọc hết những thứ đó."
+  },
+  {
+   "when": "Chuyện có khách hàng hoặc người nhà",
+   "do": "Đổi nghề, đổi tuổi, đổi thành phố. Người thân thì hỏi trước. Một chuyện hay không đáng một mối quan hệ."
+  },
+  {
+   "when": "Bạn không muốn lên hình",
+   "do": "Dùng giọng trên cảnh tay làm việc, hoặc chữ trên màn hình. Nghiên cứu về phần tự giới thiệu xin việc thấy thêm hình vào giọng nói không đổi đánh giá. Cái có sức nặng là được nghe."
+  }
+ ],
+ "line": "Chuyện thật được phép gọt, không được phép bịa phần quan trọng. Dựng một khách hàng không có thật để bán hàng thì đó là quảng cáo gian dối, dù kể rất hay.",
+ "evidence": {
+  "strength": "moderate",
+  "finding": "Cooney và cộng sự (2017): người nghe thích chuyện quen hơn chuyện lạ, vì lời nói đầy lỗ hổng mà họ phải tự lấp. Một nghiên cứu 2026 trên 15 triệu bài Twitter, hơn 50.000 bài Reddit và một thí nghiệm: chữ cụ thể được chia sẻ nhiều hơn. Berger và cộng sự (2023), 600.000 lượt đọc: chữ dễ đọc và cảm xúc còn bất định giữ người đọc lại. Schroeder và Epley (2015): cùng nội dung, nghe thì thấy người nói giỏi hơn là đọc.",
+  "limits": "Dữ liệu chia sẻ và lượt đọc phần lớn bằng tiếng Anh, mức tác động đổi theo đề tài. Nghiên cứu giọng nói là về ứng viên xin việc, không phải video. Lo và giận cũng giữ người xem, và chính nhóm tác giả cảnh báo mặt trái của chuyện đó. Khung bốn nhịp là kinh nghiệm nghề.",
+  "sources": [
+   {
+    "title": "Cooney, Gilbert & Wilson: The Novelty Penalty",
+    "url": "https://europepmc.org/article/MED/28140768",
+    "year": 2017
+   },
+   {
+    "title": "Concrete language enhances sharing of social media posts on Twitter, Reddit, and experimentally",
+    "url": "https://europepmc.org/article/MED/41117138",
+    "year": 2026
+   },
+   {
+    "title": "AMA: How Language Shapes Attention (Berger, Moe & Schweidel)",
+    "url": "https://www.ama.org/2023/03/21/the-challenge-of-keeping-an-audience-engaged-how-language-shapes-attention/",
+    "year": 2023
+   },
+   {
+    "title": "Schroeder & Epley: The Sound of Intellect",
+    "url": "https://europepmc.org/article/MED/25926479",
+    "year": 2015
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "id": "e1",
+   "type": "spot",
+   "title": "Chỗ nào không ai thấy gì?",
+   "hint": "Nhắm mắt sau mỗi câu. Không hiện ra hình nào thì bấm.",
+   "q": "Bài đăng này có một chuyện hay bị chôn. Tìm 4 câu nên cắt hoặc đổi thành chữ thấy được.",
+   "parts": [
+    {
+     "t": "Trong cuộc sống, ai trong chúng ta cũng có những lúc khó khăn. ",
+     "hit": true,
+     "why": "Câu mở đầu của mười ngàn bài khác. Người đọc đã lướt trước khi tới chuyện của bạn."
+    },
+    {
+     "t": "Tháng Ba năm ngoái, tôi ngồi trong xe ở bãi đậu ngân hàng 40 phút. "
+    },
+    {
+     "t": "Tôi đã trải qua nhiều cảm xúc phức tạp. ",
+     "hit": true,
+     "why": "Chuyện gì diễn ra trong 40 phút đó? 'Tôi tập nói chữ gia hạn mười một lần' thì thấy được."
+    },
+    {
+     "t": "Trên ghế bên cạnh là bộ hồ sơ mẹ tôi xếp, kẹp giấy màu hồng. "
+    },
+    {
+     "t": "Điều đó dạy tôi bài học quý giá về sự kiên cường và tinh thần không bỏ cuộc. ",
+     "hit": true,
+     "why": "Bài học của mọi người, nên không phải của bạn. Nói một câu mà chỉ người từng ngồi trong xe đó mới nói."
+    },
+    {
+     "t": "Cô nhân viên nhìn cái kẹp hồng và hỏi: 'Your mom?' "
+    },
+    {
+     "t": "Tôi bật cười, và hết run. "
+    },
+    {
+     "t": "Hãy luôn tin vào chính mình, thành công sẽ đến! ",
+     "hit": true,
+     "why": "Chuyện đã xong ở chữ 'hết run'. Câu này kéo người đọc ra khỏi ngân hàng để vào một tấm áp phích."
+    }
+   ],
+   "why": "Cắt bốn câu đó, còn lại bốn câu có bãi xe, kẹp hồng, hai chữ 'Your mom?'. Chuyện đã nằm sẵn, bạn chỉ cần đứng tránh ra."
+  },
+  {
+   "id": "e2",
+   "type": "order",
+   "title": "Ráp chuyện ở sân bay",
+   "hint": "Bắt đầu nơi ai cũng từng đứng. Ý nghĩa đi sau cú lệch, không đi trước.",
+   "q": "Xếp sáu câu thành một bản kể 45 giây để nói trước ống kính.",
+   "items": [
+    "Sân bay John Wayne, 5 giờ sáng, tôi đứng sau một ông chú cởi giày không ra.",
+    "Cả hàng thở dài. Tôi cũng thở dài.",
+    "Rồi ông quay lại, xin lỗi bằng tiếng Việt, giọng Quảng y như ba tôi.",
+    "Tôi ngồi xuống sàn cởi dây giày cho ông, tự nhiên thấy mình đã thở dài với ba.",
+    "Người lạ là người mà mình chưa kịp nghe giọng.",
+    "Lần gần nhất bạn thở dài với ai đó, bạn có nghe họ nói câu nào chưa?"
+   ],
+   "why": "Cảnh quen (hàng an ninh), tới thái độ ai cũng có, tới cú lệch (giọng Quảng), tới việc làm, tới một câu nghĩa, rồi mới mở cửa. Đưa câu 'Người lạ là...' lên đầu thì người nghe biết kết trước khi thấy đôi giày."
+  },
+  {
+   "id": "e3",
+   "type": "choice",
+   "title": "Ba giây đầu tiên",
+   "hint": "Câu nào làm bạn muốn biết chuyện gì xảy ra tiếp, mà không hứa quá?",
+   "passage": "Bạn quay video ngắn về một cô khách mang 11 cái thẻ tín dụng tới trong hộp bánh (đã đổi chi tiết). Người xem của bạn là người Việt 30 tới 45 tuổi ở Mỹ.",
+   "q": "Mở bằng câu nào?",
+   "options": [
+    {
+     "t": "5 bí mật mà ngân hàng không muốn bạn biết về thẻ tín dụng!",
+     "ok": false,
+     "why": "Có thể được bấm vào, nhưng hứa thứ bạn không có. Người trên 30 đã nghe câu này đủ lâu để không tin người nói nó."
+    },
+    {
+     "t": "Cô để hộp bánh lên bàn tôi. Bên trong không có cái bánh nào.",
+     "ok": true,
+     "why": "Cảnh, đồ vật, và một khoảng chưa biết. Không từ nào khó, không hứa gì quá, và người xem phải ở lại để nhìn vào hộp."
+    },
+    {
+     "t": "Xin chào cả nhà, hôm nay mình sẽ chia sẻ một câu chuyện rất ý nghĩa về nợ.",
+     "ok": false,
+     "why": "Lễ phép, và hết ba giây. Bạn còn báo trước là nó 'ý nghĩa', tức là lấy mất việc của người xem."
+    },
+    {
+     "t": "Nợ thẻ tín dụng đang là vấn đề nghiêm trọng của nhiều gia đình người Việt.",
+     "ok": false,
+     "why": "Có thể đúng, nhưng 'vấn đề nghiêm trọng' không có hình. Dành nó cho giữa bài, sau khi đã mở cái hộp."
+    }
+   ]
+  },
+  {
+   "id": "e4",
+   "type": "write",
+   "title": "45 giây của hôm nay",
+   "hint": "Kể cho một người có tên. Bắt đầu bằng chỗ bạn đang đứng.",
+   "q": "Lấy một chuyện không như dự tính trong ba ngày qua. NÓI trước, rồi chép lại, rồi gọt còn 80–130 từ theo bốn nhịp: Cảnh, Lệch, Nghĩa, Cửa.",
+   "voice": true,
+   "minWords": 70,
+   "rubric": [
+    {
+     "c": "Câu đầu tiên đã ở trong cảnh: nơi chốn và một đồ vật hoặc một người",
+     "pts": 3
+    },
+    {
+     "c": "Có cú lệch rõ, tới trước ý nghĩa",
+     "pts": 3
+    },
+    {
+     "c": "Nhịp Nghĩa đúng một câu, nghe ra là của bạn, không phải châm ngôn chung",
+     "pts": 2
+    },
+    {
+     "c": "Không còn chữ trừu tượng nào thay được bằng vật, số, tên hoặc lời thoại",
+     "pts": 2
+    }
+   ],
+   "model": "Tối thứ Ba, tôi đứng trong bếp, một tay nồi canh, một tay điện thoại, trả lời khách. Con gái sáu tuổi kéo áo: 'Ba, con hỏi nhanh thôi.' Tôi nói chờ ba chút. Nó đi. Mười phút sau tôi ra phòng khách, thấy nó đang hỏi cái loa: 'Mặt trăng có buồn ngủ không?' Cái loa trả lời liền. Tôi nhận ra trong nhà mình, cái máy là người lớn có thời gian nhất. Giờ nhà tôi có một luật: ai nói 'hỏi nhanh thôi' thì được trả lời trước nồi canh. Nhà bạn, ai đang hỏi cái loa thay vì hỏi bạn?"
+  },
+  {
+   "id": "e5",
+   "type": "write",
+   "title": "Tìm ra giọng của bạn trong một câu",
+   "hint": "Nghiêng về một phía. Câu nào không ai cãi được thì thường không ai nhớ.",
+   "q": "Viết lại câu chung chung này thành ba bản, mỗi bản một câu, theo ba cách: (a) bằng một đồ vật bạn thật sự có, (b) bằng một ý kiến có người sẽ không đồng ý, (c) bằng đúng chữ bạn hay dùng khi nói với bạn thân. Câu gốc: 'Quản lý tiền bạc rất quan trọng đối với mỗi gia đình.'",
+   "voice": false,
+   "minWords": 30,
+   "rubric": [
+    {
+     "c": "Bản (a) có một vật nhìn thấy được, không phải vật tượng trưng",
+     "pts": 3
+    },
+    {
+     "c": "Bản (b) có người bất đồng được, mà vẫn tử tế",
+     "pts": 3
+    },
+    {
+     "c": "Bản (c) đọc lên nghe như lời nói, không như bài viết",
+     "pts": 2
+    },
+    {
+     "c": "Ba câu khác nhau thật, không phải một câu đổi chữ",
+     "pts": 2
+    }
+   ],
+   "model": "(a) 'Nhà tôi có một phong bì nhàu ghi chữ Lốp Xe, và nó cứu cuộc hôn nhân này hai lần.' (b) 'Tôi nghĩ vợ chồng nên có tài khoản riêng, kể cả khi thương nhau lắm, nhất là khi thương nhau lắm.' (c) 'Tiền mà, không ngồi xuống nói với nhau thì nó ngồi lên đầu mình.'"
+  }
+ ],
+ "cards": [
+  {
+   "id": "c1",
+   "q": "Bạn có hai chuyện để kể: chuyến đi Iceland và lần đứng nhầm hàng ở DMV. Chọn gì, vì sao?",
+   "a": "DMV thường dễ thắng: người nghe đã từng đứng đó nên tự lấp chỗ trống. Kể Iceland thì bắt đầu từ một cảnh ai cũng từng trải."
+  },
+  {
+   "id": "c2",
+   "q": "Bốn nhịp của một chuyện 45 giây?",
+   "a": "Cảnh, Lệch, Nghĩa (một câu), Cửa. Nghĩa không bao giờ đứng trước Lệch."
+  },
+  {
+   "id": "c3",
+   "q": "Bài viết của bạn nghe giống mọi người. Sửa nhanh nhất bằng cách nào?",
+   "a": "Bỏ bàn phím, nói vào điện thoại cho một người cụ thể, chép lại rồi cắt. Chữ thật, ý nghiêng, chi tiết riêng sẽ tự hiện ra."
+  }
+ ],
+ "mission": {
+  "do": "Tối nay ghi một điều không như dự tính, rồi kể nó cho một người trong nhà hoặc đồng nghiệp trong dưới một phút, dừng ngay sau cú lệch.",
+  "report": "Bạn dừng ở câu nào? Người nghe hỏi tiếp, cười, hay kể chuyện của họ?"
+ },
+ "changelog": [
+  {
+   "v": 1,
+   "date": "2026-12-31",
+   "note": "Bản đầu"
+  }
+ ]
+}

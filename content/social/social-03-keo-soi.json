@@ -1,0 +1,391 @@
+{
+  "id": "social-03-keo-soi",
+  "subject": "social",
+  "order": 3,
+  "module": "Mở cửa",
+  "title": "Kéo sợi: câu hỏi thứ hai mới ăn điểm",
+  "minutes": 14,
+  "version": 6,
+  "verified": "2026-12-31",
+  "hook": "'Cuối tuần của bạn sao?' 'Ờ, cũng được.' 'Của mình tuyệt lắm, mình mới đi Cabo về!' Trò này có tên trong tạp chí khoa học: boomerasking. Câu hỏi ném ra chưa kịp chạm đất đã bay về tay người ném, và người nghe biết hết.",
+  "outcome": "Sau bài này bạn làm được: từ một câu nói bất kỳ của người kia, tìm ra ba sợi để kéo và giữ cuộc trò chuyện mười phút mà không cần danh sách chủ đề.",
+  "idea": [
+    "Hết chuyện để nói thường không phải vì thiếu chủ đề. Là vì bạn đang nghĩ câu tiếp theo **của mình** nên không nghe thấy ba câu tiếp theo nằm sẵn trong lời họ.",
+    "Mỗi câu người ta nói có ba loại sợi. **Sự việc**: ở đâu, cái gì. **Con người**: ai, họ là ai với bạn. **Chữ có nhiệt**: 'hơi điên', 'cuối cùng', 'may mà'. Chữ có nhiệt là sợi dày nhất, vì họ đã tự tay đặt nó vào.",
+    "Câu hỏi được lợi nhất là **câu hỏi nối**: câu không thể hỏi nếu bạn không nghe câu trước. Nó chứng minh bạn đang ở đây.",
+    "Nhưng hỏi mãi thành thẩm vấn. Nhịp dùng được: **hỏi hai, cho một**. Hai lần kéo sợi của họ, rồi đặt một mẩu của mình cạnh đó. Khi cạn, quay về một sợi cũ: 'Khoan, lúc nãy bạn nói suýt nghỉ việc, là sao?' Người ta nhớ mặt người nhớ lời mình."
+  ],
+  "visual": {
+    "type": "table",
+    "title": "Mổ một câu: 'Mình mới dọn từ Houston qua, hơi điên nhưng vui'",
+    "head": [
+      "Sợi",
+      "Chữ trong câu",
+      "Câu kéo"
+    ],
+    "rows": [
+      [
+        "Sự việc",
+        "dọn từ Houston qua",
+        "Bạn tự lái xe qua luôn hả?"
+      ],
+      [
+        "Con người",
+        "mình (một mình?)",
+        "Có ai đi cùng hay bạn đi trước?"
+      ],
+      [
+        "Chữ có nhiệt",
+        "hơi điên",
+        "Khúc nào là khúc điên nhất?"
+      ]
+    ],
+    "note": "Bí thì kéo chữ có nhiệt. Nó gần như luôn có một câu chuyện đi kèm."
+  },
+  "example": {
+    "title": "Cùng một câu, hai số phận",
+    "body": [
+      "Giả sử anh Khoa, đồng nghiệp ở tầng khác, nói trong thang máy: 'Cuối cùng cũng xong cái audit.' Đa số đáp: 'Ừa, chúc mừng anh.' Xong, im tới tầng 1.",
+      "Chữ có nhiệt là 'cuối cùng'. Nó nói rằng đã có một quãng rất dài trước đó."
+    ],
+    "script": [
+      {
+        "who": "Anh Khoa",
+        "say": "Cuối cùng cũng xong cái audit."
+      },
+      {
+        "who": "Bạn",
+        "say": "'Cuối cùng' là mấy tuần rồi anh?"
+      },
+      {
+        "who": "Anh Khoa",
+        "say": "Sáu tuần. Vợ anh tưởng anh dọn ra công ty ở."
+      },
+      {
+        "who": "Bạn",
+        "say": "Hồi em làm sổ cuối năm, mẹ em cũng hỏi 'con còn nhớ nhà ở đâu không'. Rồi tuần này anh đền chị sao?"
+      }
+    ]
+  },
+  "steps": [
+    "Nghe hết câu. Bắt một chữ có nhiệt, hoặc một tên người.",
+    "Lặp lại đúng chữ đó trong câu hỏi: 'Hơi điên là điên cỡ nào?'",
+    "Sau hai lần kéo, cho một mẩu của mình, ngắn hơn phần họ kể.",
+    "Cạn thì quay lại sợi cũ: 'Lúc nãy bạn nói...'",
+    "Trước khi hỏi, tự kiểm: mình có thật muốn nghe câu trả lời, hay đang chờ tới lượt kể?"
+  ],
+  "twist": [
+    {
+      "when": "Người trả lời cụt",
+      "do": "Bớt hỏi, cho nhiều hơn. Kể một mẩu nhỏ rồi đoán: 'Chắc công việc của anh ít có ngày nào giống ngày nào.' Người kín hay sửa một câu đoán sai hơn là trả lời một câu hỏi."
+    },
+    {
+      "when": "Người nói không ngừng",
+      "do": "Bạn không cần kéo nữa, bạn cần lái. Tóm một câu rồi chuyển: 'Vậy là cuối cùng chị thắng. Mà chị ơi, vụ nhà thì sao?'"
+    },
+    {
+      "when": "Người cấp trên, ít thời gian",
+      "do": "Kéo sợi quyết định, đừng kéo sợi đời tư: 'Lúc đó điều gì làm chị chọn hướng này?'"
+    },
+    {
+      "when": "Họ vừa kể chuyện buồn",
+      "do": "Đừng kéo chi tiết. Hỏi cửa: 'Bạn muốn kể thêm không, hay mình nói chuyện khác cho nhẹ đầu?'"
+    }
+  ],
+  "line": "Kéo sợi để hiểu thì người ta mở ra. Kéo để moi, như dò lương, dò chuyện nhà người khác, thì chỉ được một lần, và họ sẽ kể lại với người khác về cảm giác đó.",
+  "evidence": {
+    "strength": "moderate",
+    "finding": "Qua ba nghiên cứu trò chuyện trực tiếp, Huang và cộng sự (2017) thấy người hỏi nhiều hơn, nhất là hỏi câu nối tiếp, được đối phương thích hơn. Nghiên cứu về boomerasking (2025) thấy người hỏi rồi tự trả lời phần mình bị xem là thiếu chân thành, và người nghe thích ai kể thẳng về mình hơn.",
+    "limits": "Phần dữ liệu hẹn hò tốc hành từng bị một nhóm khác phản biện, nhóm tác giả đã đáp lại. Bài 2017 có Francesca Gino là đồng tác giả, người bị Harvard kết luận sửa dữ liệu ở ít nhất bốn nghiên cứu (bà phủ nhận). Một cuộc kiểm toán độc lập công bố 2025 chỉ thấy lỗi nhỏ và giữ nguyên kết luận. Nhịp 'hỏi hai, cho một' là kinh nghiệm, không phải con số từ thí nghiệm.",
+    "sources": [
+      {
+        "title": "Huang và cộng sự: It doesn't hurt to ask, question-asking increases liking",
+        "url": "https://europepmc.org/article/MED/28447835",
+        "year": 2017
+      },
+      {
+        "title": "Bản đính chính sau kiểm toán độc lập",
+        "url": "https://europepmc.org/article/MED/40111841",
+        "year": 2025
+      },
+      {
+        "title": "Boomerasking: Answering your own questions",
+        "url": "https://europepmc.org/article/MED/39786839",
+        "year": 2025
+      },
+      {
+        "title": "GBH News: Harvard thu hồi tenure của Francesca Gino (bà phủ nhận sai phạm)",
+        "url": "https://www.wgbh.org/news/education-news/2025-05-25/in-extremely-rare-move-harvard-revokes-tenure-and-cuts-ties-with-star-business-professor",
+        "year": 2025
+      },
+      {
+        "title": "It Helps to Ask (trả lời phản biện), Harvard Kennedy School",
+        "url": "https://www.hks.harvard.edu/publications/it-helps-ask-cumulative-benefits-asking-follow-questions",
+        "year": 2019
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "choice",
+      "title": "Kéo sợi nào?",
+      "hint": "Tìm chữ mà người nói không cần thiết phải thêm vào, nhưng đã thêm.",
+      "passage": "Chị Ngân, khách quen của quán, nói: 'Chị mới bán cái tiệm nail rồi. Mười hai năm. Giờ sáng dậy không biết làm gì, kỳ ghê.'",
+      "q": "Câu nối nào mở được nhiều nhất?",
+      "options": [
+        {
+          "t": "Bán được giá không chị? Nghe nói tiệm khu đó giờ cao lắm, chắc chị cũng gom được một khoản kha khá.",
+          "ok": false,
+          "why": "Sợi tiền là sợi bạn tò mò, không phải sợi chị đặt lên bàn. Chị vừa nói về khoảng trống, bạn hỏi về cái két."
+        },
+        {
+          "t": "Chúc mừng chị! Cực vậy là đủ rồi, giờ chị tha hồ đi du lịch, sướng quá.",
+          "ok": false,
+          "why": "Tử tế, nhưng bạn vừa nói với chị rằng chị phải thấy vui. Chị sẽ cười và thôi kể."
+        },
+        {
+          "t": "Bữa trước em đọc bài nói về hưu sớm dễ hụt hẫng lắm, chị thử kiếm một sở thích hay lớp học nào cho có chỗ đi xem.",
+          "ok": false,
+          "why": "Đúng ý chị đang nói, mà nhảy thẳng tới lời khuyên. Chị chưa xin cách chữa, chị mới vừa kể triệu chứng."
+        },
+        {
+          "t": "Mười hai năm sáng nào cũng có chỗ để tới. Sáng đầu tiên không phải mở cửa tiệm, chị làm gì?",
+          "ok": true,
+          "why": "Bạn nhặt cả '12 năm' lẫn 'sáng dậy', rồi hỏi một cảnh cụ thể. Chị chỉ cần nhớ lại, và chuyện tự ra."
+        }
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "write",
+      "title": "Một câu, ba sợi",
+      "hint": "Lặp lại một chữ của họ trong mỗi câu hỏi.",
+      "q": "Với MỖI câu dưới đây, viết một câu nối bám vào chữ có nhiệt, dưới 15 từ. (a) 'Tui vừa nghỉ Facebook được ba tháng, đỡ hẳn.' (b) 'I almost didn't come tonight.' (c) 'Ba em ổng mới chịu đi bác sĩ.' Sau đó chọn một câu và viết thêm một mẩu của bạn để đặt cạnh.",
+      "voice": false,
+      "minWords": 35,
+      "rubric": [
+        {
+          "c": "Cả ba câu nối đều dùng lại chữ hoặc ý có nhiệt trong câu gốc",
+          "pts": 3
+        },
+        {
+          "c": "Không câu nào trả lời được chỉ bằng có hoặc không rồi hết",
+          "pts": 2
+        },
+        {
+          "c": "Không câu nào là lời khuyên hay lời phán đội lốt câu hỏi",
+          "pts": 3
+        },
+        {
+          "c": "Mẩu của bạn ngắn hơn phần họ kể và cùng tông",
+          "pts": 2
+        }
+      ],
+      "model": "(a) 'Đỡ hẳn là đỡ cái gì trước tiên?' (b) 'What tipped it, in the end?' (Cuối cùng điều gì làm bạn đổi ý?) (c) 'Mới chịu, vậy ai là người thuyết phục được ổng?' Mẩu của tôi cho câu (c): 'Ba mình cũng vậy, mẹ phải nói dối là đi ăn phở rồi chở thẳng tới phòng khám.'"
+    },
+    {
+      "id": "e3",
+      "type": "dialogue",
+      "title": "Gọi điện cho khách cũ",
+      "hint": "Nghe chữ 'thiệt tình' và 'may'. Hai chữ đó không nằm đó cho vui.",
+      "scene": "Bạn gọi cho cô Lý, khách từ năm ngoái, để hỏi thăm. Không bán gì hôm nay. Cô không thấy mặt bạn, nên bạn chỉ có giọng nói và câu nối.",
+      "them": "Cô Lý, 58 tuổi, Westminster",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "say": "Ờ cô khoẻ. Mới sửa cái bếp xong, thiệt tình, ba tháng trời.",
+          "options": [
+            {
+              "t": "Dạ ba tháng lận hả cô? Khúc nào làm cô muốn đuổi thợ nhất?",
+              "pts": 3,
+              "react": "Bạn nhặt 'thiệt tình' và 'ba tháng', rồi mời cô kể đúng khúc cô đang muốn kể.",
+              "next": "n2a"
+            },
+            {
+              "t": "Chắc bếp đẹp lắm cô ha. Nhà con cũng đang tính sửa. Mà nghe ba tháng con ngán quá.",
+              "pts": 1,
+              "react": "Ấm, có cho một mẩu, nhưng nhảy qua nỗi bực của cô rồi quay về nhà mình.",
+              "next": "n2b"
+            },
+            {
+              "t": "Vậy là tốt rồi cô. Cũng lâu con chưa gọi. Dạo này công việc cô sao ạ?",
+              "pts": 0,
+              "react": "Câu này nghe được là bạn đang đọc danh sách hỏi thăm. Cô vừa đưa chuyện, bạn đổi trang.",
+              "next": "n2b"
+            }
+          ]
+        },
+        "n2a": {
+          "say": "Trời, cái ông thợ hẹn thứ Hai mà thứ Năm mới tới! May mà thằng út nó về phụ.",
+          "options": [
+            {
+              "t": "Thợ giờ khó kiếm lắm cô. Ai cũng than hết. Nhà bạn con cũng chờ cả tháng mới có người tới.",
+              "pts": 1,
+              "react": "Đồng tình, nhưng hoà cô vào 'ai cũng'. Chuyện riêng của cô vừa thành chuyện chung.",
+              "next": "n3"
+            },
+            {
+              "t": "Trễ vậy đâu được cô. Lần sau cô bắt ký giấy phạt trễ hẹn. Trễ ngày nào trừ tiền ngày đó, sao cô không làm vậy?",
+              "pts": 0,
+              "react": "Lời khuyên đúng, tới trễ ba tháng, và cô đâu có hỏi.",
+              "next": "n3"
+            },
+            {
+              "t": "Út về phụ luôn hả cô? Con nhớ năm ngoái cô nói Út ở xa mà.",
+              "pts": 3,
+              "react": "Sợi con người, cộng một chi tiết bạn nhớ từ năm ngoái. Với cô, câu này đáng giá hơn mọi lời chúc.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n2b": {
+          "say": "Ờ... thì cũng vậy. Mà ông thợ trễ hoài, may có thằng út về phụ.",
+          "options": [
+            {
+              "t": "Nghe cũng cực quá, thôi cô nghỉ ngơi nha. Bữa khác con gọi lại thăm cô được không?",
+              "pts": 0,
+              "react": "Bạn thấy hơi khựng nên rút lui. Nhưng cô vừa tự kể thêm: cô còn muốn nói.",
+              "next": "n3"
+            },
+            {
+              "t": "May quá cô. Mà Út về luôn hay về chơi vậy cô?",
+              "pts": 3,
+              "react": "Cô cho cơ hội thứ hai và bạn bắt được. Chữ 'may' luôn dẫn tới một người.",
+              "next": "n3"
+            },
+            {
+              "t": "Ông đó cô mướn ở đâu? Cô có coi review trước không? Giờ mướn thợ phải coi kỹ lắm.",
+              "pts": 0,
+              "react": "Lần thứ hai cô kể, lần thứ hai bạn không nghe thấy người, chỉ nghe thấy vấn đề.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "say": "Nó dọn về đây luôn rồi con. Cô mừng mà cô cũng lo, việc bên đó nó bỏ ngang.",
+          "options": [
+            {
+              "t": "Cô mừng mà lo, con hiểu. Nếu chọn một thứ để bớt lo trước thì cô chọn cái nào?",
+              "pts": 3,
+              "react": "Gọi đúng tên cả hai cảm giác, rồi để cô tự chỉ đường. Đây là chỗ người ta bắt đầu tin một giọng nói qua điện thoại.",
+              "next": "end"
+            },
+            {
+              "t": "Không sao đâu cô. Út còn trẻ mà. Kiếm việc mới mấy hồi, cô lo chi cho mệt?",
+              "pts": 1,
+              "react": "Muốn cô nhẹ lòng, nhưng nghe như bảo cô đừng lo nữa. Cô sẽ 'ừ' rồi chuyển đề tài.",
+              "next": "end"
+            },
+            {
+              "t": "Rồi tiền bạc trong nhà có kẹt không cô? Bên con có vài chương trình. Để con nói cô nghe thử nha?",
+              "pts": 0,
+              "react": "Bạn hứa là gọi hỏi thăm. Câu này đổi nghĩa của cả cuộc gọi: hoá ra nãy giờ là mồi.",
+              "next": "end"
+            }
+          ]
+        }
+      },
+      "debrief": "Cô Lý không hề được hỏi 'dạo này có gì mới', vậy mà trong ba lượt đã kể bếp, con trai và nỗi lo. Bạn không tạo ra chủ đề nào, bạn chỉ nhặt."
+    },
+    {
+      "id": "e2",
+      "type": "spot",
+      "title": "Ba chỗ làm rơi sợi",
+      "hint": "Sau mỗi câu của Tú, xem Hạ trả lời dài ra hay ngắn lại.",
+      "q": "Tú có hỏi, có nghe, và tử tế. Bấm vào 3 chỗ Tú vẫn làm đứt sợi trong đoạn chat với Hạ, một người bạn mới.",
+      "parts": [
+        {
+          "t": "Tú: Cuối tuần Hạ làm gì vui không? "
+        },
+        {
+          "t": "Hạ: Mình chạy lên Fresno thăm ngoại, bà mới mổ mắt xong, tự nhiên đọc được bảng hiệu nên đi đâu cũng đọc to lên. "
+        },
+        {
+          "t": "Tú: Dễ thương ghê, rồi bà có đòi đi chợ không? Chứ ngoại mình thay khớp gối xong là đi chợ liền, cả nhà năm người chạy theo, bà còn trả giá được hai ký xoài! ",
+          "hit": true,
+          "why": "Boomerask đội lốt câu nối. Tú hỏi về ngoại của Hạ rồi tự trả lời bằng ngoại của mình, dài hơn cả phần Hạ vừa kể."
+        },
+        {
+          "t": "Hạ: Haha, ngoại Tú dữ thiệt. "
+        },
+        {
+          "t": "Tú: Mà khoan, bà đọc to bảng hiệu hả? Bảng nào Hạ nhớ nhất? "
+        },
+        {
+          "t": "Hạ: 'Xả hàng nệm, ngày cuối.' Bà đọc ba lần. Vậy chứ trước khi mổ bà sợ lắm, mình phải nắm tay suốt. "
+        },
+        {
+          "t": "Tú: Mổ mắt giờ nhanh lắm, đâu có gì phải sợ. ",
+          "hit": true,
+          "why": "Có thể đúng, nhưng cãi lại nỗi sợ của bà và gạt mất chữ 'nắm tay suốt'. Đó là sợi dày nhất cả đoạn."
+        },
+        {
+          "t": "Hạ: Ừ, thì bà lớn tuổi rồi. "
+        },
+        {
+          "t": "Tú: Vậy bà bao nhiêu tuổi? Bà ở với ai? Nhà gần bệnh viện không? ",
+          "hit": true,
+          "why": "Ba câu hỏi sự việc dồn một lúc. Có quan tâm thật, nhưng đọc lên giống điền đơn. Chọn một câu thôi, và chọn chữ có nhiệt."
+        },
+        {
+          "t": "Hạ: 81. Thôi mình đi ăn cơm nha."
+        }
+      ],
+      "why": "Câu hỏi về bảng hiệu không phải lỗi: Tú quay lại sợi cũ và Hạ kể dài ra ngay. Sau 'nắm tay suốt', một câu là đủ: 'Nắm tay suốt, rồi lúc mở mắt ra bà nói gì trước tiên?' Giờ mở một đoạn chat tuần này của bạn và tìm chỗ người kia bắt đầu trả lời ngắn lại."
+    }
+  ],
+  "cards": [
+    {
+      "id": "c1",
+      "q": "'Chị mới qua đây sáu tháng, chưa quen lạnh, mà may có bà hàng xóm.' Kéo sợi nào?",
+      "a": "'May có bà hàng xóm': vừa có người vừa có nhiệt. 'Bà hàng xóm làm gì mà chị thấy may vậy?'"
+    },
+    {
+      "id": "c2",
+      "q": "Bạn đang nóng lòng kể chuyến đi của mình. Hỏi 'cuối tuần bạn sao?' trước cho lịch sự, được không?",
+      "a": "Đừng. Đó là boomerask, người nghe thấy giả. Kể thẳng: 'Mình phải kể bạn vụ này.' Người ta thích vậy hơn."
+    },
+    {
+      "id": "c3",
+      "q": "Cuộc trò chuyện cạn, im vài giây. Làm gì thay vì tìm đề tài mới?",
+      "a": "Quay về một sợi cũ: 'Lúc nãy bạn nói suýt nghỉ việc, là sao?' Nó vừa cứu nhịp vừa chứng minh bạn đã nghe."
+    }
+  ],
+  "mission": {
+    "do": "Hôm nay, trong một cuộc nói chuyện bất kỳ, kéo đúng hai lần liên tiếp trên cùng một sợi trước khi nói gì về mình.",
+    "report": "Chữ có nhiệt bạn bắt được là chữ gì? Lần kéo thứ hai mở ra điều gì mà lần đầu chưa có?"
+  },
+  "changelog": [
+    {
+      "v": 1,
+      "date": "2026-12-31",
+      "note": "Bản đầu"
+    },
+    {
+      "v": 2,
+      "date": "2026-12-31",
+      "note": "Đổi nhịp luyện: tự viết câu nối trước, gọi cho cô Lý sau, rồi kết bằng một đoạn chat để bắt lỗi. Đoạn chat viết lại cho khó hơn, vì lỗi cũ quá giống ví dụ ở đầu bài."
+    },
+    {
+      "v": 3,
+      "date": "2026-12-31",
+      "note": "Viết lại câu nhiễu cho dài và hợp lý ngang câu hay, để không đoán được theo độ dài."
+    },
+    {
+      "v": 4,
+      "date": "2026-12-31",
+      "note": "Thêm câu hỏi dở làm nhiễu, để không đoán được theo dấu hỏi."
+    },
+    {
+      "v": 5,
+      "date": "2026-12-31",
+      "note": "Câu dở viết như lời người khéo, để không đoán được theo hình thức."
+    },
+    {
+      "v": 6,
+      "date": "2026-12-31",
+      "note": "Câu dở viết như lời người khéo, để không đoán được theo hình thức."
+    }
+  ]
+}

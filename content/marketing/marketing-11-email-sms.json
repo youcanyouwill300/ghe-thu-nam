@@ -1,0 +1,350 @@
+{
+  "id": "marketing-11-email-sms",
+  "subject": "marketing",
+  "order": 11,
+  "module": "Giữ khách và giữ nhịp",
+  "title": "Email và SMS: tin nhắn rẻ, sai người thì đắt",
+  "minutes": 16,
+  "version": 2,
+  "verified": "2026-12-31",
+  "expires": "2027-06-30",
+  "hook": "Giả sử công ty bạn mua một danh sách và nhắn 2,000 tin quảng cáo. Tiền gửi chưa tới $100. Theo luật TCPA, người nhận có thể đòi $500 cho mỗi vi phạm, và toà có thể nâng lên gấp ba nếu là cố ý. Phép nhân đầu tiên đã ra một triệu đô.",
+  "outcome": "Sau bài này bạn làm được: kiểm một danh sách xem được nhắn gì cho ai, tính lời lỗ thật của một đợt gửi gồm cả người huỷ, và dựng chuỗi chăm khách cũ không làm mất họ.",
+  "idea": [
+    "Sự đồng ý có **bậc**. FCC nói tin nhắn thương mại cần đồng ý **bằng văn bản** (form điện tử được tính); tin thông báo thì đồng ý miệng có thể đủ. Email theo CAN-SPAM thì khác: không cần xin trước, nhưng phải nói thật về người gửi và tiêu đề, có địa chỉ thật, và xử lý yêu cầu huỷ trong 10 ngày làm việc.",
+    "Có luật rồi còn có **cửa của nhà mạng**. Gửi SMS từ phần mềm bằng số 10 chữ số thường ở Mỹ phải đăng ký A2P 10DLC. Twilio cấm hẳn một số ngành: tìm khách cho bên thứ ba, khoản vay của bên thứ ba, và xử lý nợ, sửa credit thì cấm **kể cả khi khách đã đồng ý**. Kiểm điều này trước khi lên kế hoạch.",
+    "Chi phí thật của một tin không phải tiền gửi mà là **người huỷ**. Mỗi lần gửi, bạn tiêu một chút kiên nhẫn của cả danh sách để lấy vài đơn hôm nay.",
+    "Chi tiết ít người biết: tiếng Việt có dấu làm tin nhắn chuyển sang mã UCS-2, còn **70 ký tự** một đoạn thay vì 160. Tin 150 ký tự có dấu bị tính 3 đoạn. Viết ngắn lại, đừng bỏ dấu."
+  ],
+  "visual": {
+    "type": "table",
+    "title": "Được gửi gì cho ai? (hướng dẫn thực hành, không phải tư vấn luật)",
+    "head": [
+      "Kênh",
+      "Cần gì trước",
+      "Huỷ"
+    ],
+    "rows": [
+      [
+        "SMS quảng cáo",
+        "Đồng ý bằng văn bản, rõ ai gửi",
+        "Tối đa 10 ngày làm việc, nên làm ngay"
+      ],
+      [
+        "SMS nhắc hẹn",
+        "Đồng ý (có thể bằng lời)",
+        "Như trên"
+      ],
+      [
+        "Email quảng cáo",
+        "Không cần xin trước, phải nói thật",
+        "Tối đa 10 ngày làm việc"
+      ],
+      [
+        "Danh sách mua",
+        "Đừng nhắn tin",
+        "Không áp dụng"
+      ]
+    ],
+    "note": "Từ 25/11/2026 có luật mới của FCC về cách khách rút lại đồng ý. Bang của bạn có thể có luật riêng chặt hơn."
+  },
+  "example": {
+    "title": "Một đợt gửi, ba con số",
+    "body": [
+      "Giả sử bạn có 4,000 khách cũ đã đồng ý nhận tin. Tin 150 ký tự có dấu, 3 đoạn, phí giả định $0.011 mỗi đoạn: $132. 8% bấm, 10% số đó đặt lịch, lãi góp $90 mỗi lịch: $2,880.",
+      "Báo cáo sẽ ghi lời $2,748. Nhưng 2.5% huỷ, tức 100 người. Nếu mỗi người còn trong danh sách đáng $12 cho năm tới thì bạn vừa mất thêm $1,200. Lời thật khoảng **$1,548**.",
+      "Vẫn đáng gửi, nhưng chỉ nên gửi cho nhóm có lý do nhận tin, và đừng gửi mỗi tuần."
+    ]
+  },
+  "steps": [
+    "Tách danh sách theo nguồn: tự điền form của mình, khách cũ, sự kiện, mua hoặc được cho. Nhóm cuối không nhắn tin.",
+    "Với mỗi người giữ được bằng chứng: ngày giờ, trang nào, câu đồng ý nguyên văn.",
+    "Kiểm ngành của mình với danh sách cấm của nhà cung cấp, rồi đăng ký thương hiệu và campaign 10DLC. Hồ sơ hỏi khách đồng ý bằng cách nào, nên sửa form trước.",
+    "Dựng chuỗi theo việc khách làm (vừa mua, sắp tới hạn, im lặng 90 ngày), đừng theo lịch của mình.",
+    "Mỗi tin một việc, có tên doanh nghiệp, có cách huỷ. Ai nhắn STOP thì dừng tự động ngay.",
+    "Gửi thử khoảng 200 người trước. Mỗi đợt đo ba số: lãi góp, tỷ lệ huỷ, lãi sau khi trừ giá trị người huỷ."
+  ],
+  "twist": [
+    {
+      "when": "Nhân viên mới xin phép mua danh sách 10,000 số",
+      "do": "Từ chối kèm phép nhân $500 × số tin, rồi chỉ chỗ dùng ngân sách đó: thêm một ô đồng ý đúng chuẩn vào mọi form đang có."
+    },
+    {
+      "when": "Khách nhắn 'thôi đừng gửi nữa' thay vì STOP",
+      "do": "Coi như đã huỷ. Từ 11/2026 bên gửi có thể chỉ định một cách huỷ riêng nếu công bố rõ ràng, nhưng cãi với khách về từ khoá là thắng luật thua khách."
+    },
+    {
+      "when": "Danh sách cũ, hai năm chưa gửi gì",
+      "do": "Bắt đầu bằng một email nhắc họ là ai, vì sao có tên họ, và nút ở lại. Người im lặng thì cho ra. Danh sách nhỏ mà muốn nghe đáng giá hơn."
+    }
+  ],
+  "line": "Dùng số điện thoại khách đưa để nhận báo giá rồi bán nó cho 'đối tác' là phá thứ duy nhất khiến danh sách có giá trị. Về pháp lý thì tốn kém, về uy tín trong cộng đồng nhỏ thì không mua lại được.",
+  "evidence": {
+    "strength": "strong",
+    "finding": "TCPA cho phép người nhận đòi thiệt hại thật hoặc $500 mỗi vi phạm, toà có thể nâng tới gấp ba nếu cố ý. FCC nói tin nhắn thương mại cần đồng ý bằng văn bản. Về hiệu quả, thí nghiệm ngẫu nhiên của Sahni, Wheeler và Chintagunta thấy thêm tên người nhận vào tiêu đề email đưa tỷ lệ mở từ 9.05% lên 10.80%, lead từ 0.39% lên 0.51%.",
+    "limits": "Bài này không phải tư vấn pháp lý. Phạm vi TCPA còn tranh cãi ở toà, luật bang khác nhau, và quy định FCC vừa đổi cuối 2026: hỏi luật sư trước khi gửi quy mô lớn. Quy tắc cấm ngành ở đây là của Twilio, nhà cung cấp khác có thể khác đôi chút. Thí nghiệm email làm trên vài công ty cụ thể, danh sách của bạn có thể khác; hãy đo tới lead, đừng dừng ở tỷ lệ mở.",
+    "sources": [
+      {
+        "title": "47 U.S. Code § 227 (TCPA)",
+        "url": "https://www.law.cornell.edu/uscode/text/47/227",
+        "year": 2026
+      },
+      {
+        "title": "47 CFR § 64.1200",
+        "url": "https://www.law.cornell.edu/cfr/text/47/64.1200",
+        "year": 2026
+      },
+      {
+        "title": "FCC: Stop Unwanted Robocalls and Texts",
+        "url": "https://www.fcc.gov/consumers/guides/stop-unwanted-robocalls-and-texts",
+        "year": 2026
+      },
+      {
+        "title": "Federal Register: Enhancing the Ability of Consumers To Control the Robocalls (hiệu lực 25/11/2026)",
+        "url": "https://www.federalregister.gov/documents/2026/10/26/2026-21821/enhancing-the-ability-of-consumers-to-control-the-robocalls",
+        "year": 2026
+      },
+      {
+        "title": "Goodwin: FCC chính thức bỏ yêu cầu đồng ý một-một",
+        "url": "https://www.goodwinlaw.com/en/insights/blogs/2025/09/the-fcc-issues-final-rule-formally-eliminating-the-one-to-one-consent-requirement",
+        "year": 2025
+      },
+      {
+        "title": "FTC: CAN-SPAM Act Compliance Guide for Business",
+        "url": "https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business"
+      },
+      {
+        "title": "Twilio: A2P 10DLC",
+        "url": "https://www.twilio.com/docs/messaging/compliance/a2p-10dlc",
+        "year": 2026
+      },
+      {
+        "title": "Twilio: Forbidden Message Categories in the US and Canada",
+        "url": "https://help.twilio.com/articles/360045004974-Forbidden-Message-Categories-in-the-US-and-Canada-Short-Code-Toll-Free-Long-Code-and-RCS",
+        "year": 2026
+      },
+      {
+        "title": "Twilio: SMS character limit",
+        "url": "https://www.twilio.com/docs/glossary/what-sms-character-limit",
+        "year": 2026
+      },
+      {
+        "title": "Sahni, Wheeler & Chintagunta: Personalization in Email Marketing (Marketing Science)",
+        "url": "https://ideas.repec.org/a/inm/ormksc/v37y2018i2p236-258.html",
+        "year": 2018
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "e2",
+      "type": "sort",
+      "title": "Nhắn được không?",
+      "hint": "Hỏi ba câu: họ có đồng ý với CHÍNH bạn không, đồng ý nhận loại tin gì, và ngành này có bị cấm không.",
+      "q": "Trưởng nhóm gửi bạn duyệt sáu tình huống SMS. Xếp từng cái.",
+      "buckets": [
+        "Gửi được",
+        "Dừng, kiểm lại trước",
+        "Không gửi"
+      ],
+      "items": [
+        {
+          "t": "Nhắc lịch hẹn ngày mai cho khách đã cho số để đặt hẹn",
+          "b": 0,
+          "why": "Tin thông báo cho người đã đưa số vì đúng việc đó. Đừng kẹp thêm khuyến mãi, kẹp vào là thành tin quảng cáo."
+        },
+        {
+          "t": "Ưu đãi cuối năm cho người đã tích ô 'nhận tin khuyến mãi qua SMS từ [tên công ty]'",
+          "b": 0,
+          "why": "Đồng ý bằng văn bản, rõ người gửi, rõ loại tin."
+        },
+        {
+          "t": "Khuyến mãi cho khách từng gọi hỏi giá, trong sổ chỉ có số điện thoại",
+          "b": 1,
+          "why": "Chưa có bằng chứng đồng ý nhận quảng cáo. Gọi điện xin phép hoặc gửi email trước."
+        },
+        {
+          "t": "Danh sách 5,000 số mua từ một công ty data",
+          "b": 2,
+          "why": "Họ chưa đồng ý với bạn. Đây là loại danh sách tạo ra các vụ kiện."
+        },
+        {
+          "t": "Lead từ trang so sánh, câu đồng ý ghi 'các đối tác', không nêu tên bạn",
+          "b": 1,
+          "why": "Xem nguyên văn câu đồng ý và hỏi luật sư. Quy tắc 'một người bán một lần đồng ý' của FCC đã bị toà bác, nhưng đồng ý mập mờ vẫn yếu."
+        },
+        {
+          "t": "Tin mời dùng dịch vụ giảm nợ cho khách đã đồng ý đầy đủ",
+          "b": 2,
+          "why": "Twilio cấm loại nội dung này bất kể có đồng ý hay không. Dùng điện thoại, thư hoặc email."
+        }
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "spot",
+      "title": "Ô đồng ý trên form",
+      "hint": "Đọc như luật sư của bên kiện.",
+      "q": "Đây là phần dưới một form xin báo giá. Tìm 3 chỗ cần sửa.",
+      "parts": [
+        {
+          "t": "Tên. Số điện thoại. Email. "
+        },
+        {
+          "t": "[☑ tích sẵn] ",
+          "hit": true,
+          "why": "Tích sẵn thì khó nói là họ đã chủ động đồng ý. Để trống, cho họ tự bấm."
+        },
+        {
+          "t": "Tôi đồng ý nhận tin nhắn quảng cáo qua SMS "
+        },
+        {
+          "t": "từ các công ty trong mạng lưới của chúng tôi ",
+          "hit": true,
+          "why": "Phải nêu tên người bán. 'Mạng lưới' không cho phép ai cụ thể cả."
+        },
+        {
+          "t": "tới số đã cung cấp ở trên. "
+        },
+        {
+          "t": "Bắt buộc đồng ý để nhận báo giá. ",
+          "hit": true,
+          "why": "Theo định nghĩa của FCC, người ta không bị buộc phải đồng ý nhận tin quảng cáo như điều kiện mua hàng. Tách riêng ô này và ghi rõ không bắt buộc."
+        },
+        {
+          "t": "Có thể tính phí tin nhắn và dữ liệu. "
+        },
+        {
+          "t": "Nhắn STOP để huỷ bất cứ lúc nào."
+        }
+      ],
+      "why": "Bản sửa: ô trống, 'Tôi đồng ý nhận tin nhắn quảng cáo từ [tên công ty] tới số trên. Không bắt buộc để nhận báo giá.' Rồi lưu lại ngày giờ và nguyên văn."
+    },
+    {
+      "id": "e1",
+      "type": "calc",
+      "title": "Lời thật của một đợt SMS",
+      "hint": "Tin có dấu dài hơn 70 ký tự thì chia cho 67, làm tròn lên. Đừng quên người huỷ.",
+      "q": "Bạn định gửi 6,000 khách cũ (đã đồng ý) một tin 190 ký tự tiếng Việt có dấu. Giả định phí $0.011 mỗi đoạn. 6% bấm, 5% số đó mua, lãi góp $110 mỗi đơn. 2% huỷ, mỗi người huỷ đáng $15 cho năm tới.",
+      "data": [
+        [
+          "Người nhận",
+          "6,000"
+        ],
+        [
+          "Độ dài",
+          "190 ký tự, có dấu"
+        ],
+        [
+          "Phí mỗi đoạn (giả định)",
+          "$0.011"
+        ],
+        [
+          "Bấm → mua",
+          "6% → 5%"
+        ],
+        [
+          "Lãi góp mỗi đơn",
+          "$110"
+        ],
+        [
+          "Huỷ, giá trị mỗi người",
+          "2%, $15"
+        ]
+      ],
+      "fields": [
+        {
+          "label": "Số đoạn mỗi tin",
+          "unit": "đoạn",
+          "answer": 3,
+          "tol": 0
+        },
+        {
+          "label": "Phí gửi",
+          "unit": "$",
+          "answer": 198,
+          "tol": 1
+        },
+        {
+          "label": "Lãi góp từ đơn hàng",
+          "unit": "$",
+          "answer": 1980,
+          "tol": 5
+        },
+        {
+          "label": "Lãi (âm nếu lỗ) sau phí và người huỷ",
+          "unit": "$",
+          "answer": -18,
+          "tol": 5
+        }
+      ],
+      "solution": [
+        "Số đoạn: 190 / 67 = 2.84, làm tròn lên 3.",
+        "Phí: 6,000 × 3 × 0.011 = $198.",
+        "Đơn: 6,000 × 6% × 5% = 18. Lãi góp 18 × 110 = $1,980.",
+        "Người huỷ: 6,000 × 2% = 120, đáng 120 × 15 = $1,800.",
+        "1,980 − 198 − 1,800 = −$18."
+      ],
+      "meaning": "Báo cáo sẽ ghi ROI 10 lần trên phí gửi. Thực tế đợt này hoà vốn, và để lại danh sách nhỏ hơn 120 người. Quyết định: chỉ gửi cho nhóm có lý do, ví dụ 1,500 người sắp tới hạn."
+    },
+    {
+      "id": "e5",
+      "type": "write",
+      "title": "Hai tin cho khách im lặng 90 ngày",
+      "hint": "Tin SMS dưới 70 ký tự thì chỉ tính một đoạn, kể cả có dấu.",
+      "q": "Chọn một doanh nghiệp bạn điều hành hoặc hiểu rõ. Viết một SMS (tối đa 70 ký tự, có dấu) và một email (tiêu đề + dưới 60 từ) cho khách cũ đã đồng ý nhận tin nhưng 90 ngày chưa quay lại. Nói rõ vì sao gửi đúng lúc này.",
+      "minWords": 35,
+      "rubric": [
+        {
+          "c": "SMS không quá 70 ký tự và có tên doanh nghiệp",
+          "pts": 2
+        },
+        {
+          "c": "Có lý do cụ thể gắn với khách, không phải 'lâu quá không gặp' chung chung",
+          "pts": 3
+        },
+        {
+          "c": "Email chỉ có một việc để làm, một bước rõ ràng",
+          "pts": 3
+        },
+        {
+          "c": "Có cách huỷ trong email và không tạo khẩn cấp giả",
+          "pts": 2
+        }
+      ],
+      "model": "SMS: 'An Phát: bảo hiểm xe anh Tuấn tới hạn 14/2. Cần so giá không ạ?' (63 ký tự). Email, tiêu đề: 'Anh Tuấn, hợp đồng xe tới hạn 14/2'. 'Anh Tuấn, năm ngoái mình đã so bốn hãng cho chiếc Camry. Nếu thư gia hạn báo tăng giá, anh chụp trang đầu gửi lại email này, bên tôi so lại trong một ngày làm việc. Giá không tăng thì anh cứ giữ nguyên. An Phát Insurance, [địa chỉ]. Không muốn nhận email nữa: [link huỷ].'"
+    }
+  ],
+  "cards": [
+    {
+      "id": "c1",
+      "q": "SMS quảng cáo và SMS nhắc hẹn khác nhau ở điểm nào về đồng ý?",
+      "a": "Quảng cáo cần đồng ý bằng văn bản. Nhắc hẹn là thông báo, đồng ý bằng lời có thể đủ. Kẹp khuyến mãi vào tin nhắc hẹn là thành quảng cáo."
+    },
+    {
+      "id": "c2",
+      "q": "Tin 150 ký tự tiếng Việt có dấu bị tính mấy đoạn, vì sao?",
+      "a": "3 đoạn. Có dấu nên dùng UCS-2, tin dài chia mỗi đoạn 67 ký tự."
+    },
+    {
+      "id": "c3",
+      "q": "Đợt SMS lời $2,000 trên phí $150. Còn thiếu số nào trước khi khen?",
+      "a": "Số người huỷ nhân với giá trị mỗi người trong năm tới. Nó có thể ăn hết phần lời."
+    }
+  ],
+  "mission": {
+    "do": "Mở form đang thu số điện thoại của doanh nghiệp bạn (hoặc một form bạn từng điền). Chép nguyên văn câu đồng ý.",
+    "report": "Có nêu tên người gửi, loại tin, và cách huỷ không? Viết lại câu đó trong một dòng."
+  },
+  "changelog": [
+    {
+      "v": 1,
+      "date": "2026-12-31",
+      "note": "Bản đầu."
+    },
+    {
+      "date": "2026-12-31",
+      "note": "Đổi nhịp luyện: mở bằng dạng bài khác, bớt bài trùng ý."
+    }
+  ]
+}

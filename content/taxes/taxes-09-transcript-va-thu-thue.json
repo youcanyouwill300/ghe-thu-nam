@@ -1,0 +1,348 @@
+{
+  "id": "taxes-09-transcript-va-thu-thue",
+  "subject": "taxes",
+  "order": 11,
+  "module": "Nói chuyện với IRS và FTB",
+  "title": "Transcript và thư thuế: đọc trước khi lo",
+  "minutes": 16,
+  "version": 2,
+  "verified": "2026-12-31",
+  "expires": "2027-12-31",
+  "hook": "Phong bì có dấu IRS, mở ra thấy một con số: $2,796 trong ca của bài này. Phản xạ đầu tiên của nhiều người là mở ví. Nhưng lá thư đó có thể chưa phải hoá đơn, và con số trong đó được tính khi IRS chưa biết bạn mua cổ phiếu giá bao nhiêu.",
+  "outcome": "Bạn lấy được hồ sơ IRS đang giữ về mình, so nó với tờ khai trước khi họ so, và phân loại một lá thư thuế trong 5 phút.",
+  "idea": [
+    "IRS có một bản sao của nhiều giấy bạn nhận: W-2, 1099, 1098, 5498. Máy so chúng với tờ khai. Bạn xem được bản sao đó, miễn phí, trong Individual Online Account. Tên nó là **wage and income transcript**.",
+    "Cách dùng thông minh nhất là **trước khi khai**. Dữ liệu của năm vừa xong thường có từ tuần đầu tháng 2, nhưng có thể còn thiếu vì chưa phải công ty nào cũng nộp xong. Dùng nó để tìm giấy bạn quên, không dùng nó thay giấy bạn có.",
+    "Thư thuế có ba loại, và loại quyết định mọi thứ: **đề xuất** (CP2000 của IRS, NPA của FTB), **thông báo có quyền kiện** (CP3219A, 90 ngày để nộp đơn lên Tax Court), và **hoá đơn**. Hai loại đầu bạn chưa nợ gì chắc chắn, nhưng đồng hồ đang chạy.",
+    "Kiểm thật giả trước khi kiểm số tiền. IRS nói họ thường liên hệ lần đầu bằng **thư**, không gọi đòi trả ngay, không doạ bắt. Mã CP hoặc LTR nằm ở góc phải lá thư, tra được trên IRS.gov."
+  ],
+  "visual": {
+    "type": "flow",
+    "title": "Năm phút đầu với một lá thư thuế",
+    "steps": [
+      {
+        "t": "Thật hay giả",
+        "d": "Tra mã CP/LTR trên IRS.gov, xem trong online account"
+      },
+      {
+        "t": "Loại gì",
+        "d": "Đề xuất, thông báo 90 ngày, hay hoá đơn"
+      },
+      {
+        "t": "Năm nào, hạn nào",
+        "d": "Viết hạn vào lịch, lùi lại một tuần"
+      },
+      {
+        "t": "Khác nhau ở dòng nào",
+        "d": "So từng dòng với tờ khai và transcript"
+      },
+      {
+        "t": "Trả lời bằng văn bản",
+        "d": "Đồng ý hay không cũng trả lời trước hạn"
+      }
+    ],
+    "note": "Đừng tự gọi số điện thoại in trong một tin nhắn hay email. Dùng số tìm trên IRS.gov hoặc FTB.ca.gov."
+  },
+  "example": {
+    "title": "Lá thư của chị Thư",
+    "body": [
+      "Giả sử chị Thư nhận CP2000: thiếu $12,710 thu nhập, thêm $2,796 thuế. Chị mở wage and income transcript. Có hai thứ không nằm trên tờ khai: $310 lãi của một tài khoản cũ, và $12,400 tiền **bán** cổ phiếu.",
+      "Khoản lãi là chị quên thật. Nhưng cổ phiếu đó chị mua $11,900. Tờ 1099-B không báo giá vốn cho IRS, nên máy coi như giá vốn bằng 0.",
+      "Thu nhập thiếu thật là $310 + $500 = $810, thuế khoảng $178. Chị không cần tranh cãi với lá thư, chị chỉ cần đưa phần dữ kiện mà máy chưa có."
+    ]
+  },
+  "steps": [
+    "Lập Individual Online Account trên IRS.gov và MyFTB bên California. Làm lúc rảnh, đừng đợi có thư.",
+    "Giữa tháng 2: tải wage and income transcript, đánh dấu từng dòng đã có trong hồ sơ của mình.",
+    "Sau khi khai: tải account transcript để xem tờ khai đã được xử lý và khoản trả đã ghi vào đúng năm chưa.",
+    "Khi có thư: tra mã, ghi loại, ghi hạn. Chưa trả tiền và chưa gọi ai trước khi xong ba việc này.",
+    "Giữ giấy tờ 3 năm từ ngày khai. Giấy chứng minh giá vốn tài sản thì giữ tới hết hạn của năm bạn bán nó."
+  ],
+  "twist": [
+    {
+      "when": "Đang xin vay mua nhà",
+      "do": "Ngân hàng thường cần tax return transcript. Nó là bản tờ khai gốc, không có thay đổi sau đó. Đã nộp bản sửa thì chuẩn bị thêm account transcript hoặc record of account."
+    },
+    {
+      "when": "Lo cho bố mẹ lớn tuổi",
+      "do": "Người lớn tuổi là mục tiêu quen của cuộc gọi giả IRS. Thống nhất một câu: 'Cảm ơn, tôi sẽ chờ thư', rồi cúp máy và gọi cho bạn."
+    },
+    {
+      "when": "Có người đã khai bằng số Social Security của bạn",
+      "do": "Đừng khai chồng lên. Làm theo hướng dẫn identity theft trên IRS.gov, dùng Form 14039 khi được yêu cầu."
+    }
+  ],
+  "line": "Transcript chỉ cho thấy IRS đã nhận gì, không cho biết bạn phải khai gì. Thu nhập không có 1099 vẫn phải khai. Biết họ chưa thấy mà cố ý bỏ ra là ranh giới của gian lận.",
+  "evidence": {
+    "strength": "strong",
+    "finding": "IRS mô tả năm loại transcript miễn phí và nói wage and income transcript của năm đang xử lý thường có từ tuần đầu tháng 2. Trang CP2000 nói rõ thông báo này không phải hoá đơn.",
+    "limits": "Transcript chỉ gồm chứng từ đã nộp cho IRS và giới hạn khoảng 85 giấy thu nhập, nên người giao dịch nhiều có thể không xem đủ.",
+    "sources": [
+      {
+        "title": "IRS: Transcript types and ways to order them",
+        "url": "https://www.irs.gov/individuals/transcript-types-for-individuals-and-ways-to-order-them",
+        "year": 2026
+      },
+      {
+        "title": "IRS: Understanding your CP2000 series notice",
+        "url": "https://www.irs.gov/individuals/understanding-your-cp2000-series-notice",
+        "year": 2026
+      },
+      {
+        "title": "IRS Topic 652: Notice of underreported income, CP2000",
+        "url": "https://www.irs.gov/taxtopics/tc652",
+        "year": 2026
+      },
+      {
+        "title": "IRS: Understanding your CP3219A notice",
+        "url": "https://www.irs.gov/individuals/understanding-your-cp3219a-notice",
+        "year": 2026
+      },
+      {
+        "title": "IRS: Notices and letters search",
+        "url": "https://www.irs.gov/individuals/understanding-your-irs-notice-or-letter",
+        "year": 2026
+      },
+      {
+        "title": "IRS: Dirty Dozen tax scams for 2026",
+        "url": "https://www.irs.gov/newsroom/dirty-dozen-tax-scams-for-2026-irs-reminds-taxpayers-to-watch-out-for-dangerous-threats",
+        "year": 2026
+      },
+      {
+        "title": "FTB 7275: Notice of Proposed Assessment information",
+        "url": "https://www.ftb.ca.gov/forms/misc/7275.html",
+        "year": 2017
+      },
+      {
+        "title": "IRS Topic 305: Recordkeeping",
+        "url": "https://www.irs.gov/taxtopics/tc305",
+        "year": 2026
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "calc",
+      "title": "So transcript với tờ khai",
+      "hint": "Tìm dòng có ở IRS mà không có trên tờ khai. Với cổ phiếu, tách tiền bán và lãi.",
+      "q": "Transcript 2025 của chị Thư: W-2 $84,000, lãi $240, lãi $310, 1099-B tiền bán $12,400 (không báo giá vốn), 1099-NEC $3,000. Tờ khai: W-2 $84,000, lãi $240, 1099-NEC $3,000. Chị có giấy mua cổ phiếu $11,900. Dùng thuế suất 22% cho mọi khoản, bỏ qua thuế bang.",
+      "data": [
+        [
+          "Thiếu theo máy",
+          "lãi + toàn bộ tiền bán"
+        ],
+        [
+          "Thiếu thật",
+          "lãi + (tiền bán − giá vốn)"
+        ],
+        [
+          "Thuế suất",
+          "22%"
+        ]
+      ],
+      "fields": [
+        {
+          "label": "Thu nhập thiếu theo IRS",
+          "unit": "$",
+          "answer": 12710,
+          "tol": 1
+        },
+        {
+          "label": "Thuế IRS đề xuất",
+          "unit": "$",
+          "answer": 2796,
+          "tol": 1
+        },
+        {
+          "label": "Thu nhập thiếu thật",
+          "unit": "$",
+          "answer": 810,
+          "tol": 1
+        },
+        {
+          "label": "Thuế thật",
+          "unit": "$",
+          "answer": 178,
+          "tol": 1
+        },
+        {
+          "label": "Số tiền một tờ giấy mua cổ phiếu cứu được",
+          "unit": "$",
+          "answer": 2618,
+          "tol": 2
+        }
+      ],
+      "solution": [
+        "310 + 12,400 = $12,710.",
+        "12,710 × 22% ≈ $2,796.",
+        "310 + (12,400 − 11,900) = $810.",
+        "810 × 22% ≈ $178.",
+        "2,796 − 178 = $2,618."
+      ],
+      "meaning": "Phần lớn số tiền trong thư đến từ một ô để trống. Đó là lý do phải tìm dòng khác nhau trước khi nghĩ tới trả."
+    },
+    {
+      "id": "e2",
+      "type": "sort",
+      "title": "Cần giấy nào?",
+      "hint": "Return là tờ khai gốc. Account là chuyện xảy ra sau đó. Wage and income là giấy của người trả.",
+      "q": "Chọn đúng loại transcript cho từng việc.",
+      "buckets": [
+        "Tax return transcript",
+        "Tax account transcript",
+        "Wage and income transcript"
+      ],
+      "items": [
+        {
+          "t": "Ngân hàng xem hồ sơ vay mua nhà",
+          "b": 0,
+          "why": "IRS nói loại này thường đáp ứng nhu cầu của nơi cho vay mortgage."
+        },
+        {
+          "t": "Tìm một 1099-INT bạn không nhớ đã nhận",
+          "b": 2,
+          "why": "Đây là danh sách giấy mà người trả đã gửi cho IRS."
+        },
+        {
+          "t": "Kiểm khoản tạm nộp tháng 1 đã vào đúng năm chưa",
+          "b": 1,
+          "why": "Account transcript cho thấy các khoản trả và thay đổi sau khi khai."
+        },
+        {
+          "t": "Xem AGI gốc trên tờ khai năm trước",
+          "b": 0,
+          "why": "Bản này có hầu hết các dòng của tờ khai như lúc nộp."
+        },
+        {
+          "t": "Xem số thuế sau khi IRS đã điều chỉnh",
+          "b": 1,
+          "why": "Return transcript không ghi thay đổi sau khi nộp."
+        },
+        {
+          "t": "Dựng lại thu nhập một năm bạn mất hết giấy tờ",
+          "b": 2,
+          "why": "Có W-2, 1099, 1098 của năm đó, tới 9 năm trước."
+        }
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "spot",
+      "title": "Lá thư nào của IRS lại viết thế này?",
+      "hint": "Hỏi: cách trả tiền, cách liên lạc, giọng doạ.",
+      "q": "Mẹ bạn chụp gửi một 'thông báo của IRS' nhận qua tin nhắn. Bấm vào 4 dấu hiệu giả.",
+      "parts": [
+        {
+          "t": "Notice regarding tax year 2025. "
+        },
+        {
+          "t": "This text message is your first and final notice. ",
+          "hit": true,
+          "why": "IRS thường liên hệ lần đầu bằng thư."
+        },
+        {
+          "t": "Our records show a difference between your return and third-party information. "
+        },
+        {
+          "t": "Pay $1,940 within 2 hours to avoid arrest. ",
+          "hit": true,
+          "why": "IRS nói họ không gọi đòi trả ngay hay doạ bắt."
+        },
+        {
+          "t": "You have the right to disagree with this change. "
+        },
+        {
+          "t": "Scan the QR code to verify your bank login. ",
+          "hit": true,
+          "why": "QR dẫn tới trang giả là chiêu có trong Dirty Dozen 2026."
+        },
+        {
+          "t": "Penalties and interest may apply to unpaid balances. "
+        },
+        {
+          "t": "Payment accepted by gift card or crypto only. ",
+          "hit": true,
+          "why": "Không cơ quan thuế nào đòi trả bằng gift card."
+        }
+      ],
+      "why": "Kẻ giả mạo trộn câu thật với câu giả. Đừng xét giọng văn, hãy xét ba thứ: đến bằng đường nào, trả bằng gì, bao lâu."
+    },
+    {
+      "id": "e4",
+      "type": "order",
+      "title": "Thư tới, làm gì trước?",
+      "hint": "Thật giả trước, hạn trước, tiền sau.",
+      "q": "Bạn nhận một lá thư giấy, ghi CP2000, năm 2025. Xếp thứ tự hợp lý.",
+      "items": [
+        "Tra mã CP2000 trên IRS.gov và xem trong online account",
+        "Ghi hạn trả lời vào lịch",
+        "So từng dòng của thư với tờ khai và transcript",
+        "Gom giấy chứng minh cho những dòng bạn không đồng ý",
+        "Gửi response form kèm giấy trước hạn, giữ bằng chứng đã gửi"
+      ],
+      "why": "Hạn được ghi trước khi phân tích vì có thể xin thêm giờ khi còn trong hạn. Trả tiền không nằm trong danh sách: chưa biết đúng sai thì chưa tới lượt nó."
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "title": "Lá thư nào gấp nhất?",
+      "hint": "Lá nào có một quyền mất hẳn khi trễ?",
+      "q": "Bạn mở thùng thư sau chuyến đi dài. Cả bốn lá đều thật, còn đúng 10 ngày tới hạn. Xử lý lá nào trước?",
+      "options": [
+        {
+          "t": "CP2000 của IRS về $900 tiền lãi chưa khai",
+          "ok": false,
+          "why": "Có thể xin thêm thời gian trả lời. Trễ thì thường còn một thông báo nữa."
+        },
+        {
+          "t": "Hoá đơn $350 của IRS cho năm 2024",
+          "ok": false,
+          "why": "Trễ thì tốn thêm lãi và phạt, nhưng không mất quyền lớn nào."
+        },
+        {
+          "t": "CP3219A của IRS về $6,000, còn quyền ra Tax Court",
+          "ok": true,
+          "why": "Hạn 90 ngày để nộp đơn không gia hạn được, kể cả khi IRS vẫn đang nói chuyện với bạn."
+        },
+        {
+          "t": "Thư IRS báo refund bị giảm $120 vì sai phép cộng",
+          "ok": false,
+          "why": "Đọc, so lại, ghi vào hồ sơ. Chỉ cần trả lời nếu bạn không đồng ý."
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "c1",
+      "q": "CP2000 báo thiếu $12,400 từ bán cổ phiếu. Nghi ngờ điều gì đầu tiên?",
+      "a": "IRS chỉ thấy tiền bán, chưa có giá vốn. Tìm giấy mua, tính lại lãi thật."
+    },
+    {
+      "id": "c2",
+      "q": "Trước khi khai thuế, xem wage and income transcript để làm gì?",
+      "a": "Tìm 1099 hoặc W-2 mình quên. Bản đầu tháng 2 có thể còn thiếu, nên không thay giấy mình có."
+    },
+    {
+      "id": "c3",
+      "q": "Ba loại thư thuế?",
+      "a": "Đề xuất (CP2000, NPA), thông báo 90 ngày có quyền ra Tax Court (CP3219A), và hoá đơn."
+    }
+  ],
+  "mission": {
+    "do": "Lập hoặc đăng nhập Individual Online Account trên IRS.gov. Tải wage and income transcript của năm thuế 2025, so với tờ khai của bạn.",
+    "report": "Có dòng nào IRS có mà bạn không khai không? Nếu có, nó là tiền thật hay chỉ thiếu giá vốn?"
+  },
+  "changelog": [
+    {
+      "v": 1,
+      "date": "2026-12-31",
+      "note": "Bản đầu."
+    },
+    {
+      "date": "2026-12-31",
+      "note": "Viết lại phần mở bài."
+    }
+  ]
+}

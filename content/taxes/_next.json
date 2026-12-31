@@ -1,0 +1,57 @@
+[
+ {
+  "title": "Mua căn nhà đầu tiên: thuế trước, trong và lúc bán",
+  "why": "Quyết định lớn nhất của nhiều gia đình ở độ tuổi này, gồm phần lãi được miễn khi bán nhà ở chính",
+  "source": "IRS Topic 701, Publication 523"
+ },
+ {
+  "title": "Nhà cho thuê: khấu hao, passive loss và depreciation recapture",
+  "why": "Người học hay tính lời cho thuê mà quên khoản phải trả lại khi bán",
+  "source": "IRS Publication 527, Publication 925"
+ },
+ {
+  "title": "Khai chung hay khai riêng: khi nào vợ chồng nên tách",
+  "why": "Bẫy student loan, thu nhập lệch và community property của California",
+  "source": "IRS Publication 501, Publication 555, FTB Publication 1051A"
+ },
+ {
+  "title": "Có con: Child Tax Credit, dependent care, 529 và Trump account",
+  "why": "Nhiều khoản đổi từ 2026, cần xếp thứ tự dùng: Child Tax Credit $2,200 mỗi con, dependent care credit tới 50% chi phí hợp lệ (hai ý này chuyển từ taxes-08 sang)",
+  "source": "IRS Publication 503, trang Form 4547, trang Child and dependent care credit"
+ },
+ {
+  "title": "Chăm bố mẹ: khai phụ thuộc, chi phí y tế, quà tặng",
+  "why": "Nhóm 30–45 thường gánh hai thế hệ cùng lúc",
+  "source": "IRS Publication 501, 502, 559"
+ },
+ {
+  "title": "RSU, ISO, ESPP: đừng đóng thuế hai lần",
+  "why": "Lỗi giá vốn trên 1099-B rất phổ biến với nhân viên công ty niêm yết",
+  "source": "IRS Publication 525, Form 8949 Instructions"
+ },
+ {
+  "title": "Payment plan, Offer in Compromise và quyền trước khi bị levy",
+  "why": "Bước tiếp theo khi thuế đúng nhưng chưa trả nổi",
+  "source": "IRS Publication 594, trang Payment plans, FTB Collections"
+ },
+ {
+  "title": "Rời California: cư trú, năm chuyển bang và thu nhập còn dính",
+  "why": "FTB rất kỹ về residency, và người học hay nghe mẹo chuyển đi Nevada",
+  "source": "FTB Publication 1031"
+ },
+ {
+  "title": "Thuê người đầu tiên: W-2 hay 1099 ở California",
+  "why": "Luật ABC test của bang khác cách nhìn của IRS, sai là tốn",
+  "source": "EDD, IRS Publication 15-A"
+ },
+ {
+  "title": "Crypto và Form 1099-DA",
+  "why": "Giá vốn chuyển sàn hay bị thiếu, giống bẫy CP2000",
+  "source": "IRS digital assets, Form 1099-DA Instructions"
+ },
+ {
+  "title": "Khai 2026 từng màn hình với IRS Free File và CalFile",
+  "why": "Bài thực hành theo mùa, viết khi mẫu 540 năm 2026 đã đăng",
+  "source": "IRS Free File, FTB CalFile"
+ }
+]

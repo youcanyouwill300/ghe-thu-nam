@@ -1,0 +1,390 @@
+{
+  "id": "sales-07-xu-ly-tu-choi",
+  "subject": "sales",
+  "order": 7,
+  "module": "Bán thứ người ta sợ",
+  "title": "Để suy nghĩ đã, mắc quá, không tin: ba câu, ba bệnh",
+  "minutes": 15,
+  "version": 5,
+  "verified": "2026-12-31",
+  "hook": "\"Để anh suy nghĩ đã.\" Người mới lùi lại. Người hung hăng hỏi \"suy nghĩ gì nữa anh?\". Cả hai mất khách vì cùng một lỗi: họ trả lời câu nói, trong khi câu nói đó gần như không bao giờ là lý do.",
+  "outcome": "Sau bài này bạn làm được: nhận một lời từ chối, tách ra lý do thật bằng một câu hỏi, trả lời đúng một lần, rồi trả quyền quyết định lại cho khách.",
+  "idea": [
+    "Lời từ chối là **cái nắp**, không phải cái nồi. \"Để suy nghĩ\" có thể là chưa hiểu, sợ sai, hoặc phải hỏi vợ. \"Mắc quá\" có thể là thiếu tiền, chưa thấy đáng, hoặc đang so với một thứ khác. Trả lời nhầm bệnh thì thuốc hay mấy cũng vô ích.",
+    "Đừng cãi. Trong một tổng hợp về phỏng vấn tạo động lực (tư vấn cai nghiện), kiểu nói **đối đầu, dạy đời** đi kèm với việc người nghe nói ít lý do để thay đổi hơn, và nói nhiều lý do để **giữ nguyên** hơn. Bạn càng đẩy, họ càng đứng ra làm luật sư cho chữ \"không\".",
+    "Bốn nhịp thay cho cãi: **Nhận** (một câu, không \"nhưng\"), **Tách** (hỏi lý do thật), **Trả lời** (một ý, một bằng chứng), **Trao** (đưa quyền lại, kèm bước nhỏ).",
+    "Câu **\"anh cứ tự nhiên quyết\"** nổi tiếng là làm tăng đồng ý. Tổng hợp 52 thí nghiệm thấy hiệu ứng vừa, g = 0.44. Lọc còn bảy nghiên cứu ít sai lệch nhất thì không còn thấy hiệu ứng. Vẫn nên nói, vì nó đúng và tử tế. Đừng tính nó là phép màu."
+  ],
+  "visual": {
+    "type": "table",
+    "title": "Tủ thuốc: hỏi trước, kê sau",
+    "head": [
+      "Họ nói",
+      "Hỏi để tách",
+      "Câu đáp khi đã biết bệnh"
+    ],
+    "rows": [
+      [
+        "\"Để suy nghĩ đã\"",
+        "\"Phần nào anh muốn nghĩ kỹ nhất?\"",
+        "\"Vậy mình nói đúng phần đó 2 phút, rồi anh nghĩ tiếp.\""
+      ],
+      [
+        "\"Mắc quá\"",
+        "\"Mắc so với cái gì, hay so với tháng này?\"",
+        "\"Nếu là tháng này thì mình dời ngày, không ép.\""
+      ],
+      [
+        "\"Không tin\"",
+        "\"Thấy gì thì anh mới yên tâm?\"",
+        "\"Anh tự kiểm được ở đây, không cần qua em.\""
+      ],
+      [
+        "\"Phải hỏi vợ\"",
+        "\"Chị sẽ hỏi câu nào đầu tiên?\"",
+        "\"Để em viết sẵn câu trả lời, hoặc mình gọi ba người.\""
+      ]
+    ],
+    "note": "Cột giữa quan trọng nhất. Không có nó, cột phải chỉ là học thuộc."
+  },
+  "example": {
+    "title": "\"Let me think about it\" với một khách Mỹ",
+    "body": [
+      "Giả sử Mike đang coi gói hợp nhất nợ. Anh ấy lịch sự, nghĩa là bạn sẽ không bao giờ biết lý do nếu không hỏi. Cho anh hai cánh cửa, cửa nào cũng dễ mở."
+    ],
+    "script": [
+      {
+        "who": "Mike",
+        "say": "Sounds good. Let me think about it."
+      },
+      {
+        "who": "Bạn",
+        "say": "Of course. Usually when people tell me that, it's either the numbers or it just doesn't feel right yet. Which one is closer? (Thường là do con số, hoặc thấy chưa ổn. Anh nghiêng về bên nào?)"
+      },
+      {
+        "who": "Mike",
+        "say": "Honestly? I don't want another loan."
+      },
+      {
+        "who": "Bạn",
+        "say": "That makes sense. So the real question is whether this ends the debt or just moves it. Can I show you that one line, and then you decide?"
+      }
+    ]
+  },
+  "steps": [
+    "Im một giây. Để họ biết bạn nghe, không phải bạn chờ tới lượt.",
+    "**Nhận** bằng một câu trọn: \"Anh muốn chắc là đúng rồi.\" Không gắn \"nhưng mà\".",
+    "**Tách**: đưa hai khả năng, hỏi cái nào gần hơn.",
+    "**Trả lời** đúng một ý. Dài hơn 20 giây là bạn đang cãi.",
+    "**Trao**: \"Anh thấy sao?\" kèm bước nhỏ có ngày giờ.",
+    "Cùng một lý do quay lại lần hai thì dừng. Chào đẹp, xin phép gọi lại đúng một lần."
+  ],
+  "twist": [
+    {
+      "when": "Người ngại từ chối thẳng (nhiều khách Việt)",
+      "do": "Cho họ một chữ \"không\" có mặt mũi: \"Nếu không hợp chị cứ nói, em mừng vì biết rõ.\" Nhiều người sẽ nói thật ngay sau câu đó."
+    },
+    {
+      "when": "Người đàm phán giỏi nói \"mắc quá\"",
+      "do": "Có thể chỉ là câu thử. Đáp bằng trao đổi: \"Nếu giá là chỗ duy nhất còn lại, em bớt được phần nào thì mình ký?\""
+    },
+    {
+      "when": "Bạn bè",
+      "do": "Tách tình ra khỏi tiền: \"Bạn không mua thì mình vẫn là bạn. Nói thật giúp mình, chỗ nào chưa ổn?\""
+    }
+  ],
+  "line": "Hỏi lại một lần là giúp họ nói ra. Hỏi lần thứ ba sau khi họ đã nói rõ \"không\" là quấy rầy, và nếu họ bảo đừng gọi nữa thì phải ngưng gọi.",
+  "evidence": {
+    "strength": "moderate",
+    "finding": "Magill và cộng sự (2014), 12 nghiên cứu: cách nói trái tinh thần phỏng vấn tạo động lực đi kèm ít lời muốn thay đổi hơn (r = −.17) và nhiều lời muốn giữ nguyên hơn (r = .07). Fillon và cộng sự (2023), 52 thí nghiệm: câu \"bạn tự do quyết\" có hiệu ứng vừa (g = 0.44), nhưng bảy nghiên cứu ít sai lệch nhất cho g = 0.11, không khác không.",
+    "limits": "Magill nghiên cứu tư vấn nghiện, là tương quan, và các con số đều nhỏ; bài này mượn sang bán hàng. Bốn nhịp Nhận, Tách, Trả lời, Trao là thông lệ nghề, chưa có thí nghiệm riêng.",
+    "sources": [
+      {
+        "title": "Magill và cộng sự: The technical hypothesis of motivational interviewing",
+        "url": "https://europepmc.org/article/MED/24841862",
+        "year": 2014
+      },
+      {
+        "title": "Fillon và cộng sự: The Effectiveness of the \"But-you-are-free\" technique",
+        "url": "https://open.lnu.se/index.php/metapsychology/article/view/2640",
+        "year": 2023
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "sort",
+      "title": "Chẩn bệnh từ chi tiết",
+      "hint": "Nhìn vào phần đi kèm, đừng nhìn câu từ chối.",
+      "q": "Cùng một câu \"để suy nghĩ đã\", chi tiết đi kèm cho biết bệnh khác nhau. Xếp vào bệnh hợp lý nhất để hỏi tiếp.",
+      "buckets": [
+        "Chưa hiểu",
+        "Sợ quyết sai",
+        "Không tự quyết được",
+        "Không muốn mua"
+      ],
+      "items": [
+        {
+          "t": "\"...mà cái phí đó là trả một lần hay mỗi tháng?\"",
+          "b": 0,
+          "why": "Còn hỏi cơ chế nghĩa là bạn nói chưa rõ. Lỗi của bạn, dễ sửa."
+        },
+        {
+          "t": "\"...lần trước chị cũng ký lẹ rồi hối hận.\"",
+          "b": 1,
+          "why": "Nỗi sợ có lịch sử. Đừng nói thêm ưu điểm, hãy nói đường ra."
+        },
+        {
+          "t": "\"...tối nay ông xã về rồi tính.\"",
+          "b": 2,
+          "why": "Người quyết không có mặt. Giúp chị kể lại đúng, hoặc hẹn ba người."
+        },
+        {
+          "t": "\"...ừ, ừ, em cứ gửi email đi,\" giọng đều, không hỏi gì.",
+          "b": 3,
+          "why": "Không câu hỏi, không ngày. Cho họ một chữ \"không\" dễ nói."
+        },
+        {
+          "t": "\"...lỡ làm rồi mà nó tệ hơn thì sao?\"",
+          "b": 1,
+          "why": "Hỏi về kịch bản xấu nhất. Trả lời thẳng kịch bản đó."
+        },
+        {
+          "t": "\"...tiền này má anh cũng góp vô nữa.\"",
+          "b": 2,
+          "why": "Có người góp tiền là có người góp phiếu."
+        }
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "title": "\"Mắc quá em\"",
+      "hint": "Bạn chưa biết \"mắc\" là so với cái gì.",
+      "passage": "Bạn báo phí soạn hồ sơ $480. Chị Loan, chủ quán chè, nhăn mặt: \"Trời, mắc quá em.\" Bạn chưa biết gì thêm.",
+      "q": "Câu nào nên nói tiếp?",
+      "options": [
+        {
+          "t": "\"Dạ. Mắc so với chỗ khác, hay mắc so với tháng này?\"",
+          "ok": true,
+          "why": "Tách hai bệnh khác hẳn. Chỗ khác thì so nội dung, kể cả giờ chị phải tự làm. Tháng này thì bàn ngày trả. Chưa mất đồng nào."
+        },
+        {
+          "t": "\"Dạ, $480 chia ra có $1.30 một ngày thôi mà chị.\"",
+          "ok": false,
+          "why": "Chia nhỏ là chiêu ai cũng biết. Nếu chị đang so với một chỗ báo $300 thì câu này trật hoàn toàn."
+        },
+        {
+          "t": "\"Dạ vậy em bớt chị còn $400, chị đừng nói ai nha.\"",
+          "ok": false,
+          "why": "Một cái nhăn mặt vừa kiếm được $80. Chị sẽ nhăn thêm lần nữa, và nghĩ giá đầu là giá láo."
+        },
+        {
+          "t": "\"Dạ chị ơi, tiền nào của nấy, chỗ rẻ họ làm ẩu lắm.\"",
+          "ok": false,
+          "why": "Bạn vừa nói chị không biết phân biệt, và nói xấu một chỗ chị chưa nhắc tới."
+        }
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "order",
+      "title": "Bốn nhịp, thêm một cửa ra",
+      "hint": "Nhận rồi mới tách. Trao rồi mới hẹn.",
+      "q": "Khách: \"Bên em mới quá, chị không tin lắm.\" Xếp các câu của bạn theo thứ tự.",
+      "items": [
+        "\"Dạ, giao giấy tờ tiền bạc thì phải nghi chứ chị.\"",
+        "\"Chị nghi tụi em biến mất, hay nghi làm không đúng?\"",
+        "\"Vậy là chuyện biến mất. Đây là số giấy phép, chị tra thẳng trên trang của tiểu bang.\"",
+        "\"Chị tra xong mà thấy không ổn thì mình dừng, không sao hết.\"",
+        "\"Trưa thứ Năm em gọi một lần, nghe chị tra được gì nha?\""
+      ],
+      "why": "Bằng chứng đưa ra trước khi biết nỗi nghi là gì thì hên xui. Quyền dừng đi trước lời hẹn, vì một lời hẹn nghe nhẹ hơn hẳn khi đã có cửa ra."
+    },
+    {
+      "id": "e4",
+      "type": "dialogue",
+      "title": "Anh Tuấn \"để suy nghĩ đã\"",
+      "hint": "Đưa hai khả năng, hỏi cái nào gần hơn.",
+      "scene": "Bạn vừa trình bày xong gói bảo hiểm nhân thọ $95/tháng. Anh Tuấn gật suốt buổi.",
+      "them": "Anh Tuấn, 38 tuổi, thợ máy lạnh, hai con nhỏ",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "say": "Nghe cũng được đó. Để anh suy nghĩ đã.",
+          "options": [
+            {
+              "t": "$95 một tháng, anh gật nãy giờ mà. Còn chỗ nào phải suy nghĩ nữa anh?",
+              "pts": 0,
+              "react": "Anh Tuấn giờ phải chứng minh là có thứ để suy nghĩ. Bạn vừa thuê anh làm luật sư cho phe \"không\".",
+              "next": "n2b"
+            },
+            {
+              "t": "Dạ, chuyện 20 năm thì nên nghĩ. Anh muốn nghĩ về con số $95, hay về chuyện có cần nó không?",
+              "pts": 3,
+              "react": "Nhận trọn vẹn rồi tách làm hai. Anh chỉ việc chọn.",
+              "next": "n2a"
+            },
+            {
+              "t": "Dạ, anh cứ nghĩ cho kỹ. Vài ngày đủ không anh? Xong thì nhắn em.",
+              "pts": 1,
+              "react": "Lịch sự và vô ích. Bạn không biết anh nghĩ về cái gì, nên không giúp được.",
+              "next": "n2b"
+            }
+          ]
+        },
+        "n2a": {
+          "say": "Thì... $95 cũng được. Mà anh khoẻ re à, đóng 20 năm rồi mất trắng thì tiếc.",
+          "options": [
+            {
+              "t": "Anh leo thang mỗi ngày mà. Chỉ cần té một lần. Lúc đó chị nhà trông vào ai anh?",
+              "pts": 0,
+              "react": "Hù một người leo thang mỗi ngày bằng chính nghề của anh. Anh sẽ đổi đề tài hoặc đứng dậy.",
+              "next": "n3"
+            },
+            {
+              "t": "Mất trắng thiệt, nhưng mà bảo hiểm nào cũng vậy hết anh. Bảo hiểm xe anh đóng 20 năm, có lấy lại đồng nào đâu?",
+              "pts": 1,
+              "react": "Thật thà, nhưng chữ \"nhưng mà\" xoá câu trước, và \"ai cũng vậy\" không gỡ được cái tiếc.",
+              "next": "n3"
+            },
+            {
+              "t": "Tiếc vì 20 năm không xảy ra gì. Nếu có loại trả lại tiền mà mắc gấp đôi, anh thấy loại nào đỡ tiếc hơn?",
+              "pts": 3,
+              "react": "Gọi đúng tên nỗi tiếc, rồi cho anh so hai cái giá thật. Anh thôi cãi với bạn và bắt đầu tự cân.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n2b": {
+          "say": "Ừ, thì anh nói chuyện với bà xã cái đã.",
+          "options": [
+            {
+              "t": "Dạ chuyện này anh là chủ nhà, anh quyết được mà. Ký xong tối về nói chị một tiếng là được chứ gì.",
+              "pts": 0,
+              "react": "Chọc vào tự ái để lấy chữ ký. Tối nay chị nhà sẽ huỷ, kèm một bài học cho anh.",
+              "next": "n3"
+            },
+            {
+              "t": "Dạ vậy cuối tuần em ghé nói chuyện với cả hai anh chị nha?",
+              "pts": 2,
+              "react": "Đưa đúng người vào phòng. Tốt hơn nữa nếu biết trước chị lo gì.",
+              "next": "n3"
+            },
+            {
+              "t": "Dạ. Chị nhà sẽ hỏi câu nào đầu tiên anh? Để em chuẩn bị cho anh khỏi bị la.",
+              "pts": 3,
+              "react": "Gỡ thế: nhận người quyết vắng mặt, dùng chút hài, và moi được lý do thật qua miệng chị.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "say": "Chắc là bả hỏi lỡ kẹt tiền mà ngưng đóng thì sao.",
+          "options": [
+            {
+              "t": "Dạ ngưng là hết hiệu lực, tiền đã đóng không lấy lại. Nên mình chọn mức mà tháng tệ nhất anh vẫn đóng được. Tháng đó là bao nhiêu anh?",
+              "pts": 3,
+              "react": "Nói thẳng phần xấu, rồi biến nó thành cách chọn mức đúng. Đây cũng là cách chống huỷ hợp đồng.",
+              "next": "end"
+            },
+            {
+              "t": "Chuyện đó ít lắm anh. Có $95 một tháng, anh đi làm đều mà, lo chi cho mệt?",
+              "pts": 0,
+              "react": "Câu hỏi thật được trả lời bằng cái phẩy tay. Chị nhà sẽ không phẩy tay.",
+              "next": "end"
+            },
+            {
+              "t": "Có mấy tuần ân hạn, hợp đồng ghi rõ. Tối nay em gửi anh đoạn đó, anh đưa chị nhà đọc luôn nha?",
+              "pts": 2,
+              "react": "Có thông tin đúng. Nhưng bỏ lỡ cơ hội chọn mức phí theo tháng tệ nhất.",
+              "next": "end"
+            }
+          ]
+        }
+      },
+      "debrief": "\"Để suy nghĩ đã\" đi qua ba lớp: con số, nỗi tiếc, rồi tới câu hỏi thật của chị nhà. Bạn không thắng cãi câu nào. Bạn chỉ mở nắp ba lần."
+    },
+    {
+      "id": "e6",
+      "type": "write",
+      "title": "Tủ thuốc của riêng bạn",
+      "hint": "Viết như bạn nói, không như sách.",
+      "q": "Viết ba lời từ chối bạn nghe nhiều nhất trong công việc. Với mỗi câu: một câu Nhận không có \"nhưng\", một câu Tách có hai khả năng, và một câu Trả lời cho khả năng hay gặp nhất. Đọc to từng bộ, câu nào vấp thì cắt.",
+      "voice": true,
+      "minWords": 70,
+      "rubric": [
+        {
+          "c": "Ba lời từ chối là câu có thật, viết nguyên văn",
+          "pts": 2
+        },
+        {
+          "c": "Câu Nhận không chứa \"nhưng\", \"mà\", \"tuy nhiên\"",
+          "pts": 2
+        },
+        {
+          "c": "Câu Tách đưa ra hai lý do khác nhau thật sự",
+          "pts": 3
+        },
+        {
+          "c": "Câu Trả lời dưới 20 giây và kết bằng việc trao quyền",
+          "pts": 3
+        }
+      ],
+      "model": "(1) \"Để hỏi vợ.\" Nhận: \"Chuyện tiền trong nhà thì phải hai người.\" Tách: \"Chị sẽ lo số tiền, hay lo có tin được không?\" Trả lời: \"Lo tin thì đây là số giấy phép, tối nay hai anh chị tra chung, 2 phút. Không ổn thì thôi.\" (2) \"Gửi email đi.\" Nhận: \"Dạ đọc bằng mắt mình cho chắc.\" Tách: \"Anh muốn xem phần phí hay phần cam kết?\" Trả lời: \"Em gửi đúng một trang về phí. Không hợp thì anh nhắn chữ KHÔNG.\" (3) \"Đang có người làm rồi.\" Nhận: \"Có người quen là quý.\" Tách: \"Anh đang ưng hết, hay còn một chỗ muốn họ làm khác?\" Trả lời: \"Nếu ưng hết thì giữ họ. Còn chỗ kia thì em chỉ làm đúng chỗ đó.\""
+    }
+  ],
+  "cards": [
+    {
+      "id": "c1",
+      "q": "Khách nói \"mắc quá\". Hai chữ nào phải hỏi trước khi nói gì khác?",
+      "a": "\"So với?\" So với chỗ khác, so với tháng này, hay so với thứ họ nghĩ sẽ nhận được."
+    },
+    {
+      "id": "c2",
+      "q": "Vì sao cãi giỏi lại mất khách?",
+      "a": "Đẩy mạnh thì họ nói ra thêm lý do để giữ nguyên, và người ta tin lý do từ miệng mình."
+    },
+    {
+      "id": "c3",
+      "q": "Câu \"anh cứ tự quyết\" có phải bí kíp tăng đồng ý không?",
+      "a": "Chưa chắc. 52 thí nghiệm cho hiệu ứng vừa, nhưng nhóm ít sai lệch nhất gần như không có. Nói vì nó đúng, đừng trông vào nó."
+    },
+    {
+      "id": "c4",
+      "q": "Khách nêu cùng một lý do lần thứ hai sau khi bạn đã trả lời. Làm gì?",
+      "a": "Dừng. Chào đẹp, xin phép liên lạc lại đúng một lần. Lần ba là quấy rầy."
+    }
+  ],
+  "mission": {
+    "do": "Hôm nay khi ai nói \"để coi\" hoặc \"mắc quá\", hỏi đúng một câu Tách có hai khả năng rồi im.",
+    "report": "Lý do thật khác câu đầu tiên của họ ở chỗ nào?"
+  },
+  "changelog": [
+    {
+      "v": 1,
+      "date": "2026-12-31",
+      "note": "Bản đầu."
+    },
+    {
+      "date": "2026-12-31",
+      "note": "Bớt một hội thoại trùng ý."
+    },
+    {
+      "v": 3,
+      "date": "2026-12-31",
+      "note": "Viết lại câu nhiễu cho dài và hợp lý ngang câu hay, để không đoán được theo độ dài."
+    },
+    {
+      "v": 4,
+      "date": "2026-12-31",
+      "note": "Thêm câu hỏi dở làm nhiễu, để không đoán được theo dấu hỏi."
+    },
+    {
+      "v": 5,
+      "date": "2026-12-31",
+      "note": "Câu dở viết như lời người khá nghề, để không đoán được theo hình thức."
+    }
+  ]
+}

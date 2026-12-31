@@ -1,0 +1,401 @@
+{
+ "id": "taxes-06-s-corp-solo-401k",
+ "subject": "taxes",
+ "order": 6,
+ "module": "Đòn bẩy hợp pháp",
+ "title": "S corp, solo 401(k), Augusta: tính đủ rồi hãy mở",
+ "minutes": 20,
+ "version": 2,
+ "verified": "2026-12-31",
+ "expires": "2027-12-31",
+ "hook": "Một kế toán ở Iowa tự trả lương $24,000 trong khi nhận hơn $200,000 tiền chia lời trong một năm. Toà nghe chuyên gia, rồi xác định công việc của ông đáng $91,044. Phần chênh bị tính lại thành lương, kèm thuế.",
+ "outcome": "Bạn tính được S corp có đáng hay không cho con số lợi nhuận của mình, sau mọi chi phí ở California, và chọn đúng tài khoản hưu cho tiền 1099.",
+ "idea": [
+  "S corp có một lợi thế thuế chính: tách lợi nhuận thành **lương** (chịu 15.3% FICA) và **distribution** (không chịu). Các quảng cáo 'tiết kiệm hàng chục ngàn' đều dựa vào đó, và thường dừng trước phần chi phí.",
+  "Ba thứ ăn mòn nó. Lương phải **hợp lý** so với việc bạn làm. California lấy 1.5% lợi nhuận S corp, tối thiểu $800 mỗi năm. Và điều ít được nhắc: phần trở thành lương thì **mất QBI deduction** 20%.",
+  "Ở mức $100,000 lợi nhuận, tính đủ thì gần như hoà. Trước khi mở công ty, có một bước mạnh hơn cho phần lớn người làm 1099 một mình: **solo 401(k)**. Bạn góp phần của nhân viên, rồi góp tiếp phần của chủ.",
+  "**Augusta rule**: cho thuê nhà mình dưới 15 ngày trong năm thì tiền thuê không phải khai. Có chủ công ty dùng nó bằng cách cho chính công ty thuê nhà để họp. Nó cần một công ty tách biệt với bạn, họp thật, giá thật, giấy thật. Schedule C không tự thuê nhà của mình được."
+ ],
+ "visual": {
+  "type": "table",
+  "title": "S corp: quảng cáo và thực tế (độc thân, CA, 2026)",
+  "head": [
+   "",
+   "Lời $100k",
+   "Lời $180k"
+  ],
+  "rows": [
+   [
+    "Lương hợp lý (giả sử)",
+    "$60,000",
+    "$90,000"
+   ],
+   [
+    "SE tax né được trên giấy",
+    "$4,950",
+    "$11,663"
+   ],
+   [
+    "Còn lại sau mọi thứ",
+    "−$134",
+    "+$3,689"
+   ]
+  ],
+  "note": "Đã tính phí sổ sách và payroll giả sử $2,500, thuế CA của S corp (số lớn hơn giữa 1.5% lợi nhuận và $800: cột đầu $800, cột sau $1,209), phần QBI bị mất và chênh lệch thuế thu nhập cá nhân liên bang, CA. Chưa tính SDI, thuế thất nghiệp và thời gian của bạn."
+ },
+ "example": {
+  "title": "Hai người, cùng $60,000 tiền 1099",
+  "body": [
+   "Giả sử My và Tín đều có việc W-2, đã góp $10,000 vào 401(k) công ty, và lời ròng $60,000 từ việc riêng năm 2026.",
+   "My mở SEP-IRA. Trần của cô là khoảng 20% lợi nhuận sau khi trừ nửa SE tax: **$11,152**. Tín mở solo 401(k): cũng $11,152 phần chủ, cộng phần nhân viên còn lại $24,500 − $10,000 = $14,500. Tổng **$25,652**.",
+   "Cùng thu nhập, Tín hoãn thuế được hơn gấp đôi. Đổi lại là nhiều giấy tờ hơn, và báo cáo Form 5500-EZ khi tài khoản chạm $250,000."
+  ]
+ },
+ "steps": [
+  "Lời ròng dưới khoảng $100,000 và làm một mình: tính solo 401(k) trước, S corp để sau.",
+  "Muốn S corp: viết ra công việc bạn làm, tra lương thị trường ở ba nguồn, lưu lại. Đó là hồ sơ lương hợp lý.",
+  "Lập bảng: SE tax bây giờ, trừ 15.3% của lương, trừ $800 hoặc 1.5% của California, trừ phí kế toán, trừ QBI bị mất.",
+  "Chỉ làm khi còn dương vài ngàn đô và lợi nhuận ổn định nhiều năm.",
+  "Đã có S corp: chạy payroll thật, trả lương **trước** khi rút distribution.",
+  "Augusta: tối đa 14 ngày, báo giá phòng họp trong vùng, agenda, biên bản, hoá đơn, chuyển khoản. Làm ngay tuần họp."
+ ],
+ "twist": [
+  {
+   "when": "Bạn định mở LLC để tiết kiệm thuế",
+   "do": "LLC một chủ mặc định bị tính thuế y như Schedule C. Bạn có thể có lớp bảo vệ pháp lý, cộng annual tax của California, nhưng không giảm đồng thuế nào."
+  },
+  {
+   "when": "Bạn sắp lập LLC đúng dịp giao thừa",
+   "do": "FTB ghi annual tax năm đầu giảm còn $400 cho năm thuế bắt đầu từ 2027 tới 2029. Hỏi CPA về việc lập trong tháng 1/2027 thay vì những ngày cuối 2026."
+  },
+  {
+   "when": "Vợ hoặc chồng cùng làm thật trong tiệm",
+   "do": "Solo 401(k) phủ được cả hai vợ chồng chủ. Có nhân viên ngoài đủ điều kiện thì phải cho họ tham gia, bài toán đổi hẳn."
+  }
+ ],
+ "line": "Trả tiền một buổi cho CPA trước khi chọn S corp: gỡ một công ty mở vội tốn hơn nhiều. Rút tiền mà không trả lương là lý do rõ nhất để IRS xếp lại khoản đó thành lương.",
+ "evidence": {
+  "strength": "strong",
+  "finding": "Toà Phúc thẩm khu vực 8 giữ nguyên mức $91,044 cho Watson thay vì $24,000. Trong vụ Sinopoli, công ty khấu trừ $290,900 tiền thuê nhà của các chủ, không có agenda hay biên bản, và Tax Court chỉ chấp nhận $500 mỗi buổi họp.",
+  "limits": "Bảng so sánh S corp là mô hình với lương và phí giả sử. Thu nhập khác hoặc PTE election sẽ đổi kết quả. Trang hướng dẫn của IRS liệt kê yếu tố, không đưa tỷ lệ lương nào.",
+  "sources": [
+   {
+    "title": "Watson P.C. v. United States, 8th Cir. 2012",
+    "url": "https://www.govinfo.gov/content/pkg/USCOURTS-ca8-11-01589/pdf/USCOURTS-ca8-11-01589-0.pdf",
+    "year": 2012
+   },
+   {
+    "title": "IRS: S corporation compensation",
+    "url": "https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues",
+    "year": 2026
+   },
+   {
+    "title": "FTB: S corporations",
+    "url": "https://www.ftb.ca.gov/file/business/types/corporations/s-corporations.html",
+    "year": 2026
+   },
+   {
+    "title": "FTB: What's new (annual tax năm đầu $400, 2027–2029)",
+    "url": "https://www.ftb.ca.gov/forms/whats-new.html",
+    "year": 2026
+   },
+   {
+    "title": "IRS: One-participant 401(k) plans",
+    "url": "https://www.irs.gov/retirement-plans/one-participant-401k-plans",
+    "year": 2026
+   },
+   {
+    "title": "IRS Publication 560: Retirement plans for small business",
+    "url": "https://www.irs.gov/pub/irs-pdf/p560.pdf",
+    "year": 2025
+   },
+   {
+    "title": "IRS Topic 415: Renting residential property",
+    "url": "https://www.irs.gov/taxtopics/tc415",
+    "year": 2026
+   },
+   {
+    "title": "Sinopoli v. Commissioner, T.C. Memo. 2023-105",
+    "url": "https://bradfordtaxinstitute.com/Endnotes/TC_Memo_2023-105.pdf",
+    "year": 2023
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "id": "e1",
+   "type": "calc",
+   "title": "S corp có đáng không: bảng tính đủ",
+   "hint": "SE tax = lời × 92.35% × 15.3%. California lấy số lớn hơn giữa 1.5% và $800.",
+   "q": "Trang làm tư vấn, lời ròng $140,000, khai chung với chồng, bậc 22% liên bang, giả sử hưởng trọn QBI cả hai cách. Nếu mở S corp cô trả mình $80,000. Năm thuế 2026.",
+   "data": [
+    [
+     "Phí kế toán và payroll thêm mỗi năm (giả sử)",
+     "$2,400"
+    ],
+    [
+     "FICA cả hai nửa trên lương",
+     "15.3%"
+    ],
+    [
+     "Lợi nhuận S corp trước thuế CA",
+     "140,000 − 80,000 − 6,120 − 2,400 = $51,480"
+    ],
+    [
+     "QBI nếu giữ Schedule C",
+     "20% × (140,000 − nửa SE tax)"
+    ],
+    [
+     "QBI nếu S corp",
+     "20% × (51,480 − thuế CA)"
+    ]
+   ],
+   "fields": [
+    {
+     "label": "SE tax khi là Schedule C",
+     "unit": "$",
+     "answer": 19781,
+     "tol": 5
+    },
+    {
+     "label": "FICA khi là S corp",
+     "unit": "$",
+     "answer": 12240,
+     "tol": 1
+    },
+    {
+     "label": "Thuế California của S corp",
+     "unit": "$",
+     "answer": 800,
+     "tol": 1
+    },
+    {
+     "label": "Tiết kiệm trước khi tính QBI",
+     "unit": "$",
+     "answer": 4341,
+     "tol": 6
+    },
+    {
+     "label": "QBI deduction bị mất",
+     "unit": "$",
+     "answer": 15886,
+     "tol": 15
+    },
+    {
+     "label": "Tiết kiệm sau khi tính QBI",
+     "unit": "$",
+     "answer": 846,
+     "tol": 12
+    }
+   ],
+   "solution": [
+    "140,000 × 0.9235 × 0.153 ≈ $19,781.",
+    "80,000 × 15.3% = $12,240.",
+    "51,480 × 1.5% ≈ $772, dưới mức tối thiểu nên đóng $800.",
+    "19,781 − 12,240 − 800 − 2,400 = $4,341.",
+    "QBI Schedule C: 20% × (140,000 − 9,891) ≈ 26,022. S corp: 20% × 50,680 = 10,136. Mất 15,886.",
+    "15,886 × 22% ≈ 3,495. 4,341 − 3,495 ≈ $846."
+   ],
+   "meaning": "$846 cho một công ty phải chạy payroll và nộp thêm tờ khai riêng cho IRS và FTB. Với Trang, câu trả lời lúc này là chưa. Bài bỏ qua chênh lệch nhỏ của các khoản trừ khác."
+  },
+  {
+   "id": "e2",
+   "type": "calc",
+   "title": "SEP hay solo 401(k)?",
+   "hint": "Phần chủ khoảng 20% của (lời ròng trừ nửa SE tax). Phần nhân viên dùng chung trần với 401(k) ở công ty.",
+   "q": "Bạn có W-2 và đã góp $8,000 vào 401(k) công ty. Lời ròng 1099 năm 2026 là $50,000, không có nhân viên.",
+   "data": [
+    [
+     "SE tax",
+     "$50,000 × 92.35% × 15.3%"
+    ],
+    [
+     "Trần phần nhân viên 2026, cộng mọi plan",
+     "$24,500"
+    ],
+    [
+     "Marginal gộp",
+     "22% + 9.3%"
+    ]
+   ],
+   "fields": [
+    {
+     "label": "SE tax",
+     "unit": "$",
+     "answer": 7065,
+     "tol": 3
+    },
+    {
+     "label": "Trần SEP-IRA (phần chủ)",
+     "unit": "$",
+     "answer": 9294,
+     "tol": 5
+    },
+    {
+     "label": "Phần nhân viên còn góp được",
+     "unit": "$",
+     "answer": 16500,
+     "tol": 1
+    },
+    {
+     "label": "Tổng solo 401(k)",
+     "unit": "$",
+     "answer": 25794,
+     "tol": 6
+    },
+    {
+     "label": "Thuế thu nhập hoãn thêm so với SEP",
+     "unit": "$",
+     "answer": 5165,
+     "tol": 8
+    }
+   ],
+   "solution": [
+    "50,000 × 0.9235 × 0.153 ≈ $7,065. Một nửa ≈ 3,532.",
+    "(50,000 − 3,532) × 20% ≈ $9,294.",
+    "24,500 − 8,000 = $16,500.",
+    "9,294 + 16,500 = $25,794.",
+    "16,500 × 31.3% ≈ $5,165."
+   ],
+   "meaning": "Phần nhân viên là thứ SEP không có. Nếu bạn đã góp đầy 401(k) ở công ty thì lợi thế này biến mất, và SEP đơn giản hơn."
+  },
+  {
+   "id": "e3",
+   "type": "choice",
+   "title": "Lương hợp lý là bao nhiêu?",
+   "hint": "Hỏi: nếu bạn nghỉ, thuê người làm thay tốn bao nhiêu?",
+   "passage": "Huy sửa máy lạnh, một mình làm hết, S corp lời $150,000 trước lương. Thợ có kinh nghiệm như anh trong vùng nhận khoảng $85,000. Kế toán hỏi anh muốn đặt lương bao nhiêu.",
+   "q": "Cách trả lời nào đứng vững nhất?",
+   "options": [
+    {
+     "t": "$30,000, vì đủ để có lịch sử đóng Social Security",
+     "ok": false,
+     "why": "Đây là mô hình Watson. Toà nhìn công việc, không nhìn mức bạn muốn đóng."
+    },
+    {
+     "t": "$60,000, theo công thức 40% lương, 60% chia lời",
+     "ok": false,
+     "why": "Công thức truyền miệng. Trang hướng dẫn của IRS không có tỷ lệ nào như vậy."
+    },
+    {
+     "t": "$85,000, kèm dữ liệu lương thị trường và mô tả việc",
+     "ok": true,
+     "why": "Doanh thu đến từ sức lao động của Huy, nên giá thị trường của công việc là mốc. Hồ sơ lưu sẵn là thứ bảo vệ anh."
+    },
+    {
+     "t": "$0 trong năm đầu, vì công ty còn mới và cần vốn",
+     "ok": false,
+     "why": "Chỉ có lý khi anh cũng không rút đồng nào. Rút tiền mà không lương là vấn đề."
+    }
+   ]
+  },
+  {
+   "id": "e4",
+   "type": "spot",
+   "title": "Hồ sơ Augusta có 4 lỗ thủng",
+   "hint": "Nghĩ như thẩm phán: họp thật không, giá đâu ra, giấy làm lúc nào?",
+   "q": "Chủ S corp gửi kế toán hồ sơ thuê nhà. Bấm vào 4 chỗ sẽ không đứng được khi bị hỏi.",
+   "parts": [
+    {
+     "t": "Năm 2026 công ty thuê nhà tôi ở San Jose để họp. "
+    },
+    {
+     "t": "Tổng cộng 16 ngày. ",
+     "hit": true,
+     "why": "Phải dưới 15 ngày trong năm. Vượt mốc đó là mất ưu đãi, tiền thuê phải khai."
+    },
+    {
+     "t": "Công ty chuyển khoản từng lần, có invoice theo ngày. "
+    },
+    {
+     "t": "Giá $3,000 mỗi ngày, tôi tự ước lượng. ",
+     "hit": true,
+     "why": "Trong vụ Sinopoli, phòng họp trong vùng khoảng $500 nên chỉ $500 được chấp nhận. Cần báo giá địa phương."
+    },
+    {
+     "t": "Người dự là tôi và vợ, đều là cổ đông. "
+    },
+    {
+     "t": "Nội dung: ăn tối và bàn chuyện chung. ",
+     "hit": true,
+     "why": "Không có mục đích kinh doanh cụ thể. Cần agenda và quyết định được đưa ra."
+    },
+    {
+     "t": "Biên bản sẽ làm bổ sung khi có audit. ",
+     "hit": true,
+     "why": "Làm sau là chứng cứ yếu nhất. Biên bản viết trong ngày họp tốn 10 phút."
+    },
+    {
+     "t": "Tiền thuê khấu trừ ở tờ khai của công ty."
+    }
+   ],
+   "why": "Luật 280A(g) là thật. Phần sụp đổ thường là sự kiện: ngày, giá, mục đích, giấy tờ."
+  },
+  {
+   "id": "e5",
+   "type": "write",
+   "title": "Biên bản họp 10 phút",
+   "hint": "Biên bản tốt có quyết định, không chỉ có chủ đề.",
+   "q": "Giả sử S corp hai cổ đông của bạn họp quý tại nhà ngày 15/1/2027. Viết biên bản tiếng Anh ngắn: ngày giờ, nơi, ai dự, 2 việc đã bàn, 2 quyết định, giá thuê và căn cứ của giá.",
+   "minWords": 50,
+   "rubric": [
+    {
+     "c": "Có ngày, giờ, địa điểm, người dự",
+     "pts": 2
+    },
+    {
+     "c": "Hai quyết định cụ thể, có người chịu trách nhiệm hoặc hạn",
+     "pts": 3
+    },
+    {
+     "c": "Giá thuê có căn cứ từ báo giá địa phương",
+     "pts": 3
+    },
+    {
+     "c": "Mục đích là việc kinh doanh, không lẫn sinh hoạt gia đình",
+     "pts": 2
+    }
+   ],
+   "model": "Minutes, quarterly shareholder meeting. January 15, 2027, 9:00 am to 1:00 pm, held at 12 Alder Court (home of Shareholder A). Present: A. Le and B. Le, all shareholders. Discussed: Q4 results against budget, and whether to add a second lead source. Decided: (1) stop the direct-mail campaign effective February 1, B. Le to cancel the contract by January 20. (2) Test a referral program with a $3,000 cap through March 31, A. Le to report results on April 5. Room rental: $450 for the half day, based on quotes from two hotels and one coworking space in the area, attached. Invoice 2027-01 paid by company transfer the same day."
+  }
+ ],
+ "cards": [
+  {
+   "id": "c1",
+   "q": "S corp tiết kiệm loại thuế nào, và ba thứ nào ăn mòn khoản đó?",
+   "a": "Tiết kiệm FICA trên phần distribution. Bị ăn mòn bởi lương hợp lý, 1.5%/$800 của California và QBI bị mất."
+  },
+  {
+   "id": "c2",
+   "q": "Có W-2 và 1099, vì sao solo 401(k) thường góp được nhiều hơn SEP?",
+   "a": "Có thêm phần nhân viên: $24,500 năm 2026 trừ những gì đã góp ở công ty. SEP chỉ có phần chủ."
+  },
+  {
+   "id": "c3",
+   "q": "Cho công ty mình thuê nhà họp: ba thứ phải có?",
+   "a": "Dưới 15 ngày, giá theo báo giá địa phương, agenda và biên bản làm đúng lúc họp."
+  },
+  {
+   "id": "c4",
+   "q": "LLC một chủ ở California giảm được bao nhiêu thuế?",
+   "a": "Không đồng nào. Mặc định thuế như Schedule C, cộng annual tax $800 (năm đầu $400 nếu bắt đầu trong 2027–2029)."
+  }
+ ],
+ "mission": {
+  "do": "Lấy lời ròng 1099 gần nhất, hoặc con số bạn nhắm tới, và điền bảng S corp ở bước 3. Làm trên giấy, 10 phút.",
+  "report": "Sau mọi chi phí còn lại bao nhiêu? Lợi nhuận phải lên mức nào thì bạn mới muốn làm?"
+ },
+ "changelog": [
+  {
+   "v": 1,
+   "date": "2026-12-31",
+   "note": "Bản đầu"
+  },
+  {
+   "v": 2,
+   "date": "2026-12-31",
+   "note": "Sửa ghi chú bảng S corp: ở mức lời $180,000, thuế CA của công ty là $1,209 (1.5%), không phải $800. Đã tính lại cả hai cột, các số trong bảng giữ nguyên.",
+   "fix": true
+  }
+ ]
+}

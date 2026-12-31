@@ -1,0 +1,422 @@
+{
+  "id": "sales-06-khach-da-nghi",
+  "subject": "sales",
+  "order": 6,
+  "module": "Bán thứ người ta sợ",
+  "title": "Bán cho người từng bị lừa: nói phần xấu trước",
+  "minutes": 15,
+  "version": 5,
+  "verified": "2026-12-31",
+  "expires": "2027-12-31",
+  "hook": "Khách hỏi: \"Chắc chắn giảm được một nửa hả em?\" Bạn đáp: \"Dạ chắc.\" Một chữ đó vừa làm hai việc: người đa nghi biết ngay bạn giống mấy người trước, và nếu đây là bán dịch vụ giảm nợ, bạn vừa bước vào vùng luật cấm.",
+  "outcome": "Sau bài này bạn làm được: nói phần xấu của một sản phẩm tài chính trong 60 giây đầu, đúng những điều luật bắt nói, theo cách làm người đa nghi ngồi lại nghe tiếp.",
+  "idea": [
+    "Người đa nghi không cứng đầu. Họ có kinh nghiệm. Ba thí nghiệm về quảng cáo cho thấy thông điệp **nói cả mặt xấu** làm tăng ý định mua, nhưng **chỉ ở nhóm hay nghi ngờ**. Người ít nghi nghe kiểu nào cũng vậy. Nói phần xấu trước: được người khó, không mất người dễ.",
+    "Bốn điều nói trước khi họ kịp hỏi: **tốn bao nhiêu, mất bao lâu, có thể tệ hơn ở đâu, và rời đi bằng cách nào**. Điều thứ tư ít ai nói và nặng nhất. Người từng bị lừa sợ bị nhốt hơn sợ mắc.",
+    "Luật liên bang (Telemarketing Sales Rule) về giảm nợ bán qua điện thoại gần như ép bạn làm đúng bài này: **không thu phí** khi chưa dàn xếp xong ít nhất một món nợ, có thoả thuận khách đã nhận, và khách đã trả ít nhất một kỳ theo thoả thuận đó. Phải nói trước về chi phí, thời gian, hại tín dụng, nguy cơ bị kiện.",
+    "California còn thêm: đưa bản tiết lộ và hợp đồng chưa ký **ít nhất ba ngày lịch trước khi khách ký**, và thương lượng bằng tiếng Việt thì **phải có bản tiếng Việt**. Đừng giấu ba ngày đó. Kẻ lừa đảo không bao giờ cho khách ba ngày."
+  ],
+  "visual": {
+    "type": "compare",
+    "title": "Người đa nghi nghe thấy gì",
+    "left": {
+      "head": "Bài làm họ chạy",
+      "items": [
+        "\"Tin em đi chị\"",
+        "\"Chắc chắn giảm 50%\"",
+        "Đợi hỏi mới nhắc tới rủi ro"
+      ]
+    },
+    "right": {
+      "head": "Bài làm họ ngồi lại",
+      "items": [
+        "\"Đừng tin em, kiểm em\"",
+        "\"Không ai hứa được con số\"",
+        "Nói rủi ro trước, bằng lời thường"
+      ]
+    },
+    "note": "Bên phải dễ bán hơn cho người khó, và cũng là bên đúng luật."
+  },
+  "example": {
+    "title": "Sáu mươi giây đầu với cô Mai",
+    "body": [
+      "Giả sử cô Mai từng đóng $2,000 cho một công ty rồi họ biến mất. Đừng kể công ty bạn tốt ra sao. Đưa cô dao để mổ bạn."
+    ],
+    "script": [
+      {
+        "who": "Cô Mai",
+        "say": "Mấy người lấy tiền trước rồi trốn chứ gì."
+      },
+      {
+        "who": "Bạn",
+        "say": "Dạ, luật cấm lấy phí trước khi dàn xếp được món nợ. Ai đòi trước, bên em hay bên nào, cô cúp máy liền."
+      },
+      {
+        "who": "Cô Mai",
+        "say": "Rồi có chắc giảm không?"
+      },
+      {
+        "who": "Bạn",
+        "say": "Dạ không ai hứa chắc được. Điểm tín dụng sẽ xuống, chủ nợ vẫn có thể gọi, có thể kiện. Có người hợp cách này, có người khai phá sản tốt hơn. Cô muốn nghe để biết mình thuộc nhóm nào không?"
+      }
+    ]
+  },
+  "steps": [
+    "Hỏi họ từng gặp chuyện gì, nghe hết, không bênh vực ngành của mình.",
+    "Nói bốn điều xấu trước: tiền, thời gian, rủi ro, đường ra.",
+    "Đưa cách kiểm bạn mà không qua bạn: đọc điều luật, tra giấy phép, đưa hợp đồng cho người nhà.",
+    "Nói rõ ai KHÔNG nên mua. Nếu là họ thì nói luôn.",
+    "Hẹn ngày đọc hợp đồng xong, không hẹn \"chốt\"."
+  ],
+  "twist": [
+    {
+      "when": "Người quá tin, ký đại",
+      "do": "Nguy hiểm ngược lại. Bắt họ nói lại phần xấu bằng lời họ. Người ký mà không hiểu là người huỷ và khiếu nại."
+    },
+    {
+      "when": "Người nhà ngồi cạnh phản đối",
+      "do": "Quay sang mời: \"Anh hỏi khó giùm chị đi.\" Người phản đối được hỏi thì hết phải la."
+    },
+    {
+      "when": "Gặp mặt trực tiếp thay vì điện thoại",
+      "do": "Quy định TSR về điện thoại có thể không áp dụng y vậy, nhưng luật California về debt settlement không phân biệt gọi hay gặp. Hỏi bộ phận tuân thủ của công ty bạn."
+    }
+  ],
+  "line": "Không hứa kết quả, không thu phí trước, không giấu rủi ro. Vượt qua thì mất giấy phép, bị kiện, và khách mất tiền thật. Bài này là kiến thức chung, không thay cho luật sư hay bộ phận tuân thủ.",
+  "evidence": {
+    "strength": "strong",
+    "finding": "Hernandez và cộng sự (2022), ba thí nghiệm: thông điệp hai mặt tăng ý định mua nhờ tăng độ tin, nhưng chỉ với người hay nghi ngờ quảng cáo. TSR (16 CFR 310.3, 310.4) và Civil Code 1788.302 quy định điều kiện thu phí, điều phải nói trước, quyền rút bất cứ lúc nào, và mốc ba ngày ở California.",
+    "limits": "Phần \"strong\" là luật hiện hành. Phần tâm lý mới có ba thí nghiệm về quảng cáo, đo ý định mua, không phải cuộc gọi bán dịch vụ tài chính. Luật có ngoại lệ và có thể đổi, kiểm lại trước khi viết kịch bản chính thức.",
+    "sources": [
+      {
+        "title": "Hernandez và cộng sự: When transparency pays off",
+        "url": "https://doi.org/10.1111/ijcs.12841",
+        "year": 2022
+      },
+      {
+        "title": "FTC: Debt Relief Services & the TSR, A Guide for Business",
+        "url": "https://www.ftc.gov/business-guidance/resources/debt-relief-services-telemarketing-sales-rule-guide-business",
+        "year": 2026
+      },
+      {
+        "title": "16 CFR 310.4 (Cornell LII)",
+        "url": "https://www.law.cornell.edu/cfr/text/16/310.4",
+        "year": 2024
+      },
+      {
+        "title": "16 CFR 310.3 (Cornell LII)",
+        "url": "https://www.law.cornell.edu/cfr/text/16/310.3",
+        "year": 2024
+      },
+      {
+        "title": "California Civil Code 1788.302",
+        "url": "https://california.public.law/codes/ca_civ_code_section_1788.302",
+        "year": 2022
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "sort",
+      "title": "Câu nào được ra khỏi miệng?",
+      "hint": "Hỏi: câu này có hứa kết quả, thu trước, hay giấu rủi ro không?",
+      "q": "Bạn bán dịch vụ debt settlement qua điện thoại cho khách ở California.",
+      "buckets": [
+        "Nói được",
+        "Không được nói"
+      ],
+      "items": [
+        {
+          "t": "\"Khách bên em ai cũng giảm được một nửa.\"",
+          "b": 1,
+          "why": "Hứa về mức giảm và tỷ lệ thành công."
+        },
+        {
+          "t": "\"Chị có thể ngưng bất cứ lúc nào, không bị phạt.\"",
+          "b": 0,
+          "why": "Đúng luật liên bang và California."
+        },
+        {
+          "t": "\"Chị đóng trước $299 phí mở hồ sơ, sau trừ lại.\"",
+          "b": 1,
+          "why": "Đổi tên không đổi bản chất. Chưa dàn xếp được món nào thì chưa được đòi hay nhận phí."
+        },
+        {
+          "t": "\"Ngưng trả nợ không ảnh hưởng gì tới tín dụng đâu.\"",
+          "b": 1,
+          "why": "Nói sai về tín dụng là một trong những điều TSR cấm đích danh."
+        },
+        {
+          "t": "\"Em gửi hợp đồng hôm nay, chị ký sớm nhất là sau ba ngày.\"",
+          "b": 0,
+          "why": "Đúng mốc ba ngày lịch của California."
+        },
+        {
+          "t": "\"Em là Khoa bên công ty Ánh Dương, em gọi để bán dịch vụ giảm nợ.\"",
+          "b": 0,
+          "why": "TSR đòi nói rõ tên người bán và mục đích bán hàng khi gọi."
+        }
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "calc",
+      "title": "\"Giảm 55%\" thật ra là bao nhiêu?",
+      "hint": "Cộng cả tiền trả chủ nợ và phí dịch vụ, rồi so với số nợ lúc vào.",
+      "q": "Giả sử khách ghi danh $30,000 tiền nợ. Mọi món đều dàn xếp được ở mức 45% số nợ ban đầu. Phí là 22% số nợ ghi danh. Quảng cáo nói \"giảm 55%\".",
+      "data": [
+        [
+          "Nợ lúc ghi danh",
+          "$30,000"
+        ],
+        [
+          "Mức dàn xếp",
+          "45%"
+        ],
+        [
+          "Phí",
+          "22% nợ ghi danh"
+        ],
+        [
+          "Quảng cáo",
+          "\"Giảm 55%\""
+        ]
+      ],
+      "fields": [
+        {
+          "label": "Trả cho chủ nợ",
+          "unit": "$",
+          "answer": 13500,
+          "tol": 1
+        },
+        {
+          "label": "Phí dịch vụ",
+          "unit": "$",
+          "answer": 6600,
+          "tol": 1
+        },
+        {
+          "label": "Khách thật sự tiết kiệm",
+          "unit": "%",
+          "answer": 33,
+          "tol": 0.2
+        }
+      ],
+      "solution": [
+        "30,000 × 45% = $13,500.",
+        "30,000 × 22% = $6,600.",
+        "Tổng trả: 13,500 + 6,600 = $20,100. Tiết kiệm: 30,000 − 20,100 = $9,900.",
+        "9,900 / 30,000 = 33%."
+      ],
+      "meaning": "Theo hướng dẫn của FTC, con số tiết kiệm phải trừ phí, và khi nói về kết quả chung phải tính cả người bỏ ngang lẫn món chưa dàn xếp. Vậy 33% vẫn là kịch bản đẹp nhất. Phần nợ được xoá còn có thể bị tính là thu nhập chịu thuế. Hãy nói 33% trước khi khách tự tính ra."
+    },
+    {
+      "id": "e4",
+      "type": "dialogue",
+      "title": "Cô Mai muốn bắt quả tang bạn",
+      "hint": "Mỗi lần cô thử, đưa cho cô thêm một cách kiểm bạn.",
+      "scene": "Cô Mai gọi lại sau khi đọc tờ rơi. Cô từng mất $2,000 cho một công ty \"giảm nợ\". Mục tiêu của bạn: cô tự đọc hợp đồng và hẹn ngày nói tiếp.",
+      "them": "Cô Mai, 61 tuổi, Garden Grove",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "say": "Hồi trước cũng có đứa nói ngọt như con vậy đó. Rồi nó lấy hai ngàn của cô.",
+          "options": [
+            {
+              "t": "Hai ngàn... Hồi đó dấu hiệu đầu tiên cô thấy là gì cô?",
+              "pts": 3,
+              "react": "Hỏi để cô đưa ra thước đo của cô. Lát nữa bạn sẽ mời cô dùng nó đo chính bạn.",
+              "next": "n2a"
+            },
+            {
+              "t": "Dạ bên con có văn phòng đàng hoàng, làm mười năm rồi. Cô muốn ghé coi không cô?",
+              "pts": 1,
+              "react": "Đứa trước chắc cũng nói có văn phòng. Bạn đang xin lòng tin bằng đúng loại bằng chứng đã lừa cô.",
+              "next": "n2b"
+            },
+            {
+              "t": "Dạ con chia buồn. Thôi $2,000 đó mình bỏ qua, giờ cô nghe chương trình mới nha?",
+              "pts": 0,
+              "react": "Cô vừa kể vết thương, bạn bảo bỏ qua. Vết thương đó chính là cuộc nói chuyện.",
+              "next": "n2b"
+            }
+          ]
+        },
+        "n2a": {
+          "say": "Nó kêu cô đóng tiền trước. Rồi gọi hoài không bắt máy.",
+          "options": [
+            {
+              "t": "Bên con thì khác, cô yên tâm. Số con đây, cô gọi lúc nào con cũng bắt máy. Cô thử liền đi.",
+              "pts": 0,
+              "react": "\"Yên tâm\" là chữ người đa nghi nghe nhiều nhất ngay trước khi mất tiền.",
+              "next": "n3"
+            },
+            {
+              "t": "Vậy cô canh con hai chỗ đó. Luật cấm thu phí khi chưa dàn xếp xong món nào. Bên con hỏi tiền trước thì cô cúp máy.",
+              "pts": 3,
+              "react": "Bạn dùng thước của cô, có luật đứng sau, và cho cô quyền bỏ đi.",
+              "next": "n3"
+            },
+            {
+              "t": "Mấy chỗ đó lừa đảo rồi cô. Giờ chính phủ siết dữ lắm, bắt được là dẹp luôn. Cô có báo họ chưa?",
+              "pts": 1,
+              "react": "Đúng hướng nhưng mơ hồ. Cô cần biết siết cái gì để tự kiểm.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n2b": {
+          "say": "Đó, nói y chang. Thôi con gửi giấy tờ gì thì gửi.",
+          "options": [
+            {
+              "t": "Dạ con gửi liền. Email cô là gì? Trong đó có đủ hết, cô rảnh lúc nào mở ra coi cũng được.",
+              "pts": 1,
+              "react": "Giấy sẽ được gửi. Không có gì làm cô mở nó ra.",
+              "next": "n3"
+            },
+            {
+              "t": "Cô đừng nghĩ vậy. Con làm việc này là để giúp bà con mình. Người Việt ai nỡ gạt người Việt, đúng không cô?",
+              "pts": 0,
+              "react": "Lấy tình đồng hương ra bảo chứng. Người trước có lẽ cũng là đồng hương.",
+              "next": "n3"
+            },
+            {
+              "t": "Dạ con gửi liền. Cô coi giùm con hai chỗ, khi nào thu phí và cách huỷ. Thiếu một chỗ thì cô bỏ luôn.",
+              "pts": 3,
+              "react": "Đổi từ xin tin sang giao việc kiểm tra. Cô có lý do để mở tờ giấy.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "say": "Rồi nói thật cô nghe: làm cái này có hại gì không?",
+          "options": [
+            {
+              "t": "Dạ có rủi ro chứ cô. Trong hợp đồng ghi đủ hết. Con gửi qua, cô đọc phần đó trước nha?",
+              "pts": 1,
+              "react": "Đẩy cho giấy tờ. Người đa nghi nghe thành \"trong đó có cái gì đó\".",
+              "next": "n4"
+            },
+            {
+              "t": "Dạ có chút xíu thôi cô, lợi nhiều hơn hại. Mấy tháng đầu hơi bất tiện, qua rồi là nhẹ. Cô lo chỗ nào?",
+              "pts": 0,
+              "react": "\"Chút xíu\" có thể là nói sai sự thật. Bị kiện không phải chút xíu.",
+              "next": "n4"
+            },
+            {
+              "t": "Dạ có. Điểm tín dụng xuống, chủ nợ có thể kiện, tiền nợ được xoá có thể bị tính thuế. Và có khi khai phá sản lại hợp hơn.",
+              "pts": 3,
+              "react": "Nói thẳng, đủ, bằng lời thường. Đây là lúc cô bắt đầu nghe bạn khác người trước.",
+              "next": "n4"
+            }
+          ]
+        },
+        "n4": {
+          "say": "Hừm. Ít ra con cũng chịu nói. Rồi giờ sao?",
+          "options": [
+            {
+              "t": "Dạ con gửi hợp đồng bản tiếng Việt. Luật cho cô ít nhất ba ngày. Cô đưa con gái đọc chung, thứ Hai 10 giờ con gọi trả lời câu hỏi.",
+              "pts": 3,
+              "react": "Bản tiếng Việt, ba ngày, người nhà, ngày giờ cụ thể. Mỗi thứ là một chỗ kẻ lừa đảo không dám cho.",
+              "next": "end"
+            },
+            {
+              "t": "Dạ giờ mình làm hồ sơ luôn, 15 phút là xong. Cô đọc số an sinh cho con nha?",
+              "pts": 0,
+              "react": "Bạn vừa kiếm được chút lòng tin rồi tiêu hết trong một câu.",
+              "next": "end"
+            },
+            {
+              "t": "Dạ cô cứ suy nghĩ, một tuần hay một tháng cũng được. Con không hối đâu. Sẵn sàng thì cô gọi con.",
+              "pts": 1,
+              "react": "Không ép là tốt, nhưng thả trôi. Cô sẽ không gọi.",
+              "next": "end"
+            }
+          ]
+        }
+      },
+      "debrief": "Bạn không xin cô Mai tin. Bạn giao cho cô bốn cái dao: luật về phí, danh sách rủi ro, bản tiếng Việt, ba ngày."
+    },
+    {
+      "id": "e5",
+      "type": "write",
+      "title": "Sáu mươi giây phần xấu",
+      "hint": "Bốn ý: tiền, thời gian, rủi ro, đường ra. Rồi nói ai không nên mua.",
+      "q": "Chọn sản phẩm bạn đang bán hoặc từng bán. Viết đoạn mở 60 giây nói phần xấu trước, bằng lời bạn thật sự dùng với một người lớn tuổi. Đọc to, nghe chỗ nào giọng mình né.",
+      "voice": true,
+      "minWords": 70,
+      "rubric": [
+        {
+          "c": "Có đủ chi phí và thời gian, là con số hoặc khoảng cụ thể",
+          "pts": 3
+        },
+        {
+          "c": "Nói ít nhất hai rủi ro thật, không dùng \"chút xíu\", \"đừng lo\"",
+          "pts": 3
+        },
+        {
+          "c": "Nói rõ cách rời đi và ai không nên mua",
+          "pts": 2
+        },
+        {
+          "c": "Đưa một cách để khách tự kiểm mà không qua bạn",
+          "pts": 2
+        }
+      ],
+      "model": "Dạ trước khi cô nghe phần hay, con nói phần dở. Bảo hiểm này $140 một tháng, đóng ít nhất 20 năm mới đúng ý nghĩa của nó. Mấy năm đầu cô nghỉ ngang thì lấy lại rất ít, có khi không có gì. Nếu cô chưa có quỹ phòng thân ba tháng thì cô khoan mua. Muốn ngưng thì cô gọi thẳng hãng, khỏi qua con. Cô lên trang của tiểu bang gõ số giấy phép của con, con đọc số ngay bây giờ."
+    }
+  ],
+  "cards": [
+    {
+      "id": "c1",
+      "q": "Khách hỏi \"chắc chắn giảm được không?\" Trả lời sao để vừa thật vừa giữ khách?",
+      "a": "\"Dạ không ai hứa chắc được. Em nói cho chị nghe lúc nào nó không được, rồi chị xem mình thuộc nhóm nào.\""
+    },
+    {
+      "id": "c2",
+      "q": "Khi nào công ty giảm nợ bán qua điện thoại được thu phí?",
+      "a": "Khi đã dàn xếp ít nhất một món, khách đã nhận thoả thuận, và đã trả ít nhất một kỳ theo thoả thuận đó."
+    },
+    {
+      "id": "c3",
+      "q": "Ở California, mốc ba ngày của debt settlement tính ra sao, dùng nó để bán thế nào?",
+      "a": "Khách nhận tiết lộ và hợp đồng chưa ký ít nhất ba ngày lịch trước khi ký. Khoe nó ra: kẻ lừa đảo không cho ba ngày."
+    },
+    {
+      "id": "c4",
+      "q": "Nói phần xấu trước giúp nhất với ai?",
+      "a": "Người hay nghi ngờ. Trong thí nghiệm, người ít nghi phản ứng như nhau với cả hai kiểu, nên bạn không mất họ."
+    }
+  ],
+  "mission": {
+    "do": "Trong một cuộc nói chuyện bán hoặc thuyết phục hôm nay, tự nói ra điểm yếu lớn nhất của đề nghị trước khi người kia hỏi.",
+    "report": "Họ phản ứng ra sao trong 10 giây sau đó? Họ hỏi thêm hay lùi lại?"
+  },
+  "changelog": [
+    {
+      "v": 1,
+      "date": "2026-12-31",
+      "note": "Bản đầu."
+    },
+    {
+      "date": "2026-12-31",
+      "note": "Bớt một bài luyện trùng; thêm yêu cầu nói rõ người bán và mục đích cuộc gọi."
+    },
+    {
+      "v": 3,
+      "date": "2026-12-31",
+      "note": "Viết lại câu nhiễu cho dài và hợp lý ngang câu hay, để không đoán được theo độ dài."
+    },
+    {
+      "v": 4,
+      "date": "2026-12-31",
+      "note": "Thêm câu hỏi dở làm nhiễu, để không đoán được theo dấu hỏi."
+    },
+    {
+      "v": 5,
+      "date": "2026-12-31",
+      "note": "Câu dở viết như lời người khá nghề, để không đoán được theo hình thức."
+    }
+  ]
+}

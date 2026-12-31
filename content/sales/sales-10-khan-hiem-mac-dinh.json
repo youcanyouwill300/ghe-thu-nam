@@ -1,0 +1,443 @@
+{
+  "id": "sales-10-khan-hiem-mac-dinh",
+  "subject": "sales",
+  "order": 10,
+  "module": "Thế trận nâng cao",
+  "title": "Khan hiếm, sợ mất, mặc định: dùng sao, đỡ sao",
+  "minutes": 15,
+  "version": 7,
+  "verified": "2026-12-31",
+  "hook": "\"Ưu đãi hết hạn lúc nửa đêm.\" Sáng hôm sau bạn mở lại trang, đồng hồ đếm ngược lại từ 24 giờ. Còn chiêu \"đánh vào nỗi sợ mất\" mà khoá bán hàng nào cũng dạy? Gộp 93 nghiên cứu về lời khuyên phòng bệnh, chênh lệch gần bằng không, và nghiêng về phía ngược lại.",
+  "outcome": "Sau bài này bạn làm được: xếp hạng ba chiêu theo bằng chứng thật, dùng mặc định một cách ngay thẳng, và hỏi ba câu gỡ áp lực khi người khác dùng chúng lên bạn.",
+  "idea": [
+    "**Mặc định** êm nhất và có số liệu đẹp nhất. Một tổng hợp 58 nghiên cứu, 73,675 người: lựa chọn đặt sẵn được giữ lại nhiều hơn hẳn, d = 0.68. Trong hội thoại: \"Em để sẵn thứ Năm 10 giờ, không tiện thì chị đổi.\"",
+    "**Khan hiếm** kén chỗ. Tổng hợp 131 nghiên cứu cho thấy loại nào hợp hàng nào: \"nhiều người đang mua\" hợp với đồ thực dụng, \"số lượng có hạn\" hợp với trải nghiệm, \"có thời hạn\" hợp với món phải cân nhắc nhiều. Điều kiện để dùng: **nó phải thật**.",
+    "**Sợ mất** bị thổi phồng. Trong thông điệp phòng bệnh, so nói cái được với nói cái mất, chênh lệch chỉ r = .03, nghiêng về **cái được**. Bán hàng có thể khác, nhưng đừng xây cả bài nói trên nỗi sợ.",
+    "Đỡ đòn: áp lực thời gian chỉ sống khi bạn **chưa hỏi gì**. Ba câu: Mai thì cái gì thật sự đổi? Không có hạn thì mình có mua không? Ai đặt sẵn ô này, và lợi cho ai?"
+  ],
+  "visual": {
+    "type": "bars",
+    "title": "Cùng một thước (d), ba độ mạnh",
+    "unit": "",
+    "rows": [
+      {
+        "label": "Đặt mặc định (58 nghiên cứu)",
+        "value": 0.68,
+        "hot": true
+      },
+      {
+        "label": "Các kiểu \"cú hích\" gộp chung",
+        "value": 0.45
+      },
+      {
+        "label": "Nói cái được thay vì cái mất",
+        "value": 0.06
+      }
+    ],
+    "note": "0.06 quy đổi từ r = .03. Con số 0.45 đang bị phản bác, xem phần căn cứ."
+  },
+  "example": {
+    "title": "Cùng một tuần cuối tháng, hai cách nói",
+    "body": [
+      "Giả sử bên bạn đổi bảng phí từ mùng 1, chuyện có thật. Cách dưới đây dùng cả ba món mà chị Oanh kiểm được từng chữ."
+    ],
+    "script": [
+      {
+        "who": "Bạn",
+        "say": "Mùng 1 phí đổi từ $300 lên $340, em gửi chị thông báo. Nếu chị vẫn đang cân nhắc thì đừng vì $40 mà ký vội."
+      },
+      {
+        "who": "Chị Oanh",
+        "say": "Ừ, chị cũng tính làm mà chưa có lúc nào ngồi xuống."
+      },
+      {
+        "who": "Bạn",
+        "say": "Vậy em để sẵn tối mai 7 giờ mình đọc chung. Không tiện chị nhắn đổi giờ, còn không muốn làm thì nhắn \"thôi\" là xong."
+      }
+    ]
+  },
+  "steps": [
+    "Muốn người ta làm gì, đề nghị sẵn một phương án cụ thể và nói rõ cách đổi.",
+    "Có hạn thật thì nói hạn, lý do của hạn, và điều gì xảy ra sau đó. Đưa giấy tờ.",
+    "Nói cái giá của việc chờ bằng con số của khách, không bằng tính từ.",
+    "Khi bị ép: hỏi \"sáng mai tôi gọi thì cái gì đổi?\", nghe hết, rồi đứng dậy.",
+    "Đặt luật cho mình: món trên $500 thì ngủ một đêm."
+  ],
+  "twist": [
+    {
+      "when": "Người đa nghi",
+      "do": "Bỏ hẳn khan hiếm, kể cả thật. Hoặc nói ngược: \"Hạn này có thật, nhưng em thà chị trễ hạn còn hơn ký mà chưa chắc.\""
+    },
+    {
+      "when": "Người đàm phán giỏi dùng hạn chót ép bạn",
+      "do": "Tách hạn khỏi giá: \"Tối nay tôi trả lời được về phạm vi. Về giá thì cần tới thứ Tư.\" Hạn thật có lý do đi kèm, hạn giả thì vòng vo."
+    },
+    {
+      "when": "Ba mẹ lớn tuổi",
+      "do": "Đừng cài mặc định rồi im. \"Con đặt lịch khám rồi\" là lấy quyền của họ. Nói: \"Con giữ chỗ thứ Tư 10 giờ, ba muốn đổi thì con gọi lại.\""
+    }
+  ],
+  "line": "Hạn giả, hàng giả hết, ô đánh dấu sẵn để giấu phí là lừa dối, và FTC đã nêu đồng hồ đếm ngược giả trong báo cáo về dark patterns. Câu tự kiểm: nếu khách biết hết cách mình sắp đặt, họ có giận không?",
+  "evidence": {
+    "strength": "moderate",
+    "finding": "Jachimowicz (2019), 58 nghiên cứu: mặc định có d = 0.68. Barton (2022), 131 nghiên cứu: loại khan hiếm hiệu quả nhất tuỳ loại sản phẩm. O'Keefe và Jensen (2007), 93 nghiên cứu: trong thông điệp phòng bệnh, nói cái được nhỉnh hơn nói cái mất, r = .03.",
+    "limits": "Hiệu ứng mặc định dao động lớn, hai nghiên cứu còn ra ngược. Tổng hợp về nudge nói chung (d = 0.45) bị Maier và cộng sự (2022) phản bác: hết bằng chứng sau khi trừ thiên lệch xuất bản. Số liệu sợ mất là về sức khoẻ, chưa phải bán hàng.",
+    "sources": [
+      {
+        "title": "Jachimowicz và cộng sự: When and why defaults influence decisions (tóm tắt)",
+        "url": "https://ideas.repec.org/a/cup/bpubpo/v3y2019i02p159-186_00.html",
+        "year": 2019
+      },
+      {
+        "title": "Barton, Zlatevska & Oppewal: Scarcity tactics in marketing (tóm tắt)",
+        "url": "https://econpapers.repec.org/RePEc:eee:jouret:v:98:y:2022:i:4:p:741-758",
+        "year": 2022
+      },
+      {
+        "title": "O'Keefe & Jensen: Gain-framed and loss-framed messages",
+        "url": "https://europepmc.org/article/MED/17934940",
+        "year": 2007
+      },
+      {
+        "title": "Mertens và cộng sự: The effectiveness of nudging",
+        "url": "https://europepmc.org/article/MED/34983836",
+        "year": 2022
+      },
+      {
+        "title": "Maier và cộng sự: No evidence for nudging after adjusting for publication bias",
+        "url": "https://europepmc.org/article/MED/35858389",
+        "year": 2022
+      },
+      {
+        "title": "FTC: báo cáo về dark patterns",
+        "url": "https://www.ftc.gov/news-events/news/press-releases/2022/09/ftc-report-shows-rise-sophisticated-dark-patterns-designed-trick-trap-consumers",
+        "year": 2022
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "sort",
+      "title": "Thật hay dàn cảnh?",
+      "hint": "Hỏi: khách kiểm được không, và biết hết thì có giận không?",
+      "q": "Bạn sẽ dùng câu nào, bỏ câu nào?",
+      "buckets": [
+        "Dùng được",
+        "Dàn cảnh, bỏ"
+      ],
+      "items": [
+        {
+          "t": "\"Lớp có 12 chỗ vì phòng chỉ có 12 ghế, còn 3.\"",
+          "b": 0,
+          "why": "Có lý do vật lý, đếm được."
+        },
+        {
+          "t": "\"Chỉ còn 2 suất!\" cho một file PDF tải về",
+          "b": 1,
+          "why": "File không bao giờ hết."
+        },
+        {
+          "t": "\"Em để sẵn lịch 3 giờ, chị nhắn nếu muốn đổi.\"",
+          "b": 0,
+          "why": "Mặc định nói ra rõ ràng, đổi bằng một tin nhắn."
+        },
+        {
+          "t": "Đánh dấu sẵn ô \"bảo hiểm thêm $19/tháng\", chữ nhỏ",
+          "b": 1,
+          "why": "Cũng là mặc định, nhưng sống nhờ khách không thấy."
+        },
+        {
+          "t": "\"Lãi suất này hãng cập nhật thứ Sáu, sau đó có thể lên hoặc xuống.\"",
+          "b": 0,
+          "why": "Nói cả hai chiều. Khách biết chờ có thể có lợi."
+        },
+        {
+          "t": "\"Sếp em chỉ duyệt giá này tới 5 giờ chiều nay\" (sáng mai vẫn giá đó)",
+          "b": 1,
+          "why": "Bạn vừa dạy khách không tin hạn nào của bạn nữa."
+        }
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "calc",
+      "title": "Ngủ một đêm tốn bao nhiêu?",
+      "hint": "Tính thiệt hại kỳ vọng của mỗi lựa chọn, rồi so.",
+      "q": "Khoá học $3,000, \"giảm còn $2,400 nếu ký hôm nay\". Giả sử: ký hôm nay thì 30% khả năng bạn hối hận và mất trắng $2,400. Chờ một ngày để hỏi hai học viên cũ: khả năng hối hận còn 10%, nhưng 30% khả năng mất giá giảm (phải trả $3,000).",
+      "data": [
+        [
+          "Giá hôm nay",
+          "$2,400"
+        ],
+        [
+          "Giá thường",
+          "$3,000"
+        ],
+        [
+          "Hối hận nếu ký ngay",
+          "30%"
+        ],
+        [
+          "Hối hận nếu chờ",
+          "10%"
+        ],
+        [
+          "Khả năng mất giá giảm",
+          "30%"
+        ]
+      ],
+      "fields": [
+        {
+          "label": "Thiệt hại kỳ vọng nếu ký ngay",
+          "unit": "$",
+          "answer": 720,
+          "tol": 1
+        },
+        {
+          "label": "Tiền trả thêm kỳ vọng nếu chờ",
+          "unit": "$",
+          "answer": 180,
+          "tol": 1
+        },
+        {
+          "label": "Tổng thiệt hại kỳ vọng nếu chờ",
+          "unit": "$",
+          "answer": 438,
+          "tol": 1
+        }
+      ],
+      "solution": [
+        "Ký ngay: 30% × 2,400 = $720.",
+        "Trả thêm: 30% × 600 = $180.",
+        "Giá trung bình khi chờ: 70% × 2,400 + 30% × 3,000 = $2,580. Hối hận: 10% × 2,580 = $258.",
+        "Tổng khi chờ: 180 + 258 = $438."
+      ],
+      "meaning": "Theo giả sử này, một đêm ngủ và hai cú điện thoại đáng $282. Người bán chỉ cho bạn thấy $600 sắp mất, không nhắc $720 đang treo trên đầu."
+    },
+    {
+      "id": "e4",
+      "type": "choice",
+      "title": "Đặt mặc định cho khách bận",
+      "hint": "Mặc định tốt: nói ra rõ, có lợi cho họ, đổi dễ.",
+      "passage": "Chị Phượng muốn làm hồ sơ nhưng lỡ hẹn hai lần vì con nhỏ. Bạn muốn giúp chị tiến lên.",
+      "q": "Cách nào vừa có lực vừa ngay thẳng?",
+      "options": [
+        {
+          "t": "\"Em để sẵn thứ Tư 1 giờ, lúc bé ngủ trưa. Sáng đó em nhắn, chị trả lời số 2 là dời.\"",
+          "ok": true,
+          "why": "Có lợi cho chị, gắn vào nhịp sống thật, đổi bằng một ký tự."
+        },
+        {
+          "t": "\"Em làm luôn hồ sơ cho chị rồi, chị không trả lời thì thứ Sáu em nộp nha chị.\"",
+          "ok": false,
+          "why": "Lấy im lặng làm chữ ký. Mặc định kiểu này là làm thay quyền của chị."
+        },
+        {
+          "t": "\"Chị lỡ hẹn hai lần rồi, lần này nữa là em phải nhường suất cho người khác đó.\"",
+          "ok": false,
+          "why": "Nếu suất đó không có thật thì là nói dối. Có thật thì chị vẫn không rảnh thêm giờ nào."
+        },
+        {
+          "t": "\"Chị cứ thoải mái, khi nào bé lớn chút chị rảnh thì nhắn em một tiếng nha chị.\"",
+          "ok": false,
+          "why": "Tử tế và không giúp gì. Mặc định của người bận là không có gì xảy ra."
+        }
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "write",
+      "title": "Luật chống ép của riêng bạn",
+      "hint": "Luật tốt có con số và đọc lên được trước mặt người bán.",
+      "q": "Nhớ lại một lần bạn mua hoặc nhận lời vì bị giục. Viết: chiêu nào đã chạy (khan hiếm, sợ mất, mặc định), câu hỏi nào đáng lẽ gỡ được nó, và một câu luật cá nhân bằng tiếng Việt lẫn tiếng Anh để dùng từ nay.",
+      "voice": false,
+      "minWords": 45,
+      "rubric": [
+        {
+          "c": "Gọi đúng tên chiêu và chỉ ra nó nằm ở câu/chi tiết nào",
+          "pts": 3
+        },
+        {
+          "c": "Câu hỏi gỡ nhắm vào điều kiểm được",
+          "pts": 3
+        },
+        {
+          "c": "Luật cá nhân có ngưỡng cụ thể (số tiền, số giờ)",
+          "pts": 2
+        },
+        {
+          "c": "Có cả bản tiếng Anh nói ra được tự nhiên",
+          "pts": 2
+        }
+      ],
+      "model": "Tôi ký hợp đồng thay cửa sổ vì \"tuần này miễn phí lắp đặt\". Chiêu: khan hiếm thời gian, cộng mặc định (giấy điền sẵn gói trả góp). Câu hỏi gỡ: \"Tuần sau tiền lắp đặt là bao nhiêu, và trả thẳng thì giá khác sao?\" Luật: món nào trên $1,000 cho căn nhà thì hai vợ chồng đọc ở nhà. \"We don't sign home projects over a thousand dollars on the spot. Email it to me and you'll have an answer by tomorrow noon.\""
+    },
+    {
+      "id": "e5",
+      "type": "dialogue",
+      "title": "Ngồi ghế bên kia: phòng bán xe",
+      "hint": "Tách hạn khỏi giá. Bắt họ nói cái gì đổi vào sáng mai.",
+      "scene": "You are buying a used family car listed at $18,900. You like it. You planned to check one more car tomorrow. The salesman just \"talked to his manager\".",
+      "them": "Rick, nhân viên bán xe",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "say": "OK, I got you $17,900. But my manager says it's today only.",
+          "options": [
+            {
+              "t": "Thanks. What changes about this car at 9 a.m. tomorrow?",
+              "pts": 3,
+              "react": "(Sáng mai chiếc xe này khác gì?) Một câu lịch sự buộc cái hạn phải tự chứng minh.",
+              "next": "n2a"
+            },
+            {
+              "t": "That's $1,000 off, a real drop. Can I call my wife and see if she's good with it?",
+              "pts": 1,
+              "react": "Bạn vừa chuyển cái hạn của Rick về nhà. Giờ nó thành áp lực giữa hai vợ chồng.",
+              "next": "n2b"
+            },
+            {
+              "t": "That's a pressure tactic, and we both know it. I've bought cars before. Can we skip that part?",
+              "pts": 1,
+              "react": "Có thể đúng, nhưng giờ Rick phải giữ thể diện. Bạn mất người có thể gọi cho bạn sáng mai.",
+              "next": "n2b"
+            }
+          ]
+        },
+        "n2a": {
+          "say": "Well... the price is a month-end thing. And I've got another couple coming tonight.",
+          "options": [
+            {
+              "t": "Another couple tonight? Then let's do the paperwork at $17,900. Where do I sign?",
+              "pts": 0,
+              "react": "Hai người bạn chưa từng thấy vừa đẩy bạn vào bàn ký.",
+              "next": "n3"
+            },
+            {
+              "t": "Then it may sell, and that's fine. We have a rule: we sleep on anything over five hundred. If it's here at nine, will you honor $17,900 in writing?",
+              "pts": 3,
+              "react": "(Bán thì thôi. Nhà tôi có luật: trên $500 thì ngủ một đêm.) Chịu mất được thì hạn chót hết tác dụng. Luật riêng thì không ai cãi được, và bạn còn xin giá bằng chữ.",
+              "next": "n3"
+            },
+            {
+              "t": "You get your month-end sale, I get the car tonight. Can you do $17,500 if I sign now?",
+              "pts": 2,
+              "react": "Ít nhất bạn bắt cái hạn trả tiền cho bạn. Nhưng bạn vẫn chưa xem chiếc xe thứ hai.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n2b": {
+          "say": "Look, I'm trying to help you here. This price is gone tonight.",
+          "options": [
+            {
+              "t": "I hear you. Throw in floor mats and I'll sign tonight. Can you do that for me?",
+              "pts": 0,
+              "react": "Đổi một đêm suy nghĩ về $17,900 lấy bộ thảm $60.",
+              "next": "n3"
+            },
+            {
+              "t": "Sorry, I put that on my wife, but it's my rule. Anything over five hundred, we sleep on it. If it's a yes, I'll call you at nine.",
+              "pts": 3,
+              "react": "(Luật của tôi: trên $500 thì ngủ một đêm.) Rút áp lực ra khỏi hai vợ chồng, đặt vào một cái luật có sẵn. Có giờ hẹn thật.",
+              "next": "n3"
+            },
+            {
+              "t": "It feels rushed. I like the car, but this is too fast for me. Could we slow down a little?",
+              "pts": 1,
+              "react": "(Thấy gấp quá.) Nói cảm giác thì Rick sẽ xoa dịu cảm giác. Nói luật thì hết chỗ cãi.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "say": "Alright. I can hold it till tomorrow with a $500 deposit.",
+          "options": [
+            {
+              "t": "Sure, here's my card. Five hundred holds the car till tomorrow, right? I'll see you at nine.",
+              "pts": 0,
+              "react": "Chưa hỏi có hoàn không. Sáng mai $500 đó sẽ lên tiếng giùm Rick.",
+              "next": "end"
+            },
+            {
+              "t": "No deposits. Thank you for your time. If it's still here tomorrow, I may come by.",
+              "pts": 2,
+              "react": "An toàn. Hơi phí: cọc hoàn được đủ là giữ chỗ miễn phí.",
+              "next": "end"
+            },
+            {
+              "t": "Is it fully refundable, and is that written on the receipt? If yes, OK. If not, I'll take my chances.",
+              "pts": 3,
+              "react": "(Có hoàn đủ và ghi trên biên lai không?) Biến tiền cọc từ cái móc thành quyền chọn. Không có chữ thì đi.",
+              "next": "end"
+            }
+          ]
+        }
+      },
+      "debrief": "Cái hạn \"today only\" dời được sang ngày mai chỉ vì bạn chịu để chiếc xe bán mất. Hạn giả cần bạn đừng hỏi và đừng đứng dậy. Luật viết sẵn ở nhà là để dùng ở đây, lúc không có thời gian nghĩ."
+    }
+  ],
+  "cards": [
+    {
+      "id": "c1",
+      "q": "Bạn muốn khách bận chịu hẹn. Nói câu nào thay cho \"khi nào chị rảnh?\"",
+      "a": "Đặt sẵn một giờ cụ thể và cách đổi dễ: \"Em để thứ Tư 1 giờ, chị nhắn nếu muốn đổi.\""
+    },
+    {
+      "id": "c2",
+      "q": "\"Giá này hết hôm nay thôi.\" Hỏi lại câu gì?",
+      "a": "\"Sáng mai thì cái gì thay đổi?\" Hạn thật có lý do. Hạn giả sẽ vòng vo."
+    },
+    {
+      "id": "c3",
+      "q": "Đồng nghiệp bảo \"cứ đánh vào nỗi sợ mất là chốt\". Bạn đáp gì có căn cứ?",
+      "a": "Trong 93 nghiên cứu thông điệp phòng bệnh, chênh lệch chỉ r = .03 và nghiêng về nói cái được."
+    },
+    {
+      "id": "c4",
+      "q": "Khi nào mặc định thành gài bẫy?",
+      "a": "Khi nó chỉ chạy nhờ người ta không thấy, hoặc lợi cho người đặt mà khó đổi."
+    }
+  ],
+  "mission": {
+    "do": "Hôm nay thay một câu hỏi mở (\"khi nào rảnh?\") bằng một đề nghị đặt sẵn kèm cách đổi dễ.",
+    "report": "Họ nhận, đổi, hay từ chối? Nhanh hơn mọi khi không?"
+  },
+  "changelog": [
+    {
+      "v": 1,
+      "date": "2026-12-31",
+      "note": "Bản đầu."
+    },
+    {
+      "date": "2026-12-31",
+      "note": "Bớt một bài luyện trùng ý."
+    },
+    {
+      "v": 3,
+      "date": "2026-12-31",
+      "note": "Viết luật chống ép trước, rồi mới vào phòng bán xe: có luật trong tay thì cuộc nói chuyện cuối bài thành chỗ thử nó."
+    },
+    {
+      "v": 4,
+      "date": "2026-12-31",
+      "note": "Câu \"nhà tôi có luật\" giờ nằm ở nhánh đi đúng, để người chọn tốt cũng gặp. Lời bàn cuối khớp với những gì xảy ra trong hội thoại."
+    },
+    {
+      "v": 5,
+      "date": "2026-12-31",
+      "note": "Viết lại câu nhiễu cho dài và hợp lý ngang câu hay, để không đoán được theo độ dài."
+    },
+    {
+      "v": 6,
+      "date": "2026-12-31",
+      "note": "Thêm câu hỏi dở làm nhiễu, để không đoán được theo dấu hỏi."
+    },
+    {
+      "v": 7,
+      "date": "2026-12-31",
+      "note": "Câu dở viết như lời người khá nghề, để không đoán được theo hình thức."
+    }
+  ]
+}

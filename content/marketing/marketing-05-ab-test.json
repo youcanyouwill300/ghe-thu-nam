@@ -1,0 +1,270 @@
+{
+  "id": "marketing-05-ab-test",
+  "subject": "marketing",
+  "order": 5,
+  "module": "Chẩn đoán và đo cho đúng",
+  "title": "A/B test: ngó sớm là tự lừa mình",
+  "minutes": 16,
+  "version": 2,
+  "verified": "2026-12-31",
+  "hook": "Linh Số chạy mô phỏng 20,000 A/B test trên máy, trong đó hai bản A và B giống hệt nhau. Ngày nào cũng mở ra xem, thấy 'có ý nghĩa thống kê' là dừng. Kết quả: 22% số test tìm ra 'người thắng'. Giữa hai thứ y như nhau.",
+  "outcome": "Sau bài này bạn làm được: tính trong một phút một test cần bao nhiêu người và bao nhiêu ngày, rồi quyết định có đáng chạy hay không trước khi tốn tiền.",
+  "idea": [
+    "'95% chắc chắn' chỉ đúng nếu bạn **nhìn đúng một lần, ở cỡ mẫu đã định trước**. Mỗi lần ngó là thêm một lần tung đồng xu. Ngó đủ nhiều thì may rủi sẽ giả làm chiến thắng.",
+    "Công thức nhẩm: mỗi bên cần khoảng **n = 16 × p × (1 − p) ÷ δ²**. p là tỷ lệ hiện tại, δ là chênh lệch tuyệt đối nhỏ nhất bạn muốn bắt được. CVR 5%, muốn thấy được mức 6%: 16 × 0.05 × 0.95 ÷ 0.01² = 7,600 người mỗi bên.",
+    "Hệ quả ít ai muốn nghe: **muốn thấy chênh lệch nhỏ đi một nửa thì cần gấp bốn người**. Tài khoản nhỏ mà test màu nút là phí thời gian. Hãy test thứ đủ to để tạo chênh lệch to: lời mời, đối tượng, câu mở đầu, độ dài form.",
+    "Thêm một bẫy: bản thắng ở test nhỏ gần như luôn thắng **ít hơn** con số bạn thấy. Bạn chọn nó một phần vì nó may."
+  ],
+  "visual": {
+    "type": "bars",
+    "title": "A và B giống hệt nhau: bao nhiêu % test báo 'có người thắng'?",
+    "unit": "%",
+    "rows": [
+      {
+        "label": "Nhìn một lần, đúng ngày 14",
+        "value": 5.4
+      },
+      {
+        "label": "Ngó mỗi ngày, thấy là dừng",
+        "value": 21.9,
+        "hot": true
+      }
+    ],
+    "note": "Mô phỏng của Linh Số: 20,000 test, CVR thật 5% cả hai bên, 100 người mỗi bên mỗi ngày, 14 ngày, ngưỡng 95%."
+  },
+  "example": {
+    "title": "'Bản B hơn 30%!' Thật không?",
+    "body": [
+      "Giả sử bản A: 800 người vào, 40 lead, 5.0%. Bản B: 800 người, 52 lead, 6.5%. Hơn 30%, ai cũng muốn chọn B.",
+      "Tính độ lệch: tỷ lệ gộp 5.75%, sai số chuẩn của chênh lệch khoảng 1.16 điểm. Chênh lệch 1.5 điểm chia 1.16 ra **z = 1.29**. Cần 1.96 mới qua mốc 95%. Kết quả này hoàn toàn có thể do may.",
+      "Quyết định đúng: đừng nói 'B thắng'. Nói 'B có vẻ hứa hẹn, cần khoảng 3,800 người mỗi bên mới biết với mức chênh này'. Nếu B không tốn thêm gì thì dùng B cũng được, nhưng đừng xây chiến lược năm sau lên nó."
+    ]
+  },
+  "steps": [
+    "Viết giả thuyết: 'Vì ___, đổi ___ sẽ làm ___ tăng từ p lên p + δ.'",
+    "Chọn δ là mức mà nếu đạt thì bạn thật sự sẽ hành động khác.",
+    "Tính n, chia cho số người mỗi ngày. Ra hơn 4 tuần thì đổi sang thử thứ to hơn hoặc đo ở khâu trên của phễu.",
+    "Chia người ngẫu nhiên. Trên Meta dùng công cụ A/B test, đừng tự bật tắt hai ad set.",
+    "Ghi ngày kết thúc lên lịch. Trước ngày đó chỉ xem có hỏng hóc gì không, không xem ai thắng.",
+    "Ghi kết quả vào sổ test, kể cả test thua. Đặc biệt là test thua."
+  ],
+  "twist": [
+    {
+      "when": "Mỗi tháng chỉ có vài chục lead",
+      "do": "Bỏ A/B. Làm kiểu trước/sau với thay đổi thật lớn, và nghe 10 cuộc gọi. Mười cuộc gọi dạy bạn nhiều hơn 60 lead chia đôi."
+    },
+    {
+      "when": "Sếp hỏi mỗi ngày 'bên nào thắng rồi?'",
+      "do": "Đưa ngày, đừng đưa số: 'Test khoá sổ thứ Sáu tuần sau. Trước đó em chỉ báo nếu có gì hỏng.' Mỗi lần đưa số sớm là mời ông ấy dừng sớm."
+    },
+    {
+      "when": "Bản mới thật sự gây hại",
+      "do": "Được dừng sớm, nếu bạn định trước ngưỡng dừng vì hại (ví dụ lead giảm quá nửa sau 3 ngày). Quy tắc viết trước thì không phải là ngó."
+    }
+  ],
+  "line": "Test 20 thứ rồi chỉ khoe thứ 'thắng' là nói dối bằng số thật: với ngưỡng 95%, trung bình cứ 20 thứ vô dụng thì một thứ trông như có tác dụng. Khoe thì khoe cả mẫu số.",
+  "evidence": {
+    "strength": "strong",
+    "finding": "Evan Miller tính rằng dừng test ngay khi thấy có ý nghĩa có thể đẩy tỷ lệ báo động giả lên 26.1% trong trường hợp xấu gần nhất, và đưa ra công thức nhẩm n = 16σ²/δ². Meta cũng khuyên không test kiểu tự bật tắt, vì đối tượng có thể chồng lên nhau và kết quả không đáng tin.",
+    "limits": "Trang của Miller là bài giải thích toán, không phải nghiên cứu thực địa, nhưng toán học ở đây không có tranh cãi. Công thức nhẩm ngầm định độ tin cậy 95% và khả năng bắt được khoảng 80%. Có các cách test tuần tự cho phép xem giữa chừng, với cái giá là cần nhiều người hơn.",
+    "sources": [
+      {
+        "title": "Evan Miller: How Not To Run an A/B Test",
+        "url": "https://www.evanmiller.org/how-not-to-run-an-ab-test.html",
+        "year": 2010
+      },
+      {
+        "title": "Meta Business Help: About A/B testing for Meta Ads",
+        "url": "https://www.facebook.com/business/help/1738164643098669",
+        "year": 2026
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "e2",
+      "type": "write",
+      "title": "Ngày thứ 5, B đang dẫn",
+      "hint": "Lỡ nhìn chưa làm hỏng test. Hành động theo cái nhìn đó mới làm hỏng, kể cả khi chỉ chia lại 80/20.",
+      "q": "Test định chạy 14 ngày. Ngày thứ 5, mới được hơn một phần ba số người đã định, công cụ báo B hơn A với độ tin cậy 96%. Khách hàng thấy màn hình và nhắn: 'Thắng rồi kìa, chuyển hết qua B đi!' Trả lời trong 2–3 câu: bạn quyết gì, vì sao, và ngày nào chốt.",
+      "minWords": 20,
+      "rubric": [
+        {
+          "c": "Quyết định rõ: chạy tiếp như kế hoạch, không chuyển và không đổi tỷ lệ chia giữa chừng",
+          "pts": 3
+        },
+        {
+          "c": "Nói được vì sao 96% hôm nay chưa đủ: đây là nhìn sớm, chưa tới số người đã định",
+          "pts": 3
+        },
+        {
+          "c": "Có ngày chốt, và báo trước là B có thể tụt lại",
+          "pts": 2
+        },
+        {
+          "c": "Khách hiểu ngay, không cần biết thống kê",
+          "pts": 2
+        }
+      ],
+      "model": "Mình chưa chuyển anh nhé, ngày 14 khoá sổ rồi quyết một lần. B đang dẫn, nhưng mới hơn một phần ba số người. Nhìn sớm thế này thì hai bản giống hệt nhau cũng hay có lúc một bên vượt lên, nên B có thể tụt lại. Nếu B tốt thật, 9 ngày nữa nó vẫn tốt."
+    },
+    {
+      "id": "e1",
+      "type": "calc",
+      "title": "Test này mất bao lâu?",
+      "hint": "n = 16 × p × (1 − p) ÷ δ². Đổi phần trăm ra số thập phân trước.",
+      "q": "Trang đích có CVR 5%, mỗi ngày 400 người vào, chia đều hai bản. Tính số người mỗi bên và số ngày cho hai mục tiêu: bắt được mức 7%, và bắt được mức 5.5%.",
+      "data": [
+        [
+          "CVR hiện tại",
+          "5%"
+        ],
+        [
+          "Người mỗi ngày (cả hai bản)",
+          "400"
+        ],
+        [
+          "Mục tiêu 1",
+          "5% → 7%"
+        ],
+        [
+          "Mục tiêu 2",
+          "5% → 5.5%"
+        ]
+      ],
+      "fields": [
+        {
+          "label": "Người mỗi bên, mục tiêu 1",
+          "unit": "người",
+          "answer": 1900,
+          "tol": 10
+        },
+        {
+          "label": "Số ngày, mục tiêu 1",
+          "unit": "ngày",
+          "answer": 9.5,
+          "tol": 0.6
+        },
+        {
+          "label": "Người mỗi bên, mục tiêu 2",
+          "unit": "người",
+          "answer": 30400,
+          "tol": 100
+        },
+        {
+          "label": "Số ngày, mục tiêu 2",
+          "unit": "ngày",
+          "answer": 152,
+          "tol": 1
+        }
+      ],
+      "solution": [
+        "p(1 − p) = 0.05 × 0.95 = 0.0475. Nhân 16 = 0.76.",
+        "Mục tiêu 1: 0.76 / 0.02² = 0.76 / 0.0004 = 1,900. Mỗi bên 200 người/ngày, 9.5 ngày. Làm tròn lên 14 để đủ hai cuối tuần.",
+        "Mục tiêu 2: 0.76 / 0.005² = 0.76 / 0.000025 = 30,400. Chia 200 = 152 ngày."
+      ],
+      "meaning": "Chênh lệch nhỏ đi 4 lần, số người gấp 16 lần. Năm tháng để biết một thay đổi rất nhỏ có tác dụng hay không: đừng chạy. Tìm một ý tưởng táo bạo hơn."
+    },
+    {
+      "id": "e4",
+      "type": "spot",
+      "title": "Báo cáo test của agency",
+      "hint": "Kiểm ba thứ: chia ngẫu nhiên không, dừng khi nào, đo ở đâu.",
+      "q": "Tìm 4 chỗ làm kết quả này không đáng tin.",
+      "parts": [
+        {
+          "t": "Chúng tôi so tiêu đề mới với tiêu đề cũ. "
+        },
+        {
+          "t": "Tiêu đề cũ chạy tuần đầu tháng, tiêu đề mới chạy tuần cuối tháng. ",
+          "hit": true,
+          "why": "Hai khoảng thời gian khác nhau. Có thể là do kỳ lương, không phải do tiêu đề."
+        },
+        {
+          "t": "Trang đích giữ nguyên trong cả hai tuần. "
+        },
+        {
+          "t": "Chúng tôi theo dõi mỗi sáng và dừng ngay khi đạt 95%. ",
+          "hit": true,
+          "why": "Ngó mỗi ngày rồi dừng: tỷ lệ báo động giả tăng gấp mấy lần."
+        },
+        {
+          "t": "Tổng cộng có 1,150 người xem trang. "
+        },
+        {
+          "t": "Trong 12 chỉ số đã theo dõi, thời gian trên trang tăng rõ nhất nên chúng tôi báo cáo chỉ số này. ",
+          "hit": true,
+          "why": "Chọn chỉ số sau khi thấy kết quả. Theo dõi 12 thứ thì gần như thứ nào đó cũng 'tăng'."
+        },
+        {
+          "t": "Tiêu đề mới dùng câu hỏi thay cho câu khẳng định. "
+        },
+        {
+          "t": "Dự kiến áp dụng cho cả năm sẽ tăng doanh thu 31%.",
+          "hit": true,
+          "why": "Từ thời gian trên trang nhảy sang doanh thu, và lấy nguyên con số của một test nhỏ. Thực tế thường thấp hơn nhiều."
+        }
+      ],
+      "why": "Không câu nào là bịa. Từng quyết định nhỏ đều nghiêng về phía 'có kết quả'. Đó là cách người thật thà tự lừa mình."
+    },
+    {
+      "id": "e5",
+      "type": "write",
+      "title": "Thiết kế một test đáng chạy",
+      "hint": "Nếu δ nhỏ quá, đổi ý tưởng chứ đừng đổi công thức.",
+      "q": "Viết đề bài cho một test trên thứ bạn đang làm (trang, tin nhắn mở đầu, video, cách gọi khách): giả thuyết có chữ 'vì', chỉ số, p và δ, số người mỗi bên, ngày kết thúc, và bạn sẽ làm gì nếu thắng, nếu thua.",
+      "minWords": 50,
+      "rubric": [
+        {
+          "c": "Giả thuyết có lý do ('vì...'), không chỉ 'thử xem sao'",
+          "pts": 2
+        },
+        {
+          "c": "Tính n đúng công thức từ p và δ",
+          "pts": 3
+        },
+        {
+          "c": "Thay đổi đủ lớn để δ là thực tế",
+          "pts": 2
+        },
+        {
+          "c": "Có hành động định sẵn cho cả hai kết quả",
+          "pts": 3
+        }
+      ],
+      "model": "Tin nhắn đầu tiên cho lead mới. Vì người ta hay sợ bị bán hàng, mở bằng một câu hỏi về tình huống của họ sẽ được trả lời nhiều hơn mở bằng giới thiệu công ty. Chỉ số: trả lời trong 24 giờ. Hiện 20%, muốn bắt được mức 30%. n = 16 × 0.2 × 0.8 / 0.01 = 256 lead mỗi bên. Tôi có 40 lead mỗi ngày, cần 13 ngày, khoá sổ ngày 14. Lead số chẵn nhận bản mới, số lẻ nhận bản cũ. Thắng thì đổi hết kịch bản tuần sau. Thua thì giữ bản cũ và thử gọi trước, nhắn sau."
+    }
+  ],
+  "cards": [
+    {
+      "id": "c1",
+      "q": "CVR 10%, muốn bắt được mức 12%. Mỗi bên cần khoảng bao nhiêu người?",
+      "a": "16 × 0.1 × 0.9 / 0.02² = 1.44 / 0.0004 = 3,600."
+    },
+    {
+      "id": "c2",
+      "q": "Vì sao ngó kết quả mỗi ngày rồi dừng khi thấy 95% là sai?",
+      "a": "Mỗi lần ngó là một cơ hội cho may rủi. Hai bản giống hệt nhau vẫn 'thắng' khoảng 1 trên 5 lần."
+    },
+    {
+      "id": "c3",
+      "q": "Tài khoản nhỏ nên test gì?",
+      "a": "Thứ to: lời mời, đối tượng, độ dài form. Chênh lệch nhỏ cần quá nhiều người để nhìn thấy."
+    }
+  ],
+  "mission": {
+    "do": "Tìm một quyết định gần đây bạn (hoặc công ty) làm vì 'thấy số tốt hơn'. Tính lại xem số người có đủ theo công thức không.",
+    "report": "Cần bao nhiêu, thật ra có bao nhiêu? Nếu quyết lại hôm nay thì sao?"
+  },
+  "changelog": [
+    {
+      "v": 1,
+      "date": "2026-12-31",
+      "note": "Bản đầu."
+    },
+    {
+      "date": "2026-12-31",
+      "note": "Đổi nhịp luyện: mở bằng dạng bài khác, bớt bài trùng ý."
+    }
+  ]
+}

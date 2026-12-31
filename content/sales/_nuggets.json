@@ -1,0 +1,122 @@
+[
+ {
+  "id": "sales-n01",
+  "title": "Số tròn bán nhanh, số lẻ bán được giá",
+  "body": "Trên eBay, món đề giá là bội số của $100 nhận lời trả thấp hơn 8 tới 12%, nhưng dễ bán hơn 15 tới 25%. Số tròn không sai. Nó là tín hiệu \"tôi muốn xong việc\", và người mua đọc được.",
+  "use": "Hôm nay thử: tìm một con số tròn bạn sắp gửi đi và quyết định bạn đang cần tốc độ hay cần giá.",
+  "source": {
+   "title": "Backus, Blake & Tadelis, Journal of Political Economy (2019)",
+   "url": "https://faculty.haas.berkeley.edu/stadelis/round.pdf"
+  }
+ },
+ {
+  "id": "sales-n02",
+  "title": "Ba giây im lặng không phải để doạ",
+  "body": "Người ta tưởng im lặng là đòn tâm lý. Trong một loạt thí nghiệm, khoảng lặng từ ba giây không làm ai lấy thêm phần của người kia. Nó làm người ta nghĩ kỹ hơn và tìm ra thoả thuận tốt hơn cho cả hai.",
+  "use": "Hôm nay thử: sau khi nghe một đề nghị, đếm thầm tới ba rồi mới trả lời.",
+  "source": {
+   "title": "Curhan và cộng sự: Silence is golden (2022)",
+   "url": "https://europepmc.org/article/MED/33764081"
+  }
+ },
+ {
+  "id": "sales-n03",
+  "title": "Cách phá một cái neo: nghĩ về mình",
+  "body": "Bên ra số trước thường lợi hơn. Nhưng lợi thế đó mất khi người kia tập trung vào mục tiêu của chính họ, hoặc vào lựa chọn khác của đối thủ. Tờ giấy ghi mục tiêu trong túi áo có tác dụng thật.",
+  "use": "Hôm nay thử: trước một cuộc nói chuyện về tiền, viết mục tiêu ra giấy và liếc nó ngay khi họ ra số.",
+  "source": {
+   "title": "Galinsky & Mussweiler: First offers as anchors (2001)",
+   "url": "https://europepmc.org/article/MED/11642352"
+  }
+ },
+ {
+  "id": "sales-n04",
+  "title": "Tai bắt lời nói dối tốt hơn mắt",
+  "body": "Gộp 206 tài liệu: người ta phán đúng sai qua tiếng nói tốt hơn qua hình. Nhìn chằm chằm vào mặt đối phương có thể đang lấy mất sự chú ý của bạn khỏi câu chuyện.",
+  "use": "Hôm nay thử: trong một cuộc gọi quan trọng, nhắm mắt nghe 30 giây. Để ý chỗ câu chuyện thiếu chi tiết.",
+  "source": {
+   "title": "Bond & DePaulo: Accuracy of deception judgments (2006)",
+   "url": "https://europepmc.org/article/MED/16859438"
+  }
+ },
+ {
+  "id": "sales-n05",
+  "title": "Đừng gọi nó là đàm phán",
+  "body": "Khi tình huống được gọi là cơ hội để \"đàm phán\", phụ nữ mở lời ít hơn nam giới. Gọi nó là cơ hội để \"xin\" thì chênh lệch đó biến mất. Một chữ đổi được ai dám lên tiếng.",
+  "use": "Hôm nay thử: nếu bạn ngại \"đàm phán\", đổi câu trong đầu thành \"mình hỏi xin một điều\".",
+  "source": {
+   "title": "Small và cộng sự: Who goes to the bargaining table? (2007)",
+   "url": "https://europepmc.org/article/MED/17892334"
+  }
+ },
+ {
+  "id": "sales-n06",
+  "title": "Người đang giận được nhượng nhiều hơn",
+  "body": "Trong thí nghiệm, người ta nhượng nhiều hơn trước đối thủ giận, vì đoán người đó gần tới giới hạn. Cơn giận được đọc như thông tin, dù nó có thể chỉ là một buổi sáng tệ.",
+  "use": "Hôm nay thử: khi ai đó lớn tiếng, hỏi \"con số nào thì được?\" thay vì tự hạ số của mình.",
+  "source": {
+   "title": "Van Kleef và cộng sự: Anger and happiness in negotiations (2004)",
+   "url": "https://europepmc.org/article/MED/14717628"
+  }
+ },
+ {
+  "id": "sales-n07",
+  "title": "Xin lớn rồi xin nhỏ: chiêu 1975 vẫn sống",
+  "body": "Nhiều hiệu ứng tâm lý nổi tiếng gãy khi làm lại. Chiêu \"đưa mặt vào cửa\" thì không: một nhóm lặp lại thí nghiệm gốc của Cialdini, người bị từ chối yêu cầu lớn vẫn được đồng ý yêu cầu nhỏ nhiều hơn.",
+  "use": "Hôm nay thử: khi ai đó xin bạn một việc rất lớn rồi \"thôi thì việc nhỏ này vậy\", dừng một nhịp và xét riêng việc nhỏ.",
+  "source": {
+   "title": "Lặp lại trực tiếp thí nghiệm door-in-the-face (2021)",
+   "url": "https://europepmc.org/article/MED/33030935"
+  }
+ },
+ {
+  "id": "sales-n08",
+  "title": "Bị ép cứng thì cái gì gãy trước?",
+  "body": "Với người nhạy cảm về thể diện, đối thủ cứng rắn làm họ đòi ít đi. Thứ gãy là niềm tin \"mình làm việc này được\", không phải lo người ta ghét mình. Khi niềm tin đó còn cao, đối thủ cứng hay mềm không làm khác đáng kể.",
+  "use": "Hôm nay thử: trước cuộc gặp khó, viết ba lần gần đây bạn đã xử lý tốt một chuyện tương tự.",
+  "source": {
+   "title": "Face threat sensitivity in distributive negotiations (2020)",
+   "url": "https://europepmc.org/article/MED/32958980"
+  }
+ },
+ {
+  "id": "sales-n09",
+  "title": "Nói thẳng \"tôi thiên về cái này\" có thể làm người ta tin hơn",
+  "body": "Bác sĩ mổ nói rõ mình có xu hướng khuyên mổ. Bệnh nhân tin hơn và chọn mổ nhiều hơn. Thành thật về thiên lệch là đúng, nhưng nó cũng là đòn bẩy, nên hãy cẩn thận ở cả hai đầu.",
+  "use": "Hôm nay thử: khi khuyên ai, nói luôn \"mình được trả tiền khi bạn chọn cái này\". Rồi chỉ cho họ một chỗ khác để hỏi.",
+  "source": {
+   "title": "Sah và cộng sự: Physician disclosure of specialty bias (2016)",
+   "url": "https://europepmc.org/article/MED/27325783"
+  }
+ },
+ {
+  "id": "sales-n10",
+  "title": "Biết sẽ phải giải thích thì đàm phán khôn hơn",
+  "body": "Ta hay tin bên kia được thì mình mất. Trong hai thí nghiệm, người biết mình sẽ phải trả lời về cách đàm phán bớt niềm tin đó, và tìm ra thoả thuận tốt hơn cho cả hai.",
+  "use": "Hôm nay thử: trước cuộc gặp, hẹn kể lại cho một đồng nghiệp hoặc bạn đời vì sao bạn đã đồng ý.",
+  "source": {
+   "title": "De Dreu và cộng sự: Unfixing the fixed pie (2000)",
+   "url": "https://europepmc.org/article/MED/11138766"
+  }
+ },
+ {
+  "id": "sales-n11",
+  "title": "Ba ngày đổi ý không áp dụng cho mọi thứ",
+  "body": "Nhiều người tin mua gì cũng có ba ngày để trả. Quy định của FTC chỉ dành cho một số cuộc bán tại nhà, chỗ làm hoặc địa điểm tạm. Mua hoàn toàn online, qua thư hay điện thoại thì không thuộc quy định này.",
+  "use": "Hôm nay thử: trước khi trả tiền qua điện thoại, hỏi \"chính sách huỷ của bên anh là gì, gửi tôi bằng chữ\".",
+  "source": {
+   "title": "FTC: Buyer's Remorse, the Cooling-Off Rule",
+   "url": "https://consumer.ftc.gov/articles/buyers-remorse-ftcs-cooling-rule-may-help"
+  }
+ },
+ {
+  "id": "sales-n12",
+  "title": "Tiềm năng hút mắt hơn thành tích",
+  "body": "Trong nhiều thí nghiệm, \"người này có thể đoạt giải\" gây hứng thú hơn \"người này đã đoạt giải\". Thứ còn mở làm người ta nghĩ tiếp. Đây là kết quả của một nhóm nghiên cứu, nên xem như gợi ý.",
+  "use": "Hôm nay thử: thêm một câu về việc khó hơn bạn đang nhận vào phần giới thiệu của mình.",
+  "source": {
+   "title": "Tormala và cộng sự: The preference for potential (2012)",
+   "url": "https://europepmc.org/article/MED/22775472"
+  }
+ }
+]

@@ -1,0 +1,386 @@
+{
+ "id": "taxes-04-don-bay-truoc-thue",
+ "subject": "taxes",
+ "order": 4,
+ "module": "Đòn bẩy hợp pháp",
+ "title": "401(k), HSA, Roth: đồng nào né được lớp nào",
+ "minutes": 18,
+ "version": 1,
+ "verified": "2026-12-31",
+ "expires": "2027-12-31",
+ "hook": "Ai cũng nói HSA là tài khoản tốt nhất nước Mỹ. Ở California thì chưa chắc: bang này coi như HSA không tồn tại và đánh thuế cả tiền lãi bên trong mỗi năm. Vậy mà người hiểu luật vẫn góp. Lý do nằm ở lớp thuế thứ tư, lớp mà 401(k) không đụng tới được.",
+ "outcome": "Với một khoản tiền để dành, bạn tính được nó né những lớp thuế nào và xếp được thứ tự góp cho riêng mình.",
+ "idea": [
+  "Mỗi tài khoản là một **vé né lớp**. Traditional 401(k) né thuế thu nhập liên bang và California, nhưng vẫn chịu FICA. HSA trừ qua lương né liên bang và FICA, nhưng California vẫn đánh. Đừng hỏi cái nào tốt nhất, hỏi cái nào né được lớp dày nhất **của bạn**.",
+  "**Traditional hay Roth** là một cú cược về bậc thuế. Bậc lúc góp cao hơn bậc lúc rút thì traditional thắng. Thấp hơn thì Roth thắng. Bằng nhau thì hoà đúng từng xu, dù thị trường chạy kiểu gì.",
+  "Ít người dùng hết khoảng thời gian luật cho. 401(k) qua lương chốt sổ ngày 31/12, nhưng IRA và HSA của năm 2026 còn góp được tới 15/4/2027. Tháng 3 mở phần mềm khai thuế, thấy nợ, bạn vẫn còn cách làm thuế của năm **đã qua** nhỏ đi.",
+  "Bẫy: có 401(k) ở công ty thì khoản trừ traditional IRA tan dần. Năm 2026, độc thân, từ MAGI $81,000 tới $91,000. Nhiều người quá mức đó dùng **backdoor Roth**: góp traditional không trừ rồi chuyển qua Roth. Nó chỉ sạch thuế khi bạn không có đồng IRA trước thuế nào ở bất cứ đâu."
+ ],
+ "visual": {
+  "type": "table",
+  "title": "Đồng này né lớp nào lúc góp?",
+  "head": [
+   "Góp vào",
+   "Liên bang",
+   "California",
+   "FICA"
+  ],
+  "rows": [
+   [
+    "Traditional 401(k)",
+    "Có",
+    "Có",
+    "Không"
+   ],
+   [
+    "HSA qua lương",
+    "Có",
+    "Không",
+    "Có"
+   ],
+   [
+    "HSA tự góp",
+    "Có",
+    "Không",
+    "Không"
+   ],
+   [
+    "Traditional IRA (được trừ)",
+    "Có",
+    "Có",
+    "Không"
+   ],
+   [
+    "Roth",
+    "Không, né lúc rút",
+    "Không, né lúc rút",
+    "Không"
+   ]
+  ],
+  "note": "Trần 2026: 401(k) $24,500, IRA $7,500, HSA cá nhân $4,400, gia đình $8,750. Năm 2027: $25,500, $7,500, $4,500, $9,000."
+ },
+ "example": {
+  "title": "$4,400 nên đi đâu trước?",
+  "body": [
+   "Giả sử Thảo ở bậc 22% liên bang và 9.3% California, có $4,400. Bỏ vào 401(k): né 31.3%, tức $1,377 ngay năm nay. Bỏ vào HSA qua lương: né 22% + 7.65% = 29.65%, tức $1,305.",
+   "Mới nhìn thì HSA thua $72. Nhưng lúc rút cho chi phí y tế, HSA ra **miễn thuế liên bang**, còn 401(k) ra là chịu thuế. Thảo trả tiền thuốc bằng thẻ, giữ biên lai, để HSA nằm đó đầu tư. Cô ghi riêng lãi bên trong HSA để khai cho California mỗi năm.",
+   "Thứ tự của Thảo: 401(k) tới mức công ty match đủ, rồi HSA, rồi mới quay lại 401(k)."
+  ]
+ },
+ "steps": [
+  "Lấy đủ employer match trước. Không tài khoản nào cho lãi 50% hay 100% ngay ngày đầu.",
+  "Có HDHP đủ chuẩn thì xin HR cho góp HSA **qua lương**, đừng tự chuyển khoản, vì chỉ đường lương mới né FICA.",
+  "Cộng marginal hai cấp của bạn. Đoán bậc lúc nghỉ hưu. Cao hơn bây giờ thì nghiêng Roth, thấp hơn thì nghiêng traditional.",
+  "Trước 15/4/2027: xem còn chỗ góp IRA hoặc HSA cho năm 2026 không. Nhớ chọn đúng **năm 2026** khi chuyển tiền.",
+  "Muốn làm backdoor Roth: đưa số dư traditional, SEP, SIMPLE IRA trước thuế về 0 trước 31/12 của năm chuyển, ví dụ dồn vào 401(k) nếu plan nhận. Nộp Form 8606."
+ ],
+ "twist": [
+  {
+   "when": "Thu nhập năm nay thấp bất thường",
+   "do": "Nghỉ giữa hai việc, đi học, mới ra làm riêng: đây là năm của Roth. Trả thuế ở bậc 10% hoặc 12% rồi quên nó đi."
+  },
+  {
+   "when": "MAGI độc thân trên $168,000 (2026)",
+   "do": "Hết đường góp Roth IRA thẳng (vùng tan dần $153,000–$168,000). Backdoor là lối vào, và Roth 401(k) ở công ty không có trần thu nhập."
+  },
+  {
+   "when": "Bạn sắp cần tiền trong 2 năm",
+   "do": "Dừng ở mức match. Khoá tiền để tiết kiệm thuế rồi phải rút sớm chịu thuế và phạt là lỗ hai lần."
+  }
+ ],
+ "line": "Góp cho năm trước là hợp pháp vì luật cho tới hạn khai. Ghi lùi ngày một khoản góp sau 15/4, hoặc không nộp Form 8606 rồi khai cả cục đã đóng thuế, là khai sai.",
+ "evidence": {
+  "strength": "strong",
+  "finding": "Trần và vùng tan dần lấy từ thông báo của IRS cho 2026 và 2027. FTB ghi rõ California không công nhận HSA: khoản công ty góp phải cộng lại vào thu nhập, lãi phát sinh trong tài khoản cũng chịu thuế.",
+  "limits": "Bậc thuế lúc nghỉ hưu là phỏng đoán, không ai biết chắc. Phép so ở đây bỏ qua phí quỹ và luật có thể đổi.",
+  "sources": [
+   {
+    "title": "IRS: 401(k) và IRA 2026",
+    "url": "https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500",
+    "year": 2025
+   },
+   {
+    "title": "IRS: 401(k) và IRA 2027",
+    "url": "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",
+    "year": 2026
+   },
+   {
+    "title": "IRS Rev. Proc. 2025-19: HSA 2026",
+    "url": "https://www.irs.gov/pub/irs-drop/rp-25-19.pdf",
+    "year": 2025
+   },
+   {
+    "title": "IRS Rev. Proc. 2026-24: HSA 2027",
+    "url": "https://www.irs.gov/pub/irs-drop/rp-26-24.pdf",
+    "year": 2026
+   },
+   {
+    "title": "IRS Publication 969: HSA",
+    "url": "https://www.irs.gov/pub/irs-pdf/p969.pdf",
+    "year": 2025
+   },
+   {
+    "title": "FTB: 2025 Instructions for Schedule CA (540)",
+    "url": "https://www.ftb.ca.gov/forms/2025/2025-540-ca-instructions.html",
+    "year": 2025
+   },
+   {
+    "title": "IRS: Instructions for Form 8606",
+    "url": "https://www.irs.gov/instructions/i8606",
+    "year": 2026
+   },
+   {
+    "title": "IRS Publication 590-A: IRA contributions",
+    "url": "https://www.irs.gov/pub/irs-pdf/p590a.pdf",
+    "year": 2025
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "id": "e1",
+   "type": "calc",
+   "title": "So vé: 401(k) và HSA",
+   "hint": "Cộng các lớp mà mỗi tài khoản né được, rồi nhân.",
+   "q": "Bạn ở bậc 24% liên bang, 9.3% California, lương dưới $184,500. Có $4,400 trước thuế để góp cho năm 2026.",
+   "data": [
+    [
+     "Traditional 401(k) né",
+     "liên bang + California"
+    ],
+    [
+     "HSA qua lương né",
+     "liên bang + FICA 7.65%"
+    ],
+    [
+     "HSA tự góp né",
+     "chỉ liên bang"
+    ],
+    [
+     "Lãi trong HSA năm nay (giả sử)",
+     "$200"
+    ]
+   ],
+   "fields": [
+    {
+     "label": "401(k) tiết kiệm ngay",
+     "unit": "$",
+     "answer": 1465.2,
+     "tol": 1
+    },
+    {
+     "label": "HSA qua lương tiết kiệm ngay",
+     "unit": "$",
+     "answer": 1392.6,
+     "tol": 1
+    },
+    {
+     "label": "HSA tự góp tiết kiệm ngay",
+     "unit": "$",
+     "answer": 1056,
+     "tol": 1
+    },
+    {
+     "label": "Thuế CA trên lãi HSA năm nay",
+     "unit": "$",
+     "answer": 18.6,
+     "tol": 0.5
+    }
+   ],
+   "solution": [
+    "401(k): 24% + 9.3% = 33.3%, × 4,400 = $1,465.20.",
+    "HSA qua lương: 24% + 7.65% = 31.65%, × 4,400 = $1,392.60.",
+    "HSA tự góp: 24% × 4,400 = $1,056.",
+    "California: 200 × 9.3% = $18.60."
+   ],
+   "meaning": "Góp HSA qua lương thay vì tự chuyển khoản đáng giá $336.60, chỉ bằng một mẫu đơn gửi HR."
+  },
+  {
+   "id": "e2",
+   "type": "choice",
+   "title": "Roth hay traditional?",
+   "hint": "So bậc lúc góp với bậc lúc rút, đừng so số tiền trên tài khoản.",
+   "passage": "Dũng, 31 tuổi, vừa nghỉ việc giữa năm để mở tiệm. Taxable income năm nay chỉ khoảng $20,000. Anh nghĩ ba năm nữa sẽ kiếm $150,000 mỗi năm. Anh có $5,000 muốn bỏ vào IRA.",
+   "q": "Lựa chọn nào hợp lý nhất?",
+   "options": [
+    {
+     "t": "Roth, vì bậc thuế năm nay thấp hơn hẳn sau này",
+     "ok": true,
+     "why": "Trả 12% bây giờ để khoá lại, không trả bậc 22–24% về sau. Năm thu nhập thấp là hàng hiếm."
+    },
+    {
+     "t": "Traditional, vì được trừ thuế ngay trong năm nay",
+     "ok": false,
+     "why": "Trừ ở bậc 12% liên bang, rồi rất có thể rút ra ở bậc cao hơn. Bạn bán rẻ khoản trừ."
+    },
+    {
+     "t": "Chờ tới khi thu nhập cao rồi góp cho đáng công",
+     "ok": false,
+     "why": "Trần góp mỗi năm mất là mất luôn. Và năm thuế rẻ nhất chính là năm này."
+    },
+    {
+     "t": "Chia đôi hai loại, vì không ai biết tương lai",
+     "ok": false,
+     "why": "Chia đôi hợp lý khi hai bậc gần nhau. Ở đây chênh lệch quá rõ để ngồi giữa."
+    }
+   ]
+  },
+  {
+   "id": "e3",
+   "type": "calc",
+   "title": "Bẫy pro-rata của backdoor Roth",
+   "hint": "Mẫu số là toàn bộ traditional IRA của bạn, kể cả cái ở ngân hàng khác.",
+   "q": "Năm 2026 bạn góp $7,500 traditional IRA không trừ thuế rồi chuyển đúng $7,500 đó qua Roth. Bạn còn một rollover IRA cũ $22,500 chưa từng đóng thuế. Marginal của bạn 24% + 9.3%. Bỏ qua lãi. Sau đó tính lại trường hợp bạn đã dồn IRA cũ vào 401(k) trước 31/12.",
+   "data": [
+    [
+     "Phần đã đóng thuế (basis)",
+     "$7,500"
+    ],
+    [
+     "Tổng mọi traditional IRA trước khi chuyển",
+     "$30,000"
+    ],
+    [
+     "Số chuyển qua Roth",
+     "$7,500"
+    ]
+   ],
+   "fields": [
+    {
+     "label": "Phần basis trong mỗi đồng chuyển",
+     "unit": "%",
+     "answer": 25,
+     "tol": 0.1
+    },
+    {
+     "label": "Số bị tính là thu nhập",
+     "unit": "$",
+     "answer": 5625,
+     "tol": 1
+    },
+    {
+     "label": "Thuế bất ngờ",
+     "unit": "$",
+     "answer": 1873,
+     "tol": 2
+    },
+    {
+     "label": "Thuế nếu IRA cũ đã nằm trong 401(k)",
+     "unit": "$",
+     "answer": 0,
+     "tol": 1
+    }
+   ],
+   "solution": [
+    "7,500 / 30,000 = 25%.",
+    "Phần chịu thuế: 7,500 × 75% = $5,625.",
+    "5,625 × 33.3% ≈ $1,873.",
+    "Không còn IRA trước thuế thì basis là 100%, thuế $0."
+   ],
+   "meaning": "IRS gộp mọi traditional IRA thành một nồi. Không múc riêng phần đã đóng thuế được. Thứ tự làm việc trong năm đáng giá $1,873."
+  },
+  {
+   "id": "e4",
+   "type": "sort",
+   "title": "Còn kịp cho năm 2026 không?",
+   "hint": "Hôm nay coi như 10/2/2027. Khoản nào đi qua bảng lương, khoản nào tự góp?",
+   "q": "Bạn đang khai thuế 2026 vào ngày 10/2/2027. Việc nào còn làm giảm thuế năm 2026 được?",
+   "buckets": [
+    "Còn kịp tới 15/4/2027",
+    "Đã trễ, tính cho 2027"
+   ],
+   "items": [
+    {
+     "t": "Góp traditional IRA, chọn năm 2026, MAGI dưới $81,000",
+     "b": 0,
+     "why": "IRA của năm trước góp được tới hạn khai thuế."
+    },
+    {
+     "t": "Tự góp HSA cho năm 2026 (đủ điều kiện cả năm)",
+     "b": 0,
+     "why": "Giống IRA, tới 15/4. Chỉ mất phần né FICA vì không qua lương."
+    },
+    {
+     "t": "Tăng tỷ lệ góp 401(k) ở công ty",
+     "b": 1,
+     "why": "401(k) trừ từ lương năm nào tính năm đó."
+    },
+    {
+     "t": "Bán lỗ cổ phiếu để bù lãi",
+     "b": 1,
+     "why": "Giao dịch phải xảy ra trước 31/12/2026."
+    },
+    {
+     "t": "Góp SEP-IRA cho thu nhập 1099 năm 2026",
+     "b": 0,
+     "why": "SEP mở và góp được tới hạn khai, kể cả gia hạn."
+    },
+    {
+     "t": "Tăng withholding trên W-4",
+     "b": 1,
+     "why": "Withholding thuộc năm lương được trả."
+    }
+   ]
+  },
+  {
+   "id": "e5",
+   "type": "write",
+   "title": "Email HR đòi quyền lợi của mình",
+   "hint": "Hỏi câu trả lời được bằng có/không hoặc một con số.",
+   "q": "Viết email tiếng Anh, 5 câu trở lại, hỏi HR: công thức match, có Roth 401(k) không, góp HSA qua payroll được không, và 401(k) plan có nhận rollover từ traditional IRA không.",
+   "minWords": 40,
+   "rubric": [
+    {
+     "c": "Hỏi đủ bốn thứ, mỗi thứ một câu rõ",
+     "pts": 4
+    },
+    {
+     "c": "Nói đúng cụm 'through payroll' cho HSA",
+     "pts": 2
+    },
+    {
+     "c": "Hỏi có nhận incoming rollover from a traditional IRA",
+     "pts": 2
+    },
+    {
+     "c": "Có hạn trả lời hoặc bước tiếp theo, giọng lịch sự",
+     "pts": 2
+    }
+   ],
+   "model": "Hi Dana, I'm setting my 2027 contributions and have four quick questions. What is our 401(k) match formula, and is it calculated per paycheck or at year-end? Does the plan offer a Roth 401(k) option? Can I contribute to my HSA through payroll (pre-tax, cafeteria plan) instead of transferring money myself? Does our 401(k) accept incoming rollovers from a traditional IRA? I'd like to submit my changes before the next payroll cutoff, so a reply by Thursday would help. Thank you."
+  }
+ ],
+ "cards": [
+  {
+   "id": "c1",
+   "q": "Vì sao nên góp HSA qua lương thay vì tự chuyển khoản?",
+   "a": "Qua lương né thêm FICA 7.65%. Tự góp chỉ được trừ thuế thu nhập liên bang. California không cho cả hai."
+  },
+  {
+   "id": "c2",
+   "q": "Bạn có $20,000 rollover IRA trước thuế và muốn backdoor Roth. Làm gì trước?",
+   "a": "Dồn nó vào 401(k) nếu plan nhận, trước 31/12 của năm chuyển. Không thì phần lớn khoản chuyển bị đánh thuế."
+  },
+  {
+   "id": "c3",
+   "q": "Tháng 3 khai thuế thấy nợ. Hai tài khoản nào còn cắt được thuế năm trước?",
+   "a": "Traditional IRA (nếu được trừ) và HSA, tới hạn khai tháng 4. Có 1099 thì thêm SEP-IRA."
+  },
+  {
+   "id": "c4",
+   "q": "Traditional và Roth hoà nhau khi nào?",
+   "a": "Khi bậc thuế lúc góp bằng bậc lúc rút. Thị trường tăng bao nhiêu cũng không đổi kết quả."
+  }
+ ],
+ "mission": {
+  "do": "Vào trang 401(k) của công ty, tìm đúng công thức match và tỷ lệ bạn đang góp. Nếu chưa lấy đủ match, nâng lên ngay trong hôm nay.",
+  "report": "Match của bạn là bao nhiêu phần trăm? Bạn đang bỏ lại bao nhiêu đô mỗi năm?"
+ },
+ "changelog": [
+  {
+   "v": 1,
+   "date": "2026-12-31",
+   "note": "Bản đầu"
+  }
+ ]
+}

@@ -1,0 +1,1322 @@
+{
+ "lessons": [
+  {
+   "id": "sales-01-batna",
+   "subject": "sales",
+   "order": 1,
+   "module": "Nền móng thế mạnh",
+   "title": "BATNA: quyền lực nằm ở cánh cửa thoát",
+   "hook": "Hai người cùng ngồi xuống hỏi tăng lương, cùng năng lực, cùng câu chữ. Một người có thư mời làm việc trong túi. Sếp không hề biết lá thư đó tồn tại, vậy mà người này vẫn ra về với nhiều tiền hơn. Lá thư làm việc của nó trước khi ai kịp nói câu nào.",
+   "minutes": 14,
+   "version": 3,
+   "outcome": "Trước bất kỳ cuộc nói chuyện nào có thứ bạn muốn, bạn viết ra được trong 3 phút: cửa thoát của mình, điểm bỏ đi, và cửa thoát của người kia.",
+   "verified": "2026-12-31",
+   "expires": null,
+   "types": [
+    "choice",
+    "calc",
+    "dialogue",
+    "write"
+   ],
+   "n": 4,
+   "city": [
+    "congquan",
+    "Cổng Có Lối Ra"
+   ],
+   "canh": "cua:3"
+  },
+  {
+   "id": "sales-02-dam-phan-an",
+   "subject": "sales",
+   "order": 2,
+   "module": "Nền móng thế mạnh",
+   "title": "Bạn vừa đàm phán bốn lần mà không biết",
+   "hook": "\"Gửi em trước 5 giờ nha.\" Bạn gõ \"ok\". Cuộc đàm phán đó dài bốn giây, và chỉ một bên biết nó đang diễn ra. Người kia vừa lấy được buổi chiều của bạn mà không phải trả gì.",
+   "minutes": 17,
+   "version": 5,
+   "outcome": "Sau bài này bạn làm được: nghe một câu bình thường, chỉ ra thứ đang được mặc cả trong đó, và đáp lại bằng một câu xin hoặc một câu đổi trong 10 giây.",
+   "verified": "2026-12-31",
+   "expires": null,
+   "types": [
+    "sort",
+    "spot",
+    "write",
+    "dialogue",
+    "calc"
+   ],
+   "n": 5,
+   "city": [
+    "cho",
+    "Chợ Bốn Lần Mặc Cả"
+   ],
+   "canh": "ban:gio"
+  },
+  {
+   "id": "sales-03-neo-gia",
+   "subject": "sales",
+   "order": 3,
+   "module": "Nền móng thế mạnh",
+   "title": "Neo giá: số tròn là một lời thú nhận",
+   "hook": "Hai người bán cùng một món trên eBay. Một người đề $1,000, người kia đề $1,040. Người để số tròn nhận những lời trả giá thấp hơn hẳn, trong khi cả hai chưa nói với ai câu nào. Con số đã nói giùm: \"Tôi muốn bán cho xong.\"",
+   "minutes": 15,
+   "version": 3,
+   "outcome": "Sau bài này bạn làm được: chọn mở số trước hay chờ, ra một con số hoặc một dải số kèm lý do trong một câu, và gỡ được số neo của người khác trước khi trả giá.",
+   "verified": "2026-12-31",
+   "expires": null,
+   "types": [
+    "choice",
+    "sort",
+    "calc",
+    "dialogue",
+    "write"
+   ],
+   "n": 5,
+   "city": [
+    "cau",
+    "Cầu Cảng Thả Neo"
+   ],
+   "canh": "can:xu,nha"
+  },
+  {
+   "id": "sales-04-cau-hoi-spin",
+   "subject": "sales",
+   "order": 4,
+   "module": "Hỏi và đọc người",
+   "title": "Bốn loại câu hỏi làm khách tự nói ra lý do mua",
+   "hook": "Bạn giải thích mười phút, khách gật mười phút, rồi nói \"để chị coi lại\". Hôm sau chị mua của một người chỉ hỏi năm câu. Người đó không giỏi hơn. Chị ấy chỉ tin lời của một người: chính chị.",
+   "minutes": 15,
+   "version": 5,
+   "outcome": "Sau bài này bạn làm được: dẫn một cuộc nói chuyện qua bốn loại câu hỏi, và để khách tự nói ra con số họ đang mất trước khi bạn nhắc tới sản phẩm.",
+   "verified": "2026-12-31",
+   "expires": null,
+   "types": [
+    "sort",
+    "choice",
+    "calc",
+    "dialogue",
+    "write"
+   ],
+   "n": 5,
+   "city": [
+    "quan",
+    "Quán Bốn Câu Hỏi"
+   ],
+   "canh": "ban:hoi"
+  },
+  {
+   "id": "sales-05-doc-vi",
+   "subject": "sales",
+   "order": 5,
+   "module": "Hỏi và đọc người",
+   "title": "Đọc vị: bạn đúng 54%, đồng xu đúng 50%",
+   "hook": "24,483 người được cho nghe và nhìn người khác nói, rồi đoán ai nói dối. Họ đúng 54%. Đồng xu đúng 50%. Người dạy bạn \"khách gãi mũi là nói xạo\" đang bán cho bạn đúng bốn điểm phần trăm đó.",
+   "minutes": 16,
+   "version": 5,
+   "outcome": "Sau bài này bạn làm được: biến một dấu hiệu lạ thành một câu hỏi kiểm chứng trong 10 giây, thay vì một phán đoán bạn mang theo cả cuộc gọi.",
+   "verified": "2026-12-31",
+   "expires": null,
+   "types": [
+    "spot",
+    "sort",
+    "dialogue",
+    "write",
+    "calc"
+   ],
+   "n": 5,
+   "city": [
+    "haidang",
+    "Hải Đăng Soi Người"
+   ],
+   "canh": "dam:mat"
+  },
+  {
+   "id": "sales-06-khach-da-nghi",
+   "subject": "sales",
+   "order": 6,
+   "module": "Bán thứ người ta sợ",
+   "title": "Bán cho người từng bị lừa: nói phần xấu trước",
+   "hook": "Khách hỏi: \"Chắc chắn giảm được một nửa hả em?\" Bạn đáp: \"Dạ chắc.\" Một chữ đó vừa làm hai việc: người đa nghi biết ngay bạn giống mấy người trước, và nếu đây là bán dịch vụ giảm nợ, bạn vừa bước vào vùng luật cấm.",
+   "minutes": 15,
+   "version": 5,
+   "outcome": "Sau bài này bạn làm được: nói phần xấu của một sản phẩm tài chính trong 60 giây đầu, đúng những điều luật bắt nói, theo cách làm người đa nghi ngồi lại nghe tiếp.",
+   "verified": "2026-12-31",
+   "expires": "2027-12-31",
+   "types": [
+    "sort",
+    "calc",
+    "dialogue",
+    "write"
+   ],
+   "n": 4,
+   "city": [
+    "thuongquan",
+    "Thương Quán Nói Phần Xấu Trước"
+   ],
+   "canh": "ban:khien"
+  },
+  {
+   "id": "sales-07-xu-ly-tu-choi",
+   "subject": "sales",
+   "order": 7,
+   "module": "Bán thứ người ta sợ",
+   "title": "Để suy nghĩ đã, mắc quá, không tin: ba câu, ba bệnh",
+   "hook": "\"Để anh suy nghĩ đã.\" Người mới lùi lại. Người hung hăng hỏi \"suy nghĩ gì nữa anh?\". Cả hai mất khách vì cùng một lỗi: họ trả lời câu nói, trong khi câu nói đó gần như không bao giờ là lý do.",
+   "minutes": 15,
+   "version": 5,
+   "outcome": "Sau bài này bạn làm được: nhận một lời từ chối, tách ra lý do thật bằng một câu hỏi, trả lời đúng một lần, rồi trả quyền quyết định lại cho khách.",
+   "verified": "2026-12-31",
+   "expires": null,
+   "types": [
+    "sort",
+    "choice",
+    "order",
+    "dialogue",
+    "write"
+   ],
+   "n": 5,
+   "city": [
+    "kho",
+    "Kho Ba Lời Từ Chối"
+   ],
+   "canh": "goi:hoi"
+  },
+  {
+   "id": "sales-08-chot-va-giu",
+   "subject": "sales",
+   "order": 8,
+   "module": "Bán thứ người ta sợ",
+   "title": "Chốt êm, giữ chắc: trị hối hận trước khi nó tới",
+   "hook": "Hồ sơ ký thứ Ba. Thứ Sáu khách nhắn: \"Thôi em ơi, chị đổi ý.\" Giữa hai ngày đó không có đối thủ nào gọi cho chị. Chỉ có ông anh rể, một bữa cơm, và câu \"coi chừng bị gạt đó\".",
+   "minutes": 16,
+   "version": 6,
+   "outcome": "Sau bài này bạn làm được: chốt bằng một kế hoạch có ngày giờ, để khách tập trả lời ông anh rể trước, và xử một cuộc gọi đòi huỷ mà vẫn giữ được tên mình.",
+   "verified": "2026-12-31",
+   "expires": "2027-12-31",
+   "types": [
+    "calc",
+    "choice",
+    "dialogue",
+    "write",
+    "spot"
+   ],
+   "n": 5,
+   "city": [
+    "dongho",
+    "Tháp Chốt Êm"
+   ],
+   "canh": "goi:dongho"
+  },
+  {
+   "id": "sales-09-doi-dung-cho",
+   "subject": "sales",
+   "order": 9,
+   "module": "Thế trận nâng cao",
+   "title": "Nhượng bộ: đổi, đừng cho",
+   "hook": "Bạn báo $500. Họ nhăn mặt. Bạn nói \"thôi $400\". Họ không vui hơn. Họ vừa học được hai điều: một cái nhăn mặt đáng giá $100, và giá đầu của bạn không phải giá thật.",
+   "minutes": 16,
+   "version": 4,
+   "outcome": "Sau bài này bạn làm được: gắn một điều kiện vào mọi lần nhượng, và đưa ra ba gói đáng giá như nhau với bạn để người kia tự lộ ra họ quý cái gì.",
+   "verified": "2026-12-31",
+   "expires": null,
+   "types": [
+    "sort",
+    "calc",
+    "choice",
+    "dialogue",
+    "write"
+   ],
+   "n": 5,
+   "city": [
+    "daugia",
+    "Sàn Đổi Chác"
+   ],
+   "canh": "can:xu,qua"
+  },
+  {
+   "id": "sales-10-khan-hiem-mac-dinh",
+   "subject": "sales",
+   "order": 10,
+   "module": "Thế trận nâng cao",
+   "title": "Khan hiếm, sợ mất, mặc định: dùng sao, đỡ sao",
+   "hook": "\"Ưu đãi hết hạn lúc nửa đêm.\" Sáng hôm sau bạn mở lại trang, đồng hồ đếm ngược lại từ 24 giờ. Còn chiêu \"đánh vào nỗi sợ mất\" mà khoá bán hàng nào cũng dạy? Gộp 93 nghiên cứu về lời khuyên phòng bệnh, chênh lệch gần bằng không, và nghiêng về phía ngược lại.",
+   "minutes": 15,
+   "version": 7,
+   "outcome": "Sau bài này bạn làm được: xếp hạng ba chiêu theo bằng chứng thật, dùng mặc định một cách ngay thẳng, và hỏi ba câu gỡ áp lực khi người khác dùng chúng lên bạn.",
+   "verified": "2026-12-31",
+   "expires": null,
+   "types": [
+    "sort",
+    "calc",
+    "choice",
+    "write",
+    "dialogue"
+   ],
+   "n": 5,
+   "city": [
+    "kinh",
+    "Cửa Hàng Còn Ba Cái"
+   ],
+   "canh": "dt:dongho"
+  },
+  {
+   "id": "sales-11-ban-chinh-minh",
+   "subject": "sales",
+   "order": 11,
+   "module": "Thế trận nâng cao",
+   "title": "Bán chính mình: ấm trước, giỏi sau",
+   "hook": "\"Tell me about yourself.\" Bạn đọc lại tờ résumé bằng miệng. Người nghe gật, ghi chữ \"OK\", và quên bạn trước giờ ăn trưa. Họ không hỏi bạn đã làm những gì. Họ đang hỏi hai câu khác mà không ai nói ra.",
+   "minutes": 15,
+   "version": 5,
+   "outcome": "Sau bài này bạn làm được: giới thiệu mình trong 45 giây bằng một câu chuyện có người thật, việc thật, kết quả kiểm được, và đổi câu mở theo người nghe.",
+   "verified": "2026-12-31",
+   "expires": null,
+   "types": [
+    "order",
+    "choice",
+    "dialogue",
+    "write",
+    "spot"
+   ],
+   "n": 5,
+   "city": [
+    "rap",
+    "Sân Khấu Của Bạn"
+   ],
+   "canh": "dam:sao"
+  },
+  {
+   "id": "sales-12-chin-kieu-nguoi",
+   "subject": "sales",
+   "order": 12,
+   "module": "Thế trận nâng cao",
+   "title": "Hai câu đầu của họ nói gì với bạn",
+   "hook": "Hai người gọi hỏi cùng một dịch vụ. Người thứ nhất: \"Em có giấy phép không?\" Người thứ hai: \"Nói lẹ đi, chị đang có khách.\" Bạn đọc cho cả hai cùng một bài mở đầu và mất cả hai trong một phút. Bài đó không dở. Nó chỉ trả lời một câu không ai hỏi.",
+   "minutes": 14,
+   "version": 5,
+   "outcome": "Sau bài này bạn làm được: nghe hai câu đầu của người kia, đoán họ đang giữ điều gì, đưa đúng thứ đó lên trước, và kiểm lại bằng một câu hỏi.",
+   "verified": "2026-12-31",
+   "expires": null,
+   "types": [
+    "sort",
+    "choice",
+    "dialogue",
+    "write"
+   ],
+   "n": 4,
+   "city": [
+    "nhapho",
+    "Dãy Nhà Chín Cửa"
+   ],
+   "canh": "dam:hoi"
+  },
+  {
+   "id": "sales-13-loi-moi-lam-viec",
+   "subject": "sales",
+   "order": 13,
+   "module": "Thế trận nâng cao",
+   "title": "Lương mới: họ không được hỏi, bạn đừng tự khai",
+   "hook": "Giả sử Thảo, 38 tuổi, nghe recruiter hỏi: \"What are you hoping to make?\" Chị đáp: \"I'm at 92 now, so anything around 100 would be great.\" Lời mời tới: $104,000. Chị mừng, vì hơn cả số mình xin. Tin tuyển người ghi $104,000 tới $138,000. California cấm họ hỏi lương cũ. Họ đâu có hỏi. Thảo tự nói.",
+   "minutes": 16,
+   "version": 4,
+   "outcome": "Sau bài này bạn làm được: trả lời câu hỏi lương mà không lộ lương cũ, so hai chỗ làm bằng tiền cả năm, và xin thêm một lần, cả gói, có lý do.",
+   "verified": "2026-12-31",
+   "expires": "2027-12-31",
+   "types": [
+    "spot",
+    "sort",
+    "calc",
+    "write",
+    "dialogue"
+   ],
+   "n": 5,
+   "city": [
+    "thuongquan",
+    "Thương Quán Nửa Trên"
+   ],
+   "canh": "giay:but",
+   "moi": "2026-12-31"
+  },
+  {
+   "id": "marketing-01-nut-that",
+   "subject": "marketing",
+   "order": 1,
+   "module": "Đọc tiền",
+   "title": "Phễu chỉ kẹt ở một chỗ, và hiếm khi là quảng cáo",
+   "hook": "Giả sử một văn phòng chi $6,000 quảng cáo một tháng, thu 480 lead, chốt 21 khách. Cả phòng họp cãi nhau suốt một tiếng về màu nút và ảnh quảng cáo. Không ai nhắc tới con số nằm giữa bảng: 65% lead chưa từng nghe máy.",
+   "minutes": 15,
+   "version": 5,
+   "outcome": "Sau bài này bạn làm được: nhìn một phễu bất kỳ, chỉ ra khâu đáng sửa trước nhất và nói được sửa nó thì mỗi khách rẻ đi bao nhiêu đô.",
+   "verified": "2026-12-31",
+   "expires": null,
+   "types": [
+    "dialogue",
+    "calc",
+    "choice",
+    "write"
+   ],
+   "n": 4,
+   "city": [
+    "congquan",
+    "Cổng Soát Phễu"
+   ],
+   "canh": "bang:pheu"
+  },
+  {
+   "id": "marketing-02-chuoi-so",
+   "subject": "marketing",
+   "order": 2,
+   "module": "Đọc tiền",
+   "title": "CPM đắt gần gấp ba mà lead rẻ hơn một nửa",
+   "hook": "Quảng cáo A: CPM $9. Quảng cáo B: CPM $24. Người vội tắt B. Tới cuối tuần, lead từ B giá $15, còn lead từ A giá $37.50. Quảng cáo bị tắt chính là cái đang nuôi cả tài khoản.",
+   "minutes": 13,
+   "version": 2,
+   "outcome": "Sau bài này bạn làm được: nhận một CPL tăng vọt, tách nó ra từng mắt xích và nói chính xác mắt xích nào gây ra bao nhiêu phần.",
+   "verified": "2026-12-31",
+   "expires": "2027-06-30",
+   "types": [
+    "spot",
+    "sort",
+    "calc",
+    "choice"
+   ],
+   "n": 4,
+   "city": [
+    "dudu",
+    "Vòng Quay Chuỗi Số"
+   ],
+   "canh": "bang:cot"
+  },
+  {
+   "id": "marketing-03-hoa-von",
+   "subject": "marketing",
+   "order": 3,
+   "module": "Đọc tiền",
+   "title": "ROAS 3.0 lỗ, ROAS 1.8 lời",
+   "hook": "Hai người cùng tiêu $10,000 quảng cáo. Người thứ nhất khoe ROAS 3.0 và lỗ $1,000. Người thứ hai im lặng với ROAS 1.8 và lời $2,600. Khác nhau ở một con số không nằm trong Ads Manager.",
+   "minutes": 13,
+   "version": 3,
+   "outcome": "Sau bài này bạn làm được: tính ROAS hoà vốn, trần CPL và thời gian thu hồi vốn cho một sản phẩm thật, rồi quyết định tăng hay dừng ngân sách bằng đồng cuối cùng.",
+   "verified": "2026-12-31",
+   "expires": null,
+   "types": [
+    "calc",
+    "spot",
+    "choice"
+   ],
+   "n": 4,
+   "city": [
+    "kinh",
+    "Tháp Hòa Vốn"
+   ],
+   "canh": "can:xu,loa"
+  },
+  {
+   "id": "marketing-04-chan-doan",
+   "subject": "marketing",
+   "order": 4,
+   "module": "Chẩn đoán và đo cho đúng",
+   "title": "CPL gấp đôi: khám bệnh trước, kê đơn sau",
+   "hook": "Thứ Hai, CPL từ $12 nhảy lên $23. Trong một tiếng, người chạy ads đã đổi ảnh, đổi đối tượng, hạ ngân sách. Thứ Tư mới biết: cuối tuần có người sửa form và nút gửi hỏng trên iPhone. Ba lần chữa, không lần nào đúng bệnh, và giờ không ai biết cái gì gây ra cái gì.",
+   "minutes": 15,
+   "version": 2,
+   "outcome": "Sau bài này bạn làm được: đọc hai tuần số liệu, gọi tên bệnh trong bốn loại (đo sai, quảng cáo mòn, trang đích, lời mời/chất lượng lead) và chỉ sửa đúng một thứ.",
+   "verified": "2026-12-31",
+   "expires": "2027-06-30",
+   "types": [
+    "order",
+    "choice",
+    "sort",
+    "calc",
+    "write"
+   ],
+   "n": 5,
+   "city": [
+    "studio",
+    "Phòng Khám CPL"
+   ],
+   "canh": "bang:kinh"
+  },
+  {
+   "id": "marketing-05-ab-test",
+   "subject": "marketing",
+   "order": 5,
+   "module": "Chẩn đoán và đo cho đúng",
+   "title": "A/B test: ngó sớm là tự lừa mình",
+   "hook": "Linh Số chạy mô phỏng 20,000 A/B test trên máy, trong đó hai bản A và B giống hệt nhau. Ngày nào cũng mở ra xem, thấy 'có ý nghĩa thống kê' là dừng. Kết quả: 22% số test tìm ra 'người thắng'. Giữa hai thứ y như nhau.",
+   "minutes": 16,
+   "version": 2,
+   "outcome": "Sau bài này bạn làm được: tính trong một phút một test cần bao nhiêu người và bao nhiêu ngày, rồi quyết định có đáng chạy hay không trước khi tốn tiền.",
+   "verified": "2026-12-31",
+   "expires": null,
+   "types": [
+    "write",
+    "calc",
+    "spot"
+   ],
+   "n": 4,
+   "city": [
+    "rap",
+    "Nhà Hát Hai Màn"
+   ],
+   "canh": "cua:2"
+  },
+  {
+   "id": "marketing-06-incrementality",
+   "subject": "marketing",
+   "order": 6,
+   "module": "Chẩn đoán và đo cho đúng",
+   "title": "Ai nhận công? Attribution không phải tác dụng thật",
+   "hook": "eBay từng trả tiền quảng cáo cho chính chữ 'eBay'. Tính theo cách thông thường, lợi nhuận trông rất đẹp. Rồi các nhà kinh tế thử tắt nó đi. Trong ngắn hạn, họ không đo được lợi ích nào từ quảng cáo trên tên thương hiệu. Người ta đằng nào cũng tới.",
+   "minutes": 15,
+   "version": 5,
+   "outcome": "Sau bài này bạn làm được: tính chi phí cho mỗi khách THÊM (không phải khách được ghi công) từ một phép thử giữ lại, và thiết kế một phép thử tắt quảng cáo theo vùng cho doanh nghiệp nhỏ.",
+   "verified": "2026-12-31",
+   "expires": "2027-06-30",
+   "types": [
+    "choice",
+    "calc",
+    "dialogue"
+   ],
+   "n": 4,
+   "city": [
+    "guong",
+    "Nhà Gương Soi Công"
+   ],
+   "canh": "mang:mat"
+  },
+  {
+   "id": "marketing-07-meta-ads",
+   "subject": "marketing",
+   "order": 7,
+   "module": "Chạy máy",
+   "title": "Meta Ads từ số không, nhất là khi bán tài chính",
+   "hook": "Giả sử có người bán bảo hiểm mở chiến dịch đầu tiên: phụ nữ 35–50, ba mã ZIP nhiều người Việt, câu mở đầu 'Bạn đang ngập trong nợ?'. Cả ba lựa chọn đều hợp lý theo thói quen nghề. Cả ba đều đụng luật của Meta.",
+   "minutes": 15,
+   "version": 2,
+   "outcome": "Sau bài này bạn làm được: dựng một chiến dịch lead cho sản phẩm tài chính đúng category, đủ ngân sách để ra khỏi learning phase, và biết sửa gì thì không phải học lại từ đầu.",
+   "verified": "2026-12-31",
+   "expires": "2027-06-30",
+   "types": [
+    "spot",
+    "calc",
+    "sort",
+    "write"
+   ],
+   "n": 4,
+   "city": [
+    "bien",
+    "Bảng Hiệu Meta"
+   ],
+   "canh": "dt:loa"
+  },
+  {
+   "id": "marketing-08-google-search",
+   "subject": "marketing",
+   "order": 8,
+   "module": "Chạy máy",
+   "title": "Google Search: bạn mua ý định, không mua từ khoá",
+   "hook": "Giả sử bạn đặt từ khoá 'tax help'. Tuần đầu, tiền đi vào 'tax help phone number IRS', 'free tax help near me' và 'tax help desk jobs'. Không ai trong số họ định trả tiền cho bạn. Từ khoá đúng. Ý định sai.",
+   "minutes": 15,
+   "version": 2,
+   "outcome": "Sau bài này bạn làm được: mở search terms report, cắt phần tiền lãng phí trong 15 phút, và biết đặt loại khớp cùng giá thầu tối đa cho từng nhóm ý định.",
+   "verified": "2026-12-31",
+   "expires": "2027-06-30",
+   "types": [
+    "sort",
+    "spot",
+    "calc",
+    "write"
+   ],
+   "n": 4,
+   "city": [
+    "dai",
+    "Trạm Bắt Ý Định"
+   ],
+   "canh": "dt:kinh"
+  },
+  {
+   "id": "marketing-09-video-ngan",
+   "subject": "marketing",
+   "order": 9,
+   "module": "Chạy máy",
+   "title": "Video ngắn: đọc đường giữ chân, đừng đoán thuật toán",
+   "hook": "'Người xem bây giờ chỉ tập trung được 8 giây.' Câu này nằm trong rất nhiều đề xuất mà agency gửi cho chủ doanh nghiệp. Lần theo nguồn thì ra một trang tổng hợp số liệu, dựa một phần vào báo cáo năm 2008 về chừng 25 người lướt web. Có người đang duyệt ngân sách nội dung dựa trên con số đó.",
+   "minutes": 16,
+   "version": 2,
+   "outcome": "Sau bài này bạn làm được: nhìn đường giữ chân của một video, chỉ ra giây nào mất người, và quyết định sửa câu mở đầu, phần giữa hay chỗ đặt lời mời.",
+   "verified": "2026-12-31",
+   "expires": "2027-06-30",
+   "types": [
+    "calc",
+    "spot",
+    "choice",
+    "write"
+   ],
+   "n": 4,
+   "city": [
+    "daugia",
+    "Phim Trường Ba Giây"
+   ],
+   "canh": "dt:phim"
+  },
+  {
+   "id": "marketing-10-toc-do-goi",
+   "subject": "marketing",
+   "order": 10,
+   "module": "Giữ khách và giữ nhịp",
+   "title": "Trang đích giữ lời, cuộc gọi giữ khách",
+   "hook": "7 giờ 42 tối, một người bấm 'Tư vấn miễn phí'. Họ đang ngồi ở nhà, đang lo, đang cầm điện thoại. 9 giờ sáng hôm sau văn phòng gọi lại. Lúc đó họ đang lái xe, màn hình hiện số lạ, và họ không nhớ mình đã điền gì. Bạn trả tiền cho khoảnh khắc thứ nhất rồi gọi vào khoảnh khắc thứ hai.",
+   "minutes": 15,
+   "version": 5,
+   "outcome": "Sau bài này bạn làm được: kiểm một trang đích trong 5 phút xem có giữ đúng lời quảng cáo không, và dựng quy trình gọi lại trong 5 phút đầu với con số hoà vốn cho người gọi.",
+   "verified": "2026-12-31",
+   "expires": "2027-06-30",
+   "types": [
+    "dialogue",
+    "spot",
+    "calc",
+    "choice"
+   ],
+   "n": 4,
+   "city": [
+    "xuong",
+    "Xưởng Gọi Lại Năm Phút"
+   ],
+   "canh": "goi:dongho"
+  },
+  {
+   "id": "marketing-11-email-sms",
+   "subject": "marketing",
+   "order": 11,
+   "module": "Giữ khách và giữ nhịp",
+   "title": "Email và SMS: tin nhắn rẻ, sai người thì đắt",
+   "hook": "Giả sử công ty bạn mua một danh sách và nhắn 2,000 tin quảng cáo. Tiền gửi chưa tới $100. Theo luật TCPA, người nhận có thể đòi $500 cho mỗi vi phạm, và toà có thể nâng lên gấp ba nếu là cố ý. Phép nhân đầu tiên đã ra một triệu đô.",
+   "minutes": 16,
+   "version": 2,
+   "outcome": "Sau bài này bạn làm được: kiểm một danh sách xem được nhắn gì cho ai, tính lời lỗ thật của một đợt gửi gồm cả người huỷ, và dựng chuỗi chăm khách cũ không làm mất họ.",
+   "verified": "2026-12-31",
+   "expires": "2027-06-30",
+   "types": [
+    "sort",
+    "spot",
+    "calc",
+    "write"
+   ],
+   "n": 4,
+   "city": [
+    "buudien",
+    "Bưu Cục Đúng Người"
+   ],
+   "canh": "dt:thu"
+  },
+  {
+   "id": "marketing-12-nhip-tuan",
+   "subject": "marketing",
+   "order": 12,
+   "module": "Giữ khách và giữ nhịp",
+   "title": "Nhịp tuần: vận hành marketing mà không chạy theo số",
+   "hook": "Giả sử có hai người quản lý cùng ngân sách, cùng sản phẩm. Người thứ nhất mở dashboard mười lần một ngày và chỉnh sáu lần một tuần. Người thứ hai mở kỹ một lần mỗi thứ Hai và chỉnh hai lần một tháng. Người thứ nhất trông bận hơn. Người thứ hai có một tài khoản học được điều gì đó.",
+   "minutes": 15,
+   "version": 5,
+   "outcome": "Sau bài này bạn làm được: điều hành marketing bằng một buổi 45 phút mỗi tuần, có luật tăng giảm ngân sách viết sẵn, và trả lời được chủ doanh nghiệp khi họ hỏi 'sao không dồn hết vào quảng cáo ra khách ngay?'.",
+   "verified": "2026-12-31",
+   "expires": "2027-06-30",
+   "types": [
+    "calc",
+    "write",
+    "dialogue",
+    "choice"
+   ],
+   "n": 4,
+   "city": [
+    "dongho",
+    "Tháp Nhịp Tuần"
+   ],
+   "canh": "lich:cot"
+  },
+  {
+   "id": "marketing-13-hop-dong-agency",
+   "subject": "marketing",
+   "order": 13,
+   "module": "Giữ khách và giữ nhịp",
+   "title": "Hợp đồng agency: ai thật sự giữ chìa khoá",
+   "hook": "Giả sử bạn đổi agency. Hợp đồng ghi rõ tài khoản quảng cáo là của bạn. Agency cũ vui vẻ, hứa chuyển ngay trong ngày. Rồi họ gọi lại: không chuyển được. Họ đã tạo tài khoản Meta trong portfolio của họ, và Meta không cho chuyển sang portfolio của doanh nghiệp khác. Bạn có chữ ký, họ có thiện chí, còn ba năm dữ liệu vẫn nằm ở nhà họ.",
+   "minutes": 16,
+   "version": 3,
+   "outcome": "Sau bài này bạn làm được: đọc một hợp đồng agency trong 10 phút, chỉ ra câu nào làm bạn mất tài khoản, dữ liệu hoặc mẫu quảng cáo, và xin sửa mà không làm hỏng quan hệ.",
+   "verified": "2026-12-31",
+   "expires": "2027-06-30",
+   "types": [
+    "choice",
+    "sort",
+    "spot",
+    "calc",
+    "dialogue"
+   ],
+   "n": 5,
+   "city": [
+    "studio",
+    "Studio Ai Giữ Chìa Khóa"
+   ],
+   "canh": "giay:but",
+   "moi": "2026-12-31"
+  },
+  {
+   "id": "taxes-01-bac-thue",
+   "subject": "taxes",
+   "order": 1,
+   "module": "Bản đồ tiền thuế",
+   "title": "Tăng lương có bao giờ lỗ? Bậc thuế và vách đá",
+   "hook": "Sếp mời nhận thêm $2,000 một năm, và câu trả lời là không. Minh, nhân vật minh hoạ của bài này, độc thân, lương $66,000, sợ 'nhảy bậc 22% là lỗ'. Đúng là $2,000 đó vượt vạch 22% của năm 2026. Nhưng nếu nhận, anh vẫn bỏ túi $1,271. Từ chối là trả $1,271 để giữ một niềm tin sai.",
+   "minutes": 14,
+   "version": 2,
+   "outcome": "Nhìn một khoản thu nhập thêm bất kỳ, bạn nói được trong 1 phút: nó chịu những lớp thuế nào, và bạn thật sự giữ lại bao nhiêu.",
+   "verified": "2026-12-31",
+   "expires": "2027-12-31",
+   "types": [
+    "choice",
+    "calc",
+    "sort",
+    "write"
+   ],
+   "n": 5,
+   "city": [
+    "thapbac",
+    "Tháp Bậc Thuế"
+   ],
+   "canh": "bac:xu"
+  },
+  {
+   "id": "taxes-02-doc-to-khai",
+   "subject": "taxes",
+   "order": 2,
+   "module": "Bản đồ tiền thuế",
+   "title": "Đọc 1040 và 540 như đọc bản đồ",
+   "hook": "Hai đồng nghiệp cùng khoe được refund $1,200. Một người đóng thuế cả năm $6,000, người kia $19,000. Refund không nói gì về việc ai khôn hơn. Con số đáng khoe nằm ở dòng 24a, và gần như không ai nhìn tới nó.",
+   "minutes": 18,
+   "version": 1,
+   "outcome": "Cầm một tờ Form 1040 năm 2026, bạn đi được từ W-2 tới dòng 37 bằng tay, và chỉ ra chỗ California tính khác.",
+   "verified": "2026-12-31",
+   "expires": "2027-12-31",
+   "types": [
+    "order",
+    "calc",
+    "spot",
+    "choice"
+   ],
+   "n": 5,
+   "city": [
+    "luutru",
+    "Kho Đọc Tờ Khai"
+   ],
+   "canh": "giay:kinh"
+  },
+  {
+   "id": "taxes-03-w4-va-tam-nop",
+   "subject": "taxes",
+   "order": 3,
+   "module": "Bản đồ tiền thuế",
+   "title": "W-4 và tạm nộp: đừng cho IRS vay không lãi",
+   "hook": "$3,600 tiền refund, nhìn như trúng số. Chia cho 12, nó thành $300 mỗi tháng bạn cho IRS mượn, lãi 0%. Nếu cùng lúc đó bạn đang gánh thẻ tín dụng 22%, 'cú trúng số' này tốn của bạn khoảng $495 tiền lãi.",
+   "minutes": 16,
+   "version": 4,
+   "outcome": "Bạn tính được số tối thiểu phải đóng trong năm để không bị phạt, cho cả IRS lẫn FTB, và chỉnh W-4 hoặc tạm nộp cho vừa đúng số đó.",
+   "verified": "2026-12-31",
+   "expires": "2027-12-31",
+   "types": [
+    "calc",
+    "choice",
+    "dialogue"
+   ],
+   "n": 4,
+   "city": [
+    "congquan",
+    "Trạm Cân W-4"
+   ],
+   "canh": "can:xu,giay"
+  },
+  {
+   "id": "taxes-04-don-bay-truoc-thue",
+   "subject": "taxes",
+   "order": 4,
+   "module": "Đòn bẩy hợp pháp",
+   "title": "401(k), HSA, Roth: đồng nào né được lớp nào",
+   "hook": "Ai cũng nói HSA là tài khoản tốt nhất nước Mỹ. Ở California thì chưa chắc: bang này coi như HSA không tồn tại và đánh thuế cả tiền lãi bên trong mỗi năm. Vậy mà người hiểu luật vẫn góp. Lý do nằm ở lớp thuế thứ tư, lớp mà 401(k) không đụng tới được.",
+   "minutes": 18,
+   "version": 1,
+   "outcome": "Với một khoản tiền để dành, bạn tính được nó né những lớp thuế nào và xếp được thứ tự góp cho riêng mình.",
+   "verified": "2026-12-31",
+   "expires": "2027-12-31",
+   "types": [
+    "calc",
+    "choice",
+    "sort",
+    "write"
+   ],
+   "n": 5,
+   "city": [
+    "ketsat",
+    "Hầm Ba Lớp"
+   ],
+   "canh": "tien:3"
+  },
+  {
+   "id": "taxes-05-schedule-c",
+   "subject": "taxes",
+   "order": 5,
+   "module": "Đòn bẩy hợp pháp",
+   "title": "1099 và Schedule C: khoản trừ đứng vững khi bị hỏi",
+   "hook": "Thử so hai người làm 1099, cùng chạy 1,800 dặm trong năm, từ nhà tới người khách đầu tiên của ngày. Vì sao một người trừ được từng dặm, còn người kia trừ được $0 vì IRS coi đó là đi làm? Khác nhau đúng một góc phòng 100 square feet.",
+   "minutes": 20,
+   "version": 4,
+   "outcome": "Bạn điền được một Schedule C từ doanh thu tới SE tax, và với mỗi khoản trừ biết trước tờ giấy nào sẽ bảo vệ nó.",
+   "verified": "2026-12-31",
+   "expires": "2027-12-31",
+   "types": [
+    "calc",
+    "sort",
+    "spot",
+    "dialogue",
+    "choice"
+   ],
+   "n": 5,
+   "city": [
+    "thapbut",
+    "Bút Tháp Schedule C"
+   ],
+   "canh": "giay:but"
+  },
+  {
+   "id": "taxes-06-s-corp-solo-401k",
+   "subject": "taxes",
+   "order": 6,
+   "module": "Đòn bẩy hợp pháp",
+   "title": "S corp, solo 401(k), Augusta: tính đủ rồi hãy mở",
+   "hook": "Một kế toán ở Iowa tự trả lương $24,000 trong khi nhận hơn $200,000 tiền chia lời trong một năm. Toà nghe chuyên gia, rồi xác định công việc của ông đáng $91,044. Phần chênh bị tính lại thành lương, kèm thuế.",
+   "minutes": 20,
+   "version": 2,
+   "fix": 2,
+   "outcome": "Bạn tính được S corp có đáng hay không cho con số lợi nhuận của mình, sau mọi chi phí ở California, và chọn đúng tài khoản hưu cho tiền 1099.",
+   "verified": "2026-12-31",
+   "expires": "2027-12-31",
+   "types": [
+    "calc",
+    "choice",
+    "spot",
+    "write"
+   ],
+   "n": 5,
+   "city": [
+    "kinh",
+    "Tháp S Corp"
+   ],
+   "canh": "tien:2"
+  },
+  {
+   "id": "taxes-07-lai-von",
+   "subject": "taxes",
+   "order": 7,
+   "module": "Đòn bẩy hợp pháp",
+   "title": "Lãi vốn: ngày bán và người bán quyết định thuế",
+   "hook": "Hình dung mẹ gọi tối Chủ nhật: 'Cổ phiếu mẹ mua $20,000, giờ được $120,000 rồi, để mẹ sang tên cho con luôn cho gọn.' Tấm lòng đó có thể kèm một hoá đơn thuế trên $100,000 tiền lãi. Cũng số cổ phiếu ấy, để lại theo thừa kế, phần lãi đó có thể biến mất khỏi tờ khai.",
+   "minutes": 18,
+   "version": 2,
+   "outcome": "Trước khi bán, tặng hay chốt lỗ một khoản đầu tư, bạn trả lời được ba câu: đủ một năm chưa, ai nên bán, và 30 ngày quanh đó có gì.",
+   "verified": "2026-12-31",
+   "expires": "2027-12-31",
+   "types": [
+    "calc",
+    "sort",
+    "choice",
+    "write"
+   ],
+   "n": 5,
+   "city": [
+    "dongho",
+    "Đồng Hồ Một Năm"
+   ],
+   "canh": "lich:xu"
+  },
+  {
+   "id": "taxes-08-salt-pte-khoan-tru-moi",
+   "subject": "taxes",
+   "order": 8,
+   "module": "Đòn bẩy hợp pháp",
+   "title": "Mua nhà: tiền lãi thật sự cắt được bao nhiêu thuế?",
+   "hook": "Tối trước ngày ký giấy mua nhà, hình dung bạn đọc lại tờ chào vay: 'Tiền lãi được trừ thuế hết.' Dòng đó đúng, và thiếu một nửa. Năm 2026 vợ chồng nào cũng có sẵn $32,200 khoản trừ liên bang, kể cả khi thuê nhà cả đời. Căn nhà chỉ được tính công cho phần nằm trên mức đó.",
+   "minutes": 15,
+   "version": 2,
+   "fix": 2,
+   "outcome": "Bạn quyết được nên itemize hay dùng standard ở từng cấp, và biết một căn nhà giảm thuế thật bao nhiêu mỗi tháng.",
+   "verified": "2026-12-31",
+   "expires": "2027-12-31",
+   "types": [
+    "calc",
+    "choice",
+    "sort"
+   ],
+   "n": 4,
+   "city": [
+    "nhapho",
+    "Dãy Nhà Khấu Trừ"
+   ],
+   "canh": "can:nha,giay"
+  },
+  {
+   "id": "taxes-13-pte-election",
+   "subject": "taxes",
+   "order": 9,
+   "module": "Đòn bẩy hợp pháp",
+   "title": "PTE: để công ty đóng thuế bang thay bạn?",
+   "hook": "Cùng $13,950 thuế California, cùng một chủ tiệm dùng standard deduction. Chuyển từ tài khoản S corp trước nửa đêm 31/12, thuế liên bang năm đó giảm được khoảng $2,678. Chuyển từ tài khoản cá nhân, giảm $0. Trong ca minh hoạ này, khác biệt nằm ở tên người trả.",
+   "minutes": 15,
+   "version": 1,
+   "outcome": "Bạn quyết được năm nay có nên hỏi CPA làm PTE election không, dựa trên một phép so hai đường, và biết ba mốc ngày không được quên.",
+   "verified": "2026-12-31",
+   "expires": "2027-12-31",
+   "types": [
+    "calc",
+    "choice",
+    "order",
+    "write"
+   ],
+   "n": 5,
+   "city": [
+    "xuong",
+    "Xưởng PTE"
+   ],
+   "canh": "tien:2"
+  },
+  {
+   "id": "taxes-14-overtime-tips-xe-moi",
+   "subject": "taxes",
+   "order": 10,
+   "module": "Đòn bẩy hợp pháp",
+   "title": "Overtime, tips, xe mới: khoản trừ trả lại bao nhiêu",
+   "hook": "Trên một payslip mẫu, một giờ thường là $38, một giờ overtime là $57. 'No tax on overtime' chỉ chạm tới $19 trong số đó. Ở bậc 22% liên bang, câu khẩu hiệu ấy đáng đúng $4.18 mỗi giờ. Vẫn là tiền thật, miễn là bạn không ký mua chiếc xe mới dựa trên con số to hơn.",
+   "minutes": 15,
+   "version": 1,
+   "outcome": "Trước khi nhận thêm ca hay ký vay mua xe, bạn tính được khoản trừ mới trả lại bao nhiêu tiền thật, và có đủ điều kiện không.",
+   "verified": "2026-12-31",
+   "expires": "2027-12-31",
+   "types": [
+    "calc",
+    "choice",
+    "sort",
+    "spot"
+   ],
+   "n": 5,
+   "city": [
+    "kho",
+    "Kho Overtime"
+   ],
+   "canh": "giay:xe"
+  },
+  {
+   "id": "taxes-09-transcript-va-thu-thue",
+   "subject": "taxes",
+   "order": 11,
+   "module": "Nói chuyện với IRS và FTB",
+   "title": "Transcript và thư thuế: đọc trước khi lo",
+   "hook": "Phong bì có dấu IRS, mở ra thấy một con số: $2,796 trong ca của bài này. Phản xạ đầu tiên của nhiều người là mở ví. Nhưng lá thư đó có thể chưa phải hoá đơn, và con số trong đó được tính khi IRS chưa biết bạn mua cổ phiếu giá bao nhiêu.",
+   "minutes": 16,
+   "version": 2,
+   "outcome": "Bạn lấy được hồ sơ IRS đang giữ về mình, so nó với tờ khai trước khi họ so, và phân loại một lá thư thuế trong 5 phút.",
+   "verified": "2026-12-31",
+   "expires": "2027-12-31",
+   "types": [
+    "calc",
+    "sort",
+    "spot",
+    "order",
+    "choice"
+   ],
+   "n": 5,
+   "city": [
+    "buudien",
+    "Bưu Cục Thư Thuế"
+   ],
+   "canh": "giay:thu"
+  },
+  {
+   "id": "taxes-10-tra-loi-cp2000-va-xin-bo-phat",
+   "subject": "taxes",
+   "order": 12,
+   "module": "Nói chuyện với IRS và FTB",
+   "title": "Trả lời CP2000 và xin bỏ phạt",
+   "hook": "Một tờ giấy mua cổ phiếu nằm quên trong email cũ đáng giá bao nhiêu? Trong hồ sơ minh hoạ của anh Khôi, IRS đề nghị đóng thêm $6,820, kèm $1,364 tiền phạt. Gửi tờ giấy đó trước hạn, con số thành $330, và khoản phạt tự mất căn cứ. Gửi trễ, cùng tờ giấy ấy phải đi đường dài hơn nhiều.",
+   "minutes": 22,
+   "version": 4,
+   "outcome": "Bạn viết được thư phản hồi CP2000 một trang, biết cửa nào mở tới ngày nào ở IRS và FTB, và xin bỏ phạt đúng đường.",
+   "verified": "2026-12-31",
+   "expires": "2027-12-31",
+   "types": [
+    "calc",
+    "order",
+    "write",
+    "dialogue",
+    "sort"
+   ],
+   "n": 5,
+   "city": [
+    "toaan",
+    "Tòa Trả Lời CP2000"
+   ],
+   "canh": "giay:khien"
+  },
+  {
+   "id": "taxes-11-lay-lai-tien",
+   "subject": "taxes",
+   "order": 13,
+   "module": "Nói chuyện với IRS và FTB",
+   "title": "Lấy lại tiền: 1040-X và hạn chót",
+   "hook": "Nếu bạn khai thuế năm 2023 đúng hạn, tờ khai đó có một ngày hết hạn: 15/4/2027. Tìm thấy khoản trừ bị quên vào ngày 14, IRS trả lại tiền. Tìm thấy vào ngày 16, vẫn đúng từng con số, và gần như chắc chắn không lấy lại được đồng nào.",
+   "minutes": 18,
+   "version": 1,
+   "outcome": "Bạn quét lại các năm cũ trong một buổi tối, biết năm nào còn lấy lại được ở IRS và FTB, và nộp một bản sửa có lời giải thích đứng vững.",
+   "verified": "2026-12-31",
+   "expires": "2027-12-31",
+   "types": [
+    "calc",
+    "order",
+    "write",
+    "choice"
+   ],
+   "n": 5,
+   "city": [
+    "nganhang",
+    "Nhà Băng Hoàn Tiền"
+   ],
+   "canh": "lich:xu"
+  },
+  {
+   "id": "taxes-12-khong-roi-vao-tron-thue",
+   "subject": "taxes",
+   "order": 14,
+   "module": "Giữ mình",
+   "title": "Mẹo hợp pháp và mẹo nguy hiểm khác nhau ở đâu",
+   "hook": "Hai mẹo thuế lướt qua màn hình trong cùng một buổi tối, cái nào cũng hứa bớt $3,300. Một cái được luật mời bạn dùng. Cái kia có thể trả về hoá đơn $5,775 cộng lãi, và một câu hỏi về ý định. Nhìn trên điện thoại, chúng giống hệt nhau.",
+   "minutes": 18,
+   "version": 4,
+   "outcome": "Gặp bất kỳ mẹo thuế nào, bạn cho nó qua ba câu hỏi trong 2 phút, và biết cách phỏng vấn người khai thuế trước khi ký.",
+   "verified": "2026-12-31",
+   "expires": "2027-12-31",
+   "types": [
+    "calc",
+    "sort",
+    "spot",
+    "dialogue",
+    "choice"
+   ],
+   "n": 5,
+   "city": [
+    "haidang",
+    "Hải Đăng Ranh Giới"
+   ],
+   "canh": "cua:2"
+  },
+  {
+   "id": "social-01-liking-gap",
+   "subject": "social",
+   "order": 1,
+   "module": "Mở cửa",
+   "title": "Họ thích bạn hơn bạn tưởng",
+   "hook": "Tiệc tan, bạn lái xe về và tua lại câu đùa bị hụt lúc 8 giờ 40. Ở làn bên cạnh, người vừa ngồi cùng bàn với bạn cũng đang lái xe về. Họ cũng đang tua lại một câu hụt. Của họ, không phải của bạn.",
+   "minutes": 13,
+   "version": 4,
+   "outcome": "Sau bài này bạn làm được: sau mỗi cuộc gặp, tách được dữ kiện khỏi cuốn phim tự quay trong đầu, rồi gửi một tin nhắn trong 24 giờ dựa trên dữ kiện.",
+   "verified": "2026-12-31",
+   "expires": null,
+   "types": [
+    "sort",
+    "choice",
+    "dialogue",
+    "write"
+   ],
+   "n": 4,
+   "city": [
+    "caphe",
+    "Quán Họ Thích Bạn"
+   ],
+   "canh": "dam:tim"
+  },
+  {
+   "id": "social-02-mo-loi",
+   "subject": "social",
+   "order": 2,
+   "module": "Mở cửa",
+   "title": "Mở lời: ba cánh cửa hơn hẳn thời tiết",
+   "hook": "Một toa tàu sáng ở Chicago, ai cũng im. Người ta hỏi hành khách: ngồi yên một mình hay bắt chuyện với người lạ thì chuyến đi vui hơn? Họ đoán ngồi yên. Nhóm bị giao việc bắt chuyện thì báo ngược lại. Cả toa im vì ai cũng nghĩ người bên cạnh muốn im.",
+   "minutes": 13,
+   "version": 6,
+   "outcome": "Sau bài này bạn làm được: bước tới một người lạ ở tiệc cưới, mixer hoặc phòng gym và mở lời bằng một trong ba cửa, trong vòng 10 giây.",
+   "verified": "2026-12-31",
+   "expires": null,
+   "types": [
+    "sort",
+    "choice",
+    "write",
+    "dialogue"
+   ],
+   "n": 4,
+   "city": [
+    "congquan",
+    "Cổng Ba Lời Mở"
+   ],
+   "canh": "cua:3"
+  },
+  {
+   "id": "social-03-keo-soi",
+   "subject": "social",
+   "order": 3,
+   "module": "Mở cửa",
+   "title": "Kéo sợi: câu hỏi thứ hai mới ăn điểm",
+   "hook": "'Cuối tuần của bạn sao?' 'Ờ, cũng được.' 'Của mình tuyệt lắm, mình mới đi Cabo về!' Trò này có tên trong tạp chí khoa học: boomerasking. Câu hỏi ném ra chưa kịp chạm đất đã bay về tay người ném, và người nghe biết hết.",
+   "minutes": 14,
+   "version": 6,
+   "outcome": "Sau bài này bạn làm được: từ một câu nói bất kỳ của người kia, tìm ra ba sợi để kéo và giữ cuộc trò chuyện mười phút mà không cần danh sách chủ đề.",
+   "verified": "2026-12-31",
+   "expires": null,
+   "types": [
+    "choice",
+    "write",
+    "dialogue",
+    "spot"
+   ],
+   "n": 4,
+   "city": [
+    "cauvong",
+    "Cầu Kéo Sợi"
+   ],
+   "canh": "ban:hoi"
+  },
+  {
+   "id": "social-04-noi-sau",
+   "subject": "social",
+   "order": 4,
+   "module": "Đi sâu, rời đẹp",
+   "title": "Sâu thêm một nấc, đừng nhảy ba nấc",
+   "hook": "Hai người chưa từng gặp nhau được đưa một câu hỏi: 'Kể về một lần bạn khóc trước mặt người khác.' Trước khi nói, họ đoán sẽ ngượng lắm. Nói xong, họ báo bớt ngượng hơn hẳn mức đã đoán, và thấy gần người kia hơn cả khi tán chuyện TV.",
+   "minutes": 14,
+   "version": 5,
+   "outcome": "Sau bài này bạn làm được: đưa một cuộc nói chuyện từ sự việc tới chuyện thật bằng đúng một nấc mỗi lần, và biết dừng ở nấc nào.",
+   "verified": "2026-12-31",
+   "expires": null,
+   "types": [
+    "order",
+    "choice",
+    "dialogue",
+    "write"
+   ],
+   "n": 4,
+   "city": [
+    "congvien",
+    "Đài Phun Nói Sâu"
+   ],
+   "canh": "ban:tim"
+  },
+  {
+   "id": "social-05-ket-dep",
+   "subject": "social",
+   "order": 5,
+   "module": "Đi sâu, rời đẹp",
+   "title": "Rời đi lúc còn hay, và được nhớ",
+   "hook": "Người ta cho 126 cặp người lạ ngồi nói chuyện, muốn dừng lúc nào thì dừng. Số cặp dừng đúng lúc cả hai cùng muốn: hai. Hai cặp. Phần còn lại có người ngồi cố, có người bị cắt ngang lúc đang hứng, và gần như không ai biết người kia muốn gì.",
+   "minutes": 13,
+   "version": 4,
+   "outcome": "Sau bài này bạn làm được: kết thúc bất kỳ cuộc trò chuyện nào trong 15 giây bằng ba nhịp Nhắc, Lý do, Nối, mà người kia thấy vui chứ không thấy bị bỏ.",
+   "verified": "2026-12-31",
+   "expires": null,
+   "types": [
+    "choice",
+    "order",
+    "dialogue",
+    "write"
+   ],
+   "n": 4,
+   "city": [
+    "khinhkhi",
+    "Bãi Bay Rời Đúng Lúc"
+   ],
+   "canh": "dam:dongho"
+  },
+  {
+   "id": "social-06-truoc-cua",
+   "subject": "social",
+   "order": 6,
+   "module": "Đi sâu, rời đẹp",
+   "title": "Mười lăm phút trước cửa: đọc người, giữ pin",
+   "hook": "25 thí nghiệm hỏi cùng một chuyện: cố đặt mình vào vị trí người khác thì có đoán đúng lòng họ hơn không? Không. Có lúc còn đoán tệ đi mà lại tự tin hơn. Cách làm đoán đúng hơn thì rẻ tới mức buồn cười: hỏi họ.",
+   "minutes": 15,
+   "version": 5,
+   "outcome": "Sau bài này bạn làm được: trước một buổi gặp, viết trong 5 phút một tờ ba cột về người sắp gặp, và chia pin cho cả buổi để về nhà vẫn còn là mình.",
+   "verified": "2026-12-31",
+   "expires": null,
+   "types": [
+    "sort",
+    "calc",
+    "choice",
+    "dialogue",
+    "write"
+   ],
+   "n": 5,
+   "city": [
+    "quan",
+    "Quán Trước Cửa"
+   ],
+   "canh": "cua:1"
+  },
+  {
+   "id": "social-07-noi-ket-yeu",
+   "subject": "social",
+   "order": 7,
+   "module": "Mạng lưới và vị thế",
+   "title": "Mạng lưới: sức mạnh ở người quen vừa vừa",
+   "hook": "Suốt năm năm, LinkedIn thay đổi gợi ý kết nối của hơn 20 triệu người theo kiểu ngẫu nhiên, đủ để thấy ai đưa việc mới cho ai. Mối thân nhất giúp ít nhất. Người quen vừa vừa, chung chừng mười mối, lại giúp nhiều hơn hẳn.",
+   "minutes": 14,
+   "version": 6,
+   "outcome": "Sau bài này bạn làm được: có một danh sách ba tầng, một nhịp liên lạc khoảng 40 phút mỗi tuần, và một kiểu tin nhắn khiến người ta vui vì bạn nhắn.",
+   "verified": "2026-12-31",
+   "expires": null,
+   "types": [
+    "choice",
+    "dialogue",
+    "sort",
+    "write",
+    "order"
+   ],
+   "n": 5,
+   "city": [
+    "thuongquan",
+    "Nhà Nối Người Quen"
+   ],
+   "canh": "mang:tim"
+  },
+  {
+   "id": "social-08-tin-lanh",
+   "subject": "social",
+   "order": 8,
+   "module": "Mạng lưới và vị thế",
+   "title": "Tin nhắn lạnh, cú gọi ấm, và cách nhờ vả",
+   "hook": "45 người được giao đi nhờ người lạ điền một bản khảo sát, người hỏi tận mặt, người gửi email. Cả hai nhóm đoán khoảng một nửa sẽ đồng ý. Hỏi tận mặt: hơn 70%. Email: khoảng 2%. Cùng một lời nhờ, khác cánh cửa.",
+   "minutes": 15,
+   "version": 5,
+   "outcome": "Sau bài này bạn làm được: chọn đúng kênh cho từng lời nhờ, và viết một tin nhắn lạnh dưới 60 từ mà người bận muốn trả lời.",
+   "verified": "2026-12-31",
+   "expires": null,
+   "types": [
+    "spot",
+    "choice",
+    "dialogue",
+    "write"
+   ],
+   "n": 4,
+   "city": [
+    "dai",
+    "Trạm Tin Lạnh"
+   ],
+   "canh": "dt:thu"
+  },
+  {
+   "id": "social-09-am-va-gioi",
+   "subject": "social",
+   "order": 9,
+   "module": "Mạng lưới và vị thế",
+   "title": "Được nể mà không phải khoe",
+   "hook": "Đi picnic làm quen bạn mới, bạn mặc áo thun nào: áo in chữ Walmart hay áo in chữ Saks Fifth Avenue? 76% chọn Saks. Phía bên kia, trong số những người đi tìm bạn, 64% muốn làm quen với người mặc Walmart.",
+   "minutes": 14,
+   "version": 5,
+   "outcome": "Sau bài này bạn làm được: trả lời câu 'dạo này làm gì?' trong 30 giây sao cho người nghe vừa thấy bạn giỏi vừa thấy dễ gần.",
+   "verified": "2026-12-31",
+   "expires": null,
+   "types": [
+    "sort",
+    "choice",
+    "dialogue",
+    "write"
+   ],
+   "n": 4,
+   "city": [
+    "nhahat",
+    "Nhà Hát Không Khoe"
+   ],
+   "canh": "dam:sao"
+  },
+  {
+   "id": "social-10-gio-nguoc",
+   "subject": "social",
+   "order": 10,
+   "module": "Giáp và giọng",
+   "title": "Gió ngược: im lặng, ghen tị, bị cho ra rìa",
+   "hook": "Bạn báo tin vừa được lên chức. Bàn ăn im hai giây. Rồi một người nói: 'Ủa, công ty đó dạo này dễ vậy hả?' Mọi người nhìn vào chén. Mười chữ tiếp theo của bạn sẽ quyết định bữa cơm, và có khi cả mấy cái Tết sau.",
+   "minutes": 15,
+   "version": 5,
+   "outcome": "Sau bài này bạn làm được: gọi đúng tên ba loại gió ngược và đáp mỗi loại bằng một câu, không nuốt giận cũng không làm vỡ mối quan hệ.",
+   "verified": "2026-12-31",
+   "expires": null,
+   "types": [
+    "dialogue",
+    "sort",
+    "write",
+    "choice"
+   ],
+   "n": 4,
+   "city": [
+    "coixay",
+    "Cối Xay Gió Ngược"
+   ],
+   "canh": "dam:im"
+  },
+  {
+   "id": "social-11-giai-ma",
+   "subject": "social",
+   "order": 11,
+   "module": "Giáp và giọng",
+   "title": "Giải mã thao túng: nút nào đang bị bấm?",
+   "hook": "Chiêu 'xin nhỏ trước, xin lớn sau' có trong hầu hết sách tâm lý thuyết phục. Năm 2013, người ta làm lại đúng thí nghiệm gốc ở Ba Lan và Ukraine: không còn hiệu ứng đáng kể. Trong khi đó, lời khen lấy lòng vẫn để lại thiện cảm, kể cả khi người nghe biết rõ nó có mục đích.",
+   "minutes": 16,
+   "version": 6,
+   "outcome": "Sau bài này bạn làm được: nhận ra nút tâm lý nào đang bị bấm trong một lời đề nghị, và mua cho mình 24 giờ bằng một câu không làm ai mất mặt.",
+   "verified": "2026-12-31",
+   "expires": null,
+   "types": [
+    "dialogue",
+    "sort",
+    "choice",
+    "write",
+    "spot"
+   ],
+   "n": 5,
+   "city": [
+    "guong",
+    "Nhà Giải Mã"
+   ],
+   "canh": "ban:mat"
+  },
+  {
+   "id": "social-12-ke-chuyen",
+   "subject": "social",
+   "order": 12,
+   "module": "Giáp và giọng",
+   "title": "Kể chuyện có giọng: viết để nói, nói để nhớ",
+   "hook": "Người kể lẫn người nghe đều đoán rằng chuyện lạ thì hay hơn. Thử thật thì ngược: người ta thích nghe chuyện về điều chính họ đã từng trải. Chuyến lặn biển ở Maldives của bạn có thể thua một buổi chiều kẹt xe trên xa lộ 405.",
+   "minutes": 16,
+   "version": 1,
+   "outcome": "Sau bài này bạn làm được: biến một chuyện nhỏ hôm nay thành bản kể 45 giây có cảnh, có cú lệch, có ý của bạn, dùng được cho cả bàn tiệc lẫn video ngắn.",
+   "verified": "2026-12-31",
+   "expires": null,
+   "types": [
+    "spot",
+    "order",
+    "choice",
+    "write"
+   ],
+   "n": 5,
+   "city": [
+    "thuvien",
+    "Thư Viện Kể Chuyện"
+   ],
+   "canh": "dam:mic"
+  }
+ ]
+}

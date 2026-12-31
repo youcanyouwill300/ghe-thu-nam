@@ -1,0 +1,303 @@
+{
+  "id": "marketing-03-hoa-von",
+  "subject": "marketing",
+  "order": 3,
+  "module": "Đọc tiền",
+  "title": "ROAS 3.0 lỗ, ROAS 1.8 lời",
+  "minutes": 13,
+  "version": 3,
+  "verified": "2026-12-31",
+  "hook": "Hai người cùng tiêu $10,000 quảng cáo. Người thứ nhất khoe ROAS 3.0 và lỗ $1,000. Người thứ hai im lặng với ROAS 1.8 và lời $2,600. Khác nhau ở một con số không nằm trong Ads Manager.",
+  "outcome": "Sau bài này bạn làm được: tính ROAS hoà vốn, trần CPL và thời gian thu hồi vốn cho một sản phẩm thật, rồi quyết định tăng hay dừng ngân sách bằng đồng cuối cùng.",
+  "idea": [
+    "**Contribution margin** (lãi góp) là phần còn lại của mỗi đô doanh thu sau mọi chi phí sinh ra vì đơn đó: hàng, hoa hồng, phí xử lý, hoàn tiền. **ROAS hoà vốn = 1 ÷ contribution margin**. Margin 30% cần 3.33. Margin 70% chỉ cần 1.43.",
+    "Với sản phẩm tài chính có một khoản hay bị quên: **clawback**, hoa hồng bị đòi lại khi khách huỷ sớm. Không trừ nó, bạn đang tính lời trên tiền chưa chắc là của mình.",
+    "Khách mua lặp lại thì dùng **LTV**: lãi góp mỗi tháng ÷ tỷ lệ rời bỏ mỗi tháng. Đem so với **CAC** (chi phí có một khách), và luôn xem thêm **payback**: bao nhiêu tháng thì lấy lại tiền. LTV là lời hứa, payback là tiền mặt.",
+    "Câu quyết định ngân sách không phải 'trung bình lời không' mà là '**đồng cuối cùng** lời không'. CAC trung bình $300 có thể che một nhóm khách mới giá $500."
+  ],
+  "visual": {
+    "type": "compare",
+    "title": "$10,000 ads, hai kết cục",
+    "left": {
+      "head": "ROAS 3.0, margin 30%",
+      "items": [
+        "Doanh thu $30,000",
+        "Lãi góp $9,000",
+        "Trừ ads: lỗ $1,000"
+      ]
+    },
+    "right": {
+      "head": "ROAS 1.8, margin 70%",
+      "items": [
+        "Doanh thu $18,000",
+        "Lãi góp $12,600",
+        "Trừ ads: lời $2,600"
+      ]
+    },
+    "note": "ROAS không có nghĩa gì cho tới khi đứng cạnh margin."
+  },
+  "example": {
+    "title": "Trung bình đẹp che giấu đồng cuối",
+    "body": [
+      "Giả sử một dịch vụ theo tháng có lãi góp $30/khách/tháng, mỗi tháng 4% khách rời đi. LTV khoảng 30 / 4% = $750. Đang tiêu $10,000 được 40 khách, CAC $250, tỷ lệ LTV:CAC là 3, thu hồi vốn sau 8.3 tháng. Đẹp.",
+      "Tăng lên $15,000, được 50 khách. CAC trung bình $300, LTV:CAC 2.5. Vẫn đẹp? Tính riêng phần thêm: $5,000 mua được 10 khách, tức **$500 mỗi khách**. LTV:CAC của họ là 1.5, thu hồi vốn mất gần 17 tháng.",
+      "Có thể vẫn đáng làm. Nhưng giờ bạn đang quyết đúng câu hỏi, và biết mình cần đủ tiền mặt để chờ 17 tháng."
+    ]
+  },
+  "steps": [
+    "Liệt kê mọi chi phí chỉ phát sinh khi có thêm một đơn. Trừ hết khỏi doanh thu một đơn, ra lãi góp.",
+    "Trừ tiếp phần dự kiến bị hoàn hoặc clawback, theo tỷ lệ thật của bạn.",
+    "Lấy 1 chia contribution margin, ra ROAS hoà vốn. Viết nó ngay đầu dashboard.",
+    "Lãi góp mỗi khách × tỷ lệ chốt = CPL hoà vốn. Đặt mục tiêu thấp hơn mức này để có lời.",
+    "Trước khi tăng ngân sách, tính CAC của riêng phần tăng thêm lần trước."
+  ],
+  "twist": [
+    {
+      "when": "Sản phẩm mới, chưa biết churn",
+      "do": "Đừng tính LTV 5 năm từ 2 tháng dữ liệu. Quyết bằng payback: chỉ chi mức thu lại được trong 3–6 tháng mà bạn có đủ tiền mặt để chờ."
+    },
+    {
+      "when": "Nói chuyện với nhà đầu tư hoặc sếp",
+      "do": "Họ sẽ nhắc 'LTV:CAC trên 3'. Đó là mốc kinh nghiệm từ giới SaaS, không phải định luật. Đưa kèm payback và margin là bạn đứng trên họ một bậc."
+    },
+    {
+      "when": "Khách mua một lần rồi thôi",
+      "do": "Bỏ LTV. Chỉ còn lãi góp của một đơn, cộng phần giới thiệu khách mới nếu bạn đo được thật."
+    }
+  ],
+  "line": "LTV là con số dễ thổi phồng nhất marketing: chỉ cần giảm churn giả định từ 4% xuống 2% là LTV gấp đôi. Dùng con số đó để gọi vốn hay thuyết phục khách ký hợp đồng mà không nói giả định là đang bán một lời hứa bạn biết là mỏng.",
+  "evidence": {
+    "strength": "practice",
+    "finding": "Bài của Jared Sleeper trên forEntrepreneurs, có lời giới thiệu của David Skok, nêu mốc LTV:CAC trên 3 cho một SaaS khoẻ và thu hồi CAC dưới 12 tháng. Cũng bài đó nhắc nên quyết bằng con số cận biên, và các chỉ số này chỉ đáng tin khi quy trình bán đã lặp lại được.",
+    "limits": "Đây là kinh nghiệm của nhà đầu tư, không phải nghiên cứu, và viết cho SaaS chứ không cho bảo hiểm hay cho vay. Công thức lãi góp ÷ churn giả định churn đều mỗi tháng, trong khi khách thật thường rời nhiều nhất ở những tháng đầu.",
+    "sources": [
+      {
+        "title": "forEntrepreneurs: LTV/CAC (Jared Sleeper, David Skok giới thiệu)",
+        "url": "https://www.forentrepreneurs.com/ltv-cac/"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "calc",
+      "title": "Hoa hồng $900, thật ra bạn giữ bao nhiêu?",
+      "hint": "Trừ clawback trước, rồi trừ chi phí. ROAS hoà vốn tính trên doanh thu $900.",
+      "q": "Giả sử mỗi hồ sơ bạn nhận hoa hồng $900. Trung bình 12% giá trị bị clawback. Mỗi hồ sơ tốn $180 chia cho người chốt và $112 xử lý. 6% lead thành hồ sơ.",
+      "data": [
+        [
+          "Hoa hồng mỗi hồ sơ",
+          "$900"
+        ],
+        [
+          "Clawback trung bình",
+          "12%"
+        ],
+        [
+          "Chia cho người chốt",
+          "$180"
+        ],
+        [
+          "Phí xử lý",
+          "$112"
+        ],
+        [
+          "Lead thành hồ sơ",
+          "6%"
+        ]
+      ],
+      "fields": [
+        {
+          "label": "Lãi góp mỗi hồ sơ",
+          "unit": "$",
+          "answer": 500,
+          "tol": 1
+        },
+        {
+          "label": "ROAS hoà vốn",
+          "unit": "x",
+          "answer": 1.8,
+          "tol": 0.02
+        },
+        {
+          "label": "CPL hoà vốn",
+          "unit": "$",
+          "answer": 30,
+          "tol": 0.3
+        }
+      ],
+      "solution": [
+        "Clawback: 900 × 12% = $108. Còn $792.",
+        "Lãi góp: 792 − 180 − 112 = $500.",
+        "Contribution margin: 500 / 900 = 55.6%. ROAS hoà vốn: 900 / 500 = 1.8.",
+        "CPL hoà vốn: $500 × 6% = $30."
+      ],
+      "meaning": "Người quên clawback và chi phí sẽ nghĩ trần CPL là $900 × 6% = $54 và yên tâm mua lead $45. Họ lỗ $15 mỗi lead mà báo cáo vẫn xanh."
+    },
+    {
+      "id": "e4",
+      "type": "spot",
+      "title": "Slide gọi vốn đáng ngờ",
+      "hint": "Mỗi lần thấy LTV, hỏi: tính trên doanh thu hay lãi góp? Bao lâu dữ liệu?",
+      "q": "Tìm 3 chỗ thổi phồng trong slide này.",
+      "parts": [
+        {
+          "t": "Chúng tôi ra mắt được bốn tháng, "
+        },
+        {
+          "t": "giá gói $50 mỗi tháng, "
+        },
+        {
+          "t": "LTV là $50 × 40 tháng = $2,000. ",
+          "hit": true,
+          "why": "Hai lỗi trong một: dùng doanh thu thay vì lãi góp, và lấy 40 tháng từ bốn tháng dữ liệu."
+        },
+        {
+          "t": "Tháng này chúng tôi có 90 khách mới, "
+        },
+        {
+          "t": "CAC $80 (tính tiền ads, chưa gồm lương hai nhân viên sales). ",
+          "hit": true,
+          "why": "Sales là chi phí có khách. Bỏ ra ngoài là CAC đẹp giả."
+        },
+        {
+          "t": "Tỷ lệ LTV:CAC đạt 25:1, "
+        },
+        {
+          "t": "chứng tỏ chúng tôi nên tăng ngân sách gấp mười. ",
+          "hit": true,
+          "why": "Con số trung bình ở quy mô nhỏ không nói gì về đồng thứ mười. Nếu 25:1 là thật thì câu hỏi đầu tiên là vì sao tới giờ vẫn tiêu ít thế."
+        },
+        {
+          "t": "Đội ngũ gồm bốn người tại San Jose."
+        }
+      ],
+      "why": "Từng câu nghe đều hợp lý. Cộng lại, một công ty có thể đang lỗ được trình bày như máy in tiền."
+    },
+    {
+      "id": "e2",
+      "type": "calc",
+      "title": "Đồng cuối cùng",
+      "hint": "Chỉ lấy phần tiền thêm chia cho phần khách thêm.",
+      "q": "Tháng trước tiêu $8,000 được 40 khách. Tháng này tiêu $12,000 được 52 khách. Lãi góp mỗi khách cả đời là $420, mỗi tháng $35.",
+      "data": [
+        [
+          "Tháng trước",
+          "$8,000 → 40 khách"
+        ],
+        [
+          "Tháng này",
+          "$12,000 → 52 khách"
+        ],
+        [
+          "Lãi góp cả đời",
+          "$420"
+        ],
+        [
+          "Lãi góp mỗi tháng",
+          "$35"
+        ]
+      ],
+      "fields": [
+        {
+          "label": "CAC trung bình tháng này",
+          "unit": "$",
+          "answer": 230.77,
+          "tol": 1
+        },
+        {
+          "label": "CAC của phần tăng thêm",
+          "unit": "$",
+          "answer": 333.33,
+          "tol": 1
+        },
+        {
+          "label": "Payback của phần tăng thêm",
+          "unit": "tháng",
+          "answer": 9.5,
+          "tol": 0.2
+        },
+        {
+          "label": "Lời/lỗ cả đời của phần tăng thêm",
+          "unit": "$",
+          "answer": 1040,
+          "tol": 10
+        }
+      ],
+      "solution": [
+        "Trung bình: 12,000 / 52 ≈ $231.",
+        "Phần thêm: 4,000 / 12 ≈ $333.",
+        "Payback: 333.33 / 35 ≈ 9.5 tháng.",
+        "Lời: 12 × 420 − 4,000 = 5,040 − 4,000 = $1,040."
+      ],
+      "meaning": "Bước tăng vừa rồi còn lời, nhưng mỏng: lời $1,040 trên $4,000 bỏ ra, sau gần một năm. Bước tăng tiếp theo gần như chắc đắt hơn nữa. Đây là chỗ dừng lại để sửa phễu, không phải chỗ đạp ga."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "title": "Có tăng ngân sách không?",
+      "hint": "Tiền mặt có đủ sống tới ngày thu hồi vốn không?",
+      "passage": "Giả sử bạn bán gói dịch vụ $60/tháng, lãi góp $36/tháng. Khách ở lại trung bình 20 tháng. CAC của phần tăng thêm gần nhất là $240. Trong tài khoản có $9,000, chi phí cố định $2,500 mỗi tháng đang vừa đủ được khách hiện tại trả. Sếp muốn thêm $6,000 ads mỗi tháng.",
+      "q": "Quyết định nào hợp lý nhất?",
+      "options": [
+        {
+          "t": "Tăng thử $1,500 mỗi tháng, xem lại CAC phần thêm sau 30 ngày",
+          "ok": true,
+          "why": "Lời trên giấy (LTV $720, tỷ lệ 3), nhưng payback gần 7 tháng. Mức $1,500 thì tiền mặt chịu nổi, và bạn biết CAC có phình ra khi tăng hay không."
+        },
+        {
+          "t": "Tăng đủ $6,000, vì LTV:CAC bằng 3 là vượt chuẩn",
+          "ok": false,
+          "why": "Tháng thứ hai là hết $9,000, trong khi khách mới mới trả lại hai tháng tiền. Nhiều công ty có lời trên bảng tính vẫn chết vì hết tiền mặt."
+        },
+        {
+          "t": "Không tăng, vì CAC $240 gấp bốn lần giá gói một tháng",
+          "ok": false,
+          "why": "So CAC với một tháng doanh thu là so sai thước. Khách trả 20 tháng."
+        },
+        {
+          "t": "Không tăng, chờ có đủ hai năm dữ liệu LTV thật rồi mới quyết cho chắc",
+          "ok": false,
+          "why": "Cẩn thận thành đứng yên. Một thử nghiệm nhỏ cho bạn biết nhiều hơn hai năm chờ."
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "c1",
+      "q": "Bạn khoe ROAS 2.5. Câu đầu tiên cần hỏi là gì?",
+      "a": "Contribution margin bao nhiêu? 2.5 chỉ có lời nếu margin trên 40%."
+    },
+    {
+      "id": "c2",
+      "q": "LTV:CAC là 4 mà công ty vẫn hết tiền. Vì sao?",
+      "a": "Payback quá dài. LTV đến từ từ, còn CAC trả ngay hôm nay. Tăng càng nhanh càng cạn tiền mặt."
+    },
+    {
+      "id": "c3",
+      "q": "Từ $10,000 lên $14,000, khách từ 50 lên 60. CAC cần nhìn là bao nhiêu?",
+      "a": "$4,000 / 10 = $400, không phải trung bình $233."
+    }
+  ],
+  "mission": {
+    "do": "Chọn một sản phẩm bạn đang bán hoặc nhận hoa hồng. Viết ra lãi góp thật của một đơn, gồm cả hoàn tiền hoặc clawback.",
+    "report": "ROAS hoà vốn và CPL hoà vốn là bao nhiêu? Có bất ngờ so với con số bạn vẫn dùng không?"
+  },
+  "changelog": [
+    {
+      "v": 1,
+      "date": "2026-12-31",
+      "note": "Bản đầu."
+    },
+    {
+      "date": "2026-12-31",
+      "note": "Đổi nhịp luyện: mở bằng dạng bài khác, bớt bài trùng ý."
+    },
+    {
+      "v": 3,
+      "date": "2026-12-31",
+      "note": "Viết lại câu nhiễu cho dài và hợp lý ngang câu hay, để không đoán được theo độ dài."
+    }
+  ]
+}

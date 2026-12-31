@@ -1,0 +1,400 @@
+{
+  "id": "social-07-noi-ket-yeu",
+  "subject": "social",
+  "order": 7,
+  "module": "Mạng lưới và vị thế",
+  "title": "Mạng lưới: sức mạnh ở người quen vừa vừa",
+  "minutes": 14,
+  "version": 6,
+  "verified": "2026-12-31",
+  "hook": "Suốt năm năm, LinkedIn thay đổi gợi ý kết nối của hơn 20 triệu người theo kiểu ngẫu nhiên, đủ để thấy ai đưa việc mới cho ai. Mối thân nhất giúp ít nhất. Người quen vừa vừa, chung chừng mười mối, lại giúp nhiều hơn hẳn.",
+  "outcome": "Sau bài này bạn làm được: có một danh sách ba tầng, một nhịp liên lạc khoảng 40 phút mỗi tuần, và một kiểu tin nhắn khiến người ta vui vì bạn nhắn.",
+  "idea": [
+    "Bạn thân biết những thứ bạn đã biết. Người quen vừa vừa sống ở một vòng khác, nghe tin khác, quen người khác. Đó là **mối yếu**. Nhưng yếu quá cũng không được: thí nghiệm cho thấy đường cong hình chữ U ngược, đỉnh ở khoảng mười mối chung.",
+    "Mối thân thì đắt. Một nghiên cứu ước chừng 50 giờ để từ quen biết thành bạn xã giao, hơn 200 giờ để thành bạn thân. Có việc, có gia đình, không ai có 200 giờ cho 60 người. Vậy đừng đối xử với mọi người như nhau: **chia tầng**.",
+    "Thứ giết mạng lưới là im lặng rồi chỉ nhắn khi cần. Cách chữa là **chạm có giá trị**: một tin ngắn về **họ**, không cần hồi âm. Một bài viết đúng chuyện họ lo, lời báo rằng lời khuyên của họ đã ra kết quả, lời giới thiệu hai người nên quen nhau.",
+    "Với bạn cũ lâu năm, thứ cản bạn là cảm giác họ đã thành người lạ. Trong một nghiên cứu, người ta muốn nhắn, có số, có sẵn giờ để soạn, mà chưa tới một phần ba bấm gửi. Bấm được là bạn đã hơn đa số."
+  ],
+  "visual": {
+    "type": "table",
+    "title": "Ba tầng, ba nhịp (con số mẫu, chỉnh theo sức bạn)",
+    "head": [
+      "Tầng",
+      "Số người",
+      "Nhịp",
+      "Chạm kiểu gì"
+    ],
+    "rows": [
+      [
+        "Gần",
+        "5",
+        "2 tuần một lần",
+        "Gọi, ăn cơm, không cần lý do"
+      ],
+      [
+        "Ấm",
+        "15",
+        "Mỗi tháng",
+        "Tin thoại, hỏi tiếp chuyện dở dang"
+      ],
+      [
+        "Vừa vừa",
+        "40",
+        "Mỗi quý",
+        "Bài đúng chuyện, chúc đúng việc, giới thiệu"
+      ]
+    ],
+    "note": "Cộng lại: 5 × 26 + 15 × 12 + 40 × 4 = 470 lần mỗi năm, chừng 9 lần mỗi tuần. Mỗi lần 4 phút là khoảng 36 phút. Tầng ba là nơi cơ hội hay đi qua. Tầng một là nơi bạn sống. Đừng lấy giờ của tầng một để nuôi tầng ba."
+  },
+  "example": {
+    "title": "Một tin nhắn mỗi quý, 40 giây",
+    "body": [
+      "Giả sử hai năm trước bạn làm chung dự án với Rachel, giờ chị quản lý hoá đơn cho một bệnh viện ở Long Beach. Bạn không cần gì. Bạn vừa đọc một bài về đúng loại lỗi mã phí mà chị từng than.",
+      "Bạn gửi kèm một câu 'khỏi cần trả lời'. Ba tháng sau, khi bạn thật sự muốn hỏi chuyện, tin nhắn đó không đến từ một người lạ."
+    ],
+    "script": [
+      {
+        "who": "Bạn",
+        "say": "Rachel, this made me think of your war with billing codes. Page 3 is basically you. No need to reply, hope the new place is treating you well."
+      },
+      {
+        "who": "Rachel",
+        "say": "Page 3 IS me. I'm forwarding this to my whole team. How are you?"
+      },
+      {
+        "who": "Bạn",
+        "say": "Good. Still arguing with spreadsheets. What's the best thing about the new team?"
+      }
+    ]
+  },
+  "steps": [
+    "Mở danh bạ, viết ra 60 tên. Đừng nghĩ 'ai có ích', hãy nghĩ 'năm năm nữa mình muốn còn quen ai'.",
+    "Chia ba tầng. Tầng gần tối đa 5 người, kể cả người nhà không sống chung.",
+    "Mỗi tên một dòng: chuyện dang dở lần cuối, một điều họ đang quan tâm.",
+    "Đặt lịch 40 phút mỗi tuần, cùng giờ. Lướt danh sách, chạm khoảng chín người.",
+    "Muốn nhờ thì xem giá của lời nhờ. Một câu hỏi về nghề: hỏi thẳng được ngay, kể cả lâu không nhắn. Lời giới thiệu hay việc tốn uy tín của họ: để sau ít nhất một lần bạn báo lại kết quả."
+  ],
+  "twist": [
+    {
+      "when": "Bạn cũ mất liên lạc nhiều năm",
+      "do": "Đừng giải trình năm năm im lặng. Một ký ức chung cộng một câu hỏi nhỏ: 'Mới đi ngang quán mình hay ăn khuya, giờ thành phòng nha khoa rồi. Bạn vẫn ở San Jose chứ?'"
+    },
+    {
+      "when": "Bạn cần việc hoặc cần khách ngay bây giờ",
+      "do": "Nói thẳng, đừng hỏi thăm giả: 'Lâu rồi không nhắn mà nhắn vì có chuyện nhờ, bạn cứ từ chối thoải mái.' Thật thà đỡ mất mặt hơn màn dạo đầu."
+    },
+    {
+      "when": "Phụ huynh cùng trường, hàng xóm",
+      "do": "Đây là mối yếu bạn gặp mỗi tuần mà ít ai coi là mạng lưới. Mỗi lần gặp hỏi tiếp đúng một chuyện lần trước: 'Cái mái nhà anh sửa xong chưa?' Nhịp tự có sẵn, bạn chỉ cần nhớ."
+    },
+    {
+      "when": "Nghề của bạn ít dùng công nghệ",
+      "do": "Nghiên cứu LinkedIn thấy ở ngành ít số hoá, mối mạnh lại có ích hơn. Xây dựng, nhà hàng, dịch vụ địa phương: dồn thêm giờ cho tầng ấm."
+    }
+  ],
+  "line": "Có hệ thống không có nghĩa là giả. Nó giả khi bạn ghi tên con người ta để dùng chứ không phải để nhớ. Phép thử: nếu danh sách này lộ ra, người trong đó thấy được quý hay thấy bị tính?",
+  "evidence": {
+    "strength": "strong",
+    "finding": "Rajkumar và cộng sự (Science, 2022) phân tích các thí nghiệm ngẫu nhiên trên hơn 20 triệu người dùng LinkedIn: mối yếu vừa phải (tính theo số bạn chung) giúp chuyển việc nhiều nhất, mối mạnh nhất giúp ít nhất. Aknin và Sandstrom (2024) thấy chưa tới một phần ba người tham gia gửi tin cho bạn cũ dù muốn và được cho giờ để gửi.",
+    "limits": "Kết quả LinkedIn nói về đổi việc, không phải về hạnh phúc hay lòng tốt, và ngành ít số hoá thì ngược lại. Số giờ kết bạn là ước tính từ lời tự khai của người mới chuyển nhà và sinh viên năm nhất. Ba tầng, 5/15/40 và nhịp liên lạc là con số nghề của tôi.",
+    "sources": [
+      {
+        "title": "Rajkumar và cộng sự: A causal test of the strength of weak ties",
+        "url": "https://europepmc.org/article/MED/36107999",
+        "year": 2022
+      },
+      {
+        "title": "MIT News: mười mối chung là điểm uốn",
+        "url": "https://news.mit.edu/2022/weak-ties-linkedin-employment-0915",
+        "year": 2022
+      },
+      {
+        "title": "Aknin & Sandstrom: People are surprisingly hesitant to reach out to old friends",
+        "url": "https://europepmc.org/article/MED/39242759",
+        "year": 2024
+      },
+      {
+        "title": "University of Kansas: How many hours to make a friend (Hall)",
+        "url": "https://news.ku.edu/news/article/2018/03/06/study-reveals-number-hours-it-takes-make-friend",
+        "year": 2018
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "e3",
+      "type": "choice",
+      "title": "Nhắn ai trước?",
+      "hint": "Hỏi: ai nghe được thứ mà bạn chưa từng nghe?",
+      "passage": "Bạn muốn chuyển từ mảng cho vay qua fintech ở San Diego. Tối nay bạn chỉ có thời gian cho một tin nhắn thật kỹ.",
+      "q": "Người nào nhiều khả năng mở được cửa nhất?",
+      "options": [
+        {
+          "t": "Quân, bạn thân mười năm, cũng làm cho vay, hứa sẽ để ý giùm bạn.",
+          "ok": false,
+          "why": "Thương bạn nhất, nhưng Quân nghe cùng nguồn tin với bạn. Nhắn Quân để được cổ vũ."
+        },
+        {
+          "t": "Một giám đốc fintech nổi tiếng, chưa từng gặp, không có bạn chung.",
+          "ok": false,
+          "why": "Yếu quá mức. Đường cong đi xuống ở đầu này: không ai bảo lãnh, không có gì để nhớ bạn."
+        },
+        {
+          "t": "Người chị họ quen rất rộng, chuyên ngành nhà hàng ở Garden Grove.",
+          "ok": false,
+          "why": "Mối mạnh, vòng rộng, nhưng khác vòng bạn cần. Đáng hỏi 'chị có biết ai...' ở lượt sau."
+        },
+        {
+          "t": "Mei, từng học chung một khoá, giờ làm product ở fintech, có tám bạn chung.",
+          "ok": true,
+          "why": "Quen vừa vừa, sống đúng ở vòng khác, và đủ mối chung để tin bạn. Đây là vùng đỉnh của đường cong."
+        }
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "dialogue",
+      "title": "Nhắn lại Dana trên LinkedIn",
+      "hint": "Có việc nhờ thì nói là có việc nhờ. Rồi cho lối ra.",
+      "scene": "Tin nhắn LinkedIn. Dana, đồng nghiệp cũ, hai năm không nói chuyện. Bạn muốn hỏi chị về việc chuyển sang phần mềm y tế.",
+      "them": "Dana, đồng nghiệp cũ",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "say": "(khung chat trống, tin cuối cùng là 'Good luck at the new job!' từ hai năm trước)",
+          "options": [
+            {
+              "t": "Hi Dana, long time no talk. It's been 2 years already. How have you been, and how's the family?",
+              "pts": 1,
+              "react": "Thân thiện, và chị cảm thấy ngay phía sau có gì đó. Chị sẽ trả lời 'Good! You?' rồi chờ.",
+              "next": "n2b"
+            },
+            {
+              "t": "Dana, two years of silence and I'm back with a question, so feel free to ignore me. You moved into health software. I'm considering it.",
+              "pts": 3,
+              "react": "Đùa một câu về khoảng im lặng, nói thật là có việc, đưa lối ra. Chị biết đúng mình đang đọc cái gì.",
+              "next": "n2a"
+            },
+            {
+              "t": "Hi Dana, hope you're well. My resume is attached. Could you refer me for a role at your company?",
+              "pts": 0,
+              "react": "Xin thứ đắt nhất ngay câu đầu. Giới thiệu là lấy uy tín của chị ra đặt cọc cho người hai năm chưa gặp.",
+              "next": "n2b"
+            }
+          ]
+        },
+        "n2a": {
+          "say": "Ha, no ignoring! It was a big jump. What do you want to know?",
+          "options": [
+            {
+              "t": "Everything, honestly. I have a list of 20 questions. Could we do an hour on Zoom this week?",
+              "pts": 1,
+              "react": "Hào hứng, nhưng 'everything' là bài luận và một tiếng là một cuộc họp. Hãy để chị trả lời được ngay trên điện thoại.",
+              "next": "n3"
+            },
+            {
+              "t": "Honestly, anything helps. I don't want to take your time. Only if it's not too much trouble, and no rush at all, OK?",
+              "pts": 1,
+              "react": "Rào đón nhiều tới mức chị không biết phải trả lời câu gì.",
+              "next": "n3"
+            },
+            {
+              "t": "I'd love to know what you believed about the industry that turned out wrong in the first three months.",
+              "pts": 3,
+              "react": "Một câu, chỉ người trong cuộc trả lời được, và khá thú vị để trả lời. Chị sẽ gõ dài hơn bạn tưởng.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n2b": {
+          "say": "Hey! All good here, busy. What's up?",
+          "options": [
+            {
+              "t": "I should have led with this. I have a career question, and you made the jump I'm thinking about. One quick question, if that's OK.",
+              "pts": 3,
+              "react": "Tự sửa màn dạo đầu bằng sự thật thà. Bắt đầu lại sạch sẽ.",
+              "next": "n3"
+            },
+            {
+              "t": "Nothing much. Just wanted to say hi. It's been 2 years, how are you doing?",
+              "pts": 0,
+              "react": "Bạn sợ phiền nên nói dối. Tuần sau quay lại nhờ vả thì tin này thành bằng chứng.",
+              "next": "n3"
+            },
+            {
+              "t": "So I'm thinking of switching industries, and I've been here 4 years, and lately the market has been strange, so I keep going back and forth...",
+              "pts": 1,
+              "react": "Đúng chuyện nhưng chưa có câu hỏi. Người bận đọc tới dấu phẩy thứ hai.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "say": "I thought it'd be all tech people. It's mostly nurses who learned software. Happy to talk more sometime.",
+          "options": [
+            {
+              "t": "That's great, thank you. This was super helpful. I really appreciate it, have a great week.",
+              "pts": 1,
+              "react": "Lịch sự và cụt. Chị vừa mở cửa 'talk more', bạn cảm ơn rồi đứng ngoài.",
+              "next": "end"
+            },
+            {
+              "t": "Nurses who learned software, that changes my whole plan. I'll talk to two of them and tell you what I find. 15 minutes after that?",
+              "pts": 3,
+              "react": "Bạn nhắc lại đúng ý chị, hứa làm phần của mình, rồi xin 15 phút khi đã có gì để kể.",
+              "next": "end"
+            },
+            {
+              "t": "That's good to know. I'm ready to move now. Do you know 2 or 3 hiring managers you could intro me to?",
+              "pts": 1,
+              "react": "Không sai, chỉ hơi sớm hai tin nhắn. Báo một kết quả trước, lần sau chị dễ tự đề nghị hơn.",
+              "next": "end"
+            }
+          ]
+        }
+      },
+      "debrief": "Một mối yếu chưa nợ bạn điều gì, nên hãy xin thứ rẻ và chỉ họ có: góc nhìn. Rồi quay lại báo kết quả. Chính lượt báo kết quả mới biến quen vừa vừa thành ấm."
+    },
+    {
+      "id": "e2",
+      "type": "sort",
+      "title": "Ba loại tin nhắn",
+      "hint": "Người nhận đọc xong thì có thêm một thứ, hay có thêm một việc?",
+      "q": "Bạn nhắn cho sáu người đã ba tháng không liên lạc. Xếp từng tin.",
+      "buckets": [
+        "Chạm có giá trị",
+        "Chạm rỗng",
+        "Đòi đội lốt hỏi thăm"
+      ],
+      "items": [
+        {
+          "t": "Hey! Long time. How's everything?",
+          "b": 1,
+          "why": "Không ác ý, nhưng giao cho họ việc tóm tắt ba tháng. Đa số để đó rồi quên."
+        },
+        {
+          "t": "Anh Tâm, em làm theo mẹo hỏi giá của anh, bớt được $400. Cảm ơn anh.",
+          "b": 0,
+          "why": "Báo kết quả là món quà ít ai gửi. Anh Tâm vui cả buổi mà không phải làm gì."
+        },
+        {
+          "t": "Chị ơi dạo này khoẻ không chị? À mà chị còn làm bên ngân hàng đó không?",
+          "b": 2,
+          "why": "Chữ 'à mà' tố cáo hết. Cần nhờ thì nhờ thẳng, chị sẽ dễ chịu hơn."
+        },
+        {
+          "t": "Linh, có chị bạn mình đang tìm người dạy vẽ cho bé, mình đưa tên Linh được không?",
+          "b": 0,
+          "why": "Giới thiệu mà xin phép trước. Linh được cả cơ hội lẫn quyền từ chối."
+        },
+        {
+          "t": "Happy holidays to you and your family!",
+          "b": 1,
+          "why": "Tin này ai cũng gửi được cho ai. Thêm một chi tiết riêng là nó sang rổ đầu tiên."
+        },
+        {
+          "t": "Saw your post, so inspiring! We should catch up, I have an exciting opportunity to share.",
+          "b": 2,
+          "why": "'Exciting opportunity' là cụm từ làm người ta khoá điện thoại. Lời khen phía trước thành giấy gói."
+        }
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "write",
+      "title": "Chín cái tên của tuần này",
+      "hint": "Bắt đầu bằng ba người tự nhiên hiện ra trong đầu khi đọc bài này.",
+      "q": "Viết: hai tên tầng gần, ba tên tầng ấm, bốn tên tầng vừa vừa, mỗi tên kèm một mẩu dang dở (dùng tên viết tắt cũng được). Rồi soạn đủ một tin chạm có giá trị cho một người ở tầng vừa vừa, không xin gì cả.",
+      "voice": false,
+      "minWords": 60,
+      "rubric": [
+        {
+          "c": "Đủ chín người ở ba tầng, mỗi người có một mẩu dang dở cụ thể",
+          "pts": 3
+        },
+        {
+          "c": "Tin nhắn nói về họ, không về bạn",
+          "pts": 3
+        },
+        {
+          "c": "Không có lời xin nào, kể cả nấp sau 'à mà'",
+          "pts": 2
+        },
+        {
+          "c": "Đọc xong trong 10 giây, không bắt buộc hồi âm",
+          "pts": 2
+        }
+      ],
+      "model": "Gần: mẹ (chờ kết quả thử máu), T. (đang đổi việc). Ấm: K. (mới sinh em bé), H. (thi quốc tịch tháng Một), N. (vừa mở phòng khám). Vừa vừa: Mei (ra mắt sản phẩm), anh P. (marathon), chị L. (bán nhà), Greg (vụ Phoenix). Tin cho anh P.: 'Anh P., ban tổ chức Long Beach vừa đăng đường chạy mới, có vẻ bỏ con dốc anh ghét. Em nghĩ tới anh liền. Chạy vui nha anh, khỏi trả lời em.'"
+    },
+    {
+      "id": "e6",
+      "type": "order",
+      "title": "Từ một tin nhắn tới một lời nhờ lớn",
+      "hint": "Tính giá mỗi việc đối với Mei: vài phút, hay uy tín? Và Mei cần thấy gì trước khi bị nhờ thêm?",
+      "q": "Dựng kế hoạch với Mei, người học chung khoá giờ làm product ở fintech. Bạn muốn vào ngành đó, và tối nay làm được việc đầu tiên. Xếp sáu việc từ đầu tới cuối.",
+      "items": [
+        "Nhắn Mei, nói thẳng là có việc nhờ, kèm đúng một câu hỏi về nghề.",
+        "Làm thử điều Mei gợi ý: đọc tin tuyển của ba công ty, gạch những chữ lặp lại.",
+        "Kể cho Mei ba tin đó lặp lại chữ gì. Cảm ơn, chưa xin gì thêm.",
+        "Xin một cuộc gọi 15 phút về đúng chỗ bạn thấy hồ sơ mình còn yếu.",
+        "Hỏi Mei có thoải mái giới thiệu bạn với người tuyển không, từ chối cũng được.",
+        "Gửi ba dòng về bạn để Mei chỉ việc chuyển tiếp cho người tuyển."
+      ],
+      "why": "Giá tăng dần: hai phút của Mei, rồi mười lăm phút, rồi uy tín. Lượt báo kết quả đứng trước lời xin thứ hai, để Mei thấy công mình có ích. Ba dòng về bạn đi sau cái gật, vì gửi trước là coi như Mei đã nhận lời. Đậu hay rớt cũng báo cho Mei. Thứ tự này là kinh nghiệm nghề, chưa có thí nghiệm nào thử cả chuỗi. Giờ thay Mei bằng một trong chín tên bạn vừa viết: việc đầu tiên gửi được ngay tối nay."
+    }
+  ],
+  "cards": [
+    {
+      "id": "c1",
+      "q": "Tìm việc ở ngành khác: hỏi bạn thân nhất hay người học chung khoá có vài bạn chung?",
+      "a": "Người học chung. Mối yếu vừa phải, quanh mười mối chung, giúp chuyển việc nhiều nhất. Bạn thân nghe cùng nguồn tin với bạn."
+    },
+    {
+      "id": "c2",
+      "q": "Lâu không nhắn, giờ nhắn vì có việc nhờ. Mở lời sao cho đỡ mất mặt?",
+      "a": "Nói thẳng là có việc nhờ và cho họ lối từ chối. Đừng hỏi thăm giả rồi 'à mà'."
+    },
+    {
+      "id": "c3",
+      "q": "Ba kiểu 'chạm có giá trị' không cần tiền và không xin gì?",
+      "a": "Báo kết quả lời khuyên của họ, gửi thứ đúng chuyện họ lo, giới thiệu hai người nên quen (xin phép trước)."
+    }
+  ],
+  "mission": {
+    "do": "Hôm nay nhắn một người quen vừa vừa đã trên ba tháng chưa liên lạc: một điều về họ, kèm 'khỏi cần trả lời'.",
+    "report": "Bạn chọn ai, nhắn gì, và họ có trả lời dù bạn bảo khỏi không?"
+  },
+  "changelog": [
+    {
+      "v": 1,
+      "date": "2026-12-31",
+      "note": "Bản đầu"
+    },
+    {
+      "v": 2,
+      "date": "2026-12-31",
+      "note": "Đổi nhịp luyện: bắt đầu bằng chọn người, rồi nhắn thử, và kết bằng một kế hoạch từ tin đầu tới lời nhờ lớn. Bỏ bài tính giờ vì phần đọc đã nói sẵn kết quả, phép tính chuyển xuống dưới bảng ba tầng."
+    },
+    {
+      "v": 3,
+      "date": "2026-12-31",
+      "note": "Nói rõ khi nào nhờ thẳng được ngay và khi nào phải chờ. Bản cũ vừa bảo nhờ thẳng, vừa bảo đếm đủ ba lần chạm trước."
+    },
+    {
+      "v": 4,
+      "date": "2026-12-31",
+      "note": "Viết lại câu nhiễu cho dài và hợp lý ngang câu hay, để không đoán được theo độ dài."
+    },
+    {
+      "v": 5,
+      "date": "2026-12-31",
+      "note": "Thêm câu hỏi dở làm nhiễu, để không đoán được theo dấu hỏi."
+    },
+    {
+      "v": 6,
+      "date": "2026-12-31",
+      "note": "Câu dở viết như lời người khéo, để không đoán được theo hình thức."
+    }
+  ]
+}

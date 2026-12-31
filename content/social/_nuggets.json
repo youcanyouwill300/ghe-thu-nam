@@ -1,0 +1,122 @@
+[
+ {
+  "id": "social-n01",
+  "title": "Người ít nói không được thích hơn",
+  "body": "Ta hay tin rằng muốn được quý thì nên nói ít hơn một nửa. Một thí nghiệm chia ngẫu nhiên cho người ta nói từ 30% tới 70% thời gian với người lạ. Nói càng nhiều, càng được thích.",
+  "use": "Hôm nay thử: khi có người hỏi về bạn, trả lời ba câu thay vì một.",
+  "source": {
+   "title": "Speak Up! Mistaken Beliefs About How Much to Talk in Conversations (2023)",
+   "url": "https://europepmc.org/article/MED/35818304"
+  }
+ },
+ {
+  "id": "social-n02",
+  "title": "Lời khen bạn đang giữ lại",
+  "body": "Trong chín thí nghiệm, người viết lời khen thật lòng đoán người nhận sẽ thấy ngượng. Người nhận thì vui hơn và ít ngượng hơn dự đoán. Phần lớn sự lúng túng chỉ có ở phía người khen.",
+  "use": "Hôm nay thử: gửi ngay lời khen bạn từng nghĩ tới mà chưa nói, kèm đúng một việc họ đã làm.",
+  "source": {
+   "title": "Insufficiently complimentary? (Zhao & Epley, 2021)",
+   "url": "https://europepmc.org/article/MED/34636586"
+  }
+ },
+ {
+  "id": "social-n03",
+  "title": "Thư cảm ơn làm người ta bất ngờ hơn bạn nghĩ",
+  "body": "Người viết thư cảm ơn tưởng người nhận đã biết lý do rồi. Người nhận lại ngạc nhiên nhiều hơn, vui hơn, và bớt ngượng hơn dự đoán. Câu 'chắc họ biết rồi' thường sai.",
+  "use": "Hôm nay thử: viết ba câu cho một người thầy hoặc sếp cũ, nói rõ họ đã đổi điều gì ở bạn.",
+  "source": {
+   "title": "Undervaluing Gratitude (Kumar & Epley, 2018)",
+   "url": "https://europepmc.org/article/MED/29949445"
+  }
+ },
+ {
+  "id": "social-n04",
+  "title": "Bị quên tên là một tin nhắn",
+  "body": "Khi bạn quên một điều về ai, họ đọc ra một điều khác: mình không quan trọng. Bốn nghiên cứu ủng hộ cách hiểu đó. Lạ hơn nữa, thân hay không thân cũng không thấy làm cú đó nhẹ đi.",
+  "use": "Hôm nay thử: sau mỗi cuộc gặp, ghi một dòng gồm tên và một chi tiết.",
+  "source": {
+   "title": "On being forgotten (2019)",
+   "url": "https://europepmc.org/article/MED/30113192"
+  }
+ },
+ {
+  "id": "social-n05",
+  "title": "Ăn ý đo bằng phần tư giây",
+  "body": "Khi hai người ăn ý, họ đáp lời nhau rất nhanh, chênh nhau chưa tới 250 phần nghìn giây. Nhanh tới mức không giả được. Vì vậy đừng cố đáp nhanh. Hãy chọn đề tài làm bạn thật sự muốn đáp.",
+  "use": "Hôm nay thử: để ý đề tài nào làm người kia đáp ngay, rồi ở lại đó thêm hai câu.",
+  "source": {
+   "title": "Fast response times signal social connection in conversation (2022)",
+   "url": "https://europepmc.org/article/MED/35042815"
+  }
+ },
+ {
+  "id": "social-n06",
+  "title": "Bạn chưa hết chuyện đâu",
+  "body": "Sau vài phút đầu vui vẻ, người ta đoán cuộc trò chuyện sẽ nhạt dần. Qua năm thí nghiệm, niềm vui giữ nguyên hoặc tăng. Lý do đoán sai: ta đánh giá thấp số chuyện mình còn để nói.",
+  "use": "Hôm nay thử: lúc định kiếm cớ rời đi vì sợ cạn, ở thêm năm phút và quay lại một sợi cũ.",
+  "source": {
+   "title": "Keep talking: (Mis)understanding the hedonic trajectory of conversation (2022)",
+   "url": "https://europepmc.org/article/MED/34941334"
+  }
+ },
+ {
+  "id": "social-n07",
+  "title": "Bàn tám người không nuôi được chuyện sâu",
+  "body": "Thêm người vào cuộc trò chuyện thì cả người nói lẫn người nghe đều khó hơn, và người ta kể về mình khác đi. Các nhà nghiên cứu gọi đó là bài toán nhiều cái đầu. Bạn không kém xã giao ở bàn đông, bàn đông vốn khó.",
+  "use": "Hôm nay thử: ở bữa ăn đông người, xoay ghế và nói riêng với một người trong mười phút.",
+  "source": {
+   "title": "The many minds problem (2020)",
+   "url": "https://europepmc.org/article/MED/31404835"
+  }
+ },
+ {
+  "id": "social-n08",
+  "title": "Tư thế quyền lực không lập trình lại bạn",
+  "body": "Lời khuyên đứng dang tay chống nạnh hai phút để đổi hormone từng rất nổi. Một nghiên cứu trên mẫu lớn, cả nam lẫn nữ, kiểm lại độ vững của hiệu ứng: không thấy tác động lên hormone và mức chịu rủi ro.",
+  "use": "Hôm nay thử: dùng hai phút đó để viết một câu hỏi cho người bạn sắp gặp.",
+  "source": {
+   "title": "Assessing the Robustness of Power Posing (Ranehill, 2015)",
+   "url": "https://europepmc.org/article/MED/25810452"
+  }
+ },
+ {
+  "id": "social-n09",
+  "title": "Đừng tin con mắt bắt nói dối của mình",
+  "body": "Gộp 206 tài liệu và hơn 24.000 người chấm, người ta phân biệt lời thật và lời dối đúng 54%. Nghe thì đoán khá hơn nhìn. Vậy đôi mắt láo liên ít giá trị hơn bạn được dạy.",
+  "use": "Hôm nay thử: thay vì soi nét mặt, hỏi thêm một chi tiết kiểm được.",
+  "source": {
+   "title": "Accuracy of deception judgments (Bond & DePaulo, 2006)",
+   "url": "https://europepmc.org/article/MED/16859438"
+  }
+ },
+ {
+  "id": "social-n10",
+  "title": "Chào người quen sơ cũng làm ngày tốt lên",
+  "body": "Trong các nghiên cứu theo dõi hằng ngày, ngày nào tiếp xúc với nhiều người quen sơ hơn thường lệ thì sinh viên thấy vui và thấy mình thuộc về nơi đó hơn. Đây là tương quan, nhưng chi phí để thử gần như bằng không.",
+  "use": "Hôm nay thử: gọi tên người pha cà phê, bác bảo vệ hoặc phụ huynh đứng cổng trường, rồi hỏi một câu.",
+  "source": {
+   "title": "Social Interactions and Well-Being: The Surprising Power of Weak Ties (2014)",
+   "url": "https://europepmc.org/article/MED/24769739"
+  }
+ },
+ {
+  "id": "social-n11",
+  "title": "Tin nhắn hỏi thăm có giá hơn khi hai người đã xa",
+  "body": "Người gửi thường đoán thấp mức người nhận quý một lời hỏi thăm. Khoảng hụt lớn nhất là khi tin đến bất ngờ, từ người không còn thân lắm. Một nhóm độc lập đã lặp lại một thí nghiệm trong loạt này: hiệu ứng có thật, nhưng nhỏ.",
+  "use": "Hôm nay thử: nhắn người khiến bạn nghĩ 'nhắn thì kỳ quá', một câu và không xin gì.",
+  "source": {
+   "title": "The surprise of reaching out (2023)",
+   "url": "https://europepmc.org/article/MED/35816566"
+  }
+ },
+ {
+  "id": "social-n12",
+  "title": "Năm mươi giờ cho một tình bạn đầu tiên",
+  "body": "Khảo sát người mới chuyển nhà ước chừng 50 giờ ở cạnh nhau để từ quen thành bạn xã giao, trên 200 giờ để thành bạn thân. Giờ làm việc chung tính ít hơn giờ chơi chung. Người lớn thiếu bạn thường vì thiếu giờ, không phải vì thiếu duyên.",
+  "use": "Hôm nay thử: đổi một lời hẹn 'bữa nào' thành một lịch lặp lại hai tuần một lần.",
+  "source": {
+   "title": "University of Kansas: hours it takes to make a friend (2018)",
+   "url": "https://news.ku.edu/news/article/2018/03/06/study-reveals-number-hours-it-takes-make-friend"
+  }
+ }
+]

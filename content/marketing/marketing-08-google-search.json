@@ -1,0 +1,323 @@
+{
+  "id": "marketing-08-google-search",
+  "subject": "marketing",
+  "order": 8,
+  "module": "Chạy máy",
+  "title": "Google Search: bạn mua ý định, không mua từ khoá",
+  "minutes": 15,
+  "version": 2,
+  "verified": "2026-12-31",
+  "expires": "2027-06-30",
+  "hook": "Giả sử bạn đặt từ khoá 'tax help'. Tuần đầu, tiền đi vào 'tax help phone number IRS', 'free tax help near me' và 'tax help desk jobs'. Không ai trong số họ định trả tiền cho bạn. Từ khoá đúng. Ý định sai.",
+  "outcome": "Sau bài này bạn làm được: mở search terms report, cắt phần tiền lãng phí trong 15 phút, và biết đặt loại khớp cùng giá thầu tối đa cho từng nhóm ý định.",
+  "idea": [
+    "Bốn người cùng gõ chữ 'refinance'. Một người đang học khái niệm. Một người đang so lãi suất. Một người muốn có người ngồi cạnh trong tuần này. Một người đang tìm việc làm. Google tính tiền bạn cho cả bốn cú click. **Chỉ người thứ ba, và đôi khi người thứ hai, trả lại số tiền đó.** Từ khoá là cái lưới, ý định mới là cá.",
+    "Lưới có ba cỡ. **Exact** [như vầy]: cùng nghĩa hoặc cùng ý định. **Phrase** \"như vầy\": có chứa ý nghĩa đó. **Broad**: bất kỳ thứ gì liên quan. Google khuyên broad đi với Smart Bidding. Lời khuyên có lý khi tài khoản có nhiều chuyển đổi, và rất đắt khi chưa có.",
+    "**Từ khoá phủ định** là cái kéo. Bẫy ít ai biết: Google tự lo viết hoa và lỗi chính tả, nhưng KHÔNG lo từ đồng nghĩa hay số ít/số nhiều. Chặn 'job' chưa chặn được 'jobs'. Còn phủ định broad gồm hai từ chỉ chặn khi câu tìm có đủ cả hai.",
+    "**Quality Score** (1–10) là nhiệt kế, không phải thuốc. Google nói rõ nó không vào phiên đấu giá. Nếu ai trình bạn kế hoạch 'nâng Quality Score lên 9', hỏi lại một câu: việc đó làm chi phí mỗi khách giảm bao nhiêu? Dùng điểm này để biết nên sửa quảng cáo hay sửa trang, rồi quên nó đi."
+  ],
+  "visual": {
+    "type": "matrix",
+    "title": "Đặt lưới nào ở đâu?",
+    "x": [
+      "ít chuyển đổi",
+      "nhiều chuyển đổi"
+    ],
+    "y": [
+      "ý định mơ hồ",
+      "ý định mua ngay"
+    ],
+    "xLabel": "Dữ liệu trong tài khoản",
+    "yLabel": "Ý định",
+    "cells": [
+      [
+        "Đừng mua. Làm nội dung.",
+        "Broad + Smart Bidding, ngân sách riêng, soi hằng tuần"
+      ],
+      [
+        "Exact và phrase. Bắt đầu ở đây.",
+        "Exact giữ gốc, thêm broad để tìm câu mới"
+      ]
+    ],
+    "note": "Góc trên bên trái là nơi hầu hết tài khoản nhỏ nên sống ba tháng đầu."
+  },
+  "example": {
+    "title": "$540 trong 15 phút",
+    "body": [
+      "Giả sử một văn phòng khai thuế tiêu $1,800 được 45 lead, CPL $40. Mở search terms report, sắp theo chi phí: 'irs phone number' $210, 'free tax filing' $190, 'tax preparer jobs' $140. Ba dòng này không ra lead nào.",
+      "Cắt ba nhóm đó: còn $1,260 cho đúng 45 lead, CPL $28. Không sửa một chữ quảng cáo nào. Khoản này đã trôi đi mỗi tháng, và không báo cáo nào nhắc tới vì CPL $40 vẫn 'trong mục tiêu'.",
+      "Đổ $540 đó trở lại vào nhóm ý định mua ngay, nếu CPL giữ được khoảng $28, bạn có thêm chừng 19 lead. Thực tế thường được ít hơn, vì những câu tìm tốt nhất bạn đã mua gần hết."
+    ]
+  },
+  "steps": [
+    "Viết 10 câu khách thật sự gõ khi họ sẵn sàng trả tiền hôm nay. Cả tiếng Anh, cả tiếng Việt có dấu và không dấu.",
+    "Đặt chúng dạng exact và phrase, chia nhóm theo ý định, không theo từ giống nhau.",
+    "Giá thầu tối đa = CPL hoà vốn × CVR trang đích. Ghi con số này ra trước khi Google gợi ý.",
+    "Dán sẵn danh sách phủ định khởi đầu: jobs, job, salary, free, phone number, login, reddit, definition. Nhớ thêm cả số ít lẫn số nhiều.",
+    "Mỗi thứ Hai: search terms report, sắp theo chi phí, đọc từ trên xuống tới khi hết 80% tiền.",
+    "Đẩy khách chốt từ CRM về Google (offline conversion hoặc enhanced conversions for leads) để máy học theo khách, không theo lead."
+  ],
+  "twist": [
+    {
+      "when": "Google gợi ý bật AI Max hoặc broad cho cả campaign",
+      "do": "Từ tháng 9/2026, campaign đang dùng cài đặt broad match cấp campaign được tự nâng lên AI Max. Kiểm tài khoản xem đã bị chuyển chưa. Dùng thử thì chạy experiment, đặt sẵn từ phủ định và loại trừ URL."
+    },
+    {
+      "when": "Khách Việt tìm bằng tiếng Việt",
+      "do": "Lượng tìm ít, nhưng ý định rất rõ và ít người tranh. Thử cả 'khai thuế san jose' lẫn 'khai thue san jose'. Trang đích phải là tiếng Việt."
+    },
+    {
+      "when": "Ngành bị siết",
+      "do": "Ở Mỹ, Google chỉ cho quảng cáo dịch vụ xử lý nợ nếu bạn là tổ chức tư vấn tín dụng phi lợi nhuận được công nhận và đã được Google chứng nhận. Vay cá nhân có luật riêng về thời hạn và APR, áp dụng cả cho người bán lead. Đọc trước khi dựng tài khoản."
+    }
+  ],
+  "line": "Mua từ khoá là tên đối thủ có thể được phép, nhưng viết quảng cáo khiến người đọc tưởng bạn LÀ đối thủ, hoặc là cơ quan nhà nước ('IRS Tax Help Center'), thì đã từ tranh khách thành mạo danh.",
+  "evidence": {
+    "strength": "practice",
+    "finding": "Google Ads Help định nghĩa ba loại khớp như trên, nói từ phủ định không khớp biến thể gần nên phải tự thêm từ đồng nghĩa và số ít/số nhiều, và nói Quality Score là công cụ chẩn đoán chứ không phải đầu vào của phiên đấu giá.",
+    "limits": "Toàn bộ là tài liệu của Google, bên bán quảng cáo, nên các lời khuyên kiểu 'dùng broad với Smart Bidding' cần được bạn tự thử. Cách chia bốn ý định là khung nghề. Chính sách tài chính đổi thường xuyên, mở lại trang trước khi chạy.",
+    "sources": [
+      {
+        "title": "Google Ads Help: About keyword matching options",
+        "url": "https://support.google.com/google-ads/answer/7478529?hl=en",
+        "year": 2026
+      },
+      {
+        "title": "Google Ads Help: About negative keywords",
+        "url": "https://support.google.com/google-ads/answer/2453972?hl=en",
+        "year": 2026
+      },
+      {
+        "title": "Google Ads Help: About Quality Score",
+        "url": "https://support.google.com/google-ads/answer/6167118?hl=en",
+        "year": 2026
+      },
+      {
+        "title": "Google Ads Help: About Ad Rank",
+        "url": "https://support.google.com/google-ads/answer/1722122?hl=en",
+        "year": 2026
+      },
+      {
+        "title": "Google Ads Help: Broad match campaign setting và AI Max",
+        "url": "https://support.google.com/google-ads/answer/13389795?hl=en",
+        "year": 2026
+      },
+      {
+        "title": "Google Advertising Policies: Debt services",
+        "url": "https://support.google.com/adspolicy/answer/15189135?hl=en",
+        "year": 2026
+      },
+      {
+        "title": "Google Advertising Policies: Personal loans",
+        "url": "https://support.google.com/adspolicy/answer/15188216?hl=en",
+        "year": 2026
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "e3",
+      "type": "sort",
+      "title": "Bạn có trả tiền cho người này không?",
+      "hint": "Tưởng tượng người đó đang cầm điện thoại ở đâu, và họ muốn gì trong 10 phút tới.",
+      "q": "Bạn chạy ads cho một văn phòng tư vấn refinance ở San Jose. Xếp từng câu tìm.",
+      "buckets": [
+        "Mua, giá cao",
+        "Mua, giá thấp / thử riêng",
+        "Chặn"
+      ],
+      "items": [
+        {
+          "t": "refinance consultant near me",
+          "b": 0,
+          "why": "Đang tìm người, ở gần, bây giờ."
+        },
+        {
+          "t": "tư vấn refinance nhà san jose",
+          "b": 0,
+          "why": "Lượng ít, ý định rõ, ngôn ngữ chính là bộ lọc."
+        },
+        {
+          "t": "refinance calculator",
+          "b": 1,
+          "why": "Đang tính, chưa tìm người. Có thể ra khách nếu bạn có công cụ tính trên trang và biết theo đuổi dài hơi."
+        },
+        {
+          "t": "refinance vs heloc",
+          "b": 1,
+          "why": "Đang so sánh. Hợp với một trang giải thích và giá thầu thấp."
+        },
+        {
+          "t": "loan refinance processor jobs",
+          "b": 2,
+          "why": "Tìm việc làm."
+        },
+        {
+          "t": "chase refinance login",
+          "b": 2,
+          "why": "Đã là khách của người khác và đang muốn vào tài khoản."
+        },
+        {
+          "t": "refinance meaning in vietnamese",
+          "b": 2,
+          "why": "Đang học từ vựng. Trả lời bằng nội dung miễn phí, đừng bằng tiền ads."
+        }
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "spot",
+      "title": "Mẫu quảng cáo tìm kiếm có vấn đề",
+      "hint": "Kiểm: có đúng câu họ tìm không, có hứa quá không, có giả danh không.",
+      "q": "Người dùng gõ 'help with tax notice san jose'. Tìm 3 chỗ nên sửa trong quảng cáo của một văn phòng tư nhân.",
+      "parts": [
+        {
+          "t": "Tiêu đề 1: "
+        },
+        {
+          "t": "IRS Notice Help Center. ",
+          "hit": true,
+          "why": "Nghe như cơ quan nhà nước. Dễ bị từ chối, và người đọc sẽ thấy bị lừa khi vào trang."
+        },
+        {
+          "t": "Tiêu đề 2: San Jose Office, Same-Week Appointments. "
+        },
+        {
+          "t": "Mô tả 1: We guarantee your penalty will be removed. ",
+          "hit": true,
+          "why": "Không ai đảm bảo được quyết định của IRS. Đổi thành việc bạn kiểm soát được: 'We read your notice and explain your options in 24 hours.'"
+        },
+        {
+          "t": "Mô tả 2: Vietnamese and English speaking staff. "
+        },
+        {
+          "t": "Trang đích: trang chủ chung của văn phòng.",
+          "hit": true,
+          "why": "Họ hỏi về thư của IRS mà bị thả ở trang chủ. Cần một trang nói đúng về tax notice, có nút gửi ảnh lá thư qua kênh an toàn."
+        }
+      ],
+      "why": "Hai dòng còn lại là loại thông tin tốt: cụ thể, kiểm được, và giúp người ta chọn."
+    },
+    {
+      "id": "e1",
+      "type": "calc",
+      "title": "Cắt phần lãng phí của một tài khoản đang có lời",
+      "hint": "Tiền lãng phí = các dòng không thể ra khách, không phải mọi dòng chưa ra lead.",
+      "q": "Search terms 30 ngày của một văn phòng bảo hiểm nhà. Cắt ba dòng sai ý định. Lãi góp mỗi hợp đồng $360, 15% lead thành hợp đồng, CVR trang đích 9%.",
+      "data": [
+        [
+          "home insurance san jose",
+          "$900, 36 lead"
+        ],
+        [
+          "cheap home insurance quote",
+          "$600, 20 lead"
+        ],
+        [
+          "home insurance agent salary",
+          "$260, 0 lead"
+        ],
+        [
+          "home insurance claim phone number",
+          "$310, 1 lead (gọi nhầm)"
+        ],
+        [
+          "what is home insurance",
+          "$180, 0 lead"
+        ]
+      ],
+      "fields": [
+        {
+          "label": "CPL trước khi cắt",
+          "unit": "$",
+          "answer": 39.47,
+          "tol": 0.3
+        },
+        {
+          "label": "CPL sau khi cắt ba dòng",
+          "unit": "$",
+          "answer": 26.79,
+          "tol": 0.3
+        },
+        {
+          "label": "CPL hoà vốn",
+          "unit": "$",
+          "answer": 54,
+          "tol": 0.5
+        },
+        {
+          "label": "Giá mỗi click tối đa (hoà vốn)",
+          "unit": "$",
+          "answer": 4.86,
+          "tol": 0.05
+        }
+      ],
+      "solution": [
+        "Tổng: 900 + 600 + 260 + 310 + 180 = $2,250, tổng 57 lead. CPL ≈ $39.47.",
+        "Cắt $750 (salary, phone number, what is): còn $1,500 cho 56 lead, CPL ≈ $26.79.",
+        "CPL hoà vốn: 360 × 15% = $54.",
+        "Click tối đa: 54 × 9% = $4.86."
+      ],
+      "meaning": "Trước khi cắt bạn vẫn lời, nên không ai phàn nàn, và một phần ba tiền vẫn cháy mỗi tháng. 'Vẫn trong mục tiêu' là chỗ tiền lãng phí ẩn nấp kỹ nhất."
+    },
+    {
+      "id": "e5",
+      "type": "write",
+      "title": "Brief một nhóm quảng cáo",
+      "hint": "Bắt đầu từ người đang gõ, không từ dịch vụ của bạn.",
+      "q": "Chọn một dịch vụ bạn biết. Viết: một ý định (người gõ đang ở tình huống nào), 4 từ khoá kèm loại khớp, 6 từ phủ định, 2 tiêu đề (≤ 30 ký tự) và giá click tối đa kèm phép tính.",
+      "minWords": 45,
+      "rubric": [
+        {
+          "c": "Ý định tả được một người thật trong một tình huống thật",
+          "pts": 2
+        },
+        {
+          "c": "4 từ khoá cùng một ý định, loại khớp có lý do",
+          "pts": 3
+        },
+        {
+          "c": "Từ phủ định có tính tới số ít/số nhiều hoặc đồng nghĩa",
+          "pts": 2
+        },
+        {
+          "c": "Giá click tối đa có phép tính đúng",
+          "pts": 3
+        }
+      ],
+      "model": "Ý định: chủ tiệm nail vừa nhận thư đòi thuế, tối nay phải biết có nghiêm trọng không. Từ khoá: [irs notice help san jose], [thư irs phải làm sao], \"irs letter accountant\", \"tax notice help near me\". Exact cho hai câu chắc chắn, phrase để bắt thêm cách nói khác. Phủ định: job, jobs, free, phone number, login, template. Tiêu đề: 'Got an IRS Letter? Send Photo' (29 ký tự), 'Đọc Thư IRS Bằng Tiếng Việt' (27). Giá: lãi góp $300 × chốt 20% = CPL hoà vốn $60; CVR 10% thì click tối đa $6. Tôi đặt $4 để còn lời."
+    }
+  ],
+  "cards": [
+    {
+      "id": "c1",
+      "q": "Phủ định 'loan' (broad) có chặn 'home loans' không?",
+      "a": "Không. Phủ định không tự lo số nhiều hay đồng nghĩa. Phải thêm cả 'loans'."
+    },
+    {
+      "id": "c2",
+      "q": "Sếp muốn đưa Quality Score từ 5 lên 9 làm mục tiêu quý. Bạn nói gì?",
+      "a": "Nó là nhiệt kế, không vào phiên đấu giá. Mục tiêu nên là chi phí mỗi khách; dùng điểm thành phần để biết sửa quảng cáo hay sửa trang."
+    },
+    {
+      "id": "c3",
+      "q": "CPL hoà vốn $40, CVR 5%. Click tối đa bao nhiêu?",
+      "a": "$40 × 5% = $2."
+    }
+  ],
+  "mission": {
+    "do": "Gõ 5 câu khách của bạn sẽ gõ khi sẵn sàng trả tiền. Chụp lại 3 quảng cáo đầu tiên của câu quan trọng nhất.",
+    "report": "Quảng cáo nào trả lời đúng ý định nhất? Trang đích của họ có nói tiếp đúng câu đó không?"
+  },
+  "changelog": [
+    {
+      "v": 1,
+      "date": "2026-12-31",
+      "note": "Bản đầu."
+    },
+    {
+      "date": "2026-12-31",
+      "note": "Đổi nhịp luyện: mở bằng dạng bài khác, bớt bài trùng ý."
+    }
+  ]
+}

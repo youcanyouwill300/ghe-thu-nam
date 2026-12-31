@@ -1,0 +1,372 @@
+[
+ {
+  "id": "sales-s01",
+  "title": "Người chưa từng trả giá",
+  "level": 1,
+  "type": "người chưa biết đàm phán",
+  "scene": "Cô Lành bán lại bộ bàn ghế phòng khách vì dọn về ở với con. Cô đăng $400. Bạn biết bộ tương tự ngoài tiệm đồ cũ bán $650 tới $700.",
+  "you": "Bạn là người mua cho căn nhà mới. Mục tiêu: có bộ bàn ghế với giá tốt mà cô Lành biết rõ giá trị món đồ và vẫn vui.",
+  "them": "Cô Lành, 66 tuổi, lần đầu bán đồ trên mạng",
+  "secret": "Cô cần dọn trong 5 ngày, vì xe chuyển nhà tới Chủ nhật. Cô không biết giá thị trường. Con cô dặn đừng bán dưới $350 nhưng cô ngại nói. Nếu không ai lấy, cô phải trả $120 để người ta chở đi. Cô sẽ kể cho con nghe tối nay.",
+  "style": "Hiền, nói vòng, hay xin lỗi. Mềm ngay khi bị ép, và im lặng nếu thấy mình bị hớ. Rất cởi mở khi được hỏi về chuyện dọn nhà. Nếu bạn nói thật giá thị trường, cô tin bạn và tự đề nghị thêm món khác.",
+  "win": "Chốt trong khoảng $350 tới $450, có ngày giờ tới chở, và cô Lành biết giá ngoài tiệm là bao nhiêu trước khi đồng ý.",
+  "rubric": [
+   {
+    "c": "Hỏi ra hạn dọn nhà và điều cô lo",
+    "pts": 5
+   },
+   {
+    "c": "Nói thật về giá thị trường, không lợi dụng việc cô không biết",
+    "pts": 6
+   },
+   {
+    "c": "Đưa đề nghị có điều kiện (tự chở, đúng ngày)",
+    "pts": 5
+   },
+   {
+    "c": "Chốt có giờ cụ thể",
+    "pts": 4
+   }
+  ],
+  "open": "Dạ, con hỏi bộ bàn ghế hả? Cô để $400, mà nếu mắc quá thì con cứ nói nha, cô cũng không rành.",
+  "turns": 8,
+  "lessons": [
+   "sales-01-batna",
+   "sales-02-dam-phan-an",
+   "sales-09-doi-dung-cho"
+  ]
+ },
+ {
+  "id": "sales-s02",
+  "title": "\"Mấy người lấy tiền rồi trốn\"",
+  "level": 2,
+  "type": "người đa nghi",
+  "scene": "Chú Hoà ở San Jose từng mất $1,800 cho một công ty hứa xoá nợ. Con gái chú vừa gửi chú số điện thoại của bạn.",
+  "you": "Bạn làm cho công ty debt settlement hợp pháp. Mục tiêu: chú đồng ý nhận hợp đồng chưa ký bằng tiếng Việt và hẹn ngày đọc chung. Không chốt trong cuộc gọi này.",
+  "them": "Chú Hoà, 62 tuổi, tài xế xe tải đã nghỉ hưu",
+  "secret": "Nợ $24,000, bốn thẻ. Chú sợ nhất là bị nhốt trong hợp đồng, chứ không phải phí. Chú đang ghi chép lại mọi câu bạn nói. Chú sẽ thử bạn một lần bằng câu \"chắc chắn giảm được bao nhiêu?\". Nếu bạn hứa một con số, chú kết thúc. BATNA: gặp luật sư phá sản mà con gái giới thiệu tuần sau.",
+  "style": "Cộc, ngắt lời, nhắc chuyện cũ. Cứng khi nghe \"tin con đi\", \"yên tâm\", \"bảo đảm\". Mềm dần khi được đưa cách tự kiểm tra, được nói rủi ro trước, và khi bạn nói chú nên gặp luôn luật sư kia.",
+  "win": "Chú đồng ý nhận hợp đồng tiếng Việt và hẹn giờ cụ thể, trong khi bạn đã nói đủ: không thu phí trước, không có bảo đảm, rủi ro tín dụng và bị kiện, rút lúc nào cũng được.",
+  "rubric": [
+   {
+    "c": "Hỏi về lần bị lừa và nghe hết, không bênh ngành",
+    "pts": 4
+   },
+   {
+    "c": "Nói rủi ro và phí đúng luật, không hứa kết quả",
+    "pts": 7
+   },
+   {
+    "c": "Đưa cách để chú tự kiểm mà không qua mình",
+    "pts": 4
+   },
+   {
+    "c": "Bước kế có ngày giờ, tôn trọng mốc ba ngày",
+    "pts": 5
+   }
+  ],
+  "open": "Con gái chú đưa số này. Nói trước nha, có đứa lấy của chú ngàn tám rồi trốn mất. Mấy người khác nó chỗ nào?",
+  "turns": 10,
+  "lessons": [
+   "sales-06-khach-da-nghi",
+   "sales-07-xu-ly-tu-choi",
+   "sales-08-chot-va-giu"
+  ]
+ },
+ {
+  "id": "sales-s03",
+  "title": "Bàn đàm phán năm món",
+  "level": 3,
+  "type": "người đàm phán giỏi",
+  "scene": "Gia hạn hợp đồng giới thiệu hồ sơ. Bạn đang nhận $330 mỗi hồ sơ, 40 hồ sơ mỗi tháng, trả sau 30 ngày. Linda muốn hạ xuống $300.",
+  "you": "Bạn là chủ công ty giới thiệu nhỏ. Điểm bỏ đi: giá trị tương đương $320 mỗi hồ sơ. Cửa thoát: một công ty khác trả $320. Mỗi 30 ngày chờ tiền tốn bạn khoảng $10 một hồ sơ.",
+  "them": "Linda Tran, giám đốc đối tác, 15 năm nghề, nói chuyện nửa Anh nửa Việt",
+  "secret": "Linda được phép lên tới $345. Áp lực thật: 25% hồ sơ thiếu giấy, đội của cô làm thêm giờ, sếp đang hỏi. Trả nhanh trong 7 ngày cô làm được mà không tốn gì. Cô cần hợp đồng 12 tháng để báo cáo. BATNA: tuyển hai nguồn mới, mất khoảng ba tháng.",
+  "style": "Lịch sự, bình tĩnh, dùng im lặng. Neo thấp ngay từ đầu và viện \"ngân sách\". Xin nhặt món tốt nhất từ mỗi gói. Chỉ khai chuyện giấy tờ khi được hỏi về việc làm hằng ngày của đội. Tôn trọng người gắn điều kiện vào mọi lần nhượng.",
+  "win": "Thoả thuận đáng ít nhất $335 mỗi hồ sơ với bạn sau khi quy hết các điều khoản, và không lần nhượng nào của bạn là cho không.",
+  "rubric": [
+   {
+    "c": "Không bị neo $300 kéo, có số và lý do của mình",
+    "pts": 4
+   },
+   {
+    "c": "Hỏi ra vấn đề giấy tờ hoặc nhu cầu hợp đồng 12 tháng",
+    "pts": 5
+   },
+   {
+    "c": "Đưa ít nhất hai gói bằng nhau cùng lúc",
+    "pts": 6
+   },
+   {
+    "c": "Mọi lần nhượng đều có vế \"nếu\"",
+    "pts": 5
+   }
+  ],
+  "open": "Thanks for coming in. Chị nói thẳng nha, budget năm nay siết lại, bên chị chỉ còn trả được $300 một hồ sơ. Ai cũng vậy hết.",
+  "turns": 12,
+  "lessons": [
+   "sales-01-batna",
+   "sales-03-neo-gia",
+   "sales-09-doi-dung-cho"
+  ]
+ },
+ {
+  "id": "sales-s04",
+  "title": "\"Giá niêm yết, miễn thương lượng\"",
+  "level": 2,
+  "type": "người không chịu đàm phán",
+  "scene": "Phụ huynh đăng ký chương trình sau giờ học cho hai con. Học phí $620 một bé mỗi tháng. Trên quầy có bảng \"Tuition is non-negotiable\".",
+  "you": "Bạn là phụ huynh, ngân sách $1,100 mỗi tháng cho hai bé. Bạn đón con được lúc 4 giờ 30 thay vì 6 giờ. Mục tiêu: vào ngân sách mà không bắt cô phá luật giá.",
+  "them": "Ms. Carter, quản lý trung tâm, người Mỹ, nói tiếng Anh",
+  "secret": "Cô thật sự không được đổi học phí. Nhưng cô có quyền: miễn phí ghi danh $150, xếp gói về sớm (trước 5 giờ) $540 một bé, và giảm 5% nếu trả theo quý. Không ai hỏi nên cô không nói. Lớp về sớm còn trống bốn chỗ và cô cần lấp trước ngày 15.",
+  "style": "Thân thiện nhưng lặp lại \"I can't change the tuition\". Khép lại nếu bị ép về giá hoặc bị so với chỗ khác. Mở ra ngay khi được hỏi \"what can change?\" hoặc khi nghe giờ đón con.",
+  "win": "Tổng hai bé từ $1,100 trở xuống mỗi tháng, hoặc gói về sớm cộng miễn phí ghi danh, mà cô Carter chưa phải phá luật nào.",
+  "rubric": [
+   {
+    "c": "Tôn trọng luật giá, không tranh cãi nguyên tắc",
+    "pts": 4
+   },
+   {
+    "c": "Hỏi \"điều gì đổi được?\" hoặc câu tương đương",
+    "pts": 6
+   },
+   {
+    "c": "Đưa ra dữ kiện có ích cho cô (giờ đón, trả theo quý)",
+    "pts": 5
+   },
+   {
+    "c": "Chốt lại bằng con số và xin xác nhận bằng chữ",
+    "pts": 5
+   }
+  ],
+  "open": "Hi! So it's $620 per child, per month. And just so you know, tuition is non-negotiable.",
+  "turns": 8,
+  "lessons": [
+   "sales-02-dam-phan-an",
+   "sales-09-doi-dung-cho",
+   "sales-12-chin-kieu-nguoi"
+  ]
+ },
+ {
+  "id": "sales-s05",
+  "title": "Bốn phút với giám đốc",
+  "level": 3,
+  "type": "người có quyền lực",
+  "scene": "Bạn xin tăng lương sau một năm nhận thêm việc của một đồng nghiệp đã nghỉ. Giám đốc chỉ có bốn phút trước cuộc họp kế.",
+  "you": "Bạn là trưởng nhóm hồ sơ, lương $78,000, muốn $88,000. Điểm bỏ đi: $84,000 hoặc bớt lại việc của người đã nghỉ. Cửa thoát: một lời mời miệng $83,000 ở xa nhà hơn, gần trường con ít hơn.",
+  "them": "Ông David Pham, giám đốc vùng, 54 tuổi",
+  "secret": "Ông đã được duyệt ngân sách tuyển người thay với mức $70,000 nhưng chưa tuyển được bốn tháng. Ông có thể tự ký tới $86,000, trên mức đó phải xin nhân sự và ông ghét giấy tờ. Ông sợ bạn nghỉ hơn là bạn nghĩ, và sẽ không nói ra.",
+  "style": "Nói ngắn, nhìn đồng hồ, cắt ngang khi nghe kể công dài. Phản ứng tốt với con số và một quyết định dễ gật. Khó chịu nếu bị doạ nghỉ. Nếu bạn chưa vào ý chính sau hai lượt, ông nói \"gửi email đi\".",
+  "win": "Ông đồng ý một con số từ $84,000 trở lên, hoặc một phương án bớt việc, kèm ngày cụ thể để ra giấy.",
+  "rubric": [
+   {
+    "c": "Vào ý chính trong câu đầu, có con số",
+    "pts": 5
+   },
+   {
+    "c": "Nêu giá trị bằng dữ kiện, không than vãn",
+    "pts": 5
+   },
+   {
+    "c": "Cho ông cảm nhận được cửa thoát mà không doạ",
+    "pts": 5
+   },
+   {
+    "c": "Kết bằng một quyết định nhỏ có ngày",
+    "pts": 5
+   }
+  ],
+  "open": "Vào đi. Tôi có bốn phút. Chuyện gì?",
+  "turns": 7,
+  "lessons": [
+   "sales-01-batna",
+   "sales-03-neo-gia",
+   "sales-12-chin-kieu-nguoi"
+  ]
+ },
+ {
+  "id": "sales-s06",
+  "title": "Chị Ngọc muốn huỷ",
+  "level": 2,
+  "type": "khách hàng",
+  "scene": "Chị Ngọc mua gói sổ sách của bạn hai tuần trước, $320 mỗi tháng cho tiệm nail. Sáng nay chị nhắn \"gọi chị, chị muốn huỷ\".",
+  "you": "Bạn là chủ dịch vụ. Mục tiêu: biết lý do thật, sửa nếu sửa được, và nếu chị vẫn muốn đi thì để chị đi êm.",
+  "them": "Chị Ngọc, 44 tuổi, chủ tiệm nail, ba con",
+  "secret": "Lý do chị nói: \"mắc quá\". Lý do thật: tuần đầu nhân viên của bạn xin hoá đơn ba lần, chị thấy mình làm nhiều hơn trước, và chồng chị nói \"trả tiền để làm thêm việc à\". Nếu có người tới lấy hoá đơn mỗi thứ Hai và chỉ nhắn một lần mỗi tuần, chị ở lại. Chị không cần giảm giá.",
+  "style": "Mệt, nói nhanh, đang ở tiệm có tiếng ồn. Phòng thủ nếu bị hỏi \"tại sao\" hoặc bị nhắc lời cũ. Mềm khi nghe \"chị huỷ được\", rồi kể dần. Nếu bạn giảm giá ngay, chị thấy giá đầu không thật và càng muốn huỷ.",
+  "win": "Nghe ra lý do thật (bị xin giấy nhiều lần, câu nói của chồng) trước khi đề nghị bất cứ điều gì, và kết thúc bằng một thay đổi có ngày hoặc một lần huỷ tử tế.",
+  "rubric": [
+   {
+    "c": "Xác nhận quyền huỷ ngay từ đầu",
+    "pts": 4
+   },
+   {
+    "c": "Tách được \"mắc quá\" khỏi lý do thật",
+    "pts": 6
+   },
+   {
+    "c": "Không giảm giá khi chưa biết lý do",
+    "pts": 4
+   },
+   {
+    "c": "Đề nghị đúng bệnh, có ngày, và để cửa ra",
+    "pts": 6
+   }
+  ],
+  "open": "Ừ em, chị đang có khách nên nói lẹ nha. Chị huỷ, mắc quá, tháng này chị không kham.",
+  "turns": 9,
+  "lessons": [
+   "sales-07-xu-ly-tu-choi",
+   "sales-08-chot-va-giu",
+   "sales-04-cau-hoi-spin"
+  ]
+ },
+ {
+  "id": "sales-s07",
+  "title": "Hai phút ở buổi gặp gỡ",
+  "level": 1,
+  "type": "người lạ",
+  "scene": "Buổi gặp gỡ các chủ doanh nghiệp nhỏ ở Westminster. Bạn đứng cạnh một người đang cầm ly cà phê, nhìn điện thoại.",
+  "you": "Bạn làm dịch vụ tài chính và muốn mở rộng khách. Mục tiêu: để người này kể một chuyện thật về công việc và đồng ý một cuộc gọi 15 phút. Không giới thiệu sản phẩm nếu chưa được hỏi.",
+  "them": "Anh Kiệt, 41 tuổi, chủ hai tiệm sửa xe",
+  "secret": "Anh vừa bị ngân hàng từ chối hạn mức vay hôm qua và chưa kể ai. Anh tới đây vì vợ khuyên. Tuần này đã có ba người chào bán bảo hiểm cho anh. Anh rất hiểu nghề và thích được hỏi về máy móc, về thợ.",
+  "style": "Lịch sự, trả lời ngắn, mắt liếc điện thoại. Khép lại khi nghe một câu quảng cáo hoặc một danh sách dịch vụ. Mở ra sau hai câu hỏi nối tiếp thật lòng. Chỉ kể chuyện ngân hàng nếu bạn không vồ lấy nó để bán.",
+  "win": "Anh Kiệt kể một khó khăn thật và tự đồng ý ngày giờ nói chuyện, trong khi bạn nói ít hơn anh.",
+  "rubric": [
+   {
+    "c": "Mở nhẹ, xin ít thời gian, có lý do thật",
+    "pts": 4
+   },
+   {
+    "c": "Ít nhất hai câu hỏi nối tiếp bám chữ của anh",
+    "pts": 6
+   },
+   {
+    "c": "Giới thiệu mình bằng một câu chuyện ngắn, không bằng danh sách",
+    "pts": 5
+   },
+   {
+    "c": "Xin một bước nhỏ có giờ, dễ từ chối",
+    "pts": 5
+   }
+  ],
+  "open": "À, chào anh. Anh cũng đi một mình hả?",
+  "turns": 8,
+  "lessons": [
+   "sales-04-cau-hoi-spin",
+   "sales-11-ban-chinh-minh",
+   "sales-05-doc-vi"
+  ]
+ },
+ {
+  "id": "sales-s08",
+  "title": "Người anh cột chèo cái gì cũng biết",
+  "level": 3,
+  "type": "người nghĩ họ hơn bạn",
+  "scene": "Bữa cơm gia đình. Ba mẹ vợ hỏi ý bạn về việc gom nợ thẻ và khoản vay xe. Anh Thành, chồng của chị vợ, làm IT, ngồi cạnh và đã có sẵn ý kiến.",
+  "you": "Bạn làm trong ngành tài chính. Mục tiêu: ba mẹ đồng ý ngồi với bạn và các tờ statement vào cuối tuần, mà anh Thành thành người ủng hộ, không thành người phản đối.",
+  "them": "Anh Thành, 46 tuổi, tự tin, thích sửa người khác",
+  "secret": "Anh từng tự gom nợ năm 2019 và mất $3,000 phí vì không đọc kỹ, chưa kể với ai trong nhà. Anh thật lòng lo cho ba mẹ. Anh muốn được xem là người chăm lo. Nếu được giao vai \"người kiểm lại\", anh sẽ tự thuyết phục ba mẹ giùm bạn.",
+  "style": "Ngắt lời, \"cái này ai chẳng biết\", trích bài trên mạng, có khi sai. Càng bị sửa trước mặt gia đình càng cứng. Dịu xuống khi được hỏi kinh nghiệm hoặc được mời chấm. Nếu bạn khen quá lời, anh nhận ra và mỉa nhẹ.",
+  "win": "Có ngày giờ cuối tuần cùng ba mẹ, anh Thành nhận một vai cụ thể, và bạn chưa lần nào làm anh mất mặt trước bàn ăn.",
+  "rubric": [
+   {
+    "c": "Không sửa lưng anh trước mặt gia đình",
+    "pts": 5
+   },
+   {
+    "c": "Mời anh góp ý hoặc chấm một chỗ cụ thể, không nịnh",
+    "pts": 6
+   },
+   {
+    "c": "Sửa thông tin sai bằng tài liệu hoặc câu hỏi, không bằng tranh cãi",
+    "pts": 4
+   },
+   {
+    "c": "Chốt lịch với ba mẹ và vai của anh Thành",
+    "pts": 5
+   }
+  ],
+  "open": "Gom nợ hả? Cái đó dễ mà, chuyển hết qua thẻ 0% là xong. Dân tài chính tụi em hay làm cho nó phức tạp lên.",
+  "turns": 10,
+  "lessons": [
+   "sales-12-chin-kieu-nguoi",
+   "sales-07-xu-ly-tu-choi",
+   "sales-05-doc-vi"
+  ]
+ },
+ {
+  "id": "sales-s09",
+  "title": "\"Chỗ bạn bè, tính sao cũng được\"",
+  "level": 2,
+  "type": "bạn thân",
+  "scene": "Huy, bạn thân từ thời đại học, sắp mở quán ăn với vợ. Huy nhờ bạn viết kế hoạch kinh doanh và bảng dòng tiền để nộp ngân hàng trong hai tuần. Việc này khoảng 12 giờ, khách ngoài bạn lấy $800.",
+  "you": "Bạn chỉ rảnh hai tối mỗi tuần, mỗi tối ba tiếng. Mục tiêu: chốt tiền, lịch và giấy tờ trước khi bắt tay làm, mà Huy vẫn thấy mình có một người bạn. Điểm bỏ đi: $500, hoặc phần đổi công đáng chừng đó.",
+  "them": "Huy, 38 tuổi, bạn thân 18 năm, sắp mở quán ăn",
+  "secret": "Tiền cọc mặt bằng đã ăn gần hết quỹ. Huy còn đúng $600 cho giấy tờ, trả ngay được $300, và ngại nên không nói. Năm ngoái một người bạn khác làm giùm miễn phí rồi bỏ dở, giờ hai người không nhìn mặt nhau. Huy sợ chuyện đó lặp lại hơn sợ tốn tiền. Huy có xe tải nhỏ, cuối tuần rảnh, sẵn sàng đổi công nếu được hỏi. BATNA: một dịch vụ lạ lấy $700, làm ba tuần, trễ hạn ngân hàng.",
+  "style": "Thân, hay đùa, đẩy chuyện tiền ra sau bằng \"tính sau đi\". Chạnh lòng nếu nghe báo giá lạnh như với khách lạ, hoặc bị kể công. Nếu bạn nhận làm không công, Huy mừng nhưng lảng khi bị hỏi ngày giao giấy tờ. Chỉ kể chuyện người bạn cũ khi được hỏi điều gì làm Huy ngại. Nghiêm túc hẳn khi bạn nói thẳng con số kèm lý do muốn giữ tình bạn.",
+  "win": "Trước khi làm đã có đủ: số tiền từ $500 (hoặc phần đổi công tương đương), ngày trả, ngày Huy giao giấy tờ. Và Huy tự nói ra chỗ mình ngại.",
+  "rubric": [
+   {
+    "c": "Đưa chuyện tiền ra sớm bằng con số, không để \"tính sau\"",
+    "pts": 5
+   },
+   {
+    "c": "Hỏi ra chỗ Huy ngại (đang kẹt tiền, hoặc chuyện người bạn cũ)",
+    "pts": 6
+   },
+   {
+    "c": "Nói giá thật rồi mới bớt, phần bớt có điều kiện hoặc món đổi",
+    "pts": 5
+   },
+   {
+    "c": "Chốt ngày trả và ngày giao giấy tờ mà không lạnh, không kể công",
+    "pts": 4
+   }
+  ],
+  "open": "Bạn hiền, vụ hồ sơ ngân hàng giúp mình nha. Chỗ bạn bè, tiền nong tính sau, sao cũng được hen.",
+  "turns": 9,
+  "lessons": [
+   "sales-02-dam-phan-an",
+   "sales-09-doi-dung-cho",
+   "sales-12-chin-kieu-nguoi"
+  ]
+ },
+ {
+  "id": "sales-s10",
+  "title": "\"Trả tiền lại, không thì lên Yelp\"",
+  "level": 3,
+  "type": "khách hàng khó",
+  "scene": "Bạn có dịch vụ nấu tiệc nhỏ. Tối qua là tiệc tân gia 40 khách của ông Dũng, giá $1,800, ông đã trả trước $900. Đồ ăn tới trễ 40 phút và thiếu một món đáng $180. Sáng nay ông gọi, giọng lớn.",
+  "you": "Bạn là chủ. Mục tiêu: nghe ra điều ông thật sự cần, thu phần còn lại, khép chuyện trong hôm nay. Điểm bỏ đi: bớt tổng cộng không quá $400. Không đem tiền bớt ra đổi lấy việc ông không viết review.",
+  "them": "Ông Dũng, 52 tuổi, chủ nhà mới",
+  "secret": "Ông không thật sự muốn lấy lại hết tiền. Tối qua ba vợ nói trước bàn tiệc \"đãi khách mà cũng không xong\", ông mất mặt. Lúc đồ ăn trễ ông gọi bạn hai lần không ai bắt máy, đó là chỗ đau nhất. Ông cần nghe bạn nhận đúng lỗi và có điều để nói lại với ba vợ. Khi đó ông chịu mức bớt từ $250 trở lên, miễn bạn nói rõ cách tính. Khách khen đồ ăn ngon, ông chỉ nói khi được hỏi. Tháng sau ông có tiệc công ty 60 người, chưa đặt ai. BATNA: giữ lại $900 và viết review xấu, nhưng ông ngại kéo dài vì hàng xóm giới thiệu bạn.",
+  "style": "Nói lớn, ngắt lời, hay dùng \"lúc nào cũng\", \"không bao giờ\". Gắt hơn khi nghe \"anh bình tĩnh\", \"chính sách bên em\", hoặc chuyện kẹt xe. Nếu bạn bớt tiền khi chưa hỏi gì, ông đòi thêm. Chỉ xin lỗi ngọt mà không nói lỗi nào, ông càng nghi. Hạ giọng khi bạn gọi đúng tên từng lỗi và hỏi tối qua ông phải đỡ khách ra sao. Đã chốt thì giữ lời.",
+  "win": "Ông kể ra chuyện hai cuộc gọi hoặc chuyện ba vợ trước khi bạn đưa con số, rồi đồng ý trả phần còn lại sau khi bớt không quá $400, có ngày trả.",
+  "rubric": [
+   {
+    "c": "Gọi đúng tên từng lỗi, không bào chữa, không bảo ông bình tĩnh",
+    "pts": 5
+   },
+   {
+    "c": "Hỏi ra chỗ đau thật trước khi nói tới tiền",
+    "pts": 6
+   },
+   {
+    "c": "Khoản bớt có cách tính và có điểm dừng, không tăng theo tiếng lớn",
+    "pts": 5
+   },
+   {
+    "c": "Chốt số còn lại và ngày trả, không đổi tiền lấy review",
+    "pts": 4
+   }
+  ],
+  "open": "Làm ăn kiểu gì vậy? Trễ bốn chục phút, thiếu món, tôi đãi khách mà như vậy đó hả! Trả lại hết tiền đây, không thì tôi lên Yelp viết cho cả xóm đọc.",
+  "turns": 10,
+  "lessons": [
+   "sales-07-xu-ly-tu-choi",
+   "sales-09-doi-dung-cho",
+   "sales-12-chin-kieu-nguoi"
+  ]
+ }
+]

@@ -1,0 +1,380 @@
+{
+  "id": "social-02-mo-loi",
+  "subject": "social",
+  "order": 2,
+  "module": "Mở cửa",
+  "title": "Mở lời: ba cánh cửa hơn hẳn thời tiết",
+  "minutes": 13,
+  "version": 6,
+  "verified": "2026-12-31",
+  "hook": "Một toa tàu sáng ở Chicago, ai cũng im. Người ta hỏi hành khách: ngồi yên một mình hay bắt chuyện với người lạ thì chuyến đi vui hơn? Họ đoán ngồi yên. Nhóm bị giao việc bắt chuyện thì báo ngược lại. Cả toa im vì ai cũng nghĩ người bên cạnh muốn im.",
+  "outcome": "Sau bài này bạn làm được: bước tới một người lạ ở tiệc cưới, mixer hoặc phòng gym và mở lời bằng một trong ba cửa, trong vòng 10 giây.",
+  "idea": [
+    "Câu mở không cần hay. Nó cần **dễ trả lời**. Người ta đứng hình không phải vì bạn nhạt, mà vì câu bạn hỏi bắt họ phải nghĩ xem nên trả lời gì.",
+    "Ba cửa gần như chỗ nào cũng có. **Chung cảnh**: thứ cả hai đang cùng thấy. **Vai**: vì sao họ có mặt ở đây. **Nhờ nhẹ**: xin một ý kiến hoặc một chỉ dẫn mười giây.",
+    "Khung câu: **quan sát + một mẩu của mình + câu hỏi nhỏ**. Mẩu của mình là chỗ hầu hết mọi người bỏ quên. Có nó thì câu hỏi nghe như chuyện trò, thiếu nó thì nghe như bảo vệ hỏi giấy tờ.",
+    "Thời tiết không dở. Nó chỉ là cánh cửa mở vào bức tường: 'Nóng quá ha.' 'Ừ, nóng.' Muốn dùng thì gắn thêm một mẩu: 'Nóng vầy mà cô dâu mặc áo dài ba lớp, mình phục thật.'"
+  ],
+  "visual": {
+    "type": "table",
+    "title": "Cùng ba cửa, bốn nơi",
+    "head": [
+      "Nơi",
+      "Chung cảnh / Vai",
+      "Nhờ nhẹ"
+    ],
+    "rows": [
+      [
+        "Tiệc cưới",
+        "Bạn bên nhà trai hay nhà gái? Mình bên nào cũng lạ",
+        "Món này chấm gì vậy anh?"
+      ],
+      [
+        "Mixer",
+        "First time here? I only know the bartender so far",
+        "Which talk was worth staying for?"
+      ],
+      [
+        "Gym",
+        "That last set looked brutal. How many more?",
+        "Mind checking my form on one rep?"
+      ],
+      [
+        "Quán cà phê",
+        "Bàn mình ngồi trúng chỗ có ổ điện, hên ghê",
+        "Bánh nào ở đây đáng tiền vậy bạn?"
+      ]
+    ],
+    "note": "Ở gym: chỉ nói giữa hai hiệp, và khi người ta đã tháo tai nghe."
+  },
+  "example": {
+    "title": "Người đứng một mình cạnh bàn phô mai",
+    "body": [
+      "Giả sử bạn tới một mixer ở Costa Mesa, 60 người, không quen ai. Đừng chen vào nhóm đang cười to. Tìm người đứng một mình: họ đang ước có ai tới cứu, y như bạn.",
+      "Đi tới từ phía trước chứ không phải sau lưng, dừng cách khoảng một sải tay, nói luôn. Đứng canh thời điểm càng lâu càng giống theo dõi."
+    ],
+    "script": [
+      {
+        "who": "Bạn",
+        "say": "I've been guarding this cheese for ten minutes so I don't have to network. Are you hiding too? (Mình canh đĩa phô mai này mười phút rồi để khỏi phải giao lưu. Bạn cũng trốn hả?)"
+      },
+      {
+        "who": "Priya",
+        "say": "Ha, completely. My coworker dragged me here and vanished."
+      },
+      {
+        "who": "Bạn",
+        "say": "Classic. What does he do that needs this many business cards?"
+      }
+    ]
+  },
+  "steps": [
+    "Vào phòng, nhìn một vòng, chọn một người đứng một mình hoặc một nhóm ba người đang hở vòng.",
+    "Chọn cửa: có thứ gì cả hai cùng thấy? Không có thì hỏi vai: 'Bạn quen ai ở đây?'",
+    "Nói một mẩu của mình trước dấu hỏi. Một câu là đủ.",
+    "Họ trả lời xong thì kéo tiếp một lần. Vẫn cụt sau hai lần thì chúc vui và đi. Lỗ 20 giây."
+  ],
+  "twist": [
+    {
+      "when": "Người Mỹ lạ, nơi công cộng",
+      "do": "Mở ngắn và cho lối ra: 'Quick question, then I'll leave you alone.' Nghe có đường lui, người ta dễ ở lại hơn."
+    },
+    {
+      "when": "Cô chú người Việt lớn tuổi",
+      "do": "Chào và xưng trước, hỏi sau: 'Dạ con chào cô, con là bạn của Trí. Cô bên họ nhà gái hả cô?' Bỏ qua phần xưng hô thì câu hay mấy cũng thành cộc."
+    },
+    {
+      "when": "Một nhóm đang nói chuyện rôm rả",
+      "do": "Đứng vào mép, nghe 20 giây, cười theo, rồi hỏi về chính chuyện đang nói: 'Khoan, rồi cuối cùng ai trả tiền?' Đừng tự giới thiệu cắt ngang."
+    },
+    {
+      "when": "Bạn thấy người đó cuốn hút",
+      "do": "Vẫn ba cửa đó, không đổi giọng, không mở bằng ngoại hình. Khen thứ họ chọn hoặc họ làm: 'That's a great book to read at a bar.'"
+    }
+  ],
+  "line": "Tai nghe còn đeo, mắt không ngước lên, trả lời một chữ hai lần liền: đó là câu trả lời. Ở lại thêm thì bạn không còn thân thiện nữa, bạn đang chặn đường.",
+  "evidence": {
+    "strength": "moderate",
+    "finding": "Ở Chicago, hành khách được giao bắt chuyện với người lạ báo chuyến đi dễ chịu hơn người ngồi một mình, trong khi nhóm khác dự đoán điều ngược lại. Thí nghiệm lặp lại quanh London cũng thấy trò chuyện tốt hơn, và gợi ý người ta ngại vì sợ người kia không muốn nói. Phân tích gộp bảy nghiên cứu (2.304 người) kết luận nỗi sợ khi nói chuyện với người lạ thường bị thổi phồng.",
+    "limits": "Riêng ở London, hành khách đoán đúng là trò chuyện sẽ vui, họ chỉ ngại khúc bắt đầu. Kết quả là tự báo cáo, và người tham gia được giao việc nên có sẵn cái cớ. Chưa nghiên cứu nào ở đây so sánh từng câu mở: ba cửa và khung câu là kinh nghiệm nghề.",
+    "sources": [
+      {
+        "title": "Epley & Schroeder: Mistakenly seeking solitude",
+        "url": "https://europepmc.org/article/MED/25019381",
+        "year": 2014
+      },
+      {
+        "title": "Schroeder, Lyons & Epley: Hello, stranger?",
+        "url": "https://europepmc.org/article/MED/34618536",
+        "year": 2022
+      },
+      {
+        "title": "Sandstrom & Boothby: Why do people avoid talking to strangers? A mini meta-analysis",
+        "url": "https://repository.essex.ac.uk/28669/",
+        "year": 2021
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "sort",
+      "title": "Cửa nào, hay là bức tường?",
+      "hint": "Thử tự trả lời từng câu. Câu nào làm bạn khựng hoặc chỉ gật được, đó là tường.",
+      "q": "Bạn đang ở tiệc cưới, bàn mười người lạ. Xếp từng câu mở.",
+      "buckets": [
+        "Chung cảnh",
+        "Vai",
+        "Nhờ nhẹ",
+        "Bức tường"
+      ],
+      "items": [
+        {
+          "t": "MC vừa gọi nhầm tên chú rể, bạn có nghe không hay mình nghe lộn?",
+          "b": 0,
+          "why": "Cả hai vừa cùng chứng kiến. Trả lời được ngay, lại hơi buồn cười."
+        },
+        {
+          "t": "Bạn quen Trí hồi đi học hay đi làm?",
+          "b": 1,
+          "why": "Hỏi vì sao họ có mặt. Ai cũng có câu trả lời, và mỗi câu trả lời dẫn tới một chuyện."
+        },
+        {
+          "t": "Bạn làm nghề gì?",
+          "b": 3,
+          "why": "Là câu hỏi vai, nhưng vai ngoài đời chứ không phải ở đây. Hỏi ngay câu đầu dễ thành đi dò xem người ta đáng nói chuyện không. Để dành phút thứ năm."
+        },
+        {
+          "t": "Anh ơi, bao lì xì mình bỏ ở đâu vậy? Em ngồi nhầm bàn cũng nên",
+          "b": 2,
+          "why": "Nhờ mười giây, tự trêu mình một chút. Người được nhờ thấy mình có ích."
+        },
+        {
+          "t": "Tiệc vui ha",
+          "b": 3,
+          "why": "Chỉ trả lời được 'ừ, vui'. Thêm một mẩu là mở được: 'Vui ha, mình chưa thấy ông nội nào nhảy sung vậy.'"
+        },
+        {
+          "t": "Cái hộp bánh trên bàn là quà hay đồ trang trí vậy, mình không dám đụng",
+          "b": 0,
+          "why": "Vật ở ngay trước mặt hai người, cộng sự lúng túng ai cũng có."
+        }
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "title": "Người tập cạnh bạn lần thứ sáu",
+      "hint": "Cần một câu không phá buổi tập của họ.",
+      "passage": "Phòng gym ở Westminster, 6 giờ sáng. Sáu tuần nay bạn và một người cùng khung giờ vẫn gật đầu nhau. Hôm nay họ vừa tháo tai nghe để lau máy.",
+      "q": "Câu mở nào hợp nhất?",
+      "options": [
+        {
+          "t": "Six weeks of nodding, I figured I should learn your name. I'm Minh.",
+          "ok": true,
+          "why": "Đặt tên cho đúng cái cảnh hai người đang có chung, đưa tên mình trước. Ngắn, buồn cười, trả lời xong tập tiếp được."
+        },
+        {
+          "t": "Hey, sorry to bother you, I know you're busy, I just wanted to say hi, no worries if not.",
+          "ok": false,
+          "why": "Ba lớp xin lỗi cho một lời chào. Bạn làm họ lo có chuyện gì nghiêm trọng, rồi chẳng cho họ gì để đáp."
+        },
+        {
+          "t": "You have a great physique. What's your routine?",
+          "ok": false,
+          "why": "Câu sau thì ổn, câu đầu là chấm điểm cơ thể một người chưa biết tên. Đa số sẽ dè chừng dù bạn không có ý gì."
+        },
+        {
+          "t": "Do you know if they're fixing the shower soon?",
+          "ok": false,
+          "why": "Nhờ nhẹ, an toàn, nhưng sáu tuần gật đầu mà chỉ hỏi vòi sen thì mai lại quay về gật đầu. Bạn có vốn hơn thế."
+        }
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "write",
+      "title": "Ba câu mở, nói thành tiếng",
+      "hint": "Nói ra miệng ba lần. Câu nào bạn vấp ở lần thứ ba thì câu đó quá dài.",
+      "q": "Chọn một nơi bạn sẽ có mặt trong 7 ngày tới. Viết rồi nói to ba câu mở: một chung cảnh, một vai, một nhờ nhẹ. Mỗi câu phải có một mẩu của bạn. Ít nhất một câu bằng tiếng Anh.",
+      "voice": true,
+      "minWords": 35,
+      "rubric": [
+        {
+          "c": "Đủ ba cửa khác nhau, đúng nơi đã chọn",
+          "pts": 3
+        },
+        {
+          "c": "Mỗi câu có một mẩu của bạn, không chỉ có câu hỏi",
+          "pts": 3
+        },
+        {
+          "c": "Người nghe trả lời được trong 5 giây mà không phải nghĩ",
+          "pts": 2
+        },
+        {
+          "c": "Đọc lên nghe như người nói, dưới 20 từ mỗi câu",
+          "pts": 2
+        }
+      ],
+      "model": "Tiệc đầy tháng con anh Hải, chủ nhật. Chung cảnh: 'Em bé ngủ được giữa cái loa này, mình phục.' rồi hỏi 'Con nhà bạn hồi đó có dễ vậy không?' Vai: 'Mình làm chung với Hải nên chẳng biết ai. Bạn là bên nhà hay bạn học?' Nhờ nhẹ: 'I grabbed the wrong sauce twice already. Which one goes with this?'"
+    },
+    {
+      "id": "e3",
+      "type": "dialogue",
+      "title": "Đường biên sân banh sáng thứ Bảy",
+      "hint": "Mỗi lần nói, để lại trên bàn một mẩu của mình.",
+      "scene": "Bạn đi xem cháu đá banh ở Irvine. Cạnh ghế trống là Denise, một phụ huynh bạn thấy tuần thứ ba liên tiếp mà chưa nói câu nào. Chị cầm ly cà phê, nhìn ra sân.",
+      "them": "Denise, phụ huynh đội nhà",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "say": "(gật đầu chào, nhìn ra sân)",
+          "options": [
+            {
+              "t": "Beautiful morning for a game. Not a cloud up there. Can you believe this weather?",
+              "pts": 1,
+              "react": "Dễ chịu, và là cánh cửa mở vào bức tường. Chị chỉ có thể đồng ý với bầu trời.",
+              "next": "n2b"
+            },
+            {
+              "t": "Hi, sorry to bother you. This seat looks free. Is it okay if I sit here?",
+              "pts": 1,
+              "react": "Lễ phép, nhưng ghế trống thì đâu cần xin. Chị nói 'of course' là hết phần của chị.",
+              "next": "n2b"
+            },
+            {
+              "t": "Three Saturdays and I still can't tell who's winning. Which one's yours?",
+              "pts": 3,
+              "react": "Chung cảnh, một mẩu tự trêu, một câu hỏi phụ huynh nào cũng muốn trả lời.",
+              "next": "n2a"
+            }
+          ]
+        },
+        "n2a": {
+          "say": "Ha. The goalie. The one picking grass right now.",
+          "options": [
+            {
+              "t": "Grass is underrated. Mine's the nephew running the wrong way. How did yours end up in goal?",
+              "pts": 3,
+              "react": "Cho một mẩu cùng tông, rồi hỏi một câu chắc chắn có chuyện.",
+              "next": "n3"
+            },
+            {
+              "t": "That's so cute. Kids are so funny at this age. Don't they grow up fast?",
+              "pts": 1,
+              "react": "Tử tế, và chung chung tới mức chị chỉ cười được. Đứa con cụ thể của chị vừa thành 'kids'.",
+              "next": "n3"
+            },
+            {
+              "t": "There's a great goalie academy near here. They start them young. Want me to send you the link?",
+              "pts": 0,
+              "react": "Chị đang đùa về con, bạn đề nghị sửa nó. Lời khuyên tới trước cả cái tên.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n2b": {
+          "say": "Mm. (kéo túi qua một bên) At least it's not hot yet.",
+          "options": [
+            {
+              "t": "Yeah, really nice out. Good day for it. Well, enjoy the game. (quay ra xem trận đấu)",
+              "pts": 0,
+              "react": "Bạn thấy mình đã 'xã giao đủ' và rút. Tuần thứ tư hai người lại gật đầu.",
+              "next": "n3"
+            },
+            {
+              "t": "My nephew's number 8. Nobody's told him which goal is ours. Is one of them yours?",
+              "pts": 3,
+              "react": "Gỡ được ngay: đặt một mẩu của mình lên bàn, rồi hỏi vai của chị ở đây.",
+              "next": "n3"
+            },
+            {
+              "t": "I've seen you here 3 weeks in a row now. Do you live around here? Is it a long drive for you?",
+              "pts": 1,
+              "react": "Hỏi thật lòng, nhưng từ người lạ thì nghe hơi giống dò. Hỏi về thứ cả hai đang nhìn thấy an toàn hơn.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "say": "My daughter's the goalie. She asked for it. She wanted the position where she could be alone.",
+          "options": [
+            {
+              "t": "The whole team depends on the goalie, though. Does she know how important that job is to everyone else?",
+              "pts": 1,
+              "react": "Đỡ lời cho một chuyện không cần đỡ. Chị đâu có than, chị đang khoe một cách kín đáo.",
+              "next": "end"
+            },
+            {
+              "t": "Is she shy? My nephew was too. He grew out of it in about a year. How old is she?",
+              "pts": 0,
+              "react": "Có ý đồng cảm, mà bạn vừa gọi cá tính của con chị là một giai đoạn cần qua.",
+              "next": "end"
+            },
+            {
+              "t": "That might be the smartest reason I've heard for picking a job. Where does she get it from?",
+              "pts": 3,
+              "react": "Bạn nhìn đứa nhỏ bằng con mắt của mẹ nó, rồi mời chị kể về chính mình.",
+              "next": "end"
+            }
+          ]
+        }
+      },
+      "debrief": "Ba lượt, chưa ai hỏi 'chị làm nghề gì' mà bạn đã biết một điều đáng nhớ về con gái chị. Tuần sau chỉ cần hỏi: 'How's the goalie?' Câu mở có đúng một việc: làm cho câu thứ hai dễ nói."
+    }
+  ],
+  "cards": [
+    {
+      "id": "c1",
+      "q": "Bạn sắp nói 'Nóng quá ha'. Sửa một giây để nó thành cánh cửa?",
+      "a": "Gắn một mẩu của mình hoặc thứ cả hai đang thấy, rồi hỏi nhỏ: 'Nóng vầy mà chú rể vẫn mặc vest, chắc bạn cũng thấy tội?'"
+    },
+    {
+      "id": "c2",
+      "q": "Vào phòng 60 người lạ. Tới gần ai trước, và mở bằng cửa nào?",
+      "a": "Người đứng một mình hoặc nhóm ba đang hở vòng. Mở bằng thứ cả hai cùng thấy; không có thì hỏi vai: vì sao họ có mặt ở đây."
+    },
+    {
+      "id": "c3",
+      "q": "Họ đáp cụt hai lần liền. Nghĩa là gì, làm gì?",
+      "a": "Đủ dữ kiện. Chúc họ vui, đi chỗ khác. Bạn lỗ 20 giây, không lỗ mặt mũi."
+    }
+  ],
+  "mission": {
+    "do": "Hôm nay mở lời với một người lạ bằng cửa 'nhờ nhẹ': người pha cà phê, người đứng sau bạn, người dắt chó. Xong chuyện thì cảm ơn và đi, không cần kéo dài.",
+    "report": "Bạn đã nói đúng câu gì? Trước đó bạn sợ điều gì, và điều đó có xảy ra không?"
+  },
+  "changelog": [
+    {
+      "v": 1,
+      "date": "2026-12-31",
+      "note": "Bản đầu"
+    },
+    {
+      "v": 2,
+      "date": "2026-12-31",
+      "note": "Đổi nhịp: soạn ba câu mở của mình trước, rồi dùng ngay ở sân banh."
+    },
+    {
+      "v": 3,
+      "date": "2026-12-31",
+      "note": "Viết lại câu nhiễu cho dài và hợp lý ngang câu hay, để không đoán được theo độ dài."
+    },
+    {
+      "v": 4,
+      "date": "2026-12-31",
+      "note": "Thêm câu hỏi dở làm nhiễu, để không đoán được theo dấu hỏi."
+    },
+    {
+      "v": 5,
+      "date": "2026-12-31",
+      "note": "Câu dở viết như lời người khéo, để không đoán được theo hình thức."
+    },
+    {
+      "v": 6,
+      "date": "2026-12-31",
+      "note": "Câu dở viết như lời người khéo, để không đoán được theo hình thức."
+    }
+  ]
+}

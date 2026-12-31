@@ -1,0 +1,11 @@
+[
+ { "title": "Conversions API và offline conversion: dạy máy bằng khách thật", "why": "Tối ưu theo lead rẻ thì được lead rẻ. Đẩy khách đã chốt từ CRM về nền tảng mới đổi được chất lượng.", "source": "Meta for Developers: Conversion Leads; Google Ads Help: enhanced conversions for leads" },
+ { "title": "Lời mời (offer): thứ sửa được nhiều nhất mà ít ai thử", "why": "Khi quảng cáo và trang đích đều ổn mà khách vẫn 'để suy nghĩ', bệnh thường nằm ở lời mời.", "source": "Cần tìm nghiên cứu về bảo đảm, dùng thử, giảm rủi ro cảm nhận" },
+ { "title": "Giới thiệu khách: thưởng thế nào mà không phạm luật", "why": "Kênh rẻ nhất của doanh nghiệp cộng đồng, nhưng ngành tài chính và bảo hiểm có luật về trả tiền giới thiệu.", "source": "Nghiên cứu về referral customers (Schmitt, Skiera, Van den Bulte), CA Department of Insurance" },
+ { "title": "Google Business Profile và đánh giá: hỏi xin mà không mua", "why": "FTC có quy định về đánh giá giả. Nhiều doanh nghiệp nhỏ vi phạm mà không biết.", "source": "ftc.gov, Google Business Profile Help" },
+ { "title": "Marketing mix modeling cho người không có đội data", "why": "Khi có 4 kênh trở lên, thử tắt từng vùng không còn đủ.", "source": "Tài liệu Meta Robyn, Google Meridian, kèm phê bình học thuật" },
+ { "title": "Làm việc với creator: brief, giá, quyền dùng lại nội dung", "why": "Tiền thường mất ở quyền sử dụng và thời hạn, không ở giá một video.", "source": "FTC Endorsement Guides, TikTok và Meta về partnership ads" },
+ { "title": "Dự báo ngân sách năm cho chủ doanh nghiệp", "why": "Chuyển từ xin tiền từng tháng sang trình ba kịch bản với điểm hoà vốn.", "source": "Bài 3, bài 12 và nghiên cứu về lợi suất giảm dần của quảng cáo" },
+ { "title": "Giữ chân khách: đường cong rời bỏ theo tháng đầu", "why": "Công thức LTV đơn giản sai nhiều nhất ở những tháng đầu, nơi khách rời nhiều nhất.", "source": "Fader và Hardie về mô hình retention" },
+ { "title": "AI viết quảng cáo: chỗ nào nhanh hơn, chỗ nào rủi ro", "why": "AI Max và Advantage+ có thể tự viết chữ và chọn trang. Ngành tài chính phải kiểm từng câu.", "source": "Google Ads Help: AI Max; Meta: Advantage+ creative" }
+]

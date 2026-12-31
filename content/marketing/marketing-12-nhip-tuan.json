@@ -1,0 +1,375 @@
+{
+  "id": "marketing-12-nhip-tuan",
+  "subject": "marketing",
+  "order": 12,
+  "module": "Giữ khách và giữ nhịp",
+  "title": "Nhịp tuần: vận hành marketing mà không chạy theo số",
+  "minutes": 15,
+  "version": 5,
+  "verified": "2026-12-31",
+  "expires": "2027-06-30",
+  "hook": "Giả sử có hai người quản lý cùng ngân sách, cùng sản phẩm. Người thứ nhất mở dashboard mười lần một ngày và chỉnh sáu lần một tuần. Người thứ hai mở kỹ một lần mỗi thứ Hai và chỉnh hai lần một tháng. Người thứ nhất trông bận hơn. Người thứ hai có một tài khoản học được điều gì đó.",
+  "outcome": "Sau bài này bạn làm được: điều hành marketing bằng một buổi 45 phút mỗi tuần, có luật tăng giảm ngân sách viết sẵn, và trả lời được chủ doanh nghiệp khi họ hỏi 'sao không dồn hết vào quảng cáo ra khách ngay?'.",
+  "idea": [
+    "Số theo ngày phần lớn là nhiễu. Meta nói thẳng rằng chi tiêu có ngày vượt ngân sách ngày tới 75%, bù lại vào ngày khác, và khuyên đọc kết quả tổng thể. Vì vậy: **ngày thì canh hỏng hóc, tuần thì đọc, tháng thì quyết hướng**. CAC của phần ngân sách tăng thêm cũng để tới tháng: khách chưa kịp chốt thì nó cao giả.",
+    "Luật phải viết **trước** khi thấy số. Ví dụ: chỉ tăng khi CPL dưới mục tiêu 14 ngày liền và khâu gọi còn công suất; chỉ cắt khi đã tiêu quá 3 lần CPL mục tiêu mà chưa có lead nào. Ngưỡng là lựa chọn của bạn, miễn là nó có mặt trước cảm xúc.",
+    "Đặt tên chiến dịch là hạ tầng, không phải chuyện gọn gàng. '2027-01_Meta_Leads_VayNha_VI_VideoTrang2' cho phép người vào sau, hoặc chính bạn sáu tháng sau, trả lời một câu hỏi trong 10 giây.",
+    "**Thương hiệu và bán ngay** không phải hai phe. Quảng cáo bán ngay bắt người đang cần hôm nay. Quảng cáo thương hiệu gieo trí nhớ cho người sẽ cần sau này. Binet và Field đề xuất khoảng 60% cho thương hiệu, 40% cho bán ngay. Đó là điểm khởi đầu để tranh luận, không phải định luật."
+  ],
+  "visual": {
+    "type": "flow",
+    "title": "45 phút sáng thứ Hai",
+    "steps": [
+      {
+        "t": "5'",
+        "d": "Đo có hỏng không? Số nền tảng so với CRM"
+      },
+      {
+        "t": "10'",
+        "d": "Phễu tuần này cạnh trung bình 4 tuần"
+      },
+      {
+        "t": "10'",
+        "d": "Mắt xích lệch nhất: nguyên nhân khả dĩ"
+      },
+      {
+        "t": "10'",
+        "d": "Áp luật tăng/giảm, chọn MỘT thay đổi"
+      },
+      {
+        "t": "5'",
+        "d": "Ghi sổ quyết định: làm gì, vì sao, kỳ vọng gì"
+      },
+      {
+        "t": "5'",
+        "d": "Ba dòng gửi chủ doanh nghiệp"
+      }
+    ],
+    "note": "Sổ quyết định là tài sản có giá nhất sau một năm. Dashboard ai cũng có."
+  },
+  "example": {
+    "title": "Con số 60:40 và cách nói chuyện với nó",
+    "body": [
+      "Binet và Field phân tích 996 chiến dịch trong kho giải thưởng của IPA (Anh) và thấy hiệu quả kinh doanh tốt nhất khi phần bán ngay chiếm khoảng 40% ngân sách.",
+      "Byron Sharp, giám đốc viện Ehrenberg-Bass, phản đối gay gắt và gọi hồ sơ dự giải là một tập dữ liệu rất lạ. Cũng dễ hiểu: ít ai gửi chiến dịch thất bại đi thi. Mặt khác, một nghiên cứu lớn trên 288 thương hiệu thấy quảng cáo TV có ROI cận biên âm với hơn 80% số thương hiệu.",
+      "Với doanh nghiệp nhỏ, đừng lấy 60:40 làm mục tiêu. Hãy giữ một phần nhỏ, đều đặn, cho việc được nhớ tới, và đo nó bằng số người tìm tên bạn, không bằng CPL."
+    ]
+  },
+  "steps": [
+    "Chọn 6 con số cho dashboard: chi, lead, nghe máy, khách, chi phí mỗi khách, số người tìm tên doanh nghiệp. Hết.",
+    "Viết luật ngân sách trên nửa trang, cho chủ doanh nghiệp ký trước khi tháng bắt đầu.",
+    "Khoá 45 phút mỗi thứ Hai trên lịch. Các ngày khác chỉ xem có gì hỏng.",
+    "Mỗi tuần một thay đổi, ghi vào sổ kèm con số kỳ vọng và ngày kiểm lại.",
+    "Cuối tháng đọc lại sổ: bao nhiêu dự đoán đúng? Tỷ lệ đó là thước đo tay nghề của bạn.",
+    "Mỗi quý chạy một phép thử lớn (bài 5 hoặc bài 6)."
+  ],
+  "twist": [
+    {
+      "when": "Chủ doanh nghiệp nhắn hỏi số mỗi tối",
+      "do": "Đề nghị đổi: 'Mỗi thứ Hai 10 giờ anh nhận ba dòng, và em báo ngay trong ngày nếu có gì hỏng.' Người ta hỏi nhiều vì không biết khi nào sẽ được nghe."
+    },
+    {
+      "when": "Tiền rất ít, khách đang thiếu",
+      "do": "Dồn gần hết vào bán ngay và gọi lại khách cũ. Nói về thương hiệu khi tháng sau còn trả được lương."
+    },
+    {
+      "when": "Thị trường nhỏ như cộng đồng Việt ở một thành phố",
+      "do": "Người 'chưa cần hôm nay' rất dễ gặp lại. Xuất hiện đều, cùng tên, cùng màu, cùng giọng. Ở quy mô này, trí nhớ rẻ hơn ở thị trường lớn."
+    },
+    {
+      "when": "Bạn quản lý một agency, không tự chạy",
+      "do": "Đừng duyệt từng mẫu quảng cáo. Duyệt luật, sổ quyết định và quyền sở hữu tài khoản. Agency tốt thở phào khi nghe điều đó."
+    }
+  ],
+  "line": "Báo cáo tuần chỉ có tin tốt là báo cáo không ai nên tin. Chỉ một lần chủ doanh nghiệp tự phát hiện điều xấu mà bạn đã biết từ thứ Hai, vai trò của bạn đổi từ cố vấn thành người phải bị canh chừng.",
+  "evidence": {
+    "strength": "moderate",
+    "finding": "IPA nêu mức tối ưu trong kho dữ liệu của họ là hơn 60% một chút cho xây thương hiệu và gần 40% cho bán ngay. Shapiro, Hitsch và Tuchman, trên 288 thương hiệu, thấy ROI cận biên của quảng cáo TV âm với hơn 80% số thương hiệu. Meta khuyên nhìn kết quả tổng thể và cẩn thận khi chia nhỏ theo giờ.",
+    "limits": "Kho IPA gồm chiến dịch được gửi đi dự giải, nên lệch về phía thành công, và Byron Sharp công khai chỉ trích tỷ lệ 60:40. Nghiên cứu 288 thương hiệu là về TV của hàng tiêu dùng đã có tên, không phải doanh nghiệp dịch vụ nhỏ. Nhịp 45 phút và các ngưỡng trong bài là thông lệ nghề, chưa có thí nghiệm.",
+    "sources": [
+      {
+        "title": "IPA EffWorks: Eggs in two baskets",
+        "url": "https://ipa.co.uk/initiatives/effworks/effworks-ft-reports/eggs-in-two-baskets"
+      },
+      {
+        "title": "Binet & Field: The long and the short of it, 10 key principles (IPA, slide)",
+        "url": "https://ipa.co.uk/media/14463/long_and_short_of_it_presentation_final_030424.pdf"
+      },
+      {
+        "title": "The FS Forum: tranh cãi quanh tỷ lệ 60:40 (Sharp, Field)",
+        "url": "https://thefsforum.co.uk/knowledge-hub/tactic/linkedin-row-breaks-out-over-binet-and-fields-6040-rule/"
+      },
+      {
+        "title": "Shapiro, Hitsch & Tuchman: TV Advertising Effectiveness and Profitability (Kellogg)",
+        "url": "https://www.kellogg.northwestern.edu/academics-research/research/detail/2021/tv-advertising-effectiveness-and-profitability-generalizable-results-from-288",
+        "year": 2021
+      },
+      {
+        "title": "Meta Business Help: Understand fluctuations in ad performance",
+        "url": "https://www.facebook.com/business/help/1364841787225722",
+        "year": 2026
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "calc",
+      "title": "Ngày 12 của tháng",
+      "hint": "Tốc độ hiện tại × 30 ngày. Rồi chia phần tiền còn lại cho 18 ngày còn lại.",
+      "q": "Ngân sách tháng $9,000 cho 30 ngày. Hết ngày 12, tài khoản đã tiêu $4,320 và có 144 lead. CPL mục tiêu là $28.",
+      "data": [
+        [
+          "Ngân sách tháng",
+          "$9,000 / 30 ngày"
+        ],
+        [
+          "Đã tiêu tới ngày 12",
+          "$4,320"
+        ],
+        [
+          "Lead tới ngày 12",
+          "144"
+        ],
+        [
+          "CPL mục tiêu",
+          "$28"
+        ]
+      ],
+      "fields": [
+        {
+          "label": "CPL hiện tại",
+          "unit": "$",
+          "answer": 30,
+          "tol": 0.2
+        },
+        {
+          "label": "Cả tháng sẽ tiêu, nếu giữ tốc độ này",
+          "unit": "$",
+          "answer": 10800,
+          "tol": 20
+        },
+        {
+          "label": "Mức mỗi ngày để về đúng $9,000",
+          "unit": "$",
+          "answer": 260,
+          "tol": 2
+        }
+      ],
+      "solution": [
+        "CPL: 4,320 / 144 = $30.",
+        "Tốc độ: 4,320 / 12 = $360 mỗi ngày, × 30 = $10,800.",
+        "Còn lại: 9,000 − 4,320 = $4,680, chia 18 ngày = $260 mỗi ngày."
+      ],
+      "meaning": "Vượt tốc độ 20% trong khi CPL cao hơn mục tiêu 7%: tiêu nhanh hơn để mua đắt hơn. Hạ về $260 mỗi ngày và báo hôm nay. Báo ngày 12 là quản lý, báo ngày 28 là xin lỗi."
+    },
+    {
+      "id": "e5",
+      "type": "write",
+      "title": "Ba dòng gửi chủ doanh nghiệp",
+      "hint": "Dòng xấu nhất nên đứng đầu. Người bận đọc dòng đầu.",
+      "q": "Dùng số bạn vừa tính (vượt tốc độ 20%, CPL $30 so với mục tiêu $28). Viết báo cáo tuần 3–4 dòng cho chủ doanh nghiệp: chuyện gì, vì sao (giả thuyết), làm gì, khi nào biết. Không dùng quá một thuật ngữ.",
+      "minWords": 30,
+      "rubric": [
+        {
+          "c": "Tin quan trọng nhất, kể cả tin xấu, nằm ở dòng đầu",
+          "pts": 3
+        },
+        {
+          "c": "Số có so sánh (với mục tiêu hoặc tuần trước), không đứng một mình",
+          "pts": 2
+        },
+        {
+          "c": "Một quyết định rõ ràng, có con số",
+          "pts": 3
+        },
+        {
+          "c": "Nói rõ điều chưa chắc và ngày sẽ biết",
+          "pts": 2
+        }
+      ],
+      "model": "Mình đang tiêu nhanh hơn kế hoạch 20%: $4,320 sau 12 ngày, thay vì $3,600. Mỗi khách hỏi mua tốn $30, cao hơn mục tiêu $28. Tôi nghĩ do mẫu quảng cáo cũ đã được xem nhiều lần, chưa chắc hoàn toàn. Hôm nay tôi hạ xuống $260 mỗi ngày để cuối tháng vẫn đúng $9,000, và thứ Tư thay một mẫu mới. Thứ Hai tuần sau anh sẽ biết mẫu mới có kéo được giá về dưới $28 không. Anh chưa cần quyết gì."
+    },
+    {
+      "id": "e3",
+      "type": "dialogue",
+      "title": "'Tháng sau tăng gấp đôi'",
+      "hint": "Đừng tranh luận về tham vọng của anh. Tranh luận về đồng tiền thứ hai.",
+      "scene": "Bạn quản lý marketing cho một công ty dịch vụ tài chính 15 người. Tháng này tiêu $20,000 được 50 khách. Lần tăng trước, từ $15,000 lên $20,000, chỉ thêm 7 khách. Lãi góp mỗi khách $600. Chủ công ty vừa có một tháng tốt.",
+      "them": "Anh Đức, chủ công ty",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "say": "Tháng này 50 khách, CAC có $400, lời rõ ràng. Tháng sau tăng lên $40,000, anh muốn 100 khách.",
+          "options": [
+            {
+              "t": "Dạ được, em sẽ chuẩn bị kế hoạch triển khai. Đang có đà tốt thì mình nên đi nhanh, trong tuần này em chia ngân sách với lên lịch quảng cáo luôn.",
+              "pts": 0,
+              "react": "Bạn vừa hứa 100 khách bằng sự im lặng. Tháng sau câu chuyện sẽ là 'em nói được mà'.",
+              "next": "n2b"
+            },
+            {
+              "t": "Lần tăng gần nhất, $5,000 thêm chỉ mang về 7 khách, tức hơn $700 mỗi khách. Trên $600 lãi góp thì phần thêm đó đang lỗ.",
+              "pts": 3,
+              "react": "Bạn không nói 'không'. Bạn đưa con số cận biên mà CAC trung bình đã che đi.",
+              "next": "n2a"
+            },
+            {
+              "t": "Em nghĩ mình nên thận trọng, thị trường đang khó đoán. Hay mình chờ thêm một tháng rồi tính?",
+              "pts": 1,
+              "react": "Đúng về tinh thần, nhưng 'thận trọng' nghe như thiếu tham vọng. Không có con số nào để anh bám vào.",
+              "next": "n2b"
+            }
+          ]
+        },
+        "n2a": {
+          "say": "Vậy sao trung bình vẫn $400? Em có chắc không?",
+          "options": [
+            {
+              "t": "Vì 43 khách đầu rẻ, khoảng $349 mỗi người, họ kéo trung bình xuống. Em chưa chắc 100%, nên em muốn thử một bước nhỏ để biết.",
+              "pts": 3,
+              "react": "Giải thích trong một câu, và thành thật về mức chắc chắn. Anh có thể tin cả hai.",
+              "next": "n3"
+            },
+            {
+              "t": "Dạ chắc. $20,000 chia 50 khách là $400. Hệ thống ghi rõ vậy, em kiểm lại 2 lần rồi. Anh bấm máy lại thử không?",
+              "pts": 1,
+              "react": "Có thể đúng, nhưng 'hệ thống nói vậy' làm bạn thành người đọc số, không phải người hiểu số.",
+              "next": "n3"
+            },
+            {
+              "t": "Em để đủ trong file gửi hôm thứ Hai rồi anh: từng dòng chi phí, số khách từng tháng. Anh mở ra là thấy liền.",
+              "pts": 0,
+              "react": "Chủ doanh nghiệp hỏi trực tiếp mà bạn đẩy sang file. Bạn mất cơ hội dẫn dắt cuộc nói chuyện.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n2b": {
+          "say": "Anh trả lương em để tăng trưởng. Đối thủ đang đổ tiền kìa.",
+          "options": [
+            {
+              "t": "Em cũng muốn 100 khách. Có hai đường: thêm $20,000 ads, hoặc thêm một người gọi để tận dụng lead đang có. Cho em 5 phút so hai cái.",
+              "pts": 3,
+              "react": "Đứng cùng phía với mục tiêu của anh, rồi đổi câu hỏi từ 'có tăng không' thành 'tăng ở đâu'.",
+              "next": "n3"
+            },
+            {
+              "t": "Đối thủ đổ tiền chưa chắc đã lời đâu anh. Có khi họ tiêu $40,000 mà lỗ một nửa. Mình chạy theo họ làm gì anh?",
+              "pts": 1,
+              "react": "Có lý, nhưng bạn không có số của đối thủ. Anh sẽ hỏi 'sao em biết?'.",
+              "next": "n3"
+            },
+            {
+              "t": "Anh đã quyết thì em làm theo. $40,000, em chạy từ ngày 1. Phần chạy em lo cho anh.",
+              "pts": 0,
+              "react": "Bạn rút khỏi vai trò cố vấn đúng lúc anh cần nhất.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "say": "Được. Vậy em đề nghị cụ thể gì cho tháng sau?",
+          "options": [
+            {
+              "t": "Giữ $20,000 anh. Em tối ưu 2 chỗ: quảng cáo với trang đích. CAC xuống dưới $400 rồi mình tính tiếp, được không anh?",
+              "pts": 1,
+              "react": "An toàn, nhưng không trả lời tham vọng của anh. Anh sẽ quay lại với đúng yêu cầu đó tuần sau.",
+              "next": "end"
+            },
+            {
+              "t": "$24,000: giữ nguyên $20,000, thêm $4,000 thử một kênh mới. Mốc là $500 mỗi khách thêm, tính tới ngày 30. Đạt thì tăng tiếp, không đạt thì em rút về.",
+              "pts": 3,
+              "react": "Có hướng đi lên, có ngưỡng, có ngày, có đường lui. Đây là thứ một chủ doanh nghiệp có thể ký.",
+              "next": "end"
+            },
+            {
+              "t": "$30,000, dung hoà giữa hai bên. Anh vẫn có tăng trưởng, em cũng đỡ lo hơn $40,000.",
+              "pts": 0,
+              "react": "Chia đôi khoảng cách không phải là lý lẽ. Bạn vừa chứng minh con số $700 của mình không quan trọng.",
+              "next": "end"
+            }
+          ]
+        }
+      },
+      "debrief": "Người chủ không cần nghe 'không'. Họ cần một con số họ chưa thấy (phần tăng thêm), một bước có giới hạn, và một ngày để quyết tiếp."
+    },
+    {
+      "id": "e4",
+      "type": "choice",
+      "title": "Chia ngân sách cho một văn phòng đang lớn",
+      "hint": "Khi mọi người đang cần đã được bắt gần hết, đồng tiếp theo nên đi đâu?",
+      "passage": "Một văn phòng thuế ở San Jose, ba năm tuổi, dòng tiền ổn. Toàn bộ $12,000 mỗi tháng nằm ở Google Search và retargeting. CPL tăng đều 9 tháng dù tối ưu tốt, search terms đã sạch, số người tìm tên văn phòng đứng yên.",
+      "q": "Đề nghị nào hợp lý nhất cho quý tới?",
+      "options": [
+        {
+          "t": "Chuyển ngay 60% ngân sách sang thương hiệu, theo tỷ lệ của Binet và Field",
+          "ok": false,
+          "why": "Cắt $7,000 khỏi kênh đang nuôi văn phòng dựa trên trung bình của các chiến dịch dự giải ở Anh. Quá xa so với bằng chứng."
+        },
+        {
+          "t": "Tăng Google Search lên $18,000 để lấy lại đà cũ",
+          "ok": false,
+          "why": "Số người tìm có giới hạn. CPL tăng 9 tháng dù đã tối ưu là dấu hiệu bạn đang mua những click cuối cùng."
+        },
+        {
+          "t": "Chuyển 20–25% sang nội dung và cộng đồng, theo dõi lượt tìm tên",
+          "ok": true,
+          "why": "Đủ lớn để thấy khác biệt sau hai quý, đủ nhỏ để sai cũng không đau. Lượt tìm tên là chỉ dấu sớm, và có thể thử ở một khu trước."
+        },
+        {
+          "t": "Giữ nguyên, vì mọi đồng vẫn đo được và vẫn có lời",
+          "ok": false,
+          "why": "Đang có lời nhưng xu hướng đi một chiều. Chờ tới lúc lỗ mới đổi thì không còn tiền cho thứ có tác dụng chậm."
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "c1",
+      "q": "Hôm qua tài khoản tiêu vượt ngân sách ngày 50%. Có phải lỗi không?",
+      "a": "Thường là không. Meta nói một ngày có thể vượt tới 75% và bù vào ngày khác. Xem tổng cả tuần."
+    },
+    {
+      "id": "c2",
+      "q": "Có người nói 'nghiên cứu chứng minh phải chia 60:40'. Hỏi lại gì?",
+      "a": "Dữ liệu từ đâu? Chủ yếu là chiến dịch gửi dự giải IPA, nên lệch về phía thành công. Dùng làm điểm khởi đầu, không làm mục tiêu."
+    },
+    {
+      "id": "c3",
+      "q": "Vì sao luật tăng giảm ngân sách phải viết trước?",
+      "a": "Để quyết theo ngưỡng thay vì theo cảm xúc của một ngày tốt hay xấu, và để chủ doanh nghiệp đồng ý trước khi có áp lực."
+    }
+  ],
+  "mission": {
+    "do": "Viết nửa trang luật ngân sách cho việc bạn đang quản lý: khi nào tăng, khi nào cắt, ai được quyết. Đặt lịch 45 phút thứ Hai tới.",
+    "report": "Luật nào khó viết nhất? Thường đó là chỗ bạn đang quyết theo cảm giác."
+  },
+  "changelog": [
+    {
+      "v": 1,
+      "date": "2026-12-31",
+      "note": "Bản đầu."
+    },
+    {
+      "date": "2026-12-31",
+      "note": "Đổi nhịp luyện: mở bằng dạng bài khác, bớt bài trùng ý."
+    },
+    {
+      "v": 3,
+      "date": "2026-12-31",
+      "note": "Viết lại câu nhiễu cho dài và hợp lý ngang câu hay, để không đoán được theo độ dài."
+    },
+    {
+      "v": 4,
+      "date": "2026-12-31",
+      "note": "Thêm câu hỏi dở làm nhiễu, để không đoán được theo dấu hỏi."
+    },
+    {
+      "v": 5,
+      "date": "2026-12-31",
+      "note": "Câu dở viết như lời người khá nghề, để không đoán được theo hình thức."
+    }
+  ]
+}

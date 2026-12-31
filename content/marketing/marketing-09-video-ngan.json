@@ -1,0 +1,302 @@
+{
+  "id": "marketing-09-video-ngan",
+  "subject": "marketing",
+  "order": 9,
+  "module": "Chạy máy",
+  "title": "Video ngắn: đọc đường giữ chân, đừng đoán thuật toán",
+  "minutes": 16,
+  "version": 2,
+  "verified": "2026-12-31",
+  "expires": "2027-06-30",
+  "hook": "'Người xem bây giờ chỉ tập trung được 8 giây.' Câu này nằm trong rất nhiều đề xuất mà agency gửi cho chủ doanh nghiệp. Lần theo nguồn thì ra một trang tổng hợp số liệu, dựa một phần vào báo cáo năm 2008 về chừng 25 người lướt web. Có người đang duyệt ngân sách nội dung dựa trên con số đó.",
+  "outcome": "Sau bài này bạn làm được: nhìn đường giữ chân của một video, chỉ ra giây nào mất người, và quyết định sửa câu mở đầu, phần giữa hay chỗ đặt lời mời.",
+  "idea": [
+    "Người ta không thiếu tập trung, người ta **hết lý do để ở lại**. Đường giữ chân cho bạn thấy đúng giây họ hết lý do. Dốc đứng ở 3 giây đầu là lỗi câu mở. Sụt giữa chừng là lỗi mạch. Rớt trước lời mời là bạn mời quá muộn.",
+    "Nền tảng nói gì về xếp hạng? TikTok: xem hết một video dài là tín hiệu mạnh, và số follower **không phải yếu tố trực tiếp**. YouTube: tag gần như không quan trọng, giờ đăng không được biết là có ảnh hưởng lâu dài, và với video ngắn thì phần trăm thời lượng được xem quan trọng hơn số phút tuyệt đối. Còn các ngưỡng kiểu 'dưới 40% ở giây thứ 2 là bị ngừng đẩy' thì chưa nền tảng nào xác nhận.",
+    "Câu mở tốt làm ba việc cùng lúc: **chỉ đúng người, mở một câu hỏi, hứa một lời giải**. 'Ba trang trong hồ sơ vay mà ngân hàng ít khi nhắc bạn đọc kỹ.' Người không mua nhà lướt đi, và đó là điều tốt.",
+    "Mục tiêu không phải nhiều view. Mục tiêu là **nhiều người đúng nghe tới lời mời**. Hai con số này có thể đi ngược nhau."
+  ],
+  "visual": {
+    "type": "bars",
+    "title": "Một video 30 giây: bao nhiêu % còn ở lại?",
+    "unit": "%",
+    "rows": [
+      {
+        "label": "Giây 0",
+        "value": 100
+      },
+      {
+        "label": "Giây 3",
+        "value": 55,
+        "hot": true
+      },
+      {
+        "label": "Giây 12",
+        "value": 30
+      },
+      {
+        "label": "Giây 25 (lời mời)",
+        "value": 18
+      },
+      {
+        "label": "Giây 30",
+        "value": 14
+      }
+    ],
+    "note": "Số tự dựng. 45% rời đi trước giây thứ 3. Khoan kết luận phải sửa chỗ đó, lát nữa bạn sẽ tính."
+  },
+  "example": {
+    "title": "Cùng một ý, ba câu mở",
+    "body": [
+      "Yếu: 'Chào mọi người, hôm nay mình sẽ chia sẻ về bảo hiểm nhân thọ.' Không chỉ đích danh ai, không mở ra câu hỏi nào.",
+      "Ồn: 'ĐỪNG MUA BẢO HIỂM NẾU CHƯA XEM VIDEO NÀY!' Có tò mò, nhưng câu này đã mòn, và phần sau khó mà xứng.",
+      "Mạnh: 'Một khách của tôi đóng bảo hiểm 11 năm. Lúc cần tiền, anh rút được 40% số đã đóng.' Một người, một con số, một câu hỏi tự bật lên: vì sao? (Chỉ dùng khi chuyện có thật và khách đã đồng ý cho kể.)"
+    ]
+  },
+  "steps": [
+    "Viết câu mở sau cùng, khi đã biết điểm mạnh nhất nằm ở đâu. Rồi thử đưa chính điểm đó lên đầu.",
+    "Trong 3–6 giây đầu, nói rõ dành cho ai và họ sẽ được gì. Chữ trên màn hình lặp lại ý chính cho người tắt tiếng.",
+    "Cứ 5–7 giây có một thông tin mới: một con số, một bằng chứng, một ý ngược với điều họ nghĩ.",
+    "Đặt lời mời ở chỗ người còn đông, đừng để tới giây cuối theo thói quen.",
+    "Sau 7 ngày mở đường giữ chân. Ghi ba số: còn lại ở giây 3, ở giữa, ở lời mời.",
+    "Làm lại đúng video đó với MỘT thứ thay đổi."
+  ],
+  "twist": [
+    {
+      "when": "Bạn thuê người làm nội dung",
+      "do": "Giao việc bằng chỉ số bạn cần: phần trăm còn lại ở giây lời mời và số tin nhắn, không phải số video mỗi tuần. Trả theo số lượng thì bạn sẽ nhận đúng số lượng."
+    },
+    {
+      "when": "Video được trả tiền hoặc có hoa hồng",
+      "do": "Nói ra ngay trong video, bằng đúng ngôn ngữ của video. FTC nói công cụ công khai của nền tảng chưa chắc đủ, và để cuối video thì nhiều người không thấy. Nhãn hàng cũng chịu trách nhiệm, không riêng người quay."
+    },
+    {
+      "when": "Một video thất bại",
+      "do": "Theo YouTube, điều quan trọng là người xem phản ứng ra sao với từng video. Một video kém không kéo cả kênh xuống. Khi phần lớn video đều bị bỏ dở thì xem lại đề tài."
+    },
+    {
+      "when": "Bạn là chuyên gia, ngại mất vẻ nghiêm túc",
+      "do": "Nghiêm túc nằm ở độ chính xác, không ở câu chào. Mở bằng một sai lầm bạn từng thấy khách mắc, rồi giải thích như đang ngồi cùng bàn."
+    }
+  ],
+  "line": "Kể chuyện khách như thật khi nó là bịa, hoặc đưa con số lợi nhuận không có căn cứ trong ngành tài chính, thì lượt xem càng cao, bằng chứng chống lại bạn càng nhiều.",
+  "evidence": {
+    "strength": "practice",
+    "finding": "TikTok nói xem hết một video dài là chỉ dấu quan tâm mạnh, còn số follower hay thành tích trước đó không phải yếu tố trực tiếp. YouTube nói giờ đăng không được biết là có ảnh hưởng lâu dài, và phân tích của họ thấy tăng trưởng lượt xem không tương quan với khoảng cách giữa các lần đăng. TikTok khuyên nhà quảng cáo đặt điểm hút trong 6 giây đầu và nêu nội dung chính trong 3 giây đầu.",
+    "limits": "Đây là lời nền tảng tự mô tả, không công bố trọng số, và bài của TikTok viết từ 2020. Lời khuyên 3–6 giây dành cho quảng cáo, không phải kết quả nghiên cứu độc lập. Cách đọc các kiểu dốc giữ chân trong bài là kinh nghiệm nghề.",
+    "sources": [
+      {
+        "title": "TikTok Newsroom: How TikTok recommends videos #ForYou",
+        "url": "https://newsroom.tiktok.com/en-us/how-tiktok-recommends-videos-for-you/",
+        "year": 2020
+      },
+      {
+        "title": "YouTube Help: YouTube performance FAQ & Troubleshooting",
+        "url": "https://support.google.com/youtube/answer/141805?hl=en",
+        "year": 2026
+      },
+      {
+        "title": "TikTok for Business: Creative best practices for performance ads",
+        "url": "https://ads.tiktok.com/help/article/creative-best-practices",
+        "year": 2025
+      },
+      {
+        "title": "Temple University Beasley School of Law: nguồn gốc con số 8 giây",
+        "url": "https://law.temple.edu/aer/?p=3749"
+      },
+      {
+        "title": "FTC's Endorsement Guides: What People Are Asking",
+        "url": "https://www.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "calc",
+      "title": "Sửa câu mở hay dời lời mời?",
+      "hint": "Trong số người qua được giây 3, bao nhiêu phần tới được giây 25? Giả định tỷ lệ đó giữ nguyên khi câu mở tốt lên.",
+      "q": "Video 30 giây có 20,000 lượt xem, đường giữ chân như hình trên. Cứ 100 người nghe lời mời thì 1.5 người nhắn tin. So hai cách sửa: (A) câu mở mới giữ được 70% ở giây 3; (B) giữ câu mở, dời lời mời lên giây 12.",
+      "data": [
+        [
+          "Lượt xem",
+          "20,000"
+        ],
+        [
+          "Còn ở giây 3 / 12 / 25",
+          "55% / 30% / 18%"
+        ],
+        [
+          "Nhắn tin trên số nghe lời mời",
+          "1.5%"
+        ],
+        [
+          "Cách A",
+          "giây 3 lên 70%"
+        ],
+        [
+          "Cách B",
+          "lời mời ở giây 12"
+        ]
+      ],
+      "fields": [
+        {
+          "label": "Tin nhắn hiện tại",
+          "unit": "tin",
+          "answer": 54,
+          "tol": 0.5
+        },
+        {
+          "label": "Tin nhắn với cách A",
+          "unit": "tin",
+          "answer": 68.7,
+          "tol": 1
+        },
+        {
+          "label": "Tin nhắn với cách B",
+          "unit": "tin",
+          "answer": 90,
+          "tol": 1
+        }
+      ],
+      "solution": [
+        "Hiện tại: 20,000 × 18% × 1.5% = 54.",
+        "A: người qua giây 3 có 18/55 = 32.7% tới lời mời. 70% × 32.7% ≈ 22.9%. 20,000 × 22.9% × 1.5% ≈ 69.",
+        "B: 20,000 × 30% × 1.5% = 90."
+      ],
+      "meaning": "Phản xạ của cả ngành là 'sửa hook', nhưng ở đây dời lời mời lại hơn, miễn phí, và làm xong trong 5 phút. Điều kiện: tới giây 12 bạn đã cho người xem đủ lý do để nhắn. Nếu chưa, tỷ lệ 1.5% sẽ tụt và A có thể thắng. Vì vậy hãy thử cả hai."
+    },
+    {
+      "id": "e4",
+      "type": "spot",
+      "title": "Duyệt kịch bản trước khi quay",
+      "hint": "Đọc to và bấm giờ. Chỗ nào chính bạn muốn lướt?",
+      "q": "Nhân viên gửi kịch bản 30 giây về phí ẩn của thẻ tín dụng. Tìm 4 chỗ làm rơi người xem hoặc mang lại rắc rối.",
+      "parts": [
+        {
+          "t": "Xin chào quý vị, rất vui được gặp lại quý vị trong chương trình hôm nay. ",
+          "hit": true,
+          "why": "Khoảng 4 giây chưa có gì. Theo đường giữ chân ở trên, gần một nửa người xem rời đi ở đây."
+        },
+        {
+          "t": "Sao kê thẻ của bạn có thể có một dòng tên 'foreign transaction fee'. "
+        },
+        {
+          "t": "Mua vé máy bay của hãng nước ngoài, ngồi nhà ở San Jose, vẫn có thể bị tính. "
+        },
+        {
+          "t": "Theo nghiên cứu, 87% người Việt ở Mỹ không biết điều này. ",
+          "hit": true,
+          "why": "Con số không nguồn. Một bình luận 'nguồn ở đâu?' là mất uy tín của cả video."
+        },
+        {
+          "t": "Cách kiểm: mở app, tìm chữ 'foreign', xem phần trăm. "
+        },
+        {
+          "t": "Ngoài ra còn mười loại phí nữa sẽ được liệt kê nhanh sau đây. ",
+          "hit": true,
+          "why": "Đang trả lời đúng câu hỏi thì mở thêm mười câu khác. Để dành làm loạt video."
+        },
+        {
+          "t": "Nhắn chữ PHI, chúng tôi gửi danh sách thẻ không tính phí này. "
+        },
+        {
+          "t": "(Ghi chú nội bộ: vài thẻ trong danh sách trả hoa hồng cho mình, không cần nhắc.)",
+          "hit": true,
+          "why": "Có hoa hồng thì phải nói rõ, trong video, bằng ngôn ngữ của video. Nói ra còn làm bạn đáng tin hơn."
+        }
+      ],
+      "why": "Bốn dòng còn lại đã là một video hoàn chỉnh khoảng 15 giây."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "title": "Hai video, tuần tới đầu tư vào đâu?",
+      "hint": "Doanh nghiệp của bạn sống bằng lượt xem hay bằng cuộc hẹn?",
+      "passage": "Bạn điều hành một văn phòng tư vấn vay mua nhà. Video 1: 'Mẹo tiết kiệm khi đi chợ', 80,000 lượt xem, còn 25% ở lời mời, 12 tin nhắn, 0 cuộc hẹn. Video 2: 'Thư từ chối vay nhà viết gì ở trang 2', 6,000 lượt xem, còn 41% ở lời mời, 38 tin nhắn, 9 cuộc hẹn.",
+      "q": "Tuần tới dồn sức của đội vào đâu?",
+      "options": [
+        {
+          "t": "Ba video về các phần khác của hồ sơ vay, cùng công thức",
+          "ok": true,
+          "why": "Video 2 cho 1.5 cuộc hẹn trên mỗi 1,000 lượt xem, video 1 cho 0. Người ít hơn, nhưng là đúng người."
+        },
+        {
+          "t": "Làm tiếp loạt mẹo đi chợ để có follower trước, bán sau",
+          "ok": false,
+          "why": "Nghe như kế hoạch dài hơi, nhưng bạn đang gom một khán giả tới vì chuyện khác. Lúc nói về vay nhà, họ lướt."
+        },
+        {
+          "t": "Trộn hai đề tài trong một video để có cả lượt xem lẫn khách",
+          "ok": false,
+          "why": "Video trộn thường mất cả hai: người đi chợ rời ở nửa sau, người mua nhà rời ở nửa đầu."
+        },
+        {
+          "t": "Trả tiền quảng cáo cho video 1 vì đã chứng minh được sức hút",
+          "ok": false,
+          "why": "Trả tiền để có thêm người không cần dịch vụ của bạn. Nếu chạy quảng cáo thì chạy video 2."
+        }
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "write",
+      "title": "Hai câu mở, đọc thành tiếng",
+      "hint": "Kiểm từng câu: chỉ đúng ai? Mở câu hỏi gì? Hứa lời giải gì?",
+      "q": "Chọn một điều bạn biết rõ mà khách hàng của bạn hay hiểu sai. Viết 2 câu mở khác kiểu (con số, cảnh, hoặc đi ngược suy nghĩ thường gặp), chọn câu mạnh hơn và viết tiếp tới lời mời, khoảng 15 giây. Đọc to trước khi nộp.",
+      "voice": true,
+      "minWords": 45,
+      "rubric": [
+        {
+          "c": "Hai câu mở thật sự khác kiểu nhau",
+          "pts": 2
+        },
+        {
+          "c": "Câu được chọn chỉ rõ người xem và mở một câu hỏi trong đầu họ",
+          "pts": 3
+        },
+        {
+          "c": "Phần sau trả lời đúng điều câu mở hứa",
+          "pts": 3
+        },
+        {
+          "c": "Không có số liệu không nguồn, có công khai nếu có lợi ích",
+          "pts": 2
+        }
+      ],
+      "model": "Con số: 'Hồ sơ vay mua nhà dày cả trăm trang. Tranh cãi sau này thường nằm ở vài trang đầu.' Đi ngược: 'Lãi suất thấp nhất chưa chắc là khoản vay rẻ nhất.' Tôi chọn câu thứ hai. 'Lãi suất thấp nhất chưa chắc là khoản vay rẻ nhất. Mở Loan Estimate, trang 2, phần A. Dòng points là tiền bạn trả ngay hôm nay để có lãi thấp đó. Bán nhà sau 3 năm thì có thể chưa lấy lại được. Nhắn chữ TRANG 2, tôi gửi bảng tính số tháng hoà vốn. Tôi làm tư vấn vay nên có lợi khi bạn gọi, nhưng bảng tính thì miễn phí.'"
+    }
+  ],
+  "cards": [
+    {
+      "id": "c1",
+      "q": "Còn 60% ở giây 3, 58% ở giây 12, 9% ở lời mời giây 28. Sửa gì trước?",
+      "a": "Dời lời mời lên gần giây 12, hoặc cắt đoạn 12–28. Câu mở và phần đầu đang tốt."
+    },
+    {
+      "id": "c2",
+      "q": "Đối tác nói 'attention span giờ chỉ còn 8 giây'. Trả lời sao cho khéo?",
+      "a": "Con số đó không có nghiên cứu đáng tin đứng sau. Đề nghị cùng xem đường giữ chân của chính kênh mình: nó chỉ ra giây cần sửa."
+    },
+    {
+      "id": "c3",
+      "q": "Video nhiều lượt xem, không tin nhắn nào. Hai khả năng?",
+      "a": "Thu hút sai người, hoặc lời mời nằm chỗ không còn ai. Xem phần trăm ở giây lời mời để phân biệt."
+    }
+  ],
+  "mission": {
+    "do": "Mở một video ngắn gần đây của doanh nghiệp bạn (hoặc của một đối thủ). Ghi giây bạn muốn lướt và lý do bằng một câu.",
+    "report": "Giây thứ mấy? Nếu là video của bạn, đường giữ chân có sụt đúng chỗ đó không?"
+  },
+  "changelog": [
+    {
+      "v": 1,
+      "date": "2026-12-31",
+      "note": "Bản đầu."
+    },
+    {
+      "date": "2026-12-31",
+      "note": "Đổi nhịp luyện: mở bằng dạng bài khác, bớt bài trùng ý."
+    }
+  ]
+}

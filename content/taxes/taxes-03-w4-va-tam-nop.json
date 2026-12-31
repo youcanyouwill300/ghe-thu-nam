@@ -1,0 +1,436 @@
+{
+  "id": "taxes-03-w4-va-tam-nop",
+  "subject": "taxes",
+  "order": 3,
+  "module": "Bản đồ tiền thuế",
+  "title": "W-4 và tạm nộp: đừng cho IRS vay không lãi",
+  "minutes": 16,
+  "version": 4,
+  "verified": "2026-12-31",
+  "expires": "2027-12-31",
+  "hook": "$3,600 tiền refund, nhìn như trúng số. Chia cho 12, nó thành $300 mỗi tháng bạn cho IRS mượn, lãi 0%. Nếu cùng lúc đó bạn đang gánh thẻ tín dụng 22%, 'cú trúng số' này tốn của bạn khoảng $495 tiền lãi.",
+  "outcome": "Bạn tính được số tối thiểu phải đóng trong năm để không bị phạt, cho cả IRS lẫn FTB, và chỉnh W-4 hoặc tạm nộp cho vừa đúng số đó.",
+  "idea": [
+    "Có hai câu hỏi tách biệt. **Tổng thuế** cả năm là bao nhiêu, và **trả lúc nào**. W-4 chỉ trả lời câu thứ hai. Chỉnh W-4 không làm thuế ít đi, nó quyết định ai giữ tiền của bạn trong lúc chờ.",
+    "IRS không đòi bạn đoán trúng. Họ cho một vùng an toàn gọi là **safe harbor**: đóng đủ 90% thuế năm nay, **hoặc** 100% thuế năm ngoái, lấy số nhỏ hơn. AGI năm ngoái trên $150,000 thì 100% đổi thành 110%. Năm nào thu nhập tăng mạnh, dựa vào số năm ngoái giúp bạn giữ phần chênh tới 15 tháng 4, không bị phạt.",
+    "Tiền công ty giữ có một đặc quyền: mặc định được coi là đóng **rải đều** bốn kỳ, dù thật ra bị trừ trong tháng 12. Còn tiền bạn tự gửi thì tính đúng ngày gửi. Phát hiện thiếu vào mùa thu? Tăng withholding vá được cả những quý đã qua, tạm nộp thì không.",
+    "**California chơi nhịp khác.** Bốn kỳ của FTB là 30%, 40%, 0%, 30%. Ai chia bốn phần bằng nhau như liên bang sẽ hụt ngay ở kỳ tháng 6."
+  ],
+  "visual": {
+    "type": "table",
+    "title": "Hai lịch tạm nộp cho năm thuế 2027",
+    "head": [
+      "Kỳ",
+      "IRS",
+      "FTB"
+    ],
+    "rows": [
+      [
+        "15/4/2027",
+        "25%",
+        "30%"
+      ],
+      [
+        "15/6/2027",
+        "25%",
+        "40%"
+      ],
+      [
+        "15/9/2027",
+        "25%",
+        "0%"
+      ],
+      [
+        "Tháng 1/2028",
+        "25%",
+        "30%"
+      ]
+    ],
+    "note": "Kỳ cuối của năm thuế 2026 là 15/1/2027 cho cả IRS và FTB."
+  },
+  "example": {
+    "title": "Cú vá tháng 11",
+    "body": [
+      "Giả sử Khang có lương và làm thêm 1099. Tới tháng 11 anh tính ra withholding cả năm sẽ thiếu $1,800 so với safe harbor. Gửi thẳng $1,800 cho IRS lúc này thì ba kỳ trước vẫn bị coi là trễ.",
+      "Anh nộp W-4 mới, ghi thêm $900 ở Step 4(c) cho hai kỳ lương cuối năm. Hai lần trừ tháng 12 được coi như rải đều từ tháng 4. Đầu tháng 1 anh nộp lại W-4 cũ.",
+      "Với California, Khang làm y vậy bằng mẫu DE 4. W-4 không điều khiển phần bang."
+    ]
+  },
+  "steps": [
+    "Mở tờ khai năm trước, lấy total tax và AGI. Đó là safe harbor dễ nhất: con số đã biết chắc.",
+    "Ước lượng thuế năm nay rồi nhân 90%. Lấy số nhỏ hơn trong hai số.",
+    "Trừ withholding dự kiến cả năm (nhìn paystub, nhân tới tháng 12).",
+    "Còn thiếu: có lương thì tăng Step 4(c) trên W-4 và làm DE 4 cho California. Không có lương thì tạm nộp theo từng lịch.",
+    "Refund dự kiến trên $1,000 thì làm ngược lại: giảm withholding, chuyển phần dôi vào trả nợ hoặc quỹ ngay ngày lĩnh lương."
+  ],
+  "twist": [
+    {
+      "when": "Thu nhập năm nay tăng gấp đôi",
+      "do": "Bám safe harbor theo năm ngoái, để phần thuế chênh trong tài khoản lãi cao tới 15/4. Nhưng phải để riêng, vì đó không phải tiền của bạn."
+    },
+    {
+      "when": "Thu nhập năm nay giảm mạnh",
+      "do": "Bỏ số năm ngoái, dùng 90% của năm nay. Nhiều người đóng dư chỉ vì chép lại số cũ."
+    },
+    {
+      "when": "Bạn không giữ được tiền trong tay",
+      "do": "Refund như một kiểu tiết kiệm ép buộc vẫn hơn là không tiết kiệm. Nhưng thử lập lệnh chuyển tự động $300 mỗi tháng trước, kết quả giống nhau và bạn được lãi."
+    },
+    {
+      "when": "California AGI từ $1,000,000",
+      "do": "Không được dựa vào thuế năm ngoái nữa, phải theo 90% của năm nay."
+    }
+  ],
+  "line": "Tính cho sát là quyền của bạn. Khai láo trên W-4 để công ty giữ gần như không đồng nào, rồi không đóng, là chuyện khác hẳn: bị phạt và IRS có thể buộc công ty giữ theo mức họ ấn định.",
+  "evidence": {
+    "strength": "strong",
+    "finding": "IRS yêu cầu tạm nộp khi dự kiến nợ từ $1,000 và withholding thấp hơn số nhỏ hơn giữa 90% thuế năm nay và 100% (hoặc 110%) thuế năm ngoái. FTB dùng ngưỡng $500 và lịch 30/40/0/30.",
+    "limits": "Phạt thiếu tạm nộp vận hành như tiền lãi: mức lãi IRS cho quý 1/2027 là 8%/năm, nên thiếu ít và ngắn thì tốn ít. Ví dụ $495 là phép tính đơn giản trên lãi 22% giả định.",
+    "sources": [
+      {
+        "title": "IRS: 2026 Form 1040-ES",
+        "url": "https://www.irs.gov/pub/irs-pdf/f1040es.pdf",
+        "year": 2026
+      },
+      {
+        "title": "IRS: Instructions for Form 2210",
+        "url": "https://www.irs.gov/pub/irs-pdf/i2210.pdf",
+        "year": 2025
+      },
+      {
+        "title": "FTB: 2027 Form 540-ES Instructions (lịch 30/40/0/30)",
+        "url": "https://www.ftb.ca.gov/forms/2027/2027-540-es-instructions.html",
+        "year": 2026
+      },
+      {
+        "title": "FTB: 2026 Form 540-ES Instructions",
+        "url": "https://www.ftb.ca.gov/forms/2026/2026-540-es-instructions.html",
+        "year": 2026
+      },
+      {
+        "title": "IRS: Form W-4",
+        "url": "https://www.irs.gov/pub/irs-pdf/fw4.pdf",
+        "year": 2027
+      },
+      {
+        "title": "IRS: Quarterly interest rates",
+        "url": "https://www.irs.gov/payments/quarterly-interest-rates",
+        "year": 2026
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "calc",
+      "title": "Tìm số phải đóng của Khang",
+      "hint": "Mỗi cấp: lấy số nhỏ hơn giữa 90% năm nay và 100% năm ngoái.",
+      "q": "Khang độc thân, AGI năm ngoái $118,000. Tính số còn thiếu để vào vùng an toàn của cả hai cấp trong năm thuế 2026.",
+      "data": [
+        [
+          "Thuế liên bang năm ngoái",
+          "$14,200"
+        ],
+        [
+          "Thuế liên bang năm nay (ước)",
+          "$22,000"
+        ],
+        [
+          "Federal withholding cả năm",
+          "$12,400"
+        ],
+        [
+          "Thuế CA năm ngoái",
+          "$5,100"
+        ],
+        [
+          "Thuế CA năm nay (ước)",
+          "$7,600"
+        ],
+        [
+          "CA withholding cả năm",
+          "$4,500"
+        ]
+      ],
+      "fields": [
+        {
+          "label": "Safe harbor liên bang",
+          "unit": "$",
+          "answer": 14200,
+          "tol": 1
+        },
+        {
+          "label": "Còn thiếu cho IRS",
+          "unit": "$",
+          "answer": 1800,
+          "tol": 1
+        },
+        {
+          "label": "Safe harbor California",
+          "unit": "$",
+          "answer": 5100,
+          "tol": 1
+        },
+        {
+          "label": "Còn thiếu cho FTB",
+          "unit": "$",
+          "answer": 600,
+          "tol": 1
+        },
+        {
+          "label": "Tiền liên bang còn nợ hợp lệ tới 15/4 nếu vá đúng 1,800",
+          "unit": "$",
+          "answer": 7800,
+          "tol": 1
+        }
+      ],
+      "solution": [
+        "Liên bang: 90% × 22,000 = 19,800. 100% năm ngoái = 14,200. Lấy $14,200 (AGI dưới $150,000 nên không phải 110%).",
+        "14,200 − 12,400 = $1,800.",
+        "California: 90% × 7,600 = 6,840. 100% năm ngoái = 5,100. Lấy $5,100.",
+        "5,100 − 4,500 = $600.",
+        "22,000 − 14,200 = $7,800 trả vào 15/4, không bị phạt thiếu tạm nộp."
+      ],
+      "meaning": "Khang được giữ $7,800 tới ngày khai. Bỏ nó vào tài khoản riêng ngay, vì chủ nợ này không quên."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "title": "Phát hiện thiếu vào tháng 11",
+      "hint": "Loại tiền nào được coi là đóng rải đều cả năm?",
+      "q": "Bạn có lương lẫn 1099, đang thiếu $4,000 so với safe harbor cho cả bốn kỳ. Cách nào giảm phạt nhiều nhất?",
+      "options": [
+        {
+          "t": "Tăng withholding ở các kỳ lương còn lại của năm",
+          "ok": true,
+          "why": "Withholding mặc định được chia đều cho bốn kỳ, nên vá được cả những kỳ đã qua."
+        },
+        {
+          "t": "Gửi $4,000 cho IRS ngay hôm nay bằng Direct Pay",
+          "ok": false,
+          "why": "Chặn được phần phạt từ hôm nay trở đi, nhưng ba kỳ trước vẫn tính là trễ."
+        },
+        {
+          "t": "Đợi kỳ 15 tháng 1 rồi gửi đủ $4,000 một lần cho gọn",
+          "ok": false,
+          "why": "Chỉ trả đủ cho kỳ cuối. Ba kỳ đầu tiếp tục bị tính lãi."
+        },
+        {
+          "t": "Xin gia hạn tới tháng 10 để có thêm thời gian đóng",
+          "ok": false,
+          "why": "Gia hạn là để nộp giấy, không phải để nộp tiền. Hạn trả vẫn là tháng 4."
+        }
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "calc",
+      "title": "Chia lịch tạm nộp 2027",
+      "hint": "California: 30, 40, 0, 30.",
+      "q": "Bạn làm 1099 toàn thời gian. Năm thuế 2027 cần tạm nộp $12,000 cho IRS và $6,000 cho FTB.",
+      "data": [
+        [
+          "Tổng IRS",
+          "$12,000"
+        ],
+        [
+          "Tổng FTB",
+          "$6,000"
+        ],
+        [
+          "Lịch IRS",
+          "25% mỗi kỳ"
+        ],
+        [
+          "Lịch FTB",
+          "30% / 40% / 0% / 30%"
+        ]
+      ],
+      "fields": [
+        {
+          "label": "Gửi IRS ngày 15/4/2027",
+          "unit": "$",
+          "answer": 3000,
+          "tol": 1
+        },
+        {
+          "label": "Gửi FTB ngày 15/4/2027",
+          "unit": "$",
+          "answer": 1800,
+          "tol": 1
+        },
+        {
+          "label": "Gửi FTB ngày 15/6/2027",
+          "unit": "$",
+          "answer": 2400,
+          "tol": 1
+        },
+        {
+          "label": "Tổng cả hai nơi tới hết 15/6/2027",
+          "unit": "$",
+          "answer": 10200,
+          "tol": 1
+        },
+        {
+          "label": "Nếu chia đều FTB, tới 15/6 hụt bao nhiêu",
+          "unit": "$",
+          "answer": 1200,
+          "tol": 1
+        }
+      ],
+      "solution": [
+        "IRS: 12,000 / 4 = $3,000 mỗi kỳ.",
+        "FTB: 30% × 6,000 = $1,800, rồi 40% × 6,000 = $2,400.",
+        "Tới 15/6: 3,000 × 2 + 1,800 + 2,400 = $10,200.",
+        "Chia đều thì mới gửi FTB $3,000, cần $4,200, hụt $1,200."
+      ],
+      "meaning": "Hai kỳ đầu cách nhau hai tháng và ngốn hơn nửa tiền cả năm. Để riêng khoảng 30% mỗi khoản 1099 ngay khi tiền về."
+    },
+    {
+      "id": "e4",
+      "type": "dialogue",
+      "title": "Dì Phượng và cái refund $6,000",
+      "hint": "Đừng cãi rằng refund là xấu. Hỏi xem dì đang trả lãi ở đâu.",
+      "scene": "Bữa cơm cuối năm. Dì khoe tờ khai năm nào cũng refund hơn $6,000 và khuyên bạn làm theo.",
+      "them": "Dì Phượng, đang nợ thẻ $9,000 lãi 24%",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "say": "Con dở quá, năm rồi có $200 hả? Người khai thuế của dì giỏi lắm, lấy về hơn sáu ngàn lận.",
+          "options": [
+            {
+              "t": "Dì tính thử coi: sáu ngàn chia 12 là $500 mỗi tháng. Cả năm dì cho chính phủ vay không lãi, cuối năm họ trả lại thôi.",
+              "pts": 1,
+              "react": "Đúng, nhưng dì vừa bị nói là khờ trước bàn ăn. Dì sẽ bảo vệ quyết định của mình.",
+              "next": "n2b"
+            },
+            {
+              "t": "Sáu ngàn một lần cũng đã thiệt. Mà mỗi tháng công ty trừ của dì bao nhiêu, dì có để ý không?",
+              "pts": 3,
+              "react": "Bạn công nhận cảm giác, rồi hỏi một con số. Dì tự đi tới chỗ cần thấy.",
+              "next": "n2a"
+            },
+            {
+              "t": "Con có hai trăm, dì hơn sáu ngàn. Vậy chắc người khai của con dở thật. Dì cho con số của họ, năm nay con qua đó khai.",
+              "pts": 0,
+              "react": "Bạn vừa để dì tin rằng refund lớn là do tài người khai.",
+              "next": "n2b"
+            }
+          ]
+        },
+        "n2a": {
+          "say": "Ừ... lương về hụt nhiều lắm. Mà thôi, cuối năm có cục tiền trả bớt thẻ.",
+          "options": [
+            {
+              "t": "Thẻ của dì lãi 24%. $500 mỗi tháng mà trả thẳng vô thẻ từ tháng 1 thì đỡ được mấy trăm tiền lãi.",
+              "pts": 3,
+              "react": "Bạn nối refund với món nợ thật. $6,000 chia 12 là $500, dì tính được liền trong đầu.",
+              "next": "n3"
+            },
+            {
+              "t": "Nợ $9,000 lãi 24% là mỗi năm mất cỡ $2,000 tiền lãi. Dì gom qua một khoản vay lãi thấp hơn nha?",
+              "pts": 1,
+              "react": "Lời khuyên lớn, không dính gì tới W-4. Câu chuyện trôi mất.",
+              "next": "n3"
+            },
+            {
+              "t": "Thẻ còn 9,000 mà refund mới hơn 6,000, vẫn thiếu. Dì nhờ người đó khai thêm vài khoản trừ nữa cho đủ trả hết thẻ.",
+              "pts": 0,
+              "react": "Đây là đường dẫn thẳng tới một lá thư của IRS.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n2b": {
+          "say": "Thì cũng là tiền về túi dì. Con nói vậy chứ có tiền liền là dì xài hết.",
+          "options": [
+            {
+              "t": "Vậy để nó tự chạy: tiền dôi mỗi tháng chuyển thẳng vô thẻ, dì khỏi thấy, khỏi xài.",
+              "pts": 3,
+              "react": "Bạn nhận nỗi lo thật của dì là kỷ luật, và đưa ra một cách không cần kỷ luật.",
+              "next": "n3"
+            },
+            {
+              "t": "Thì dì tập ghi sổ đi, ngày nào chi gì, bao nhiêu. Vài tháng là quen, đâu cần đợi cục refund.",
+              "pts": 0,
+              "react": "Dạy đời người lớn tuổi hơn. Hết chuyện để nói.",
+              "next": "n3"
+            },
+            {
+              "t": "Vậy cũng được dì. Tốn chút lãi, đổi lại có hơn 6,000 một lần. Miễn dì thấy thoải mái.",
+              "pts": 1,
+              "react": "Lịch sự, có gợi ý, nhưng dì không biết phải làm gì tiếp.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "say": "Mà sửa vậy rồi cuối năm dì bị nợ thuế thì sao?",
+          "options": [
+            {
+              "t": "Nợ thì mình xin IRS cho trả góp, mỗi tháng một ít. Nhiều người làm vậy mà, dì lo gì?",
+              "pts": 0,
+              "react": "Bạn xem nhẹ đúng nỗi sợ của dì, và trả góp vẫn có lãi, phí.",
+              "next": "end"
+            },
+            {
+              "t": "Mình lấy số thuế năm rồi làm mốc, giữ công ty trừ đủ mức đó thì không bị phạt. Con với dì mở tờ khai ra điền W-4 nha?",
+              "pts": 3,
+              "react": "Bạn dùng safe harbor làm lưới an toàn và đề nghị làm chung ngay.",
+              "next": "end"
+            },
+            {
+              "t": "Vậy mình đi từ từ, chỉ giảm một nửa phần trừ dư, nửa kia để đó cho chắc. Sang năm mình coi lại.",
+              "pts": 2,
+              "react": "An toàn và dễ chịu. Thiếu một con số làm mốc nên dì vẫn hơi lo.",
+              "next": "end"
+            }
+          ]
+        }
+      },
+      "debrief": "Refund lớn là quyết định về thời gian, không phải tài năng của người khai. Muốn ai đổi thói quen này thì nối nó với món nợ họ đang trả lãi, rồi cho họ một lưới an toàn bằng số."
+    }
+  ],
+  "cards": [
+    {
+      "id": "c1",
+      "q": "Thu nhập năm nay gấp đôi năm ngoái, AGI năm ngoái $120,000. Đóng tối thiểu bao nhiêu để IRS không phạt?",
+      "a": "100% thuế của năm ngoái. AGI năm ngoái trên $150,000 thì là 110%."
+    },
+    {
+      "id": "c2",
+      "q": "Tháng 11 mới phát hiện thiếu. Vì sao tăng withholding hơn gửi tạm nộp?",
+      "a": "Withholding mặc định được coi là đóng đều bốn kỳ, nên vá cả quý đã qua. Tạm nộp tính đúng ngày gửi."
+    },
+    {
+      "id": "c3",
+      "q": "Bốn kỳ tạm nộp của California chia thế nào?",
+      "a": "30%, 40%, 0%, 30%. Tới 15/6 phải đóng 70%, trong khi liên bang mới cần 50%."
+    }
+  ],
+  "mission": {
+    "do": "Lấy paystub cuối 2026 và tờ khai năm trước. Tính bạn đang dư hay thiếu so với safe harbor của IRS và FTB. Nếu có thu nhập 1099, ghi hạn 15/1/2027 vào lịch.",
+    "report": "Bạn dư hay thiếu bao nhiêu? Sẽ sửa bằng W-4, DE 4 hay tạm nộp?"
+  },
+  "changelog": [
+    {
+      "v": 1,
+      "date": "2026-12-31",
+      "note": "Bản đầu."
+    },
+    {
+      "date": "2026-12-31",
+      "note": "Viết lại phần mở bài."
+    },
+    {
+      "v": 3,
+      "date": "2026-12-31",
+      "note": "Viết lại câu nhiễu cho dài và hợp lý ngang câu hay, để không đoán được theo độ dài."
+    },
+    {
+      "v": 4,
+      "date": "2026-12-31",
+      "note": "Câu dở viết như lời người khá rành, để không đoán được theo hình thức."
+    }
+  ]
+}

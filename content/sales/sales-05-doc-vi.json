@@ -1,0 +1,429 @@
+{
+  "id": "sales-05-doc-vi",
+  "subject": "sales",
+  "order": 5,
+  "module": "Hỏi và đọc người",
+  "title": "Đọc vị: bạn đúng 54%, đồng xu đúng 50%",
+  "minutes": 16,
+  "version": 5,
+  "verified": "2026-12-31",
+  "hook": "24,483 người được cho nghe và nhìn người khác nói, rồi đoán ai nói dối. Họ đúng 54%. Đồng xu đúng 50%. Người dạy bạn \"khách gãi mũi là nói xạo\" đang bán cho bạn đúng bốn điểm phần trăm đó.",
+  "outcome": "Sau bài này bạn làm được: biến một dấu hiệu lạ thành một câu hỏi kiểm chứng trong 10 giây, thay vì một phán đoán bạn mang theo cả cuộc gọi.",
+  "idea": [
+    "Dấu hiệu nói dối có thật nhưng **yếu**. Một tổng hợp 158 dấu hiệu cho thấy rất nhiều hành vi không dính gì tới nói dối, hoặc chỉ dính chút xíu. Vấn đề không phải bạn chưa luyện đủ. Là tín hiệu quá mờ.",
+    "Vài thứ nhích hơn: người nói dối kể **ít chi tiết hơn**, chuyện **nghe ít thuyết phục hơn**, và **sạch quá**, thiếu những chỗ quên, sửa lời bình thường. Người ta cũng bắt lời nói dối qua tai tốt hơn qua mắt. Tin vui cho ai bán hàng qua điện thoại.",
+    "Vậy đọc vị là gì? Là thấy **chỗ thay đổi so với lúc bình thường của chính người đó**, rồi hỏi. Đang nói nhanh mà chậm lại ở chữ \"vợ anh\". Đang hỏi nhiều mà im sau khi nghe phí. Dấu hiệu chỉ cho bạn chỗ hỏi, không cho bạn câu trả lời.",
+    "Còn \"đặt mình vào vị trí họ\"? 25 thí nghiệm không tìm ra bằng chứng nhất quán là nó giúp đoán đúng hơn, có khi còn sai hơn mà tự tin hơn. Thứ giúp được là **hỏi thẳng họ**."
+  ],
+  "visual": {
+    "type": "bars",
+    "title": "Người thường đoán nói dối đúng bao nhiêu?",
+    "unit": "%",
+    "rows": [
+      {
+        "label": "Đồng xu",
+        "value": 50
+      },
+      {
+        "label": "Trung bình chung",
+        "value": 54,
+        "hot": true
+      },
+      {
+        "label": "Bắt đúng lời nói dối",
+        "value": 47
+      },
+      {
+        "label": "Nhận đúng lời nói thật",
+        "value": 61
+      }
+    ],
+    "note": "Bond và DePaulo 2006: 206 tài liệu, 24,483 người đoán. Không ai có công cụ hay huấn luyện đặc biệt."
+  },
+  "example": {
+    "title": "Anh Phúc bỗng nói \"ok ok\"",
+    "body": [
+      "Giả sử anh Phúc hỏi rất kỹ suốt mười phút. Bạn nói tới phí. Anh đổi sang \"ok ok, được rồi\". Người mới nghe thành \"chịu rồi\" và gửi hợp đồng. Người học đọc vị rẻ tiền nghe thành \"đang giấu gì đó\".",
+      "Cả hai đều đoán. Bạn chỉ có một dữ kiện: nhịp của anh đổi ngay sau chữ \"phí\". Hỏi vào đúng chỗ đó, và cho anh vài đáp án để chọn cho dễ nói."
+    ],
+    "script": [
+      {
+        "who": "Bạn",
+        "say": "Nãy giờ anh hỏi kỹ lắm, tới phần phí thì anh ok nhanh. Em nói chưa rõ, hay con số đó làm anh khựng?"
+      },
+      {
+        "who": "Anh Phúc",
+        "say": "Ờ... thì vợ anh mà biết phí vậy là bả la."
+      },
+      {
+        "who": "Bạn",
+        "say": "Dạ. Nếu chị ngồi đây, câu đầu tiên chị hỏi là gì anh?"
+      }
+    ]
+  },
+  "steps": [
+    "Hai phút đầu: nghe nhịp bình thường của họ. Nói nhanh hay chậm, hỏi nhiều hay ít.",
+    "Đánh dấu chỗ đổi nhịp và **chữ ngay trước đó**.",
+    "Nghĩ ra ít nhất hai cách giải thích vô tội trước khi nghĩ tới nói dối.",
+    "Hỏi kiểm chứng: tả điều bạn thấy + đưa hai đáp án + im.",
+    "Tin việc làm hơn điệu bộ: họ có gửi giấy, có hỏi ngày, có mời vợ vào nghe không?"
+  ],
+  "twist": [
+    {
+      "when": "Người ít nói từ đầu",
+      "do": "Im lặng là nhịp thường của họ, không phải dấu hiệu. Chú ý lúc họ hỏi. Một câu hỏi của người ít nói nặng bằng mười câu của người khác."
+    },
+    {
+      "when": "Người lớn tuổi Việt Nam",
+      "do": "\"Dạ, để chú coi\" thường là lời từ chối giữ mặt cho bạn. Hỏi sao cho việc nói không dễ hơn: \"Nếu không hợp chú cứ nói, con đỡ làm phiền.\""
+    },
+    {
+      "when": "Người đàm phán giỏi",
+      "do": "Họ diễn được. Bỏ qua nét mặt, theo dõi món họ quay lại hỏi lần hai."
+    },
+    {
+      "when": "Khách Mỹ nói \"Sounds great!\"",
+      "do": "Có khi chỉ là lịch sự. Hỏi một việc cụ thể: \"Great. What would you want to check before Thursday?\""
+    }
+  ],
+  "line": "Dùng dấu hiệu để hỏi thêm. Dùng nó để kết tội (\"em thấy anh không thật lòng\") thì đa số lần bạn đang xúc phạm một người nói thật, và bài tính bên dưới cho thấy con số cụ thể.",
+  "evidence": {
+    "strength": "strong",
+    "finding": "Bond và DePaulo (2006): trung bình đúng 54%, nhận đúng 47% lời nói dối và 61% lời nói thật, và người ta phán qua tiếng nói tốt hơn qua hình. DePaulo (2003), 158 dấu hiệu: nhiều hành vi không liên quan hoặc liên quan yếu tới nói dối. Eyal, Steffel và Epley (2018), 25 thí nghiệm: tự đặt mình vào vị trí người khác không giúp đoán đúng hơn một cách nhất quán, nói chuyện trực tiếp thì có.",
+    "limits": "Phần lớn người đoán là người lạ xem đoạn ngắn, không có bằng chứng để đối chiếu. Biết rõ một người và kiểm được giấy tờ là hoàn cảnh khác. Cách \"so với nhịp bình thường\" là kinh nghiệm nghề, các nguồn này không kiểm riêng nó.",
+    "sources": [
+      {
+        "title": "Bond & DePaulo: Accuracy of deception judgments",
+        "url": "https://europepmc.org/article/MED/16859438",
+        "year": 2006
+      },
+      {
+        "title": "DePaulo và cộng sự: Cues to deception",
+        "url": "https://europepmc.org/article/MED/12555795",
+        "year": 2003
+      },
+      {
+        "title": "Eyal, Steffel & Epley: Perspective mistaking",
+        "url": "https://europepmc.org/article/MED/29620401",
+        "year": 2018
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "spot",
+      "title": "Ghi chú của một \"cao thủ đọc vị\"",
+      "hint": "Tìm câu nhảy từ dấu hiệu thẳng tới kết luận mà không hỏi.",
+      "q": "Một người bán hàng tự hào về tài đọc vị viết ghi chú sau cuộc gặp. Tìm những chỗ sai.",
+      "parts": [
+        {
+          "t": "Khách nữ, khoảng 50, tới cùng con gái. "
+        },
+        {
+          "t": "Chị khoanh tay suốt buổi nên chắc chắn đang phòng thủ. ",
+          "hit": true,
+          "why": "Phòng lạnh, đau vai, thói quen. Khoanh tay \"suốt buổi\" thậm chí không phải thay đổi, nó là nhịp bình thường của chị."
+        },
+        {
+          "t": "Khi nghe tới thời hạn 36 tháng, chị quay sang nhìn con gái. "
+        },
+        {
+          "t": "Tôi hỏi: \"Chỗ 36 tháng, hai mẹ con đang nghĩ gì vậy?\" "
+        },
+        {
+          "t": "Chị trả lời mà không nhìn vào mắt tôi, vậy là chưa nói thật. ",
+          "hit": true,
+          "why": "Tránh mắt là dấu hiệu nổi tiếng nhất, mà nổi tiếng không có nghĩa là đáng tin. Với nhiều người Việt đó còn là phép lịch sự."
+        },
+        {
+          "t": "Con gái nói mẹ sắp về hưu, sợ không theo nổi. "
+        },
+        {
+          "t": "Tôi biết ngay lý do thật là không đủ tiền nên không hỏi thêm nữa. ",
+          "hit": true,
+          "why": "Thông tin mới vừa mở ra thì bị đóng lại bằng một phán đoán. \"Về hưu tháng nào, thu nhập đổi ra sao?\" mới là câu cần hỏi."
+        },
+        {
+          "t": "Tôi hẹn gửi lại một phương án ngắn hơn vào thứ Năm. "
+        }
+      ],
+      "why": "Người viết làm đúng hai chuyện: thấy cái quay đầu ngay sau chữ \"36 tháng\", và hỏi về nó. Mọi chỗ sai đều cùng một kiểu: dấu hiệu, dấu bằng, kết luận."
+    },
+    {
+      "id": "e3",
+      "type": "sort",
+      "title": "Đáng hỏi hay bỏ qua?",
+      "hint": "Đổi so với lúc trước thì đáng hỏi. Thói quen thì bỏ qua.",
+      "q": "Trong một cuộc gọi, cái nào đáng để bạn dừng lại hỏi?",
+      "buckets": [
+        "Đáng hỏi",
+        "Nhiễu, bỏ qua"
+      ],
+      "items": [
+        {
+          "t": "Đang hỏi liên tục, im bốn giây sau khi nghe \"24 tháng\"",
+          "b": 0,
+          "why": "Đổi nhịp ngay sau một chữ cụ thể. Bạn biết chính xác phải hỏi về cái gì."
+        },
+        {
+          "t": "Giọng run ngay từ câu chào đầu",
+          "b": 1,
+          "why": "Chưa có gì để so. Có thể lạnh, lo, hoặc giọng họ vậy."
+        },
+        {
+          "t": "Hỏi lại lần hai: \"Mà nếu huỷ thì sao?\"",
+          "b": 0,
+          "why": "Câu hỏi quay lại là bản đồ nỗi lo. Trả lời đầy đủ rồi hỏi điều gì làm họ nghĩ tới chuyện huỷ."
+        },
+        {
+          "t": "Gãi mũi khi nói về thu nhập (gọi video)",
+          "b": 1,
+          "why": "Gãi mũi là gãi mũi. Muốn biết thu nhập thì xem pay stub."
+        },
+        {
+          "t": "Nói \"tôi tự quyết\", rồi hai lần nhắc \"để coi ổng nói sao\"",
+          "b": 0,
+          "why": "Hai câu của chính họ mâu thuẫn nhau. Hỏi: \"Anh nhà nên nghe phần nào cùng chị?\""
+        },
+        {
+          "t": "Nói chậm, ngắn, đều từ đầu tới cuối",
+          "b": 1,
+          "why": "Đó là nhịp bình thường của họ. Đừng cố đọc ra gì."
+        }
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "dialogue",
+      "title": "Chị Hằng im lặng",
+      "hint": "Tả điều bạn nghe thấy, đưa hai đáp án, rồi im.",
+      "scene": "Cuộc gọi phút thứ 12. Chị Hằng nói chuyện rôm rả. Bạn vừa nói: \"Chương trình thường kéo dài 30 tới 40 tháng.\" Chị im, có tiếng đóng cửa.",
+      "them": "Chị Hằng, 52 tuổi",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "say": "...Ừa. Rồi sao nữa em?",
+          "options": [
+            {
+              "t": "Em vừa nói 30 tới 40 tháng thì chị khựng lại. Là lâu quá, hay chị đang bận chỗ nào?",
+              "pts": 3,
+              "react": "Tả đúng điều nghe được, hai đáp án đều vô tội. Chị chọn cái nào cũng dễ nói.",
+              "next": "n2a"
+            },
+            {
+              "t": "Dạ bước tiếp theo là giấy tờ, lẹ lắm chị. Email của chị là gì, em gửi qua nha?",
+              "pts": 0,
+              "react": "Bạn nghe thấy sự im lặng rồi giả bộ không nghe. Chị sẽ cho email và không bao giờ mở.",
+              "next": "n2b"
+            },
+            {
+              "t": "Em biết 30 tới 40 tháng nghe lâu. Mà cứ để vậy thì còn lâu hơn nữa, đúng không chị?",
+              "pts": 1,
+              "react": "Bạn đoán rồi trả lời luôn cái bạn đoán. Có thể đúng, nhưng chị chưa được nói.",
+              "next": "n2b"
+            }
+          ]
+        },
+        "n2a": {
+          "say": "Không, chị đóng cửa phòng thôi. Con trai chị mới về, chị không muốn nó nghe.",
+          "options": [
+            {
+              "t": "Dạ. Con chị có dính tới món nợ này không, hay chị chỉ không muốn nó lo?",
+              "pts": 3,
+              "react": "Hai khả năng, không phán xét. Câu trả lời đổi hẳn hướng đi: có người đồng ký hay chỉ là chuyện giữ thể diện.",
+              "next": "n3"
+            },
+            {
+              "t": "Vậy mình nói nhỏ thôi ha chị. Em nói nhanh phần còn lại rồi chị ra với cháu, em tiếp nha.",
+              "pts": 1,
+              "react": "Dễ thương, nhưng lướt qua dữ kiện lớn nhất của cuộc gọi: có người trong nhà không được biết.",
+              "next": "n3"
+            },
+            {
+              "t": "Sao chị không cho con biết luôn? Người nhà thì phải thật với nhau, nó biết rồi có khi còn phụ chị một tay.",
+              "pts": 0,
+              "react": "Chị không gọi để được dạy cách nuôi con. Cửa phòng đóng, cửa lòng cũng đóng.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n2b": {
+          "say": "Ừ... thôi em gửi gì đó cho chị đọc đi.",
+          "options": [
+            {
+              "t": "Dạ em gửi liền. Thứ Năm 10 giờ em gọi lại, chị đọc xong kịp không?",
+              "pts": 2,
+              "react": "Có ngày hẹn là tốt. Nhưng bạn hẹn mà chưa biết nỗi lo là gì.",
+              "next": "n3"
+            },
+            {
+              "t": "Dạ em gửi. Mà nãy tới chỗ 30 tới 40 tháng thì chị chậm lại. Em nói có gì chưa ổn không?",
+              "pts": 3,
+              "react": "Quay lại đúng khúc rẽ. \"Em nói có gì chưa ổn\" nhận phần lỗi về mình nên chị dễ trả lời thật.",
+              "next": "n3"
+            },
+            {
+              "t": "Dạ được. Email chị là gì? Em gửi 2 trang thôi, chị đọc 5 phút là hiểu.",
+              "pts": 0,
+              "react": "Một email cho một nỗi lo chưa có tên.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "say": "Thật ra thẻ lớn nhất là nó đứng tên chung với chị. Nó tưởng chị trả xong rồi.",
+          "options": [
+            {
+              "t": "Vậy là chị nói dối con. Thẻ này hai người đứng tên, nghiêm trọng đó. Sao chị để tới giờ?",
+              "pts": 0,
+              "react": "Đúng dữ kiện, giết cuộc gọi. Chị vừa đưa bạn thứ khó nói nhất.",
+              "next": "end"
+            },
+            {
+              "t": "Không sao đâu chị. Mình làm phần chị trước, còn thẻ chung để sau, chừng nào con hỏi rồi tính.",
+              "pts": 1,
+              "react": "Trấn an sai chỗ. Nợ đứng tên chung thì quyết định của chị có thể ảnh hưởng tới con. Phải nói ra.",
+              "next": "end"
+            },
+            {
+              "t": "Cảm ơn chị nói em nghe. Đứng tên chung thì chuyện chị làm có thể ảnh hưởng tới tín dụng của con. Mình tính cách nói với nó trước nha chị.",
+              "pts": 3,
+              "react": "Nhận điều khó, nói thật hệ quả, và đưa ra bước nhỏ nhất.",
+              "next": "end"
+            }
+          ]
+        }
+      },
+      "debrief": "Một tiếng đóng cửa có thể là mười chuyện. Câu hỏi kiểm chứng biến nó thành đúng một chuyện, và đó là chuyện quyết định cả hồ sơ."
+    },
+    {
+      "id": "e5",
+      "type": "write",
+      "title": "Ba câu kiểm chứng của bạn",
+      "hint": "Công thức: \"Em nghe/thấy X ngay sau khi nói Y. Là A, hay B?\"",
+      "q": "Nhớ lại ba lần gần đây bạn \"đọc\" được ai đó. Với mỗi lần viết: dấu hiệu, điều bạn đã kết luận, một cách giải thích vô tội khác, và câu hỏi kiểm chứng bạn nên nói.",
+      "voice": false,
+      "minWords": 55,
+      "rubric": [
+        {
+          "c": "Dấu hiệu là thứ quan sát được, không phải tính cách",
+          "pts": 2
+        },
+        {
+          "c": "Có một cách giải thích vô tội hợp lý cho mỗi lần",
+          "pts": 3
+        },
+        {
+          "c": "Câu hỏi tả điều thấy và đưa ra hai đáp án không buộc tội",
+          "pts": 3
+        },
+        {
+          "c": "Nói được thành lời tự nhiên, mỗi câu dưới 30 chữ",
+          "pts": 2
+        }
+      ],
+      "model": "(1) Sếp trả lời \"K.\" Tôi kết luận sếp giận. Vô tội: đang lái xe. Hỏi: \"Anh trả lời ngắn hơn mọi khi, anh đang bận hay bản này chưa ổn?\" (2) Khách tắt camera lúc nói giá. Kết luận: chê mắc. Vô tội: mạng yếu. Hỏi: \"Em mất hình ngay lúc nói giá, bên chị rớt mạng hay cần bàn riêng chút?\" (3) Bạn thân tới trễ ba lần. Kết luận: không coi trọng. Vô tội: đổi ca làm. Hỏi: \"Dạo này giờ này khó cho bạn hả, hay mình đổi chỗ gần hơn?\""
+    },
+    {
+      "id": "e2",
+      "type": "calc",
+      "title": "Nghi 40 người, oan bao nhiêu?",
+      "hint": "Tính số người bị nghi ở mỗi nhóm trước.",
+      "q": "Giả sử trong 100 khách có 10 người đang nói sai sự thật, 90 người nói thật. Bạn đoán giỏi đúng bằng mức trung bình: bắt được 47% lời nói dối, nhận đúng 61% lời nói thật (nghĩa là nghi oan 39%).",
+      "data": [
+        [
+          "Người nói dối",
+          "10"
+        ],
+        [
+          "Người nói thật",
+          "90"
+        ],
+        [
+          "Bắt đúng lời nói dối",
+          "47%"
+        ],
+        [
+          "Nghi oan người nói thật",
+          "39%"
+        ]
+      ],
+      "fields": [
+        {
+          "label": "Số người bạn nghi",
+          "unit": "người",
+          "answer": 39.8,
+          "tol": 0.5
+        },
+        {
+          "label": "Trong đó, bị oan",
+          "unit": "người",
+          "answer": 35.1,
+          "tol": 0.5
+        },
+        {
+          "label": "Khi bạn nghi, xác suất bạn đúng",
+          "unit": "%",
+          "answer": 11.8,
+          "tol": 0.5
+        }
+      ],
+      "solution": [
+        "Bắt đúng: 10 × 47% = 4.7 người.",
+        "Nghi oan: 90 × 39% = 35.1 người.",
+        "Tổng bị nghi: 4.7 + 35.1 = 39.8 người.",
+        "4.7 / 39.8 = 11.8%."
+      ],
+      "meaning": "Mỗi khi trực giác hô \"xạo\", theo giả sử này nó sai gần chín trong mười lần. Trong ba lần bạn vừa viết ra, lần nào bạn đã hỏi lại trước khi tin mình? Cảm giác nghi chỉ đáng đổi thành một câu hỏi, hoặc một tờ giấy cần xem."
+    }
+  ],
+  "cards": [
+    {
+      "id": "c1",
+      "q": "Đồng nghiệp nói \"khách không nhìn vào mắt là xạo\". Trả lời một câu có số.",
+      "a": "Người ta đoán nói dối chỉ đúng khoảng 54%. Tránh mắt là chỗ để hỏi thêm, không phải bằng chứng."
+    },
+    {
+      "id": "c2",
+      "q": "Khách đang rôm rả bỗng im sau chữ \"phí\". Nói gì?",
+      "a": "\"Em vừa nói tới phí thì chị khựng lại. Em nói chưa rõ, hay con số đó chưa ổn?\" Rồi im."
+    },
+    {
+      "id": "c3",
+      "q": "Vì sao \"đặt mình vào vị trí khách\" chưa đủ?",
+      "a": "Bạn vẫn dùng dữ kiện cũ trong đầu mình. Muốn hiểu đúng hơn phải lấy thông tin mới: hỏi họ."
+    }
+  ],
+  "mission": {
+    "do": "Hôm nay bắt một lần ai đó đổi nhịp giữa câu chuyện, và nói câu \"Là A, hay B?\" thay vì đoán.",
+    "report": "Bạn đoán thầm là gì? Câu trả lời thật là gì? Trùng hay lệch?"
+  },
+  "changelog": [
+    {
+      "v": 1,
+      "date": "2026-12-31",
+      "note": "Bản đầu"
+    },
+    {
+      "v": 2,
+      "date": "2026-12-31",
+      "note": "Đưa bài tính \"nghi oan\" xuống cuối: bạn kể ba lần mình đọc người khác trước, rồi mới thấy trực giác sai bao nhiêu."
+    },
+    {
+      "v": 3,
+      "date": "2026-12-31",
+      "note": "Viết lại câu nhiễu cho dài và hợp lý ngang câu hay, để không đoán được theo độ dài."
+    },
+    {
+      "v": 4,
+      "date": "2026-12-31",
+      "note": "Thêm câu hỏi dở làm nhiễu, để không đoán được theo dấu hỏi."
+    },
+    {
+      "v": 5,
+      "date": "2026-12-31",
+      "note": "Câu dở viết như lời người khá nghề, để không đoán được theo hình thức."
+    }
+  ]
+}

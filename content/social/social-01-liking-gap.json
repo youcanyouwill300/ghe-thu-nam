@@ -1,0 +1,362 @@
+{
+  "id": "social-01-liking-gap",
+  "subject": "social",
+  "order": 1,
+  "module": "Mở cửa",
+  "title": "Họ thích bạn hơn bạn tưởng",
+  "minutes": 13,
+  "version": 4,
+  "verified": "2026-12-31",
+  "hook": "Tiệc tan, bạn lái xe về và tua lại câu đùa bị hụt lúc 8 giờ 40. Ở làn bên cạnh, người vừa ngồi cùng bàn với bạn cũng đang lái xe về. Họ cũng đang tua lại một câu hụt. Của họ, không phải của bạn.",
+  "outcome": "Sau bài này bạn làm được: sau mỗi cuộc gặp, tách được dữ kiện khỏi cuốn phim tự quay trong đầu, rồi gửi một tin nhắn trong 24 giờ dựa trên dữ kiện.",
+  "idea": [
+    "Khi hai người lạ nói chuyện xong, đa số đoán thấp mức người kia thích mình. Nghiên cứu gọi đó là **liking gap**. Phần đáng để ý với bạn: trong thí nghiệm đầu, người càng nhút nhát thì hụt càng nhiều, còn người ít nhút nhát gần như không hụt.",
+    "Vì sao? Bạn nghe được một nguồn tin mà người kia không có: giọng chê bai trong đầu bạn. Người ngoài xem lại video thì đoán khá đúng ai thích ai. Nghĩa là **tín hiệu có ở đó**, chỉ là người trong cuộc bận tự chấm điểm nên không nhìn.",
+    "Cái giá không nằm ở cảm giác, mà ở việc bạn làm sau đó: không nhắn, không rủ, về sớm, nói ít lại cho an toàn. Rồi người kia kết luận: chắc họ không thích mình.",
+    "Nói ít cũng không an toàn như ta nghĩ. Trong một thí nghiệm chia ngẫu nhiên cho người ta nói từ 30% tới 70% thời gian, **người nói nhiều hơn được thích hơn**. Đây không phải lệnh biến thành cái loa. Đây là giấy phép cho bạn chiếm nửa cuộc trò chuyện."
+  ],
+  "visual": {
+    "type": "bars",
+    "title": "Càng nhút nhát, càng đoán hụt",
+    "unit": " điểm",
+    "rows": [
+      {
+        "label": "Nhút nhát nhiều",
+        "value": 1.14,
+        "hot": true
+      },
+      {
+        "label": "Trung bình",
+        "value": 0.55
+      },
+      {
+        "label": "Nhút nhát ít",
+        "value": 0.25
+      }
+    ],
+    "note": "Khoảng cách giữa mức được thích thật và mức tự đoán, thang 7 điểm (Boothby 2018, thí nghiệm 1a). Nhóm rất nhỏ, mỗi nhóm 10 người. Mức 0.25 không có ý nghĩa thống kê."
+  },
+  "example": {
+    "title": "Tin nhắn suýt không được gửi",
+    "body": [
+      "Giả sử tối qua ở một buổi mixer tại Irvine, bạn nói chuyện 15 phút với Vy, làm vận hành cho một phòng khám. Trên đường về bạn chỉ nhớ một đoạn: bạn nói 'à... ờ...' rồi quên mất câu.",
+      "Viết dữ kiện ra thì khác: Vy hỏi lại bạn ba câu, kể chuyện hệ thống lịch hẹn bị sập, và đứng thêm 5 phút sau khi bạn cô ấy gọi. Bạn nhắn theo dữ kiện, không theo cuốn phim."
+    ],
+    "script": [
+      {
+        "who": "Bạn",
+        "say": "Vy ơi, tối qua nói chuyện vui lắm. Mình vẫn đang tò mò cái lịch hẹn bị sập hôm thứ Hai, cuối cùng cứu được không?"
+      },
+      {
+        "who": "Vy",
+        "say": "Bạn còn nhớ chuyện đó luôn hả. Cứu được, mà mất nguyên buổi trưa."
+      },
+      {
+        "who": "Bạn",
+        "say": "Vậy nợ bạn một bữa trưa rồi. Tuần sau mình có việc gần phòng khám, thứ Tư hay thứ Năm tiện hơn?"
+      }
+    ]
+  },
+  "steps": [
+    "Trong 10 phút sau cuộc gặp, ghi 3 dữ kiện: điều người kia **đã nói hoặc đã làm**, thứ camera quay được.",
+    "Ghi riêng một dòng 'phim của tôi': điều bạn đang tự chê. Để nó ở đó, không cãi với nó.",
+    "Hỏi: nếu một người bạn kể cho mình đúng 3 dữ kiện kia, mình sẽ khuyên họ làm gì?",
+    "Làm việc đó trong 24 giờ. Thường là một tin nhắn nhắc lại đúng một chi tiết họ kể."
+  ],
+  "twist": [
+    {
+      "when": "Họ thật sự lạnh",
+      "do": "Có dữ kiện cho chuyện này: trả lời một chữ, không hỏi lại câu nào, mắt và chân quay chỗ khác suốt buổi. Thấy đủ ba thứ thì cảm ơn rồi đi. Không phải ai cũng phải thích bạn."
+    },
+    {
+      "when": "Bạn đang thấy người đó hấp dẫn",
+      "do": "Lúc này sai số có thể lật chiều. Nghiên cứu về hẹn hò tốc hành thấy ta hay phóng sự quan tâm của mình lên người kia, và nam giới có xu hướng đọc thừa tín hiệu. Thích nói chuyện với bạn chưa phải là thích bạn. Muốn biết thì rủ rõ ràng, rồi nhận câu trả lời cho nhẹ nhàng."
+    },
+    {
+      "when": "Người kia cấp cao, bận rộn",
+      "do": "Nhắn ngắn hơn, không đòi trả lời: 'Em làm theo ý chị nói hôm qua rồi, ra kết quả thật. Cảm ơn chị.' Họ im cũng chưa nói lên điều gì."
+    },
+    {
+      "when": "Họ hàng, bạn của ba mẹ",
+      "do": "Nhiều cô chú khen gián tiếp: gắp đồ ăn, hỏi lương, chê ốm. Đếm số lần họ quay lại nói với bạn, đừng đếm số lời khen."
+    }
+  ],
+  "line": "Liking gap không phải giấy phép bỏ qua lời từ chối. Nhắn hai lần không hồi âm là dữ kiện, và dữ kiện đó nói: dừng.",
+  "evidence": {
+    "strength": "strong",
+    "finding": "Boothby và cộng sự (2018) thấy người ta đoán thấp mức người trò chuyện thích mình, ở phòng thí nghiệm, ở bạn cùng ký túc xá qua nhiều tháng, và ở một khoá học cho công chúng. Một phân tích gộp mẫu xuất bản 2026 gặp lại khoảng hụt này qua các nghiên cứu và điều kiện khác nhau. Hirschi và cộng sự (2023) thấy người được giao nói nhiều hơn thì được thích hơn, ngược với dự đoán.",
+    "limits": "Đây là trung bình, không phải bảo đảm cho từng người. Con số về nhút nhát đến từ mẫu 30 người. Thí nghiệm nói 30–70% là giữa hai người lạ, chưa thử mức 90%. Mẹo ghi ba dữ kiện là cách áp dụng của tôi, chưa ai thử nghiệm riêng.",
+    "sources": [
+      {
+        "title": "Boothby, Cooney, Sandstrom & Clark: The Liking Gap in Conversations",
+        "url": "https://europepmc.org/article/MED/30183512",
+        "year": 2018
+      },
+      {
+        "title": "Liking gap(s) in getting-acquainted interactions (gộp nhiều mẫu)",
+        "url": "https://europepmc.org/article/MED/41128167",
+        "year": 2026
+      },
+      {
+        "title": "Speak Up! Mistaken Beliefs About How Much to Talk in Conversations",
+        "url": "https://europepmc.org/article/MED/35818304",
+        "year": 2023
+      },
+      {
+        "title": "Emotion Projection, Sexual Desire and the Sexual Overperception Bias (speed-date)",
+        "url": "https://europepmc.org/article/MED/34389894",
+        "year": 2021
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "sort",
+      "title": "Camera quay được, hay phim tự quay?",
+      "hint": "Nếu một người lạ xem lại video mà không gật đầu được với câu đó, nó là phim.",
+      "q": "Bạn vừa rời một bữa ăn tối tám người. Xếp từng ý nghĩ vào đúng rổ.",
+      "buckets": [
+        "Dữ kiện",
+        "Phim tự quay"
+      ],
+      "items": [
+        {
+          "t": "Anh Duy hỏi mình làm ở công ty đó bao lâu rồi",
+          "b": 0,
+          "why": "Một câu hỏi có thật, thuộc về mình. Đây là tín hiệu."
+        },
+        {
+          "t": "Mình nói chuyện lãi suất làm cả bàn chán",
+          "b": 1,
+          "why": "'Cả bàn chán' là kết luận về đầu óc của bảy người. Camera chỉ thấy có người với tay lấy nước mắm."
+        },
+        {
+          "t": "Chị Trâm lấy điện thoại ra khi mình đang nói",
+          "b": 0,
+          "why": "Có xảy ra. Nhưng dừng ở đó: lấy điện thoại vì chán hay vì con nhắn thì chưa biết."
+        },
+        {
+          "t": "Chị Trâm lấy điện thoại vì mình nhạt",
+          "b": 1,
+          "why": "Cùng một cảnh, đã thêm chữ 'vì'. Chỗ nào có chữ 'vì' là chỗ phim bắt đầu."
+        },
+        {
+          "t": "Lúc về, Duy nói 'bữa nào đi ăn nữa'",
+          "b": 0,
+          "why": "Câu đã nói ra. Có thể là xã giao, và cách kiểm rẻ nhất là rủ thử một ngày cụ thể."
+        },
+        {
+          "t": "Duy nói vậy cho lịch sự thôi",
+          "b": 1,
+          "why": "Có thể đúng, nhưng bạn chưa có bằng chứng nào. Người khiêm tốn hay nhầm phép đoán bi quan với sự tỉnh táo."
+        }
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "title": "Sáng hôm sau, 9 giờ",
+      "hint": "Tin nhắn tốt làm người kia dễ trả lời, và không bắt họ phải trấn an bạn.",
+      "passage": "Tối qua bạn gặp Marcus ở một buổi networking. Anh ấy kể đang tập cho half marathon đầu tiên ở Long Beach, cười nhiều, xin LinkedIn của bạn. Bạn thì nhớ nhất đoạn mình phát âm sai tên công ty anh ấy.",
+      "q": "Tin nào nên gửi?",
+      "options": [
+        {
+          "t": "Hey Marcus, great meeting you last night! Sorry I was a bit off, long week. Hope I didn't talk your ear off.",
+          "ok": false,
+          "why": "Lịch sự, thật lòng, và làm hỏng: bạn vừa chỉ cho anh ấy cuốn phim của mình, rồi giao việc trấn an cho anh ấy."
+        },
+        {
+          "t": "Hi Marcus, great connecting. I'd love to explore potential synergies between our work. Free for a call this week?",
+          "ok": false,
+          "why": "Bỏ qua mọi thứ hai người đã nói với nhau. Câu này gửi cho 500 người khác cũng được, nên anh ấy sẽ đọc nó như thư gửi cho 500 người."
+        },
+        {
+          "t": "Marcus, good luck on Saturday's long run. I want to hear if the Long Beach course is as flat as you claimed.",
+          "ok": true,
+          "why": "Nhắc đúng chuyện anh ấy quan tâm, có chút trêu, và để sẵn cửa cho lần nói tiếp mà không ép."
+        },
+        {
+          "t": "Chưa gửi vội. Chờ anh ấy nhắn trước xem có thật muốn giữ liên lạc không.",
+          "ok": false,
+          "why": "Nghe chín chắn, nhưng rất có thể anh ấy cũng đang chờ y như vậy. Hai người cùng chờ thì cả hai cùng kết luận người kia không hứng."
+        }
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "dialogue",
+      "title": "Cà phê với Vy",
+      "hint": "Đếm số câu Vy hỏi bạn. Mỗi câu hỏi là một lời mời bạn chiếm chỗ.",
+      "scene": "Buổi cà phê đầu tiên sau mixer, quán ở Garden Grove. Bạn đang lo mình chán. Mục tiêu: nhận tín hiệu và nói phần của mình, khoảng một nửa.",
+      "them": "Vy, vận hành phòng khám",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "say": "Mình kể nãy giờ rồi. Còn bạn, sao đang học kinh tế mà qua làm mảng này?",
+          "options": [
+            {
+              "t": "Cũng bình thường thôi. Chuyện của Vy hay hơn nhiều. Vụ phòng khám rồi sao nữa?",
+              "pts": 0,
+              "react": "Bạn tưởng mình nhường. Vy nghe thành: đừng hỏi tôi. Cô ấy vừa mở cửa và bạn khép lại rất lịch sự.",
+              "next": "n2b"
+            },
+            {
+              "t": "Mình đi thực tập ngân hàng, tuần đầu ngồi nghe một ông khách la hét vì phí $35. Mình mê luôn. Tiền làm người ta lộ mặt thật.",
+              "pts": 3,
+              "react": "Một cảnh, một con số, một ý riêng của bạn. Vy có ba chỗ để hỏi tiếp.",
+              "next": "n2a"
+            },
+            {
+              "t": "Tài chính thì ổn định. Lương được. Với cũng hợp ngành kinh tế mình đang học.",
+              "pts": 1,
+              "react": "Có trả lời, nhưng là câu trong đơn xin việc. Không sai, chỉ là Vy không biết gì thêm về bạn.",
+              "next": "n2b"
+            }
+          ]
+        },
+        "n2a": {
+          "say": "Đúng luôn! Bệnh nhân bên mình cũng vậy, tới lúc trả copay mới thấy hết tính người. Mà bạn thấy ai cũng xấu đi hả?",
+          "options": [
+            {
+              "t": "Mình nói vậy chắc nghe tiêu cực quá, xin lỗi nha. Ý mình không phải vậy đâu, đa số khách bên mình cũng dễ thương lắm.",
+              "pts": 0,
+              "react": "Vy đang cười mà bạn đi xin lỗi. Cuốn phim vừa chen vào giữa hai người.",
+              "next": "n3"
+            },
+            {
+              "t": "Không, có người còn đẹp ra. Có cô kia nợ ngập đầu mà vẫn đem chè tới cho tụi mình.",
+              "pts": 3,
+              "react": "Bạn giữ sợi chuyện và cho nó một mặt khác. Hai người đang cùng xây chứ không phỏng vấn nhau.",
+              "next": "n3"
+            },
+            {
+              "t": "Chắc tuỳ người. Vy gặp ca nào ghê nhất?",
+              "pts": 2,
+              "react": "Câu hỏi hay, nhưng cô ấy vừa hỏi bạn mà bạn trả lời có ba chữ. Cho nhiều hơn một chút rồi hãy ném lại.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n2b": {
+          "say": "Ừm... thì phòng khám cũng vậy à. Mà nãy giờ toàn mình nói, bạn có chán không đó?",
+          "options": [
+            {
+              "t": "Không chán đâu. Vy kể có duyên lắm, mình vốn thích nghe hơn là nói. Rồi vụ phòng khám khúc sau sao nữa, Vy kể tiếp nghe?",
+              "pts": 1,
+              "react": "Ấm áp, nhưng cô ấy vẫn đang nói một mình. Người nghe giỏi mà không cho gì thì giống người chấm thi.",
+              "next": "n3"
+            },
+            {
+              "t": "Không chán. Mình im vì đang so với khách của mình. Bên mình có ông la hét vì phí $35, bên Vy chắc còn hơn?",
+              "pts": 3,
+              "react": "Cứu lại rất đẹp: bạn giải thích sự im lặng, rồi đặt một mẩu chuyện của mình lên bàn.",
+              "next": "n3"
+            },
+            {
+              "t": "Chết, mình xin lỗi. Mình dở khoản nói chuyện lắm. Nãy giờ Vy có thấy mình nhạt không?",
+              "pts": 0,
+              "react": "Giờ Vy phải an ủi bạn. Cô ấy hỏi vì muốn biết về bạn, không phải để nghe bạn tự chấm điểm.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "say": "Chết, 5 giờ rồi, mình phải đón cháu. Bữa nay vui ghê á.",
+          "options": [
+            {
+              "t": "Vui thiệt. Thôi Vy đi đi kẻo cháu chờ, giờ này kẹt xe lắm. Khi nào rảnh mình làm ly cà phê nữa nha.",
+              "pts": 1,
+              "react": "'Khi nào rảnh' thường là không bao giờ. Bạn có tín hiệu rõ ràng trong tay mà không dùng.",
+              "next": "end"
+            },
+            {
+              "t": "5 giờ rồi hả. Bữa nay chắc mình nói hơi nhiều. Vy có thấy mệt không?",
+              "pts": 0,
+              "react": "Vy vừa nói vui. Bạn cãi lại. Một dữ kiện tốt vừa bị cuốn phim đè lên.",
+              "next": "end"
+            },
+            {
+              "t": "Mình cũng vui. Vy còn nợ mình đoạn kết vụ lịch hẹn, thứ Tư sau cùng giờ này nha.",
+              "pts": 3,
+              "react": "Nhận lời khen, nhắc sợi chuyện dang dở, rủ bằng một ngày cụ thể. Từ chối cũng dễ, nhận lời cũng dễ.",
+              "next": "end"
+            }
+          ]
+        }
+      },
+      "debrief": "Vy gửi bốn tín hiệu: hỏi về bạn, cười, lo bạn chán, nói thẳng là vui. Lo chuyện mình có nhạt không là việc đang ngốn hết sự chú ý mà bạn cần để thấy bốn thứ đó."
+    },
+    {
+      "id": "e4",
+      "type": "write",
+      "title": "Cứu một mối quen đang nguội",
+      "hint": "Mở lịch hoặc danh sách cuộc gọi 30 ngày qua, sẽ có một cái tên.",
+      "q": "Nghĩ tới một người bạn mới gặp gần đây và đã không nhắn lại vì nghĩ họ không hứng. Viết: (1) ba dữ kiện về lần gặp đó, (2) một dòng phim tự quay của bạn, (3) tin nhắn bạn sẽ gửi, nhắc đúng một chi tiết họ kể, tối đa 3 câu.",
+      "voice": false,
+      "minWords": 45,
+      "rubric": [
+        {
+          "c": "Ba dữ kiện đều là điều đã nói hoặc đã làm, không có chữ 'vì' hay 'chắc là'",
+          "pts": 3
+        },
+        {
+          "c": "Tin nhắn nhắc một chi tiết chỉ người đó mới có",
+          "pts": 3
+        },
+        {
+          "c": "Tin nhắn không xin lỗi, không tự chê, không đòi trấn an",
+          "pts": 2
+        },
+        {
+          "c": "Có một câu dễ trả lời hoặc một lời rủ cụ thể",
+          "pts": 2
+        }
+      ],
+      "model": "(1) Anh Phúc đứng nói chuyện với tôi tới lúc họ dọn ghế. Anh hỏi tôi mua xe điện chưa. Anh cho tôi xem hình cái sạc tự lắp trong garage. (2) Phim: 'mình hỏi ngu, ảnh chỉ lịch sự'. (3) 'Anh Phúc ơi, em đang xem giá lắp sạc ở nhà, nhớ cái garage của anh. Anh tự kéo dây 240V luôn hay kêu thợ vậy?'"
+    }
+  ],
+  "cards": [
+    {
+      "id": "c1",
+      "q": "Bạn ra khỏi buổi gặp với cảm giác 'họ thấy mình nhạt'. Hai việc làm ngay?",
+      "a": "Ghi 3 dữ kiện camera quay được. Rồi nhắn trong 24 giờ dựa trên dữ kiện, vì người nhút nhát thường đoán hụt nhiều nhất."
+    },
+    {
+      "id": "c2",
+      "q": "Một người bạn hướng nội nói: 'Mình cứ im nghe là an toàn nhất.' Bạn đáp gì?",
+      "a": "Người ta tin vậy, nhưng khi thử chia ngẫu nhiên, ai nói nhiều hơn (tới 70%) lại được thích hơn. Nhắm khoảng một nửa."
+    },
+    {
+      "id": "c3",
+      "q": "Khi nào nên ngờ là mình đang đoán thừa chứ không phải đoán hụt?",
+      "a": "Khi bạn đang thấy người kia hấp dẫn. Ta hay phóng sự quan tâm của mình lên họ. Rủ rõ ràng rồi nhận câu trả lời."
+    }
+  ],
+  "mission": {
+    "do": "Hôm nay nhắn cho một người bạn gặp trong 30 ngày qua mà chưa nhắn lại. Nhắc đúng một chi tiết họ đã kể.",
+    "report": "Trước khi gửi bạn đoán họ hứng mấy điểm trên 10? Họ trả lời thế nào, và số thật theo bạn là mấy?"
+  },
+  "changelog": [
+    {
+      "v": 1,
+      "date": "2026-12-31",
+      "note": "Bản đầu"
+    },
+    {
+      "v": 2,
+      "date": "2026-12-31",
+      "note": "Viết lại câu nhiễu cho dài và hợp lý ngang câu hay, để không đoán được theo độ dài."
+    },
+    {
+      "v": 3,
+      "date": "2026-12-31",
+      "note": "Thêm câu hỏi dở làm nhiễu, để không đoán được theo dấu hỏi."
+    },
+    {
+      "v": 4,
+      "date": "2026-12-31",
+      "note": "Câu dở viết như lời người khéo, để không đoán được theo hình thức."
+    }
+  ]
+}

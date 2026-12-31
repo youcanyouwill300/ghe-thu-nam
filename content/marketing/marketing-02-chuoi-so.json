@@ -1,0 +1,319 @@
+{
+  "id": "marketing-02-chuoi-so",
+  "subject": "marketing",
+  "order": 2,
+  "module": "Đọc tiền",
+  "title": "CPM đắt gần gấp ba mà lead rẻ hơn một nửa",
+  "minutes": 13,
+  "version": 2,
+  "verified": "2026-12-31",
+  "expires": "2027-06-30",
+  "hook": "Quảng cáo A: CPM $9. Quảng cáo B: CPM $24. Người vội tắt B. Tới cuối tuần, lead từ B giá $15, còn lead từ A giá $37.50. Quảng cáo bị tắt chính là cái đang nuôi cả tài khoản.",
+  "outcome": "Sau bài này bạn làm được: nhận một CPL tăng vọt, tách nó ra từng mắt xích và nói chính xác mắt xích nào gây ra bao nhiêu phần.",
+  "idea": [
+    "Hình dung bạn thuê một mặt bằng cho 1,000 người đi ngang. **CPM** là tiền thuê. **CTR** là bao nhiêu người ghé vào, nên **CPC = CPM ÷ (1000 × CTR)**. **CVR** là bao nhiêu người để lại số, nên **CPL = CPC ÷ CVR**. Chia tiếp cho tỷ lệ chốt là ra chi phí mỗi khách. Cả tài khoản nằm trên một sợi dây.",
+    "Mặt bằng đắt có thể vì ở đó có người mua thật. Meta cũng dặn điều này: khi bạn tối ưu theo chuyển đổi, CPM có thể không phải thước đo tốt, vì hệ thống có thể chịu mua chỗ đắt để lấy chuyển đổi rẻ.",
+    "Khi CPL tăng, đừng họp để đoán. Với CPM lấy **mới chia cũ**. Với CTR và CVR lấy **cũ chia mới**, vì hai số này giảm thì giá tăng. Ba tỷ số nhân lại đúng bằng mức tăng của CPL. Tỷ số lớn nhất là nơi cần mở ra xem trước.",
+    "Bẫy lớn nhất là **trung bình của trung bình**. Hai nhóm CPL $10 và $50 hiếm khi cho ra CPL chung $30. Luôn cộng tiền, cộng lead, rồi mới chia."
+  ],
+  "visual": {
+    "type": "table",
+    "title": "Hai quảng cáo, một sợi dây",
+    "head": [
+      "Mắt xích",
+      "A",
+      "B"
+    ],
+    "rows": [
+      [
+        "CPM",
+        "$9",
+        "$24"
+      ],
+      [
+        "CTR",
+        "0.6%",
+        "2.0%"
+      ],
+      [
+        "CPC",
+        "$1.50",
+        "$1.20"
+      ],
+      [
+        "CVR ra lead",
+        "4%",
+        "8%"
+      ],
+      [
+        "CPL",
+        "$37.50",
+        "$15.00"
+      ]
+    ],
+    "note": "B thua ở dòng đầu, thắng ở mọi dòng còn lại. Ai chỉ đọc dòng đầu sẽ tắt nhầm. (Số tự dựng.)"
+  },
+  "example": {
+    "title": "CPL từ $20 lên $30: ai làm?",
+    "body": [
+      "Giả sử tuần trước: CPM $15, CTR 1.5%, CVR 5%. CPC là $1.00, CPL là $20. Tuần này: CPM $16.50, CTR 1.1%, CVR 5%. CPC $1.50, CPL $30.",
+      "Tách ra: CPM góp 16.5/15 = **1.10 lần**. CTR góp 1.5/1.1 = **1.36 lần** (chia ngược, vì CTR thấp thì giá cao). CVR góp 1.0. Nhân lại: 1.10 × 1.36 = 1.5, đúng bằng 30/20.",
+      "Kết luận nói được trong một câu: 'Trang đích không đổi, giá chỗ tăng nhẹ, phần lớn là do người ta bớt click.' Giờ bạn biết phải mở quảng cáo ra xem, không phải trang đích."
+    ]
+  },
+  "steps": [
+    "Mở báo cáo, chỉ giữ 5 cột: chi phí, hiển thị, link click, lead, khách. Mọi tỷ lệ tự tính từ đó.",
+    "So hai khoảng thời gian dài bằng nhau, cùng các ngày trong tuần.",
+    "Tính tỷ số mới/cũ cho CPM, cũ/mới cho CTR và CVR. Nhân lại, kiểm có khớp tỷ số CPL không.",
+    "Khoanh mắt xích lệch nhất. Chỉ mở đúng phần đó ra tìm nguyên nhân.",
+    "Đi ngược sợi dây để đặt trần: từ giá mỗi khách bạn chịu nổi suy ra CPL, CPC, rồi CPM tối đa."
+  ],
+  "twist": [
+    {
+      "when": "Sếp hỏi 'CPM ngành mình bao nhiêu là tốt?'",
+      "do": "Trả lời bằng trần của chính mình: 'Với tỷ lệ hiện tại, mình chịu được tới $21. Trên đó mới phải lo.' Benchmark trên mạng hiếm khi nói rõ mẫu và cách đo."
+    },
+    {
+      "when": "So Meta với Google Search",
+      "do": "Đừng so CPC. Người gõ tìm và người đang lướt khác nhau xa về CVR và tỷ lệ chốt. So ở chi phí mỗi khách."
+    },
+    {
+      "when": "Quảng cáo thương hiệu, không xin lead",
+      "do": "Sợi dây này không đo được nó. Dùng số người tiếp cận và một phép thử riêng (bài 6, bài 12)."
+    }
+  ],
+  "line": "Cùng một tuần, bạn luôn tìm được một chỉ số tăng để khoe. Khoe CTR trong tuần chi phí mỗi khách tăng gấp đôi là báo cáo sai, dù từng con số đều thật.",
+  "evidence": {
+    "strength": "practice",
+    "finding": "Google định nghĩa CTR là click chia hiển thị. Hướng dẫn của Meta nói nên tập trung vào sự kiện mình tối ưu, và CPM có thể không phải chỉ dấu tốt khi tối ưu theo chuyển đổi, vì hệ thống có thể mua hiển thị đắt hơn để có chuyển đổi rẻ hơn.",
+    "limits": "Các công thức là định nghĩa và số học nên luôn đúng, nhưng tách theo mắt xích chỉ cho biết Ở ĐÂU, chưa cho biết VÌ SAO. Meta có lý do để muốn bạn bớt soi CPM, nên vẫn phải kiểm bằng chi phí mỗi khách.",
+    "sources": [
+      {
+        "title": "Meta Business Help: Understand fluctuations in ad performance",
+        "url": "https://www.facebook.com/business/help/1364841787225722",
+        "year": 2026
+      },
+      {
+        "title": "Google Ads Help: Clickthrough rate (CTR): Definition",
+        "url": "https://support.google.com/google-ads/answer/2615875?hl=en",
+        "year": 2026
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "e4",
+      "type": "spot",
+      "title": "Báo cáo này lừa ai?",
+      "hint": "Thử tính lại từng con số từ chi phí, hiển thị, click và lead.",
+      "q": "Tìm 3 chỗ sai trong đoạn báo cáo. Dữ liệu gốc: chi $3,000, 200,000 hiển thị, 2,000 click, 120 lead.",
+      "parts": [
+        {
+          "t": "Tuần này tài khoản chi $3,000 "
+        },
+        {
+          "t": "với CPM $15, "
+        },
+        {
+          "t": "CTR 10%, ",
+          "hit": true,
+          "why": "2,000 / 200,000 = 1%, không phải 10%. Lệch một số 0 mà cả phòng gật đầu."
+        },
+        {
+          "t": "CPC $1.50 "
+        },
+        {
+          "t": "và 120 lead. "
+        },
+        {
+          "t": "CPL là $25, "
+        },
+        {
+          "t": "tỷ lệ click ra lead là 12%. ",
+          "hit": true,
+          "why": "120 / 2,000 = 6%. Người viết có lẽ chia cho 1,000."
+        },
+        {
+          "t": "Tuần trước CPL là $20, "
+        },
+        {
+          "t": "vậy CPL tăng 20%, ",
+          "hit": true,
+          "why": "Từ 20 lên 25 là tăng 25%. Chia cho số cũ, không chia cho số mới."
+        },
+        {
+          "t": "chủ yếu cần theo dõi thêm một tuần nữa."
+        }
+      ],
+      "why": "Ba con số còn lại đều đúng, nên lỗi lọt qua. Thói quen của người vận hành giỏi: tính nhẩm lại một dòng bất kỳ trong mọi báo cáo nhận được."
+    },
+    {
+      "id": "e3",
+      "type": "sort",
+      "title": "Ai là thủ phạm?",
+      "hint": "Tính tỷ số cho từng mắt xích trước khi kéo.",
+      "q": "Mỗi dòng là một tuần có CPL xấu đi. Xếp theo mắt xích gây ra phần lớn.",
+      "buckets": [
+        "CPM (giá chỗ)",
+        "CTR (quảng cáo)",
+        "CVR (trang đích/form)"
+      ],
+      "items": [
+        {
+          "t": "CPM $12 → $19, CTR 1.6% → 1.6%, CVR 7% → 6.8%",
+          "b": 0,
+          "why": "CPM góp 1.58 lần, CVR chỉ 1.03. Xem lại mùa cao điểm, đối tượng quá hẹp, hoặc chất lượng quảng cáo bị chấm thấp."
+        },
+        {
+          "t": "CPM $14 → $15, CTR 2.0% → 1.1%, CVR 6% → 6%",
+          "b": 1,
+          "why": "CTR góp 1.82 lần. Người ta thấy mà không bấm nữa."
+        },
+        {
+          "t": "CPM $16 → $16, CTR 1.3% → 1.4%, CVR 9% → 4%",
+          "b": 2,
+          "why": "CVR góp 2.25 lần, CTR còn tốt lên. Có gì đó vừa đổi sau cú click: trang, form, hoặc tracking."
+        },
+        {
+          "t": "CPM $10 → $13, CTR 1.0% → 0.6%, CVR 5% → 5%",
+          "b": 1,
+          "why": "CPM góp 1.3, CTR góp 1.67. Cả hai xấu, nhưng CTR nặng hơn."
+        },
+        {
+          "t": "CPM $20 → $22, CTR 1.5% → 1.6%, CVR 8% → 5%",
+          "b": 2,
+          "why": "CVR góp 1.6 lần. CTR tăng mà CVR giảm: có thể quảng cáo mới hứa điều trang không có."
+        },
+        {
+          "t": "CPM $11 → $20, CTR 1.2% → 1.0%, CVR 6% → 6%",
+          "b": 0,
+          "why": "CPM góp 1.82, CTR góp 1.2. Nhìn giá chỗ trước."
+        }
+      ]
+    },
+    {
+      "id": "e1",
+      "type": "calc",
+      "title": "Đi ngược sợi dây: trần CPM của bạn",
+      "hint": "Từ khách về lead, từ lead về click, từ click về 1,000 lượt hiển thị.",
+      "q": "Bạn cần 20 khách trong tháng. 8% lead thành khách. CPL cao nhất chịu được là $20. Trang đích ra lead 6%, CTR 1.4%.",
+      "data": [
+        [
+          "Khách cần có",
+          "20"
+        ],
+        [
+          "Lead thành khách",
+          "8%"
+        ],
+        [
+          "CPL tối đa",
+          "$20"
+        ],
+        [
+          "CVR trang đích",
+          "6%"
+        ],
+        [
+          "CTR",
+          "1.4%"
+        ]
+      ],
+      "fields": [
+        {
+          "label": "Số lead cần",
+          "unit": "lead",
+          "answer": 250,
+          "tol": 1
+        },
+        {
+          "label": "Ngân sách tối đa",
+          "unit": "$",
+          "answer": 5000,
+          "tol": 10
+        },
+        {
+          "label": "CPC tối đa",
+          "unit": "$",
+          "answer": 1.2,
+          "tol": 0.01
+        },
+        {
+          "label": "CPM tối đa",
+          "unit": "$",
+          "answer": 16.8,
+          "tol": 0.1
+        }
+      ],
+      "solution": [
+        "Lead: 20 / 8% = 250.",
+        "Ngân sách: 250 × $20 = $5,000.",
+        "CPC tối đa: $20 × 6% = $1.20 (cứ 100 click ra 6 lead, 6 × 20 = $120 cho 100 click).",
+        "CPM tối đa: 1,000 hiển thị × 1.4% = 14 click, 14 × $1.20 = $16.80."
+      ],
+      "meaning": "Giờ câu 'CPM $14 có cao không?' có câu trả lời thật: không, còn dư $2.80. Còn nếu CPM lên $19, bạn biết phải kéo CTR lên khoảng 1.6% hoặc CVR lên gần 7% để đứng yên."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "title": "CPL trung bình là bao nhiêu?",
+      "hint": "Cộng tiền trước. Cộng lead trước. Chia sau cùng.",
+      "passage": "Báo cáo tuần: ad set 'Phụ huynh' tiêu $500, 50 lead, CPL $10. Ad set 'Chủ tiệm' tiêu $1,500, 30 lead, CPL $50.",
+      "q": "CPL chung của tài khoản, và câu nào nên nói với khách hàng?",
+      "options": [
+        {
+          "t": "$30. Ad set 'Chủ tiệm' đang kéo trung bình lên, nên tắt",
+          "ok": false,
+          "why": "($10 + $50)/2 là trung bình của trung bình. Và tắt vì CPL cao là kết luận khi chưa biết ai trong số họ thành khách."
+        },
+        {
+          "t": "$25. Cần xem mỗi nhóm ra mấy khách rồi mới quyết",
+          "ok": true,
+          "why": "$2,000 / 80 lead = $25. Một chủ tiệm có thể đáng giá gấp mười một phụ huynh, CPL không nói được điều đó."
+        },
+        {
+          "t": "$25. Dồn hết tiền qua 'Phụ huynh' vì rẻ gấp năm",
+          "ok": false,
+          "why": "Tính đúng, quyết vội. Đây là lỗi của người giỏi số: thấy rẻ là dồn, tháng sau sales than lead toàn hỏi chơi."
+        },
+        {
+          "t": "$40. Tính theo tỷ trọng chi tiêu của từng nhóm",
+          "ok": false,
+          "why": "($10 × 25%) + ($50 × 75%) = $40 nghe rất chuyên nghiệp, nhưng CPL phải gia quyền theo số lead, không theo số tiền."
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "c1",
+      "q": "CPM $20, CTR 2%, CVR 10%. CPL bao nhiêu? Tính nhẩm.",
+      "a": "1,000 hiển thị ra 20 click, CPC $1. 10 click một lead, CPL $10."
+    },
+    {
+      "id": "c2",
+      "q": "CPL tăng gấp rưỡi. Cách nhanh nhất để biết do quảng cáo hay do trang đích?",
+      "a": "Lấy CTR cũ/mới và CVR cũ/mới. Tỷ số nào gần 1.5 hơn thì mở phần đó ra trước."
+    },
+    {
+      "id": "c3",
+      "q": "Vì sao CPM cao chưa phải tin xấu?",
+      "a": "Đó chỉ là giá chỗ. Nếu CTR và CVR bù lại, lead vẫn rẻ. Chỉ lo khi CPM vượt trần suy ngược từ chi phí mỗi khách."
+    }
+  ],
+  "mission": {
+    "do": "Lấy một báo cáo quảng cáo thật (của bạn, của bạn bè, hoặc ảnh chụp một case trên mạng) và tính lại 3 chỉ số từ số gốc.",
+    "report": "Có số nào không khớp không? Mắt xích nào yếu nhất?"
+  },
+  "changelog": [
+    {
+      "v": 1,
+      "date": "2026-12-31",
+      "note": "Bản đầu."
+    },
+    {
+      "date": "2026-12-31",
+      "note": "Đổi nhịp luyện: mở bằng dạng bài khác, bớt bài trùng ý."
+    }
+  ]
+}

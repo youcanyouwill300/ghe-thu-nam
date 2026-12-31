@@ -1,0 +1,322 @@
+{
+  "id": "marketing-04-chan-doan",
+  "subject": "marketing",
+  "order": 4,
+  "module": "Chẩn đoán và đo cho đúng",
+  "title": "CPL gấp đôi: khám bệnh trước, kê đơn sau",
+  "minutes": 15,
+  "version": 2,
+  "verified": "2026-12-31",
+  "expires": "2027-06-30",
+  "hook": "Thứ Hai, CPL từ $12 nhảy lên $23. Trong một tiếng, người chạy ads đã đổi ảnh, đổi đối tượng, hạ ngân sách. Thứ Tư mới biết: cuối tuần có người sửa form và nút gửi hỏng trên iPhone. Ba lần chữa, không lần nào đúng bệnh, và giờ không ai biết cái gì gây ra cái gì.",
+  "outcome": "Sau bài này bạn làm được: đọc hai tuần số liệu, gọi tên bệnh trong bốn loại (đo sai, quảng cáo mòn, trang đích, lời mời/chất lượng lead) và chỉ sửa đúng một thứ.",
+  "idea": [
+    "Mỗi bệnh để lại **một mẫu số riêng**. Quảng cáo mòn: tần suất tăng, CTR giảm, CVR đứng yên. Trang đích hỏng: CTR đứng yên, CVR rơi, thường rơi trong một ngày. Lead kém: CPL đẹp, tỷ lệ hẹn hoặc chốt rơi. Đo sai: chuyển đổi rơi mà doanh thu thật không đổi.",
+    "Vì vậy có **thứ tự khám**. Một, đo có đúng không (so với CRM). Hai, có phải nhiễu không (đủ 7 ngày, đủ số). Ba, mắt xích nào gãy. Bốn, có gì vừa bị đổi (mở lịch sử thay đổi trước khi đoán).",
+    "**Mòn quảng cáo** có định nghĩa trên Meta: cùng một người thấy cùng một mẫu quá nhiều lần. Ads Manager hiện 'Creative limited' khi chi phí mỗi kết quả cao hơn quảng cáo cũ của bạn, và 'Creative fatigue' khi gấp đôi trở lên.",
+    "Sửa một thứ một lần. Với Meta, đổi quảng cáo hay đối tượng còn khởi động lại learning phase, nên 'thử hết cho chắc' là cách đắt nhất để không biết gì."
+  ],
+  "visual": {
+    "type": "table",
+    "title": "Bốn bệnh, bốn dấu vân tay",
+    "head": [
+      "Bệnh",
+      "CTR",
+      "CVR",
+      "Dấu riêng"
+    ],
+    "rows": [
+      [
+        "Quảng cáo mòn",
+        "giảm dần",
+        "yên",
+        "Tần suất tăng"
+      ],
+      [
+        "Trang đích",
+        "yên",
+        "rơi",
+        "Rơi đột ngột, một thiết bị"
+      ],
+      [
+        "Lead kém",
+        "yên/tăng",
+        "yên/tăng",
+        "Hẹn, chốt rơi"
+      ],
+      [
+        "Đo sai",
+        "yên",
+        "rơi",
+        "CRM không rơi"
+      ]
+    ],
+    "note": "Đây là mẫu thường gặp để khoanh vùng, không phải bằng chứng cuối cùng."
+  },
+  "example": {
+    "title": "Hai tài khoản cùng tăng CPL, hai bệnh khác nhau",
+    "body": [
+      "Giả sử tài khoản một: tần suất từ 1.8 lên 4.1 trong hai tuần, CTR từ 1.4% xuống 0.8%, CVR vẫn khoảng 7%. Người bấm vào vẫn thích như cũ, chỉ là ít người còn muốn bấm. Cần mẫu mới khác hẳn, không phải đổi màu nền.",
+      "Tài khoản hai: CTR 1.5% không đổi, CVR từ 8% xuống 3% ngay từ thứ Bảy. Tách theo thiết bị: máy tính vẫn 8%, điện thoại còn 1.8%. Lịch sử thay đổi ghi 'cập nhật form' chiều thứ Sáu. Bệnh nằm trong một dòng code."
+    ]
+  },
+  "steps": [
+    "So số chuyển đổi trên nền tảng với CRM hoặc sổ thật. Lệch nhiều hơn thường ngày thì sửa đo lường trước.",
+    "Lấy hai khoảng 7 ngày bằng nhau. Dưới khoảng 30 chuyển đổi mỗi bên thì gọi là 'chưa biết', đừng gọi là 'giảm'.",
+    "Tách theo mắt xích (bài 2), tìm chỗ gãy.",
+    "Tách tiếp đúng mắt xích đó theo ngày và theo thiết bị. Rơi từ từ là mòn, rơi thẳng đứng là có người đổi gì đó.",
+    "Mở lịch sử thay đổi của nền tảng, của trang web, của form.",
+    "Viết một câu: 'Tôi nghĩ bệnh là X vì Y, nếu đúng thì sửa Z sẽ làm số W đổi trong N ngày.' Rồi mới động tay."
+  ],
+  "twist": [
+    {
+      "when": "Khách hàng đang hoảng, đòi làm gì đó ngay",
+      "do": "Cho họ một việc có thật: 'Trong 2 tiếng nữa em gửi anh kết quả kiểm form và tracking.' Hành động khám cũng là hành động."
+    },
+    {
+      "when": "Số quá ít để kết luận",
+      "do": "Đi lên phía trên phễu, nơi còn nhiều số hơn (click, xem trang). Hoặc gọi điện hỏi 5 lead gần nhất: họ kể cho bạn thứ dashboard không có."
+    },
+    {
+      "when": "Mọi thứ xấu đi nhẹ cùng lúc",
+      "do": "Nghĩ tới bên ngoài: mùa cao điểm, đối thủ mới, tin tức. So với cùng kỳ năm trước nếu có."
+    }
+  ],
+  "line": "Khi lỗi là của mình (form hỏng do đội mình sửa), nói ngay trong ngày, kèm số tiền thiệt hại ước tính. Giấu rồi để khách tự tìm ra thì mất hợp đồng, không chỉ mất một tuần.",
+  "evidence": {
+    "strength": "practice",
+    "finding": "Meta mô tả mòn quảng cáo là khi người xem thấy cùng một mẫu quá nhiều lần, gắn nhãn dựa trên số lần tiếp xúc gần đây và chi phí mỗi kết quả so với quảng cáo cũ của bạn. Google liệt kê thay đổi cài đặt gần đây, theo dõi chuyển đổi và ngân sách bị giới hạn trong các nguyên nhân làm hiệu quả dao động.",
+    "limits": "Các mẫu trong bảng là kinh nghiệm nghề cộng số học, chưa có thí nghiệm kiểm chứng. Mốc 30 chuyển đổi là mốc thực dụng, không phải ngưỡng thống kê. Nhãn 'fatigue' của Meta chỉ hiện với một số loại ad set.",
+    "sources": [
+      {
+        "title": "Meta Business Help: About creative fatigue recommendations",
+        "url": "https://www.facebook.com/business/help/1346816142327858",
+        "year": 2026
+      },
+      {
+        "title": "Meta Business Help: Significant edits and the learning phase",
+        "url": "https://www.facebook.com/business/help/316478108955072",
+        "year": 2026
+      },
+      {
+        "title": "Google Ads Help: Troubleshoot performance fluctuations in Search campaigns",
+        "url": "https://support.google.com/google-ads/answer/12266223?hl=en",
+        "year": 2026
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "e4",
+      "type": "order",
+      "title": "Thứ tự khám bệnh",
+      "hint": "Việc rẻ, nhanh, và làm các bước sau hết nghĩa nếu sai thì đứng trước.",
+      "q": "CPL tăng 60% so với tuần trước. Xếp thứ tự việc cần làm.",
+      "items": [
+        "So số lead trên nền tảng với CRM",
+        "Kiểm hai khoảng thời gian có bằng nhau và đủ số không",
+        "Tách CPL thành CPM, CTR, CVR để tìm mắt xích gãy",
+        "Tách mắt xích đó theo ngày và thiết bị, đối chiếu lịch sử thay đổi",
+        "Viết giả thuyết kèm con số sẽ đổi nếu đúng",
+        "Sửa đúng một thứ, ghi ngày sửa"
+      ],
+      "why": "Đo sai thì mọi bước sau là đoán trên cát. Nhiễu thì không có bệnh để chữa. Giả thuyết phải đứng trước lúc sửa, nếu không bạn sẽ kể lại chuyện theo kết quả."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "title": "Thứ Bảy có chuyện gì?",
+      "hint": "Rơi thẳng đứng, một thiết bị, một ngày. Ai đã chạm vào cái gì?",
+      "passage": "CTR đứng ở 1.4% suốt hai tuần. CVR điện thoại: thứ Năm 7.8%, thứ Sáu 8.1%, thứ Bảy 1.9%, Chủ Nhật 1.7%. CVR máy tính vẫn quanh 8%. Tần suất 2.1. CRM cũng ghi số lead mới giảm hơn một nửa.",
+      "q": "Việc đầu tiên bạn làm là gì?",
+      "options": [
+        {
+          "t": "Đổi sang bộ quảng cáo mới, vì người xem điện thoại đã chán",
+          "ok": false,
+          "why": "Chán thì CTR giảm trước, và giảm từ từ. Ở đây họ vẫn bấm đều."
+        },
+        {
+          "t": "Chuyển hết ngân sách sang máy tính cho tới khi ổn lại",
+          "ok": false,
+          "why": "Cầm máu tạm được, nhưng nếu làm trước khi khám thì bạn bỏ phần lớn khách mà bệnh vẫn còn đó."
+        },
+        {
+          "t": "Tự điền form bằng điện thoại, rồi xem thứ Sáu ai sửa trang",
+          "ok": true,
+          "why": "Ba phút là biết. Rơi đột ngột ở một thiết bị gần như luôn là chuyện kỹ thuật, và CRM cũng giảm nên không phải lỗi đo."
+        },
+        {
+          "t": "Chờ thêm 7 ngày cho đủ số liệu có ý nghĩa thống kê",
+          "ok": false,
+          "why": "Kiên nhẫn sai chỗ. Từ 8% xuống 2% trong một đêm không phải là nhiễu, mỗi ngày chờ là một ngày tiền."
+        }
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "sort",
+      "title": "Sáu ca, bốn nguyên nhân",
+      "hint": "Nhìn số nào đứng yên. Số đứng yên loại trừ được bệnh.",
+      "q": "Xếp từng ca vào bệnh khả dĩ nhất.",
+      "buckets": [
+        "Đo sai",
+        "Quảng cáo mòn",
+        "Trang đích",
+        "Lead kém / lời mời"
+      ],
+      "items": [
+        {
+          "t": "Ads Manager báo lead giảm 70%, CRM vẫn nhận đủ như mọi tuần",
+          "b": 0,
+          "why": "Tiền thật không đổi. Pixel hoặc sự kiện bị gãy. Đừng tắt quảng cáo nào."
+        },
+        {
+          "t": "Tần suất 1.9 → 4.2, CTR 1.8% → 1.0%, CVR giữ nguyên",
+          "b": 1,
+          "why": "Mẫu kinh điển."
+        },
+        {
+          "t": "CPL giảm từ $20 xuống $9, tỷ lệ hẹn từ 30% xuống 8%",
+          "b": 3,
+          "why": "Rẻ hơn mà tệ hơn: lead $67 mỗi hẹn thành hơn $112 mỗi hẹn. Thường do quà tặng hoặc form quá dễ."
+        },
+        {
+          "t": "Trang đổi ảnh đầu nặng 6MB, CVR điện thoại rơi, CTR yên",
+          "b": 2,
+          "why": "Người ta bấm rồi chờ rồi bỏ."
+        },
+        {
+          "t": "Số chuyển đổi đột nhiên đúng gấp đôi, doanh thu không đổi",
+          "b": 0,
+          "why": "Tin 'tốt' cũng phải khám. Gấp đúng hai lần thường là sự kiện bị bắn hai lần."
+        },
+        {
+          "t": "Khách tới hẹn đều, nhưng ai cũng tưởng tư vấn là miễn phí trọn gói",
+          "b": 3,
+          "why": "Quảng cáo hứa một kiểu, dịch vụ một kiểu. Sửa lời mời, không sửa người chốt."
+        }
+      ]
+    },
+    {
+      "id": "e1",
+      "type": "calc",
+      "title": "Khám tài khoản: tuần này",
+      "hint": "Tần suất = hiển thị / số người tiếp cận. CPL tuần trước là $12.50.",
+      "q": "Tuần trước: CPM $15, CTR 1.5%, tần suất 2.0, CVR 8%, CPL $12.50. Tính các số của tuần này từ dữ liệu gốc.",
+      "data": [
+        [
+          "Chi phí",
+          "$2,160"
+        ],
+        [
+          "Hiển thị",
+          "135,000"
+        ],
+        [
+          "Người tiếp cận",
+          "37,500"
+        ],
+        [
+          "Link click",
+          "1,215"
+        ],
+        [
+          "Lead",
+          "96"
+        ]
+      ],
+      "fields": [
+        {
+          "label": "Tần suất",
+          "unit": "lần",
+          "answer": 3.6,
+          "tol": 0.05
+        },
+        {
+          "label": "CTR",
+          "unit": "%",
+          "answer": 0.9,
+          "tol": 0.02
+        },
+        {
+          "label": "CVR",
+          "unit": "%",
+          "answer": 7.9,
+          "tol": 0.15
+        },
+        {
+          "label": "CPL",
+          "unit": "$",
+          "answer": 22.5,
+          "tol": 0.2
+        }
+      ],
+      "solution": [
+        "Tần suất: 135,000 / 37,500 = 3.6.",
+        "CTR: 1,215 / 135,000 = 0.9%.",
+        "CVR: 96 / 1,215 ≈ 7.9%.",
+        "CPL: 2,160 / 96 = $22.50, gấp 1.8 lần tuần trước."
+      ],
+      "meaning": "CVR gần như đứng yên, CTR mất 40%, tần suất gần gấp đôi: dấu vân tay của quảng cáo mòn. Việc cần làm là mẫu mới khác hẳn về ý, và theo Meta thì để mẫu cũ chạy tiếp có thể tốt hơn là tắt nó."
+    },
+    {
+      "id": "e5",
+      "type": "write",
+      "title": "Tin nhắn cho khách đang hoảng",
+      "hint": "Bệnh gì, bằng chứng nào, làm gì, khi nào biết đúng sai.",
+      "q": "Chị Thu, chủ một phòng khám răng (giả sử), nhắn: 'CPL gấp đôi rồi, em tắt hết đi!' Đó chính là tài khoản bạn vừa tính, và bệnh là quảng cáo mòn. Viết tin nhắn trả lời dưới 100 từ.",
+      "minWords": 35,
+      "rubric": [
+        {
+          "c": "Câu đầu nói thẳng tình trạng, không vòng vo hay trấn an suông",
+          "pts": 2
+        },
+        {
+          "c": "Đưa bằng chứng bằng 1–2 con số chị hiểu được, không thả thuật ngữ",
+          "pts": 3
+        },
+        {
+          "c": "Nói rõ việc sẽ làm và việc KHÔNG làm",
+          "pts": 3
+        },
+        {
+          "c": "Có mốc thời gian và ngưỡng để biết đã khá lên chưa",
+          "pts": 2
+        }
+      ],
+      "model": "Chị Thu ơi, đúng là mỗi lead từ $12.50 lên $22.50. Lý do: cùng một người đã thấy quảng cáo này trung bình 3.6 lần, nên ít bấm hơn. Ai bấm vào thì vẫn điền form đều như cũ, nên trang của mình không có vấn đề. Em không tắt, vì tắt là lịch hẹn tuần sau trống. Thứ Tư em lên hai mẫu mới, một quay bác sĩ, một quay phòng chờ. Tới thứ Tư tuần sau, nếu chưa về dưới $16 thì mình bàn chuyện giảm ngân sách."
+    }
+  ],
+  "cards": [
+    {
+      "id": "c1",
+      "q": "CTR yên, CVR rơi một nửa trong một đêm, CRM cũng giảm. Nghi gì trước?",
+      "a": "Trang đích hoặc form vừa bị đổi. Tự điền thử bằng điện thoại, mở lịch sử thay đổi."
+    },
+    {
+      "id": "c2",
+      "q": "Dấu nào phân biệt 'đo sai' với 'giảm thật'?",
+      "a": "CRM hoặc doanh thu thật. Nền tảng giảm mà sổ không giảm là đo sai."
+    },
+    {
+      "id": "c3",
+      "q": "CPL giảm một nửa. Trước khi ăn mừng, xem số nào?",
+      "a": "Tỷ lệ hẹn và chốt của đúng nhóm lead đó. Lead rẻ có thể làm mỗi khách đắt hơn."
+    }
+  ],
+  "mission": {
+    "do": "Hôm nay tự điền form hoặc nhắn tin mua hàng của chính bạn (hoặc của một người quen kinh doanh) bằng điện thoại, bấm giờ từ lúc bấm quảng cáo hoặc link tới lúc có người trả lời.",
+    "report": "Kẹt ở bước nào? Mất bao lâu?"
+  },
+  "changelog": [
+    {
+      "v": 1,
+      "date": "2026-12-31",
+      "note": "Bản đầu."
+    },
+    {
+      "date": "2026-12-31",
+      "note": "Đổi nhịp luyện: mở bằng dạng bài khác, bớt bài trùng ý."
+    }
+  ]
+}

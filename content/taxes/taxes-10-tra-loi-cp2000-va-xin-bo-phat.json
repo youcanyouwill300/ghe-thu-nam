@@ -1,0 +1,471 @@
+{
+  "id": "taxes-10-tra-loi-cp2000-va-xin-bo-phat",
+  "subject": "taxes",
+  "order": 12,
+  "module": "Nói chuyện với IRS và FTB",
+  "title": "Trả lời CP2000 và xin bỏ phạt",
+  "minutes": 22,
+  "version": 4,
+  "verified": "2026-12-31",
+  "expires": "2027-12-31",
+  "hook": "Một tờ giấy mua cổ phiếu nằm quên trong email cũ đáng giá bao nhiêu? Trong hồ sơ minh hoạ của anh Khôi, IRS đề nghị đóng thêm $6,820, kèm $1,364 tiền phạt. Gửi tờ giấy đó trước hạn, con số thành $330, và khoản phạt tự mất căn cứ. Gửi trễ, cùng tờ giấy ấy phải đi đường dài hơn nhiều.",
+  "outcome": "Bạn viết được thư phản hồi CP2000 một trang, biết cửa nào mở tới ngày nào ở IRS và FTB, và xin bỏ phạt đúng đường.",
+  "idea": [
+    "Tranh chấp thuế là một dãy cửa, mỗi cửa có hạn. CP2000: trả lời trong **30 ngày**, xin thêm giờ được. Im lặng thì tới **Notice of Deficiency**: 90 ngày để nộp đơn lên Tax Court, **không ai gia hạn được**, kể cả IRS. Lỡ cửa đó, con đường còn lại chậm và đắt hơn.",
+    "FTB đi đường khác. **Notice of Proposed Assessment** cho 60 ngày để protest. Muốn chặn lãi trong lúc cãi, bạn có thể trả trước dưới dạng **Tax Deposit** mà không mất quyền protest.",
+    "Phản hồi thắng thường ngắn. Người đọc thư đối chiếu từng dòng, nên hãy cho họ một bảng: IRS ghi gì, đúng là gì, giấy nào chứng minh. Đồng ý phần nào thì nói thẳng phần đó.",
+    "**Phạt xin bỏ được.** Từ mùa hè 2026, IRS tự miễn phạt nộp trễ và trả trễ cho tờ khai năm thuế 2025 trở đi nếu ba năm trước bạn đều đúng hạn (tên là AEP). FTB cho bỏ phạt **một lần trong đời**, cho năm thuế từ 2022. Có lý do chính đáng thì dùng lý do trước, để dành lần duy nhất đó."
+  ],
+  "visual": {
+    "type": "table",
+    "title": "Cửa nào, hạn nào",
+    "head": [
+      "Thư",
+      "Hạn",
+      "Lỡ hạn thì"
+    ],
+    "rows": [
+      [
+        "IRS CP2000",
+        "30 ngày, xin thêm được",
+        "Tới Notice of Deficiency"
+      ],
+      [
+        "IRS Notice of Deficiency",
+        "90 ngày, không gia hạn",
+        "Mất cửa Tax Court trước khi trả"
+      ],
+      [
+        "FTB NPA",
+        "60 ngày, theo ngày Protest By",
+        "Thành nợ phải trả"
+      ],
+      [
+        "IRS sửa thuế làm CA tăng",
+        "6 tháng để báo FTB",
+        "FTB có thêm thời gian đòi"
+      ]
+    ],
+    "note": "Ngày in trên thư của bạn luôn thắng con số trong bảng này."
+  },
+  "example": {
+    "title": "Thư của anh Khôi",
+    "body": [
+      "Giả sử 1099-B của anh Khôi ghi bán $31,000, không có giá vốn. IRS tính thuế 22% trên cả $31,000: $6,820. Vì vượt $5,000, họ đề nghị thêm phạt 20%: $1,364.",
+      "Anh mua số cổ phiếu đó $29,500. Lãi thật $1,500, thuế $330. Phần thuế thiếu tụt xuống dưới $5,000, nên căn cứ 'substantial understatement' không còn.",
+      "Anh đánh dấu **không đồng ý một phần**, gửi bảng ba cột, giấy mua, Form 8949 đã điền, và tải tất cả lên cổng upload của IRS trong ngày thứ 12."
+    ],
+    "script": [
+      {
+        "who": "IRS",
+        "say": "Your response doesn't match the amount on the notice."
+      },
+      {
+        "who": "Bạn",
+        "say": "Correct. I agree I left the sale off. I disagree with the amount because the notice uses gross proceeds. My cost basis was $29,500, and the purchase confirmation is on page 2."
+      },
+      {
+        "who": "IRS",
+        "say": "Have you mailed that?"
+      },
+      {
+        "who": "Bạn",
+        "say": "I uploaded it on March 12. Could you confirm it's attached to my case, and tell me the current response deadline?"
+      }
+    ]
+  },
+  "steps": [
+    "Ghi hạn. Nếu cần thêm giờ với CP2000, xin bằng văn bản **trước** hạn.",
+    "Chia từng dòng thành ba nhóm: đúng, sai, thiếu dữ kiện.",
+    "Làm bảng ba cột: IRS ghi, số đúng, giấy số mấy. Đánh số từng tờ đính kèm.",
+    "Viết thư một trang: tôi đồng ý gì, không đồng ý gì, vì sao, và xin gì cụ thể.",
+    "Gửi qua upload hoặc fax, lưu xác nhận. Không đóng dấu tâm trạng vào thư.",
+    "Xong với IRS mà thuế California cũng tăng: báo FTB trong 6 tháng. Rồi mới tính chuyện xin bỏ phạt."
+  ],
+  "twist": [
+    {
+      "when": "IRS đúng hoàn toàn",
+      "do": "Ký đồng ý, trả sớm để cắt lãi. Không cần nộp 1040-X trừ khi còn khoản khác phải khai. Kiểm các năm khác có cùng lỗi không."
+    },
+    {
+      "when": "Đang chờ công ty sửa 1099 sai",
+      "do": "Vẫn trả lời đúng hạn: nói đang chờ, kèm email bạn đã gửi cho họ. Chờ im lặng là cách mất cửa phổ biến."
+    },
+    {
+      "when": "Trễ vì bệnh nặng hoặc thiên tai",
+      "do": "Xin bỏ phạt theo reasonable cause, kèm giấy có ngày. Không đủ tiền, quên, hoặc 'người khai thuế làm' thường không đủ. Phạt thiếu tạm nộp thì không đi đường này."
+    },
+    {
+      "when": "Thư từ Notice of Deficiency với số tiền nhỏ",
+      "do": "Tax Court có thủ tục rút gọn cho vụ từ $50,000 trở xuống mỗi năm. Nộp đơn online được, phí $60, xin miễn được."
+    }
+  ],
+  "line": "Đơn phản hồi là lời khai với liên bang: viết đúng những gì bạn chứng minh được. Có Notice of Deficiency với số tiền lớn, hoặc IRS hỏi về ý định, thì gọi luật sư thuế trước khi trả lời.",
+  "evidence": {
+    "strength": "strong",
+    "finding": "IRS nói CP2000 là đề xuất và cho 30 ngày, còn hạn 90 ngày của Notice of Deficiency không gia hạn được. FTB cho 60 ngày protest và cho đặt Tax Deposit. Miễn phạt AEP áp cho tờ khai năm thuế 2025 trở đi khi ba năm trước đúng hạn.",
+    "limits": "Các toà phúc thẩm chưa thống nhất về việc cứu đơn Tax Court nộp trễ, nên hãy coi 90 ngày là hạn cứng. Lãi vẫn chạy khi phạt được miễn.",
+    "sources": [
+      {
+        "title": "IRS: Understanding your CP2000 series notice",
+        "url": "https://www.irs.gov/individuals/understanding-your-cp2000-series-notice",
+        "year": 2026
+      },
+      {
+        "title": "IRS Topic 652: Notice of underreported income, CP2000",
+        "url": "https://www.irs.gov/taxtopics/tc652",
+        "year": 2026
+      },
+      {
+        "title": "IRS: Understanding your CP3219A notice",
+        "url": "https://www.irs.gov/individuals/understanding-your-cp3219a-notice",
+        "year": 2026
+      },
+      {
+        "title": "US Tax Court: Guidance for petitioners",
+        "url": "https://www.ustaxcourt.gov/petitioners-guidance/",
+        "year": 2026
+      },
+      {
+        "title": "26 U.S.C. § 7463: vụ từ $50,000 trở xuống",
+        "url": "https://www.law.cornell.edu/uscode/text/26/7463",
+        "year": 2026
+      },
+      {
+        "title": "FTB 7275: Notice of Proposed Assessment information",
+        "url": "https://www.ftb.ca.gov/forms/misc/7275.html",
+        "year": 2017
+      },
+      {
+        "title": "IRS: Administrative penalty relief (FTA và AEP)",
+        "url": "https://www.irs.gov/payments/administrative-penalty-relief",
+        "year": 2026
+      },
+      {
+        "title": "IRS: Penalty relief for reasonable cause",
+        "url": "https://www.irs.gov/payments/penalty-relief-for-reasonable-cause",
+        "year": 2026
+      },
+      {
+        "title": "IRS: Accuracy-related penalty",
+        "url": "https://www.irs.gov/payments/accuracy-related-penalty",
+        "year": 2026
+      },
+      {
+        "title": "FTB: One-time penalty abatement",
+        "url": "https://www.ftb.ca.gov/pay/penalties-and-interest/one-time-penalty-abatement.html",
+        "year": 2026
+      },
+      {
+        "title": "FTB: IRS changed your federal tax return",
+        "url": "https://www.ftb.ca.gov/file/after-you-file/amend-a-return/irs-changed-your-federal-tax-return.html",
+        "year": 2025
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "calc",
+      "title": "Tính lại lá thư của anh Khôi",
+      "hint": "Phạt 20% chỉ áp cho thiếu nhiều: hơn $5,000 hoặc 10% số thuế đúng, lấy số lớn hơn.",
+      "q": "IRS đề xuất dựa trên tiền bán $31,000. Giá vốn thật $29,500. Tất cả ở bậc 22%. Giả sử 10% thuế đúng của anh nhỏ hơn $5,000.",
+      "data": [
+        [
+          "Tiền bán trên 1099-B",
+          "$31,000"
+        ],
+        [
+          "Giá vốn có giấy",
+          "$29,500"
+        ],
+        [
+          "Thuế suất",
+          "22%"
+        ],
+        [
+          "Phạt chính xác",
+          "20% phần thuế thiếu, nếu vượt $5,000"
+        ]
+      ],
+      "fields": [
+        {
+          "label": "Thuế IRS đề xuất",
+          "unit": "$",
+          "answer": 6820,
+          "tol": 1
+        },
+        {
+          "label": "Phạt IRS đề xuất",
+          "unit": "$",
+          "answer": 1364,
+          "tol": 1
+        },
+        {
+          "label": "Thuế thật thêm",
+          "unit": "$",
+          "answer": 330,
+          "tol": 1
+        },
+        {
+          "label": "Phạt sau khi sửa",
+          "unit": "$",
+          "answer": 0,
+          "tol": 1
+        },
+        {
+          "label": "Tổng số tiền thư phản hồi cứu được",
+          "unit": "$",
+          "answer": 7854,
+          "tol": 1
+        }
+      ],
+      "solution": [
+        "31,000 × 22% = $6,820.",
+        "6,820 vượt 5,000 nên phạt 20% = $1,364.",
+        "(31,000 − 29,500) × 22% = $330.",
+        "330 dưới $5,000, căn cứ thiếu nhiều không còn.",
+        "6,820 + 1,364 − 330 = $7,854."
+      ],
+      "meaning": "Sửa một con số kéo theo sập luôn khoản phạt. Trong thư, xin rõ cả hai: tính lại thuế và bỏ phạt."
+    },
+    {
+      "id": "e2",
+      "type": "order",
+      "title": "Dãy cửa từ CP2000 tới toà",
+      "hint": "Từ rẻ tới đắt, từ thư tới thẩm phán.",
+      "q": "Bạn không đồng ý với CP2000 và IRS không chấp nhận giải thích. Xếp các chặng.",
+      "items": [
+        "Trả lời CP2000 kèm giấy trong hạn 30 ngày",
+        "Gửi thêm dữ kiện hoặc xin nói chuyện với người xử lý",
+        "Nhận Notice of Deficiency, ghi ngày cuối của 90 ngày",
+        "Nộp petition lên Tax Court trước ngày đó",
+        "Thương lượng để giải quyết trước ngày xử"
+      ],
+      "why": "Nộp petition giữ được quyền tranh cãi trước khi trả tiền. Trong 90 ngày bạn vẫn nói chuyện với IRS được, nhưng cuộc nói chuyện đó không dừng đồng hồ."
+    },
+    {
+      "id": "e3",
+      "type": "write",
+      "title": "Viết thư phản hồi CP2000",
+      "hint": "Câu đầu nói ngay: đồng ý gì, không đồng ý gì.",
+      "q": "Viết thư tiếng Anh dưới một trang cho anh Khôi: năm thuế 2025, đồng ý có bán cổ phiếu mà quên khai, không đồng ý số tiền vì giá vốn $29,500, xin tính lại thuế và bỏ phạt, liệt kê giấy đính kèm. Để trống số nhận dạng.",
+      "minWords": 70,
+      "rubric": [
+        {
+          "c": "Ghi rõ năm thuế, mã thông báo và lập trường ngay đoạn đầu",
+          "pts": 2
+        },
+        {
+          "c": "Có phép tính từ tiền bán, giá vốn tới lãi thật $1,500",
+          "pts": 3
+        },
+        {
+          "c": "Xin cụ thể: tính lại thuế và bỏ accuracy-related penalty, có lý do",
+          "pts": 3
+        },
+        {
+          "c": "Đánh số giấy đính kèm, giọng bình tĩnh, không đổ lỗi",
+          "pts": 2
+        }
+      ],
+      "model": "Re: Notice CP2000, tax year 2025, taxpayer ID ending ____. I partially agree with the proposed changes. I agree that I omitted a stock sale reported on Form 1099-B. I disagree with the amount, because the notice taxes the full proceeds of $31,000 and does not include my cost basis. I bought these shares for $29,500 (Exhibit 1, purchase confirmation). The correct gain is $31,000 minus $29,500, or $1,500 (Exhibit 2, completed Form 8949 and Schedule D). Please recompute the additional tax using a gain of $1,500. Please also remove the proposed accuracy-related penalty. With the correct gain, the understatement is about $330, well below the $5,000 threshold. My signed response form is enclosed. If you need anything else, please contact me before issuing further notices."
+    },
+    {
+      "id": "e4",
+      "type": "dialogue",
+      "title": "Gọi IRS về CP2000",
+      "hint": "Bạn gọi để lấy ba thứ: xác nhận, hạn mới, tên và số nhân viên.",
+      "scene": "Bạn đã upload phản hồi 5 tuần trước, chưa có trả lời. Hạn trên thư đã qua 3 ngày. Bạn gọi số in trên thông báo.",
+      "them": "Mr. Daniels, IRS",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "say": "Automated Underreporter unit, Mr. Daniels, ID number 100-4471. How can I help you?",
+          "options": [
+            {
+              "t": "I responded five weeks ago and nobody has answered. The deadline passed 3 days ago. Who is responsible for this delay?",
+              "pts": 0,
+              "react": "Người nghe máy không giữ hồ sơ của bạn. Bạn vừa dùng 20 giây đầu để làm họ thủ thế.",
+              "next": "n2b"
+            },
+            {
+              "t": "Hi Mr. Daniels. I'm calling about a CP2000 for tax year 2025. I uploaded a response on March 12 and want to confirm it's in my file.",
+              "pts": 3,
+              "react": "Mã thư, năm, ngày, và một câu hỏi trả lời được bằng có hoặc không.",
+              "next": "n2a"
+            },
+            {
+              "t": "I got a letter saying I owe more, and I don't think it's right. I sent something back about 5 weeks ago, and I'm not sure what happens next.",
+              "pts": 1,
+              "react": "Đúng nhưng mơ hồ. Anh ấy phải hỏi thêm ba câu mới tới việc của bạn.",
+              "next": "n2b"
+            }
+          ]
+        },
+        "n2a": {
+          "say": "I see it was received, but it hasn't been reviewed. The system could still issue the next notice.",
+          "options": [
+            {
+              "t": "Could you note that my response was timely and place a hold, or extend the response date, while it's reviewed?",
+              "pts": 3,
+              "react": "Bạn xin một hành động cụ thể mà người này có thể làm hoặc chuyển.",
+              "next": "n3"
+            },
+            {
+              "t": "Okay, I'll just wait then. If it's already in line for review, the next notice probably won't matter until someone reads my response.",
+              "pts": 0,
+              "react": "Bạn vừa để đồng hồ quyết định thay mình.",
+              "next": "n3"
+            },
+            {
+              "t": "You can see my response is there. Can you just cancel the notice today?",
+              "pts": 1,
+              "react": "Anh ấy có lẽ không có quyền đó. Xin việc nhỏ hơn thì được.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n2b": {
+          "say": "I understand. Do you have the notice in front of you? What tax year is it?",
+          "options": [
+            {
+              "t": "Yes, it's a CP2000 for 2025. Can you confirm my March 12 upload was received and tell me the current deadline?",
+              "pts": 3,
+              "react": "Quay lại đường chính. Từ đây cuộc gọi có ích.",
+              "next": "n3"
+            },
+            {
+              "t": "It's at home, and I'm calling from work. The year is 2025, I think. Can you look it up and tell me what it says?",
+              "pts": 0,
+              "react": "Không có thư trước mặt thì khó xác minh, khó hỏi đúng dòng.",
+              "next": "n3"
+            },
+            {
+              "t": "2025. You're taxing me on money I never made. I can walk you through it line by line right now, it takes 10 minutes.",
+              "pts": 1,
+              "react": "Có năm, nhưng tranh luận nội dung qua điện thoại hiếm khi thay được giấy.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "say": "I've added a note to your account. Is there anything else?",
+          "options": [
+            {
+              "t": "No, that's everything. You have my March 12 response and the note, and that's all I needed. Thank you, have a good day.",
+              "pts": 1,
+              "react": "Lịch sự, nhưng bạn ra về không có gì chứng minh cuộc gọi.",
+              "next": "end"
+            },
+            {
+              "t": "I have March 12 as received and today for the note. I still need the new response date, then I'll send a short letter with your ID number on it.",
+              "pts": 3,
+              "react": "Tóm tắt, chốt ngày, giữ dấu vết. Nếu thư kế tiếp vẫn tới, bạn có hồ sơ.",
+              "next": "end"
+            },
+            {
+              "t": "One more thing. The note is on my account now, and my response has been there for weeks. Can you guarantee no new notice goes out?",
+              "pts": 0,
+              "react": "Không ai hứa được điều đó, và nếu Notice of Deficiency tới thì bạn vẫn phải canh 90 ngày.",
+              "next": "end"
+            }
+          ]
+        }
+      },
+      "debrief": "Cuộc gọi tốt ra được ba dòng ghi chép: họ đã nhận gì, hạn hiện tại là ngày nào, ai nói. Ghi chú qua điện thoại không thay cho petition khi có Notice of Deficiency."
+    },
+    {
+      "id": "e5",
+      "type": "sort",
+      "title": "Xin bỏ phạt bằng đường nào?",
+      "hint": "AEP nhìn lịch sử, reasonable cause nhìn lý do, FTB one-time chỉ dùng một lần.",
+      "q": "Xếp từng trường hợp vào đường phù hợp nhất.",
+      "buckets": [
+        "IRS: AEP tự động",
+        "Reasonable cause, kèm giấy",
+        "FTB one-time",
+        "Khó xin bỏ"
+      ],
+      "items": [
+        {
+          "t": "Tờ liên bang 2026 nộp trễ một tháng, ba năm trước đều đúng hạn",
+          "b": 0,
+          "why": "AEP áp cho năm thuế 2025 trở đi. Không thấy được miễn thì gọi hỏi."
+        },
+        {
+          "t": "Nằm viện suốt tháng 4, năm ngoái cũng đã nộp trễ một lần",
+          "b": 1,
+          "why": "Lịch sử không sạch nên AEP không áp, nhưng bệnh nặng là lý do IRS có xét."
+        },
+        {
+          "t": "Tờ California 2024 nộp trễ vì quên, chưa từng xin lần nào, đã trả hết thuế",
+          "b": 2,
+          "why": "Quên không phải reasonable cause. Đây là lúc dùng lần duy nhất."
+        },
+        {
+          "t": "Phạt thiếu tạm nộp cả năm vì không biết phải nộp",
+          "b": 3,
+          "why": "IRS không bỏ phạt thiếu tạm nộp vì reasonable cause."
+        },
+        {
+          "t": "Hồ sơ bị cháy trong đám cháy rừng, có báo cáo thiệt hại",
+          "b": 1,
+          "why": "Thiên tai và không lấy được hồ sơ là lý do được nêu tên."
+        },
+        {
+          "t": "Trả trễ vì hết tiền sau khi sửa bếp",
+          "b": 3,
+          "why": "Thiếu tiền tự nó thường không đủ. Hãy xin payment plan để giảm mức phạt."
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "c1",
+      "q": "CP2000 và Notice of Deficiency khác nhau thế nào về hạn?",
+      "a": "CP2000: 30 ngày, xin thêm được. Notice of Deficiency: 90 ngày nộp đơn Tax Court, IRS không gia hạn được."
+    },
+    {
+      "id": "c2",
+      "q": "Đang protest NPA của FTB mà sợ lãi chạy. Làm gì?",
+      "a": "Trả số đó dưới dạng Tax Deposit: chặn lãi, vẫn giữ quyền protest."
+    },
+    {
+      "id": "c3",
+      "q": "Có giấy nhập viện đúng tháng phải khai. Dùng FTB one-time abatement luôn không?",
+      "a": "Chưa. Xin theo reasonable cause trước. One-time chỉ có một lần trong đời."
+    },
+    {
+      "id": "c4",
+      "q": "Thư phản hồi CP2000 cần bảng gì?",
+      "a": "Ba cột: IRS ghi gì, số đúng là gì, giấy số mấy chứng minh."
+    }
+  ],
+  "mission": {
+    "do": "Tìm một thông báo thuế cũ, hoặc tải mẫu CP2000 trên IRS.gov. Tập đánh dấu trong 5 phút: năm thuế, loại thư, hạn, dòng gây chênh lệch.",
+    "report": "Bạn tìm được hạn trả lời trong bao nhiêu giây? Dòng nào khó hiểu nhất?"
+  },
+  "changelog": [
+    {
+      "v": 1,
+      "date": "2026-12-31",
+      "note": "Bản đầu."
+    },
+    {
+      "date": "2026-12-31",
+      "note": "Viết lại phần mở bài."
+    },
+    {
+      "v": 3,
+      "date": "2026-12-31",
+      "note": "Viết lại câu nhiễu cho dài và hợp lý ngang câu hay, để không đoán được theo độ dài."
+    },
+    {
+      "v": 4,
+      "date": "2026-12-31",
+      "note": "Câu dở viết như lời người khá rành, để không đoán được theo hình thức."
+    }
+  ]
+}

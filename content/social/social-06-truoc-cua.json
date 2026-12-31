@@ -1,0 +1,426 @@
+{
+  "id": "social-06-truoc-cua",
+  "subject": "social",
+  "order": 6,
+  "module": "Đi sâu, rời đẹp",
+  "title": "Mười lăm phút trước cửa: đọc người, giữ pin",
+  "minutes": 15,
+  "version": 5,
+  "verified": "2026-12-31",
+  "hook": "25 thí nghiệm hỏi cùng một chuyện: cố đặt mình vào vị trí người khác thì có đoán đúng lòng họ hơn không? Không. Có lúc còn đoán tệ đi mà lại tự tin hơn. Cách làm đoán đúng hơn thì rẻ tới mức buồn cười: hỏi họ.",
+  "outcome": "Sau bài này bạn làm được: trước một buổi gặp, viết trong 5 phút một tờ ba cột về người sắp gặp, và chia pin cho cả buổi để về nhà vẫn còn là mình.",
+  "idea": [
+    "'Đọc vị' bán rất chạy, nhưng số liệu thì buồn. Gộp hơn 24.000 người chấm, người ta phân biệt lời thật lời dối đúng **54%**, nhích hơn tung đồng xu một chút. Khoanh tay có khi chỉ vì phòng lạnh.",
+    "Vậy chuẩn bị trước để làm gì? Để mang theo **câu hỏi đúng chỗ** thay cho kết luận. Kẻ ba cột: **Dữ kiện** (điều công khai, kiểm được), **Giả thuyết** (điều bạn đoán, luôn kèm chữ 'có thể'), **Câu kiểm** (câu hỏi làm giả thuyết đứng hoặc đổ).",
+    "Nửa còn lại là pin. Khi người ta được giao sống kiểu hướng ngoại suốt một tuần, số đông vui hơn, nhưng **người hướng nội hơn thì mệt hơn và thấy bớt là mình**. Mặt khác, với những lúc ngắn, người hướng nội lại hay tưởng mình sẽ khổ hơn thực tế.",
+    "Ghép lại: **bật từng đợt ngắn thì ổn, đóng vai cả tuần thì trả giá**. Đừng hứa 'tối nay mình sẽ hoạt bát'. Hãy hứa ba cuộc trò chuyện tử tế, hai lần ra ngoài thở, và một giờ về."
+  ],
+  "visual": {
+    "type": "table",
+    "title": "Tờ ba cột: David Tran, giám đốc vận hành (nhân vật giả sử)",
+    "head": [
+      "Dữ kiện",
+      "Giả thuyết",
+      "Câu kiểm"
+    ],
+    "rows": [
+      [
+        "Đổi từ ngân hàng lớn qua startup năm ngoái",
+        "Có thể thích tự quyết hơn",
+        "Bên mới anh được quyết gì mà bên cũ không?"
+      ],
+      [
+        "Đăng ba bài về dạy nghề cho người mới",
+        "Có thể quan tâm chuyện dìu người",
+        "Người mới hay vấp chỗ nào nhất anh?"
+      ],
+      [
+        "Bạn chung nói 'ổng ít nói'",
+        "Có thể ngại đám đông, hoặc chỉ hôm đó mệt",
+        "Không hỏi. Rủ ra chỗ yên hơn rồi xem"
+      ]
+    ],
+    "note": "Cột giữa sai thì không sao. Đi vào phòng mà quên nó là phỏng đoán thì mới có sao."
+  },
+  "example": {
+    "title": "Một buổi tối 120 phút, bật có 36",
+    "body": [
+      "Giả sử tối thứ Năm có tiệc công ty đối tác, 6 giờ tới 8 giờ. Bạn tới lúc 6 giờ 5, khi phòng còn thưa và ai cũng đang cần người nói chuyện.",
+      "Kế hoạch: ba cuộc, mỗi cuộc khoảng 12 phút, xen hai lần ra ngoài 10 phút. 7 giờ 45 chào chủ nhà rồi về. Về theo giờ đã định thì bạn đang chạy đúng kế hoạch, không phải bỏ trốn."
+    ],
+    "script": [
+      {
+        "who": "Bạn",
+        "say": "Anh Tony, em chào anh em về. Nhờ anh mời mà em gặp được đúng người viết bài em đọc cả tháng nay."
+      },
+      {
+        "who": "Anh Tony",
+        "say": "Về sớm vậy? Tám giờ mới cắt bánh."
+      },
+      {
+        "who": "Bạn",
+        "say": "Em hẹn với mình 7 giờ 45 rồi anh. Sáng mai em nhắn anh tên cuốn sách em kể hồi nãy."
+      }
+    ]
+  },
+  "steps": [
+    "5 phút: tờ ba cột cho một hoặc hai người bạn muốn gặp nhất. Chỉ dùng thứ họ đã công khai.",
+    "3 phút: chọn một câu mở và một mẩu của mình để cho đi.",
+    "3 phút: đặt ngân sách pin, gồm số cuộc, hai lần nghỉ, giờ về.",
+    "Vào phòng: thấy tín hiệu lạ thì hỏi thay vì diễn giải. 'Bạn muốn ra chỗ nào đỡ ồn hơn không?'",
+    "Về nhà: gạch giả thuyết nào sai. Đây là chỗ bạn giỏi lên."
+  ],
+  "twist": [
+    {
+      "when": "Không tìm được gì về họ",
+      "do": "Hỏi người mời: 'Có điều gì nên biết về chị ấy để em đừng hỏi hớ?' Một câu, đủ dùng, và người mời thấy bạn chu đáo."
+    },
+    {
+      "when": "Bạn biết quá nhiều về họ",
+      "do": "Nói nguồn ngay: 'Em đọc bài của anh trên LinkedIn.' Biết mà giấu nguồn thì nghe rợn. Và chỉ nhắc chuyện nghề, đừng nhắc hình con họ."
+    },
+    {
+      "when": "Hết pin giữa chừng",
+      "do": "Đổi vai thay vì gồng: phụ bưng đồ, chụp hình giùm, đứng cạnh một người quen ít nói. Vẫn có mặt mà không phải diễn."
+    },
+    {
+      "when": "Tiệc gia đình sáu tiếng",
+      "do": "Không có giờ về thì cần chỗ sạc: chơi với con nít, đi mua nước đá, rửa chén với một người. Mỗi lần 15 phút, chẳng ai trách người rửa chén."
+    }
+  ],
+  "line": "Tìm hiểu trước là đọc thứ người ta đã cho cả thiên hạ đọc. Lục ảnh cũ, hỏi dò đời tư, tạo nick giả để xem: tới đó bạn không chuẩn bị nữa, bạn đang rình.",
+  "evidence": {
+    "strength": "moderate",
+    "finding": "Eyal, Steffel và Epley (2018) làm 25 thí nghiệm và không thấy việc cố đặt mình vào vị trí người khác giúp đoán đúng hơn. Hỏi trực tiếp thì có. Phân tích gộp của Bond và DePaulo (2006): phân biệt thật giả đúng 54%. Thử nghiệm ngẫu nhiên của Jacques-Hamilton (2019, 147 người): sống kiểu hướng ngoại một tuần giúp số đông, nhưng người hướng nội hơn thì mệt hơn và thấy kém thật với mình.",
+    "limits": "Zelenski (2013) thấy trong những tình huống ngắn ở phòng thí nghiệm, người hướng nội cũng vui khi cởi mở, và họ đoán quá mức sự khó chịu. Hai kết quả khác nhau về thời lượng, nên 'đợt ngắn' là cách tôi dung hoà, chưa ai đo đúng công thức ba cuộc hai lần nghỉ. Cả tờ ba cột cũng vậy.",
+    "sources": [
+      {
+        "title": "Eyal, Steffel & Epley: Perspective mistaking",
+        "url": "https://europepmc.org/article/MED/29620401",
+        "year": 2018
+      },
+      {
+        "title": "Bond & DePaulo: Accuracy of deception judgments",
+        "url": "https://europepmc.org/article/MED/16859438",
+        "year": 2006
+      },
+      {
+        "title": "Jacques-Hamilton, Sun & Smillie: Costs and benefits of acting extraverted",
+        "url": "https://europepmc.org/article/MED/30489119",
+        "year": 2019
+      },
+      {
+        "title": "Zelenski và cộng sự: Trait introverts underpredict the benefits of acting extraverted",
+        "url": "https://europepmc.org/article/MED/23586413",
+        "year": 2013
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "sort",
+      "title": "Cột nào?",
+      "hint": "Dữ kiện thì hai người cãi nhau được mà vẫn phải công nhận. Câu kiểm có dấu hỏi và người kia trả lời được.",
+      "q": "Bạn sắp gặp chị Quyên, chủ một chuỗi tiệm bánh. Xếp từng mẩu vào đúng cột.",
+      "buckets": [
+        "Dữ kiện",
+        "Giả thuyết",
+        "Câu kiểm"
+      ],
+      "items": [
+        {
+          "t": "Chị mở tiệm thứ ba ở Fullerton hồi tháng Chín",
+          "b": 0,
+          "why": "Có ngày, có nơi, ai cũng tra được."
+        },
+        {
+          "t": "Chị đang mở rộng nên chắc cần vốn",
+          "b": 1,
+          "why": "Nghe hợp lý, và vì hợp lý nên nguy hiểm. Chị có thể đang trả nợ hoặc có người rót vốn rồi."
+        },
+        {
+          "t": "Tiệm thứ ba khác hai tiệm đầu chỗ nào hả chị?",
+          "b": 2,
+          "why": "Câu này làm đổ hoặc dựng được cả chùm giả thuyết của bạn, mà chị vẫn thích trả lời."
+        },
+        {
+          "t": "Trang của tiệm trả lời từng bình luận, kể cả bình luận chê",
+          "b": 0,
+          "why": "Quan sát được. Vì sao chị làm vậy thì vẫn chưa biết."
+        },
+        {
+          "t": "Chị là kiểu người muốn kiểm soát mọi thứ",
+          "b": 1,
+          "why": "Bạn vừa gói một con người vào một cái nhãn từ vài bình luận. Đây là giả thuyết đội mũ dữ kiện."
+        },
+        {
+          "t": "Chị tự trả lời bình luận hay có người làm giùm chị?",
+          "b": 2,
+          "why": "Đúng câu cần hỏi trước khi kết luận chị kiểm soát mọi thứ."
+        }
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "calc",
+      "title": "Ngân sách pin cho tối thứ Năm",
+      "hint": "Phút 'bật' chỉ là phút trò chuyện. Mọi thứ khác tính riêng.",
+      "q": "Tiệc từ 6:00 tới 8:00. Bạn định ba cuộc trò chuyện, mỗi cuộc 12 phút, nghỉ hai lần mỗi lần 10 phút, và về lúc 7:45. Bạn thật sự phải 'bật' bao nhiêu, và còn bao nhiêu phút trống để đứng ăn, đi lại, chào hỏi?",
+      "data": [
+        [
+          "Tiệc",
+          "120 phút"
+        ],
+        [
+          "Trò chuyện",
+          "3 × 12 phút"
+        ],
+        [
+          "Nghỉ",
+          "2 × 10 phút"
+        ],
+        [
+          "Về sớm",
+          "15 phút"
+        ]
+      ],
+      "fields": [
+        {
+          "label": "Số phút bật",
+          "unit": "phút",
+          "answer": 36,
+          "tol": 0.5
+        },
+        {
+          "label": "Phần trăm của cả buổi tiệc",
+          "unit": "%",
+          "answer": 30,
+          "tol": 0.5
+        },
+        {
+          "label": "Số phút trống",
+          "unit": "phút",
+          "answer": 49,
+          "tol": 0.5
+        }
+      ],
+      "solution": [
+        "Bật: 3 × 12 = 36 phút.",
+        "Tỷ lệ: 36 / 120 = 30%.",
+        "Trống: 120 − 36 − 20 − 15 = 49 phút."
+      ],
+      "meaning": "Nỗi ngán 'hai tiếng phải xã giao' thật ra là 36 phút. Và có sẵn 49 phút trống, nên một cuộc đang hay cứ để nó dài gấp đôi, bỏ bớt cuộc khác."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "title": "Anh ấy khoanh tay",
+      "hint": "Bạn có thông tin mới, hay chỉ có một cách diễn giải?",
+      "passage": "Bạn đang trình bày ý tưởng hợp tác cho Aaron trong quán cà phê. Aaron khoanh tay, ngả ra sau, nhìn ra cửa sổ ba giây.",
+      "q": "Bước tiếp theo nào khôn nhất?",
+      "options": [
+        {
+          "t": "Bắt chước nhẹ tư thế của anh ấy một chút cho đồng điệu, rồi trình bày tiếp.",
+          "ok": false,
+          "why": "Mẹo quen thuộc, nhưng bạn đang diễn vở kịch cơ thể thay vì tìm hiểu ba giây vừa rồi là gì."
+        },
+        {
+          "t": "Đổi qua phần lợi nhuận ngay, vì khoanh tay là dấu hiệu đang chống lại.",
+          "ok": false,
+          "why": "Bạn vừa đổi cả chiến lược vì một dấu hiệu có thể là máy lạnh. Đọc cử chỉ kiểu này không khá hơn đồng xu bao nhiêu."
+        },
+        {
+          "t": "Nói nhanh hơn cho gọn, vì anh ấy đang chán và mình không nên làm mất thời giờ.",
+          "ok": false,
+          "why": "Cuốn phim của người nhút nhát: im ba giây là chán. Có khi Aaron đang tính nhẩm."
+        },
+        {
+          "t": "Dừng lại và hỏi: 'You went quiet at the pricing part. What's going through your mind?'",
+          "ok": true,
+          "why": "Nêu đúng điều bạn thấy, không gắn nghĩa cho nó, rồi xin thông tin mới. Hỏi là cách đã được thử và có tác dụng."
+        }
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "dialogue",
+      "title": "Kiểm giả thuyết với David Tran",
+      "hint": "Bạn đoán David là người ít nói vì chảnh. Giữ câu đó ở cột giữa.",
+      "scene": "Tiệc đối tác, 6 giờ 20. Người ta bảo David 'ít nói, khó gần'. Bạn đã đọc ba bài anh viết. Anh đứng gần loa, tay cầm ly nước.",
+      "them": "David Tran, giám đốc vận hành",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "say": "Chào em. (gật đầu, nhìn quanh phòng)",
+          "options": [
+            {
+              "t": "Em chào anh. Nghe nói anh ít nói lắm, em cũng vậy đó. Chắc anh em mình ngại chỗ đông người giống nhau, phải không anh?",
+              "pts": 0,
+              "react": "Tưởng là đồng cảm, nhưng anh vừa biết có người đang bàn về mình. Giả thuyết không phải để đọc lên.",
+              "next": "n2b"
+            },
+            {
+              "t": "Em chào anh. Em đọc bài anh viết về tháng đầu của người mới. Đứng đây nghe được không, hay mình ra hành lang?",
+              "pts": 3,
+              "react": "Nói rõ nguồn, và kiểm một giả thuyết khác: có khi vấn đề là cái loa.",
+              "next": "n2a"
+            },
+            {
+              "t": "Em chào anh. Anh David làm bên vận hành phải không ạ? Bên anh dạo này bận không anh?",
+              "pts": 1,
+              "react": "An toàn, nhưng bạn bỏ phí ba bài đã đọc. Anh sẽ trả lời 'cũng bận' như đã trả lời cả tối.",
+              "next": "n2b"
+            }
+          ]
+        },
+        "n2a": {
+          "say": "Ra ngoài đi, tai trái anh hơi kém, đứng gần loa là anh chịu thua.",
+          "options": [
+            {
+              "t": "Trời, vậy mà em tưởng... Dạ mình ra đi anh. Bài anh viết, chỗ người mới không dám hỏi, em thấy đúng em luôn.",
+              "pts": 3,
+              "react": "Giả thuyết 'chảnh' vừa đổ. Bạn không dừng lại ở chuyện tai, đi thẳng tới điều anh thích nói.",
+              "next": "n3"
+            },
+            {
+              "t": "Ủa tai anh bị sao vậy? Bị lâu chưa anh? Anh đi khám chưa?",
+              "pts": 1,
+              "react": "Lo thật, nhưng ba câu liền về sức khoẻ với người vừa gặp hai phút. Anh nói để đổi chỗ, không phải để khám.",
+              "next": "n3"
+            },
+            {
+              "t": "Dạ em xin lỗi anh, em không biết, em vô ý quá. Để em kiếm chỗ khác cho anh đứng liền.",
+              "pts": 1,
+              "react": "Bạn có làm gì đâu. Giờ anh phải nói 'không sao đâu em', và nhịp mất hai câu.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n2b": {
+          "say": "Ừ... (nghiêng đầu) Em nói gì? Ồn quá anh nghe không rõ.",
+          "options": [
+            {
+              "t": "Dạ không có gì đâu anh, em chào anh vậy thôi ạ. Anh cứ tự nhiên nha, em không làm phiền anh nữa.",
+              "pts": 0,
+              "react": "Câu quen miệng nhất của người nhút nhát. Bạn rút lui đúng lúc anh vừa nghiêng đầu lại để nghe.",
+              "next": "n3"
+            },
+            {
+              "t": "(nói to hơn) DẠ EM HỎI BÊN ANH DẠO NÀY BẬN KHÔNG? BÊN VẬN HÀNH CHẮC NHIỀU VIỆC LẮM HẢ ANH?",
+              "pts": 1,
+              "react": "Kiên trì, nhưng câu hỏi nhạt mà hét lên thì chỉ thành câu hỏi nhạt to hơn.",
+              "next": "n3"
+            },
+            {
+              "t": "Mình ra ngoài kia chút không anh? Em muốn hỏi anh về bài dạy người mới.",
+              "pts": 3,
+              "react": "Bạn nghe được dữ kiện mới: anh không nghe rõ. Đổi chỗ, đưa lý do, vào việc.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "say": "Bài đó hả? Anh viết vì chính anh hồi mới vô nghề im suốt một năm.",
+          "options": [
+            {
+              "t": "Một năm lận hả anh. Rồi cái gì làm anh mở miệng?",
+              "pts": 3,
+              "react": "Giả thuyết mới tốt hơn cái cũ: không phải khó gần, mà từng rất nhát. Bạn hỏi đúng bản lề của chuyện đó.",
+              "next": "end"
+            },
+            {
+              "t": "Em cũng nhát lắm anh. Đứng nói chuyện ở mấy tiệc kiểu này mệt thiệt, anh có ghét giống em không?",
+              "pts": 1,
+              "react": "Có đồng cảm, nhưng anh vừa kể chuyện vượt qua, bạn kéo về chuyện than. Cũng đừng quên đây là tiệc của công ty anh.",
+              "next": "end"
+            },
+            {
+              "t": "Im suốt một năm mà giờ được vậy. Anh giỏi quá. Chắc ai cũng nể anh lắm?",
+              "pts": 1,
+              "react": "Lời khen chung chung khép lại câu chuyện riêng. Anh sẽ cười, và nói 'may thôi em'.",
+              "next": "end"
+            }
+          ]
+        }
+      },
+      "debrief": "'Khó gần' hoá ra là một bên tai và một cái loa. Nếu bạn vào phòng với kết luận thì bạn đã đi ngang qua anh. Bạn vào với câu hỏi, nên có thêm một người quen."
+    },
+    {
+      "id": "e5",
+      "type": "write",
+      "title": "Tờ ba cột của bạn",
+      "hint": "Nếu cột giữa không có chữ 'có thể', viết lại.",
+      "q": "Chọn một người thật bạn sẽ gặp trong hai tuần tới. Viết hai dữ kiện, hai giả thuyết, hai câu kiểm. Sau đó ghi ngân sách pin cho buổi đó: mấy cuộc, nghỉ khi nào, mấy giờ về.",
+      "voice": false,
+      "minWords": 60,
+      "rubric": [
+        {
+          "c": "Dữ kiện là điều công khai hoặc chính họ đã nói với bạn",
+          "pts": 2
+        },
+        {
+          "c": "Giả thuyết ghi rõ là đoán, và có ít nhất một cách giải thích khác",
+          "pts": 3
+        },
+        {
+          "c": "Câu kiểm hỏi được ngoài đời mà không làm họ thấy bị soi",
+          "pts": 3
+        },
+        {
+          "c": "Ngân sách pin có con số và giờ về",
+          "pts": 2
+        }
+      ],
+      "model": "Anh rể tương lai của em gái tôi, bữa cơm thứ Bảy. Dữ kiện: lái xe từ Sacramento xuống, làm điều dưỡng ca đêm. Giả thuyết: có thể anh ít nói vì thiếu ngủ, cũng có thể vì ngại nhà đông người; có thể anh lo ba tôi hỏi chuyện tiền. Câu kiểm: 'Ca đêm xong anh ngủ được liền không?', 'Ba em lúc đầu ai cũng sợ, anh muốn em kể trước vài đề tài ba mê không?' Pin: hai cuộc dài, sau món chính tôi đi rửa chén 15 phút, 9 giờ về."
+    }
+  ],
+  "cards": [
+    {
+      "id": "c1",
+      "q": "Trước cuộc hẹn bạn 'đặt mình vào vị trí họ' rồi thấy rất chắc. Lo điều gì?",
+      "a": "Tự tin tăng mà độ đúng thì không. Đổi mỗi điều chắc đó thành một câu kiểm và hỏi họ."
+    },
+    {
+      "id": "c2",
+      "q": "Bạn hướng nội, có tiệc hai tiếng. Ngân sách pin mẫu?",
+      "a": "Ba cuộc chừng 12 phút, hai lần nghỉ, giờ về định sẵn. Bật khoảng 30% buổi tối. Từng đợt ngắn thì ổn, gồng cả tuần thì trả giá."
+    },
+    {
+      "id": "c3",
+      "q": "Người đối diện im và ngả ra sau khi bạn nói tới giá. Nói gì?",
+      "a": "Nêu điều thấy, không gắn nghĩa: 'Bạn im lúc mình nói tới giá, bạn đang nghĩ gì vậy?'"
+    }
+  ],
+  "mission": {
+    "do": "Hôm nay viết một giả thuyết bạn đang có về một đồng nghiệp hoặc người nhà, rồi hỏi họ một câu để kiểm.",
+    "report": "Giả thuyết là gì, câu trả lời làm nó đứng hay đổ? Bạn đã tin nó bao lâu rồi?"
+  },
+  "changelog": [
+    {
+      "v": 1,
+      "date": "2026-12-31",
+      "note": "Bản đầu"
+    },
+    {
+      "v": 2,
+      "date": "2026-12-31",
+      "note": "Viết lại câu nhiễu cho dài và hợp lý ngang câu hay, để không đoán được theo độ dài."
+    },
+    {
+      "v": 3,
+      "date": "2026-12-31",
+      "note": "Thêm câu hỏi dở làm nhiễu, để không đoán được theo dấu hỏi."
+    },
+    {
+      "v": 4,
+      "date": "2026-12-31",
+      "note": "Câu dở viết như lời người khéo, để không đoán được theo hình thức."
+    },
+    {
+      "v": 5,
+      "date": "2026-12-31",
+      "note": "Câu dở viết như lời người khéo, để không đoán được theo hình thức."
+    }
+  ]
+}

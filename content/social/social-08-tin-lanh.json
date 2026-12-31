@@ -1,0 +1,377 @@
+{
+  "id": "social-08-tin-lanh",
+  "subject": "social",
+  "order": 8,
+  "module": "Mạng lưới và vị thế",
+  "title": "Tin nhắn lạnh, cú gọi ấm, và cách nhờ vả",
+  "minutes": 15,
+  "version": 5,
+  "verified": "2026-12-31",
+  "hook": "45 người được giao đi nhờ người lạ điền một bản khảo sát, người hỏi tận mặt, người gửi email. Cả hai nhóm đoán khoảng một nửa sẽ đồng ý. Hỏi tận mặt: hơn 70%. Email: khoảng 2%. Cùng một lời nhờ, khác cánh cửa.",
+  "outcome": "Sau bài này bạn làm được: chọn đúng kênh cho từng lời nhờ, và viết một tin nhắn lạnh dưới 60 từ mà người bận muốn trả lời.",
+  "idea": [
+    "Người viết email biết mình tử tế. Người nhận thì chỉ thấy một cái tên lạ. Vậy nên **lời nhờ càng nặng, kênh càng phải ấm**: chữ, rồi giọng nói, rồi gặp mặt.",
+    "Ta né gọi điện vì sợ ngượng. Trong một thí nghiệm nối lại với bạn cũ, gọi điện tạo gắn bó mạnh hơn email mà **không ngượng hơn**. Chỉ có dự đoán của ta là ngượng.",
+    "Tin nhắn lạnh chỉ có một việc: mở một cánh cửa nhỏ. Ba dòng: **Vì sao là bạn** (chi tiết chỉ người này có), **Xin nhỏ** (làm xong trong hai phút), **Lối ra** (từ chối không mất gì).",
+    "Và hãy nhờ. Người cần giúp thường đoán thấp mức người khác sẵn lòng, đoán cao mức họ thấy phiền. Một thí nghiệm với người Nhật và người Mỹ còn thấy: được **nhờ trực tiếp** thì người ta thích người nhờ hơn, còn giúp mà không ai nhờ thì không. Nhờ đúng cách là một lời khen: bạn có thứ tôi không có."
+  ],
+  "visual": {
+    "type": "compare",
+    "title": "Cùng một lời nhờ",
+    "left": {
+      "head": "Tin bị bỏ qua",
+      "items": [
+        "Hi, hope you're doing well!",
+        "Mình là ai, ba câu về công ty",
+        "Would love to pick your brain",
+        "'Khi nào rảnh thì gọi mình nha'"
+      ]
+    },
+    "right": {
+      "head": "Tin được trả lời",
+      "items": [
+        "Một chi tiết của riêng họ",
+        "Mình là ai, tám chữ",
+        "Một câu hỏi trả lời được khi đang chờ thang máy",
+        "'Bận thì cứ bỏ qua, mình hiểu'"
+      ]
+    },
+    "note": "Dài quá 60 từ là bạn đang viết cho mình, không phải cho họ."
+  },
+  "example": {
+    "title": "Chữ, rồi giọng, rồi mặt",
+    "body": [
+      "Giả sử bạn muốn học cách chị Renata, một môi giới nhà ở Irvine, dựng kênh nội dung. Bạn không xin ăn trưa ở tin đầu. Bạn đi từng bậc: DM một câu hỏi, tin thoại cảm ơn, rồi mới cà phê.",
+      "Để ý bậc hai dùng giọng nói. Sau 20 giây nghe bạn, Renata không còn nói chuyện với một tấm hình đại diện nữa."
+    ],
+    "script": [
+      {
+        "who": "Bạn (DM)",
+        "say": "Renata, your video on the ugly kitchen house had me until the last second. I make finance content. Did you script that ending or find it while editing? Totally fine to skip this."
+      },
+      {
+        "who": "Renata",
+        "say": "Found it in editing! I film everything twice, happy version and honest version."
+      },
+      {
+        "who": "Bạn (tin thoại)",
+        "say": "I tried your 'honest version' last night, and it's the first video my sister didn't skip. Thank you. If I bring coffee to your next open house, can I steal ten minutes?"
+      }
+    ]
+  },
+  "steps": [
+    "Cân lời nhờ: hai phút, hai mươi phút, hay uy tín của họ? Càng nặng, kênh càng ấm.",
+    "Viết dòng 'vì sao là bạn'. Nếu gửi cho người khác vẫn đúng thì viết lại.",
+    "Xin đúng một thứ, có giới hạn. Thêm lối ra. Cắt còn dưới 60 từ.",
+    "Im thì nhắn lại một lần sau khoảng một tuần, kèm một thứ mới. Im tiếp thì thôi.",
+    "Được giúp thì báo kết quả. Đây là bước đa số bỏ quên."
+  ],
+  "twist": [
+    {
+      "when": "Người lớn tuổi, cộng đồng Việt",
+      "do": "Kênh ấm nhất là ghé tận nơi, xách theo hộp bánh. Nhắn trước thì có chào có xưng: 'Dạ con là con của cô Thu, tiệm vải.' Tên người quen chung đáng giá hơn mọi lý lịch."
+    },
+    {
+      "when": "Gọi điện mà bạn ngại",
+      "do": "Viết sẵn đúng một câu đầu và một câu cuối. Câu đầu: 'Mình gọi có hai phút thôi, tiện không?' Đứng dậy khi gọi. Đoạn giữa để tự nhiên."
+    },
+    {
+      "when": "Họ trả lời 'send me an email'",
+      "do": "Thường là một câu 'không' lịch sự, nhưng có thể là 'chưa'. Hỏi một câu để email có đích: 'Em gửi. Anh muốn thấy nhất điều gì trong đó?'"
+    },
+    {
+      "when": "Hàng xóm, phụ huynh mới quen",
+      "do": "Nhờ thứ nhỏ, đúng sở trường, xong là xong: 'Anh rành làm vườn, cây chanh này của em bị gì vậy?' Nhờ trông con ở tuần thứ hai thì khoan."
+    }
+  ],
+  "line": "Nhắn lạnh để kết nối là một chuyện. Nhắn hoặc gọi hàng loạt để bán hàng là chuyện khác, có luật riêng về sự đồng ý của người nhận. Đừng mặc áo 'làm quen' cho một chiến dịch bán hàng.",
+  "evidence": {
+    "strength": "moderate",
+    "finding": "Roghanizad và Bohns thấy nhờ tận mặt hiệu quả hơn email rất nhiều, trong khi người nhờ không ngờ. Kumar và Epley (2021) thấy kênh có giọng nói tạo gắn bó hơn chữ mà không ngượng hơn. Flynn và Lake (2008) thấy người ta đoán hụt khả năng được giúp, có khi tới 50%. Zhao và Epley (2022, hơn 2.100 người) thấy người cần giúp đoán sai cả mức sẵn lòng lẫn niềm vui của người giúp.",
+    "limits": "Con số 70% so với 2% đến từ người lạ và một lời nhờ nhỏ. Với người đã biết bạn, khoảng cách có thể khác nhiều. Nhờ tận mặt cũng tạo áp lực: có người gật vì khó nói không. Nghiên cứu 'nhờ thì được thích' (Niiya, 2016) mới là một thí nghiệm. Mốc 60 từ và một tuần là kinh nghiệm nghề.",
+    "sources": [
+      {
+        "title": "Scientific American: In-Person Requests Are More Effective Than Electronic Ones",
+        "url": "https://www.scientificamerican.com/article/in-person-requests-are-more-effective-than-electronic-ones/",
+        "year": 2017
+      },
+      {
+        "title": "Kumar & Epley: It's surprisingly nice to hear you",
+        "url": "https://europepmc.org/article/MED/32915017",
+        "year": 2021
+      },
+      {
+        "title": "Flynn & Lake: If you need help, just ask",
+        "url": "https://europepmc.org/article/MED/18605856",
+        "year": 2008
+      },
+      {
+        "title": "Zhao & Epley: Surprisingly Happy to Have Helped",
+        "url": "https://europepmc.org/article/MED/36067802",
+        "year": 2022
+      },
+      {
+        "title": "Niiya: Does a Favor Request Increase Liking Toward the Requester?",
+        "url": "https://europepmc.org/article/MED/26392141",
+        "year": 2016
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "spot",
+      "title": "Mổ một tin nhắn lạnh",
+      "hint": "Chỗ nào người bận phải làm thêm việc, hoặc câu nào gửi cho ai cũng được?",
+      "q": "Tìm 4 chỗ khiến Renata muốn lướt qua tin này.",
+      "parts": [
+        {
+          "t": "Hi Renata, "
+        },
+        {
+          "t": "I hope this message finds you well! ",
+          "hit": true,
+          "why": "Mấy chữ đầu tiên là phần hiện trên màn hình khoá, và bạn dùng nó cho câu của mọi người."
+        },
+        {
+          "t": "I'm Minh, I make finance videos in Garden Grove. "
+        },
+        {
+          "t": "I'm a huge fan of your amazing content. ",
+          "hit": true,
+          "why": "'Amazing content' chứng minh bạn chưa xem gì. Một chi tiết thật thắng ba tính từ."
+        },
+        {
+          "t": "The honest take on the ugly kitchen house made me trust you more, not less. "
+        },
+        {
+          "t": "I'd love to pick your brain over coffee or a call sometime. ",
+          "hit": true,
+          "why": "Xin một tiếng với đề tài 'tất cả'. Người bận không từ chối, họ chỉ không trả lời."
+        },
+        {
+          "t": "Did you plan that ending, or find it in editing? "
+        },
+        {
+          "t": "Let me know your availability this week and I'll send over a calendar invite. ",
+          "hit": true,
+          "why": "Giao bài tập cho người chưa đồng ý. Nghe như buổi hẹn đã chốt rồi."
+        },
+        {
+          "t": "If you're slammed, no worries at all."
+        }
+      ],
+      "why": "Bỏ bốn chỗ đó đi, phần còn lại đã là một tin nhắn tốt: bạn là ai, vì sao là Renata, một câu hỏi, một lối ra."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "title": "Chọn cửa cho đúng",
+      "hint": "Lời nhờ này lấy của họ thứ gì: hai phút, hay uy tín?",
+      "passage": "Bạn muốn nhờ chị Hiền, cựu sếp, viết thư giới thiệu cho chương trình cao học. Hai người vẫn thân, nhưng bốn tháng rồi chưa nói chuyện. Còn năm tuần nữa mới hết hạn.",
+      "q": "Cách nào hợp nhất?",
+      "options": [
+        {
+          "t": "Gửi email đầy đủ: link chương trình, hạn nộp, CV, và gợi ý nội dung thư để chị đỡ mất công.",
+          "ok": false,
+          "why": "Rất chu đáo, sai thứ tự. Mở email ra là một xấp việc trước khi chị kịp nói 'ừ, chị giúp'. Gói này gửi sau."
+        },
+        {
+          "t": "Nhắn: 'Chị ơi, em có chuyện muốn nhờ, năm phút thôi, tối nay hay mai em gọi chị được?' rồi gọi.",
+          "ok": true,
+          "why": "Lời nhờ nặng thì đi bằng giọng nói. Tin nhắn chỉ xin năm phút và nói thật là có chuyện nhờ, để chị khỏi đoán."
+        },
+        {
+          "t": "Bấm like và bình luận bài chị đăng vài tuần cho ấm lại, rồi mới ngỏ lời.",
+          "ok": false,
+          "why": "Chị sẽ nhận ra chuỗi like đó ngay khi bạn ngỏ lời. Hai người đã đủ thân để nói thẳng."
+        },
+        {
+          "t": "Nhắn: 'Chị ơi, chị viết thư giới thiệu cho em nha? Hạn còn năm tuần, chị không tiện cũng không sao ạ.'",
+          "ok": false,
+          "why": "Có lối ra, đỡ hơn nhiều người. Nhưng nhờ qua chữ thì chị không nghe được vì sao chuyện này quan trọng với bạn."
+        }
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "dialogue",
+      "title": "Gọi cho người bận",
+      "hint": "Xin phép về thời gian trước, rồi một câu 'vì sao là bà'.",
+      "scene": "Bạn gọi Linda Park, một CPA kỳ cựu, theo lời giới thiệu của anh Phúc. Bạn muốn hẹn 15 phút để học cách bà xây nguồn khách giới thiệu.",
+      "them": "Linda Park, CPA, 60 tuổi",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "say": "This is Linda.",
+          "options": [
+            {
+              "t": "Hi Linda, how are you today? Is your week going well? I hope I'm not catching you at a bad time.",
+              "pts": 0,
+              "react": "Từ một số lạ, câu này nghe đúng y một cuộc gọi bán hàng. Bà đã sẵn sàng cúp máy.",
+              "next": "n2b"
+            },
+            {
+              "t": "Hi Linda, it's Minh, Phuc Le's friend. This is a two-minute ask. Is now a terrible time?",
+              "pts": 3,
+              "react": "Tên người quen, giới hạn thời gian, và một câu hỏi mà trả lời 'không' lại có lợi cho bạn.",
+              "next": "n2a"
+            },
+            {
+              "t": "Hi, sorry to bother you. I know you're super busy, and you don't know me, but my name is Minh...",
+              "pts": 1,
+              "react": "Gần hai mươi chữ trước khi có thông tin nào. Rào đón để lễ phép, mà lại tốn đúng thứ bà thiếu.",
+              "next": "n2b"
+            }
+          ]
+        },
+        "n2a": {
+          "say": "Phuc, sure. I've got two minutes. Go.",
+          "options": [
+            {
+              "t": "He says every client you have came from another client. I'm trying to build that. Could I ask you three questions, 15 minutes, any morning?",
+              "pts": 3,
+              "react": "Vì sao là bà, bạn đang làm gì, xin đúng một thứ có giới hạn. Còn dư một phút.",
+              "next": "n3"
+            },
+            {
+              "t": "Great. So I work in finance. I've been thinking a lot about my career. Phuc said you'd be amazing to talk to.",
+              "pts": 1,
+              "react": "Đồng hồ đang chạy mà chưa có câu hỏi. Bà bắt đầu mở email.",
+              "next": "n3"
+            },
+            {
+              "t": "I'm looking for a mentor. Phuc says you're the best. Could we talk 1 hour a month, for the next few years?",
+              "pts": 0,
+              "react": "Xin một mối quan hệ nhiều năm trong cuộc gọi hai phút. Mentor là thứ người ta trở thành, ít khi nhận lời làm.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n2b": {
+          "say": "What is this regarding?",
+          "options": [
+            {
+              "t": "Fair question. Phuc Le told me to call you. He says all your clients come from referrals and I want to learn how. Nothing to sell.",
+              "pts": 3,
+              "react": "Bốn câu ngắn, câu nào cũng có việc. 'Nothing to sell' trả lời đúng nỗi nghi của bà.",
+              "next": "n3"
+            },
+            {
+              "t": "Nothing important. I know you're busy. Should I call back another time?",
+              "pts": 0,
+              "react": "Nỗi sợ vừa nói thay bạn. Bà sẽ không nhớ bạn, và lần sau còn khó gọi hơn.",
+              "next": "n3"
+            },
+            {
+              "t": "We both know Phuc. I just wanted to connect. Could we explore ways to help each other?",
+              "pts": 1,
+              "react": "Nghe được mà không hình dung được. 'Explore' là chữ người ta dùng khi chưa nghĩ xong.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "say": "Hm. I'm buried until April. Send me an email.",
+          "options": [
+            {
+              "t": "OK, will do. Thank you so much for your time. Good luck with the rest of the season.",
+              "pts": 1,
+              "react": "Có thể là cái kết. Email không có đích sẽ nằm dưới 300 email khác của mùa thuế.",
+              "next": "end"
+            },
+            {
+              "t": "It's only 15 minutes, I promise I'm quick. I can do 7 am, any day you like. Could we squeeze it in before April?",
+              "pts": 0,
+              "react": "Bà vừa nói lý do thật và bạn cãi lại nó. Mất luôn phần tôn trọng vừa kiếm được.",
+              "next": "end"
+            },
+            {
+              "t": "I will, for April 20th then. One thing I'd love your answer on is what people get wrong about referrals.",
+              "pts": 3,
+              "react": "Nhận lời từ chối, đổi thành một ngày sau mùa thuế, và xin một câu trả lời mười giây. Có khi bà trả lời luôn.",
+              "next": "end"
+            }
+          ]
+        }
+      },
+      "debrief": "Bà Linda không lạnh, bà bận. Mỗi câu của bạn hoặc tiết kiệm giây cho bà, hoặc tiêu giây của bà. Người gọi được nhớ là người để lại dư."
+    },
+    {
+      "id": "e4",
+      "type": "write",
+      "title": "Tin thoại 20 giây",
+      "hint": "Nói tên họ trước. Cười khi thu, nghe ra đó.",
+      "q": "Chọn một người bạn muốn nối lại hoặc nhờ một việc nhỏ. Viết kịch bản tin thoại khoảng 20 giây (40–60 từ), đủ: vì sao là họ, một lời xin nhỏ hoặc không xin gì, một lối ra. Rồi thu một lần, không thu lại.",
+      "voice": true,
+      "minWords": 35,
+      "rubric": [
+        {
+          "c": "Có chi tiết chỉ đúng với người này",
+          "pts": 3
+        },
+        {
+          "c": "Lời xin nhỏ, đúng một thứ, hoặc nói rõ là không xin gì",
+          "pts": 3
+        },
+        {
+          "c": "Có lối ra thật, người nghe không thấy mắc nợ",
+          "pts": 2
+        },
+        {
+          "c": "Nghe như nói chuyện: câu ngắn, có chỗ thở, không đọc bài",
+          "pts": 2
+        }
+      ],
+      "model": "Anh Phúc, em Minh nè. Em mới đi ngang công ty cũ, cái cây chỗ anh em mình hay ngồi ăn trưa bị đốn rồi, buồn ghê. Tự nhiên muốn nghe giọng anh thôi chứ không có chuyện gì. Khi nào anh lái xe một mình thì gọi em, còn bận thì khỏi, em biết đang mùa cao điểm."
+    }
+  ],
+  "cards": [
+    {
+      "id": "c1",
+      "q": "Bạn sắp nhờ một việc lớn qua email dài và chu đáo. Đổi gì?",
+      "a": "Nhắn xin năm phút, nói thật là có việc nhờ, rồi gọi hoặc gặp. Lời nhờ càng nặng, kênh càng ấm. Hồ sơ gửi sau."
+    },
+    {
+      "id": "c2",
+      "q": "Ba dòng của một tin nhắn lạnh?",
+      "a": "Vì sao là bạn (chi tiết riêng), xin nhỏ (đúng một thứ, hai phút), lối ra. Dưới 60 từ."
+    },
+    {
+      "id": "c3",
+      "q": "'Thôi không nhờ đâu, phiền người ta.' Nghiên cứu nói gì về câu này?",
+      "a": "Người cần giúp hay đoán thấp mức người khác sẵn lòng và đoán cao mức họ thấy phiền. Nhờ nhỏ, trực tiếp, cho lối ra."
+    }
+  ],
+  "mission": {
+    "do": "Hôm nay nhờ một người một việc dưới hai phút, đúng sở trường của họ. Nhờ tận mặt hoặc bằng giọng nói, không bằng chữ.",
+    "report": "Trước khi nhờ bạn đoán họ gật mấy phần trăm? Kết quả, và mặt hay giọng họ lúc được nhờ thế nào?"
+  },
+  "changelog": [
+    {
+      "v": 1,
+      "date": "2026-12-31",
+      "note": "Bản đầu"
+    },
+    {
+      "v": 2,
+      "date": "2026-12-31",
+      "note": "Viết lại câu nhiễu cho dài và hợp lý ngang câu hay, để không đoán được theo độ dài."
+    },
+    {
+      "v": 3,
+      "date": "2026-12-31",
+      "note": "Thêm câu hỏi dở làm nhiễu, để không đoán được theo dấu hỏi."
+    },
+    {
+      "v": 4,
+      "date": "2026-12-31",
+      "note": "Câu dở viết như lời người khéo, để không đoán được theo hình thức."
+    },
+    {
+      "v": 5,
+      "date": "2026-12-31",
+      "note": "Câu dở viết như lời người khéo, để không đoán được theo hình thức."
+    }
+  ]
+}

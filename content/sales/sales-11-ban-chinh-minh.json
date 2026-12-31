@@ -1,0 +1,387 @@
+{
+  "id": "sales-11-ban-chinh-minh",
+  "subject": "sales",
+  "order": 11,
+  "module": "Thế trận nâng cao",
+  "title": "Bán chính mình: ấm trước, giỏi sau",
+  "minutes": 15,
+  "version": 5,
+  "verified": "2026-12-31",
+  "hook": "\"Tell me about yourself.\" Bạn đọc lại tờ résumé bằng miệng. Người nghe gật, ghi chữ \"OK\", và quên bạn trước giờ ăn trưa. Họ không hỏi bạn đã làm những gì. Họ đang hỏi hai câu khác mà không ai nói ra.",
+  "outcome": "Sau bài này bạn làm được: giới thiệu mình trong 45 giây bằng một câu chuyện có người thật, việc thật, kết quả kiểm được, và đổi câu mở theo người nghe.",
+  "idea": [
+    "Hai câu hỏi ngầm: **\"Người này có ý tốt với tôi không?\"** rồi **\"Người này làm nổi không?\"**. Nghiên cứu về cách con người phán xét nhau gọi đó là **ấm** và **giỏi**. Thiếu một bên thì ra cảm xúc lẫn lộn: giỏi mà lạnh thì bị nể và đề phòng, ấm mà không giỏi thì được thương và không ai giao tiền.",
+    "Người Việt đi làm ở Mỹ hay kẹt giữa hai lỗi. Khiêm quá (\"em cũng biết chút chút\") mất chữ giỏi. Đọc danh sách (\"em làm A, B, C, D\") mất chữ ấm. Lối ra: **kể về một người bạn đã giúp**. Người kia là nhân vật chính, cái giỏi của bạn lộ ra qua việc bạn làm.",
+    "Khung 45 giây: **ai** (giống người nghe), **kẹt ở đâu**, **bạn làm đúng một việc gì**, **kết quả kiểm được**, rồi **một câu hỏi** trả sân khấu lại cho họ.",
+    "Còn thành tích? Có một điều ngược đời: trong nhiều thí nghiệm, **tiềm năng** gây hứng thú hơn thành tích tương đương. Ở tuổi 35, 40, bạn có nhiều thành tích để kể, nên càng dễ quên phần này. Hãy kết bằng hướng đi: \"Năm nay tôi đang nhận phần khó hơn là...\""
+  ],
+  "visual": {
+    "type": "matrix",
+    "title": "Người ta xếp bạn vào ô nào sau 45 giây?",
+    "x": [
+      "thấp",
+      "cao"
+    ],
+    "y": [
+      "thấp",
+      "cao"
+    ],
+    "xLabel": "Giỏi",
+    "yLabel": "Ấm",
+    "cells": [
+      [
+        "Bị bỏ qua",
+        "Bị nể và đề phòng"
+      ],
+      [
+        "Được thương, không giao tiền",
+        "Được tin và giao việc"
+      ]
+    ],
+    "note": "Đọc thành tích đẩy bạn sang phải. Kể về người bạn đã giúp đẩy bạn lên trên. Cần cả hai."
+  },
+  "example": {
+    "title": "Cùng một người, hai cách kể",
+    "body": [
+      "Giả sử Vy, 36 tuổi, làm hồ sơ vay chín năm. Bản cũ: \"Em có chín năm kinh nghiệm, siêng năng, chịu áp lực tốt, biết ba phần mềm.\" Đúng hết, và không ai nhớ.",
+      "Bản mới dưới đây dài khoảng 40 giây. Vy không nói mình giỏi lần nào."
+    ],
+    "script": [
+      {
+        "who": "Vy",
+        "say": "Năm ngoái có một chị chủ tiệm giặt bị ngân hàng từ chối hai lần. Hồ sơ không sai, chỉ là thu nhập nằm ở ba chỗ, người ta đọc không ra."
+      },
+      {
+        "who": "Vy",
+        "say": "Em ngồi với chị một buổi tối, gom về một trang, ghi nguồn từng dòng. Lần thứ ba được duyệt, sau 11 ngày."
+      },
+      {
+        "who": "Vy",
+        "say": "Từ đó em giữ cái mẫu một trang đó cho mọi hồ sơ. Bên mình đang kẹt nhiều nhất ở khâu nào ạ?"
+      }
+    ]
+  },
+  "steps": [
+    "Chọn một người bạn đã giúp, giống người đang nghe.",
+    "Viết ra cái kẹt của họ bằng một câu có hình ảnh.",
+    "Nêu đúng một việc bạn làm. Một. Không phải năm.",
+    "Đưa kết quả kiểm được: ngày, số tiền, số lần. Không có số thì dùng lời người ta nói.",
+    "Kết bằng một câu hỏi về người nghe.",
+    "Đọc to, bấm giờ. Trên 50 giây thì cắt tính từ trước."
+  ],
+  "twist": [
+    {
+      "when": "Người có quyền, vội",
+      "do": "Đảo ngược: kết quả trước. \"Duyệt trong 11 ngày, sau hai lần bị từ chối. Khác nhau ở một trang giấy.\" Họ hỏi thì mới kể."
+    },
+    {
+      "when": "Người nghĩ họ hơn bạn",
+      "do": "Đừng tranh ghế. Kể chuyện mà bài học đến từ một người đi trước: \"Sếp cũ dạy tôi một câu...\" Họ sẽ muốn làm người dạy tiếp theo."
+    },
+    {
+      "when": "Khách lớn tuổi Việt Nam",
+      "do": "Ấm trước lâu hơn: quê, gia đình, ai giới thiệu. Nhưng đừng để hết giờ mà chưa có một bằng chứng giỏi."
+    },
+    {
+      "when": "Người Mỹ phỏng vấn bạn",
+      "do": "Dùng \"I\" cho việc bạn làm, \"we\" cho kết quả chung. Nói \"we\" suốt thì họ không biết phần nào là của bạn."
+    }
+  ],
+  "line": "Chọn chuyện đẹp nhất để kể là bán hàng. Thêm con số không có, hoặc kể công của đồng đội thành của mình là nói dối, và một cú gọi tham chiếu là đủ lộ. Đừng nêu tên hay chi tiết riêng tư của khách.",
+  "evidence": {
+    "strength": "moderate",
+    "finding": "Fiske, Cuddy và Glick (2007): người ta phán nhau trên hai trục ấm và giỏi, và phải xác định ý tốt hay xấu trước rồi mới tới năng lực. Barrick và cộng sự (2009), tổng hợp: phỏng vấn không có cấu trúc chịu ảnh hưởng nhiều nhất của cách tự trình bày, và điều thấy ở phỏng vấn có thể không phải điều nhận được khi đi làm. Tormala (2012): tiềm năng có thể được ưa hơn thành tích.",
+    "limits": "Fiske là bài tổng quan. Tormala là của một nhóm, tôi chưa tìm thấy tổng hợp độc lập xác nhận. Khung 45 giây là thông lệ nghề. Đừng kỳ vọng phép màu từ kể chuyện: một tổng hợp về truyền thông sức khoẻ thấy ngôi thứ nhất chỉ nhỉnh hơn ngôi thứ ba khoảng d = 0.10.",
+    "sources": [
+      {
+        "title": "Fiske, Cuddy & Glick: Universal dimensions of social cognition",
+        "url": "https://europepmc.org/article/MED/17188552",
+        "year": 2007
+      },
+      {
+        "title": "Barrick và cộng sự: What you see may not be what you get",
+        "url": "https://europepmc.org/article/MED/19916651",
+        "year": 2009
+      },
+      {
+        "title": "Tormala và cộng sự: The preference for potential",
+        "url": "https://europepmc.org/article/MED/22775472",
+        "year": 2012
+      },
+      {
+        "title": "Tổng hợp về ngôi kể trong truyền thông sức khoẻ",
+        "url": "https://europepmc.org/article/MED/33678078",
+        "year": 2022
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "e2",
+      "type": "order",
+      "title": "Lắp lại 45 giây",
+      "hint": "Người, kẹt, việc, kết quả, hướng đi, câu hỏi.",
+      "q": "Xếp các câu thành một bài tự giới thiệu trôi chảy.",
+      "items": [
+        "\"Có một chú chạy xe tải, giấy tờ thuế để trong bao gạo.\"",
+        "\"Ba năm chưa khai, vì mỗi lần mở bao ra là chú mệt.\"",
+        "\"Tôi đổ bao đó ra sàn, chia bốn đống, mỗi tối một đống.\"",
+        "\"Bốn tối là xong ba năm, chú còn dư được khoản hoàn lại.\"",
+        "\"Giờ tôi đang nhận phần khó hơn, là hồ sơ có nhiều tiểu bang.\"",
+        "\"Còn anh, cái bao gạo của anh đang nằm ở đâu?\""
+      ],
+      "why": "Con người mở cửa, cái kẹt giữ người ta lại. Việc làm chứng minh tài, kết quả đóng dấu. Hướng đi nói tiềm năng. Câu hỏi trả sân khấu cho người nghe, và dùng lại hình ảnh cái bao để họ nhớ."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "title": "\"What's your biggest weakness?\"",
+      "hint": "Tìm câu có việc thật, cách sửa thật, và vẫn đang tiến.",
+      "passage": "Bạn phỏng vấn lên vị trí quản lý hồ sơ. Người phỏng vấn hỏi điểm yếu lớn nhất.",
+      "q": "Câu nào vừa ấm vừa giỏi?",
+      "options": [
+        {
+          "t": "\"Honestly, I'm a perfectionist. I just care too much about the quality of my work.\"",
+          "ok": false,
+          "why": "Khoe núp bóng yếu điểm. Nó làm mất chữ ấm vì ai cũng nghe ra là không thật."
+        },
+        {
+          "t": "\"I'm not great with numbers, and to be honest deadlines stress me out a bit too.\"",
+          "ok": false,
+          "why": "Thật thà, nhưng không có cách sửa, lại trúng ngay lõi của công việc."
+        },
+        {
+          "t": "\"I used to say yes to every file. Now I rank them each morning, and I've missed none since June.\"",
+          "ok": true,
+          "why": "Yếu điểm thật, cách sửa cụ thể, kết quả kiểm được, và một đường đang đi lên."
+        },
+        {
+          "t": "\"I can't think of anything major. My last manager was always very happy with me and my files.\"",
+          "ok": false,
+          "why": "Nghe như không tự nhìn mình, hoặc đang giấu. Cả hai đều đáng ngại với người sắp giao đội cho bạn."
+        }
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "dialogue",
+      "title": "\"Tell me about yourself\"",
+      "hint": "Trả lời ngắn hơn bạn muốn. Kết bằng câu hỏi.",
+      "scene": "Interview for a team lead role at a mid-size credit union. You process loan files. Karen has 25 minutes and has already met several candidates.",
+      "them": "Karen, operations manager",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "say": "So, tell me about yourself.",
+          "options": [
+            {
+              "t": "I have nine years with loan files. I'm hard-working, detail-oriented, and a fast learner. What else would you like to know?",
+              "pts": 0,
+              "react": "Ba tính từ mà ứng viên nào cũng dùng. Karen gật và nhìn đồng hồ.",
+              "next": "n2b"
+            },
+            {
+              "t": "I fix files other people give up on. Last year I took over forty stuck ones and closed thirty-one in two months.",
+              "pts": 3,
+              "react": "(Tôi gỡ hồ sơ người khác bỏ cuộc.) Một câu định vị, một con số kiểm được. Karen ngẩng lên.",
+              "next": "n2a"
+            },
+            {
+              "t": "I was born in Saigon and moved here at fifteen. Then community college, then loans. Should I start from the beginning?",
+              "pts": 1,
+              "react": "Ấm, nhưng cô hỏi để biết bạn giúp gì được cho cô. Tiểu sử để dành cho bữa trưa.",
+              "next": "n2b"
+            }
+          ]
+        },
+        "n2a": {
+          "say": "Thirty-one out of forty. How?",
+          "options": [
+            {
+              "t": "I'm just really persistent, I guess. I don't give up easily, and I stay on a file until it's done. That's pretty much it.",
+              "pts": 0,
+              "react": "(Chắc tại tôi kiên trì.) Cô mở cửa cho bạn nói đúng cách, bạn khép lại vì khiêm.",
+              "next": "n3"
+            },
+            {
+              "t": "I called each borrower and asked what we had made them send twice. Most were stuck on the same form.",
+              "pts": 3,
+              "react": "Một việc cụ thể, một phát hiện. Giỏi hiện ra mà không cần chữ giỏi.",
+              "next": "n3"
+            },
+            {
+              "t": "We had a great team, everyone pitched in. We split up the list and got through it together.",
+              "pts": 1,
+              "react": "Đáng quý, nhưng toàn chữ \"we\". Karen vẫn chưa biết bạn làm gì.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n2b": {
+          "say": "Mm-hm. And what would you say you're best at?",
+          "options": [
+            {
+              "t": "I'm a people person. Give me five minutes with a client and they like me. It's always been that way.",
+              "pts": 0,
+              "react": "Ai cũng tự nói vậy, nên nó không nói gì về bạn.",
+              "next": "n3"
+            },
+            {
+              "t": "Two things: communication and organization. Those have always been my strong points.",
+              "pts": 1,
+              "react": "Hai danh từ rỗng. Thêm một ví dụ là cứu được.",
+              "next": "n3"
+            },
+            {
+              "t": "Stuck files. I took over forty last year and closed thirty-one. Most were missing the same form.",
+              "pts": 3,
+              "react": "Cứu thế gọn: hai chữ, một con số, một phát hiện.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "say": "Our problem is a bit different. My team is burned out.",
+          "options": [
+            {
+              "t": "What does burned out look like on a Tuesday here?",
+              "pts": 3,
+              "react": "(Một ngày thứ Ba thì nó ra sao?) Câu hỏi có hình ảnh. Từ giây này bạn thôi xin việc và bắt đầu làm việc.",
+              "next": "end"
+            },
+            {
+              "t": "I can fix that. I'm very good at motivating people. How big is the team?",
+              "pts": 0,
+              "react": "(Tôi sửa được.) Bạn vừa hứa chữa một bệnh chưa khám.",
+              "next": "end"
+            },
+            {
+              "t": "Is the workload too high, or is it pay?",
+              "pts": 2,
+              "react": "Hỏi thay vì hứa là tốt. Nhưng hai lựa chọn hẹp, và nhắc lương lúc này hơi sớm.",
+              "next": "end"
+            }
+          ]
+        }
+      },
+      "debrief": "Câu mở có số làm cô ngẩng lên. Câu cuối là một câu hỏi làm cô kể. Người ta nhớ người đã giúp họ nói ra chuyện của mình."
+    },
+    {
+      "id": "e5",
+      "type": "write",
+      "title": "45 giây của bạn",
+      "hint": "Đừng có tính từ nào về chính bạn trong bài.",
+      "q": "Viết bài giới thiệu 45 giây (khoảng 100 chữ) cho một người bạn sắp gặp thật. Rồi viết lại câu đầu tiên cho một người khác hẳn: có quyền và đang vội. Bấm giờ, đọc to ba lần.",
+      "voice": true,
+      "minWords": 70,
+      "rubric": [
+        {
+          "c": "Có một người cụ thể (giấu tên) với cái kẹt có hình ảnh",
+          "pts": 3
+        },
+        {
+          "c": "Đúng một việc bạn làm và một kết quả kiểm được",
+          "pts": 3
+        },
+        {
+          "c": "Không có tính từ tự khen",
+          "pts": 1
+        },
+        {
+          "c": "Kết bằng câu hỏi về người nghe",
+          "pts": 1
+        },
+        {
+          "c": "Câu mở cho người vội đưa kết quả lên trước",
+          "pts": 2
+        }
+      ],
+      "model": "Có cô bán hoa ở chợ, nợ sáu thẻ, cô ghi ngày trả lên lịch treo tường mà vẫn trễ, vì tuần nào cũng có một cái tới hạn. Tôi gọi từng ngân hàng với cô, xin dời hết về ngày mùng 5. Một buổi chiều. Bảy tháng rồi cô chưa bị phạt trễ lần nào. Giờ tôi đang học để giúp cô đọc hợp đồng thuê sạp. Còn chị, tháng này cái gì làm chị phải nhớ nhiều nhất? / Cho người vội: \"Bảy tháng không trễ một ngày, từ sáu thẻ trễ liên tục. Mất một buổi chiều. Anh có hai phút không?\""
+    },
+    {
+      "id": "e1",
+      "type": "spot",
+      "title": "Chẩn một bài giới thiệu",
+      "hint": "Tìm chỗ mất ấm, chỗ mất giỏi, và chỗ không ai kiểm được.",
+      "q": "Đây là đoạn mở đầu của một người bán bảo hiểm ở buổi gặp gỡ doanh nghiệp. Tìm những chỗ làm người nghe thôi nghe.",
+      "parts": [
+        {
+          "t": "Chào anh chị, tôi là Duy, tôi làm ở Westminster. "
+        },
+        {
+          "t": "Tôi là một trong những người giỏi nhất văn phòng. ",
+          "hit": true,
+          "why": "Tự chấm điểm mình. Người nghe không kiểm được, và chữ ấm rớt ngay."
+        },
+        {
+          "t": "Hồi tháng Ba có một anh thợ điện gãy tay, nghỉ làm ba tháng. "
+        },
+        {
+          "t": "Anh có cái hợp đồng năm năm rồi chưa ai đọc lại, trong đó có phần trả tiền khi mất sức lao động. "
+        },
+        {
+          "t": "Nhờ tôi có kiến thức sâu rộng và tận tâm nên mọi việc đều thành công tốt đẹp. ",
+          "hit": true,
+          "why": "Chuyện đang hay thì bị thay bằng tính từ. Duy đã làm gì? Anh thợ điện nhận được gì? Khúc quan trọng nhất bị mất."
+        },
+        {
+          "t": "Tôi còn làm thêm khai thuế, nhà đất, du lịch, ai cần gì cứ gọi. ",
+          "hit": true,
+          "why": "Bốn nghề trong một câu. Người nghe không biết nhớ bạn là ai."
+        },
+        {
+          "t": "Trong phòng này ai có hợp đồng nào mua lâu rồi mà chưa mở ra lại không?"
+        }
+      ],
+      "why": "Duy có một câu chuyện rất đắt và một câu hỏi kết rất hay. Thay ba chỗ kia bằng đúng một dòng: \"Tôi đọc lại, nộp đơn giùm, sáu tuần sau anh nhận được khoản đó\", là đủ. Giờ soi lại bài bạn vừa viết: có chỗ nào tự khen, giấu mất việc đã làm, hay ôm hai nghề?"
+    }
+  ],
+  "cards": [
+    {
+      "id": "c1",
+      "q": "Bạn sắp giới thiệu mình với một khách lo lắng. Câu đầu nói về ai?",
+      "a": "Về một người giống họ mà bạn đã giúp. Họ cần biết bạn có ý tốt trước khi nghe bạn giỏi."
+    },
+    {
+      "id": "c2",
+      "q": "Người ta hỏi \"How did you do it?\" và bạn định nói \"nhờ cả team\". Sửa sao?",
+      "a": "\"I\" cho việc mình làm, \"we\" cho kết quả. Nêu đúng một việc cụ thể bạn đã làm."
+    },
+    {
+      "id": "c3",
+      "q": "Thành tích ngang nhau, làm sao gây hứng thú hơn?",
+      "a": "Thêm hướng đi: đang nhận việc khó hơn. Tiềm năng có thể kéo chú ý hơn thành tích đã xong."
+    }
+  ],
+  "mission": {
+    "do": "Kể câu chuyện 45 giây của bạn cho một người hôm nay, không báo trước là đang tập. Kết bằng câu hỏi.",
+    "report": "Họ hỏi lại chi tiết nào? Chi tiết đó nên lên đầu bài."
+  },
+  "changelog": [
+    {
+      "v": 1,
+      "date": "2026-12-31",
+      "note": "Bản đầu"
+    },
+    {
+      "v": 2,
+      "date": "2026-12-31",
+      "note": "Đưa bài soi lỗi xuống cuối: viết bài giới thiệu của mình trước, rồi học cách bắt lỗi trên bài người khác và soi lại bài mình."
+    },
+    {
+      "v": 3,
+      "date": "2026-12-31",
+      "note": "Viết lại câu nhiễu cho dài và hợp lý ngang câu hay, để không đoán được theo độ dài."
+    },
+    {
+      "v": 4,
+      "date": "2026-12-31",
+      "note": "Thêm câu hỏi dở làm nhiễu, để không đoán được theo dấu hỏi."
+    },
+    {
+      "v": 5,
+      "date": "2026-12-31",
+      "note": "Câu dở viết như lời người khá nghề, để không đoán được theo hình thức."
+    }
+  ]
+}

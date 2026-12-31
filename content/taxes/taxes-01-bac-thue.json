@@ -1,0 +1,362 @@
+{
+  "id": "taxes-01-bac-thue",
+  "subject": "taxes",
+  "order": 1,
+  "module": "Bản đồ tiền thuế",
+  "title": "Tăng lương có bao giờ lỗ? Bậc thuế và vách đá",
+  "minutes": 14,
+  "version": 2,
+  "verified": "2026-12-31",
+  "expires": "2027-12-31",
+  "hook": "Sếp mời nhận thêm $2,000 một năm, và câu trả lời là không. Minh, nhân vật minh hoạ của bài này, độc thân, lương $66,000, sợ 'nhảy bậc 22% là lỗ'. Đúng là $2,000 đó vượt vạch 22% của năm 2026. Nhưng nếu nhận, anh vẫn bỏ túi $1,271. Từ chối là trả $1,271 để giữ một niềm tin sai.",
+  "outcome": "Nhìn một khoản thu nhập thêm bất kỳ, bạn nói được trong 1 phút: nó chịu những lớp thuế nào, và bạn thật sự giữ lại bao nhiêu.",
+  "idea": [
+    "Bậc thuế là **bậc thang**, không phải công tắc. Mức 22% chỉ áp vào phần tiền nằm **trên** vạch, mọi đồng bên dưới giữ nguyên mức cũ. Năm 2026, người độc thân có taxable income tới $50,400 chịu 10% và 12%, phần trên đó mới là 22%.",
+    "Hai con số khác nhau hẳn: **marginal rate** là thuế trên đồng tiếp theo, dùng để ra quyết định. **Effective rate** là tổng thuế chia tổng thu nhập, dùng để biết mình đang đứng đâu. Người ta hay hoảng vì lấy số thứ nhất nhân với cả lương.",
+    "Ở California, một đồng lương thêm đi qua **bốn lớp**: thuế liên bang, thuế bang, FICA 7.65% và SDI 1.3% (năm 2026, tính trên toàn bộ lương, không trần). Mỗi mẹo thuế trong khoá này thật ra là một cách né một hoặc vài lớp đó.",
+    "Cú lật: **vách đá có thật**, chỉ là không nằm ở bậc thuế. Có vài khoản credit mất trắng khi bạn lố một đồng. Từ 2026, thu nhập hộ vượt 400% mức nghèo liên bang là hết premium tax credit cho bảo hiểm marketplace. Renter's credit của California năm 2026 cũng dừng ở AGI $55,830 với người độc thân."
+  ],
+  "visual": {
+    "type": "stack",
+    "title": "Bonus $10,000 trên nền lương $90,000 (độc thân, CA, 2026)",
+    "unit": "$",
+    "parts": [
+      {
+        "label": "Bạn giữ",
+        "value": 5975,
+        "tone": "b"
+      },
+      {
+        "label": "Liên bang 22%",
+        "value": 2200,
+        "tone": "a"
+      },
+      {
+        "label": "California 9.3%",
+        "value": 930,
+        "tone": "c"
+      },
+      {
+        "label": "FICA 7.65% + SDI 1.3%",
+        "value": 895,
+        "tone": "d"
+      }
+    ],
+    "note": "Đồng bonus chịu 40.25%, nhưng thuế thu nhập liên bang trên cả $90,000 chỉ khoảng 12.2%. Hai con số trả lời hai câu hỏi khác nhau."
+  },
+  "example": {
+    "title": "Mổ khoản tăng $2,000 của Minh",
+    "body": [
+      "Minh dùng standard deduction $16,100 (2026). Lương $66,000 thì taxable income là $49,900. Tăng lên $68,000 thì thành $51,900. Vạch 22% nằm ở $50,400, nên $500 đầu chịu 12% và $1,500 sau chịu 22%.",
+      "Liên bang lấy $60 + $330 = $390. California lấy 8% là $160. FICA $153, SDI $26. Tổng $729, còn lại $1,271.",
+      "Nếu cả $51,900 bị đánh 22% như Minh tưởng thì thuế sẽ nhảy hơn $5,000. Luật chưa bao giờ viết như vậy."
+    ]
+  },
+  "steps": [
+    "Lấy lương năm trừ standard deduction (2026: $16,100 độc thân, $32,200 vợ chồng) để ra taxable income gần đúng.",
+    "Tìm bậc mà đồng **cuối cùng** của bạn đang nằm. Đó là marginal liên bang.",
+    "Làm lại với California: trừ $5,900 (độc thân, 2026) rồi dò bảng FTB.",
+    "Cộng 7.65% FICA và 1.3% SDI nếu là lương. Lãi vốn và lãi ngân hàng thì không cộng hai lớp này.",
+    "Trước khi từ chối thu nhập, hỏi: mình có đang sát một **vách** nào không? Nếu không thì cứ nhận."
+  ],
+  "twist": [
+    {
+      "when": "Tiền đến từ 1099 chứ không phải lương",
+      "do": "Thay FICA 7.65% bằng self-employment tax khoảng 14.13% trên lợi nhuận ròng, và không có SDI tự động. Bài 5 tính kỹ."
+    },
+    {
+      "when": "Bạn sát vách premium tax credit",
+      "do": "Một khoản góp traditional 401(k) hay IRA được trừ có thể kéo thu nhập về dưới vạch. Lúc này $1 góp thêm có thể đáng giá hàng ngàn đô."
+    },
+    {
+      "when": "Lương vượt $184,500 (2026)",
+      "do": "Phần 6.2% Social Security dừng lại ở vạch đó. SDI thì không dừng. Lương trên $200,000 còn thêm 0.9% Medicare trên phần vượt."
+    }
+  ],
+  "line": "Biết marginal rate để quyết định, đừng dùng nó để doạ người khác hay bán sản phẩm: nói với khách 'chị đang đóng 40% thuế' khi effective của chị là 12% là nói sai dữ kiện.",
+  "evidence": {
+    "strength": "strong",
+    "finding": "Bảng thuế chính thức của IRS và FTB viết thuế mỗi bậc là một số cố định cộng phần trăm của phần vượt vạch. Ví dụ 2026, độc thân: $5,800 cộng 22% của phần trên $50,400.",
+    "limits": "Số trong bài tính bằng công thức. Khi taxable income từ $100,000 trở xuống, tờ khai thật dùng Tax Table nên có thể lệch vài đô. Bảng 2027 của California chưa công bố tính tới 31/12/2026.",
+    "sources": [
+      {
+        "title": "IRS Rev. Proc. 2025-32: các con số năm thuế 2026",
+        "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+        "year": 2025
+      },
+      {
+        "title": "FTB: 2026 California Tax Rate Schedules",
+        "url": "https://www.ftb.ca.gov/forms/2026/2026-540-tax-rate-schedules.pdf",
+        "year": 2026
+      },
+      {
+        "title": "FTB Tax News 10/2026: standard deduction, exemption credit, renter's credit 2026",
+        "url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/2026/10.html",
+        "year": 2026
+      },
+      {
+        "title": "EDD: SDI Rates and Withholding",
+        "url": "https://edd.ca.gov/en/payroll_taxes/rates_and_withholding/",
+        "year": 2026
+      },
+      {
+        "title": "IRS Topic 751: Social Security and Medicare withholding rates",
+        "url": "https://www.irs.gov/taxtopics/tc751",
+        "year": 2026
+      },
+      {
+        "title": "IRS: 2026 Form 1040-ES",
+        "url": "https://www.irs.gov/pub/irs-pdf/f1040es.pdf",
+        "year": 2026
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "choice",
+      "title": "Có nên nhận thêm giờ?",
+      "hint": "Chỉ phần nằm trên vạch mới chịu mức mới.",
+      "passage": "Lan độc thân, taxable income 2026 đang là $50,000. Vạch 22% là $50,400. Sếp cho làm thêm được $3,000. Đồng nghiệp khuyên: 'Nhận vừa đủ $400 thôi, hơn là lỗ.'",
+      "q": "Xét riêng thuế thu nhập liên bang, nhận hết $3,000 thì Lan đóng thêm bao nhiêu?",
+      "options": [
+        {
+          "t": "$660, vì cả khoản $3,000 đều chịu mức 22%",
+          "ok": false,
+          "why": "Gần đúng nhưng bỏ sót $400 đầu vẫn còn ở bậc 12%."
+        },
+        {
+          "t": "$5,660, vì lên bậc thì cả thu nhập tính lại ở 22%",
+          "ok": false,
+          "why": "Đây chính là chuyện bịa. Không đồng nào dưới vạch bị tính lại."
+        },
+        {
+          "t": "$620, vì $400 chịu 12% và $2,600 chịu 22%",
+          "ok": true,
+          "why": "$48 + $572 = $620. Lan giữ $2,380 trước các lớp khác. Lời khuyên của đồng nghiệp làm cô mất tiền."
+        },
+        {
+          "t": "$360, vì bậc của năm nay đã chốt ở mức 12%",
+          "ok": false,
+          "why": "Không có chuyện 'chốt bậc'. Mỗi đồng thêm được xếp tiếp lên thang."
+        }
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "calc",
+      "title": "Bản đồ thuế của một mức lương",
+      "hint": "Trừ standard deduction trước. Dùng số thuế cố định của bậc rồi cộng phần vượt.",
+      "q": "Năm thuế 2026, độc thân, California, W-2 $90,000, không có khoản trừ nào khác. Tính như trên tờ khai.",
+      "data": [
+        [
+          "Standard deduction liên bang",
+          "$16,100"
+        ],
+        [
+          "Liên bang: trên $50,400",
+          "$5,800 + 22% phần vượt"
+        ],
+        [
+          "Standard deduction California",
+          "$5,900"
+        ],
+        [
+          "California: trên $75,197",
+          "$3,310.88 + 9.3% phần vượt"
+        ],
+        [
+          "Exemption credit CA (trừ thẳng vào thuế)",
+          "$158"
+        ]
+      ],
+      "fields": [
+        {
+          "label": "Taxable income liên bang",
+          "unit": "$",
+          "answer": 73900,
+          "tol": 1
+        },
+        {
+          "label": "Thuế thu nhập liên bang",
+          "unit": "$",
+          "answer": 10970,
+          "tol": 10
+        },
+        {
+          "label": "Effective rate liên bang trên lương",
+          "unit": "%",
+          "answer": 12.2,
+          "tol": 0.2
+        },
+        {
+          "label": "Thuế California sau exemption credit",
+          "unit": "$",
+          "answer": 3981,
+          "tol": 12
+        }
+      ],
+      "solution": [
+        "Liên bang: 90,000 − 16,100 = $73,900.",
+        "5,800 + 22% × (73,900 − 50,400) = 5,800 + 5,170 = $10,970.",
+        "10,970 / 90,000 ≈ 12.2%.",
+        "California: 90,000 − 5,900 = $84,100. Thuế: 3,310.88 + 9.3% × 8,903 ≈ $4,138.86. Trừ $158 còn khoảng $3,981."
+      ],
+      "meaning": "Marginal liên bang là 22% nhưng effective chỉ 12.2%. Khi cân nhắc góp 401(k), dùng 22% + 9.3%. Khi so mình với năm ngoái, dùng effective."
+    },
+    {
+      "id": "e3",
+      "type": "sort",
+      "title": "Bậc thang hay vách đá?",
+      "hint": "Hỏi: lố một đồng thì mất vài xu hay mất cả khoản?",
+      "q": "Xếp từng mốc thu nhập năm 2026 vào đúng loại.",
+      "buckets": [
+        "Bậc thang: chỉ phần vượt bị tính",
+        "Vách đá: lố là mất cả khoản"
+      ],
+      "items": [
+        {
+          "t": "Taxable income độc thân vượt $105,700 (bậc 24%)",
+          "b": 0,
+          "why": "Chỉ phần trên $105,700 chịu 24%."
+        },
+        {
+          "t": "Thu nhập hộ vượt 400% mức nghèo khi đang nhận premium tax credit",
+          "b": 1,
+          "why": "Từ 2026, vượt là không còn đủ điều kiện nhận credit."
+        },
+        {
+          "t": "Lương vượt $200,000, thêm 0.9% Medicare",
+          "b": 0,
+          "why": "0.9% chỉ áp lên phần vượt ngưỡng."
+        },
+        {
+          "t": "AGI độc thân vượt $55,830 khi xin renter's credit của California",
+          "b": 1,
+          "why": "Đó là trần điều kiện: vượt thì không được khoản credit."
+        },
+        {
+          "t": "Lãi vốn dài hạn đẩy taxable income qua $49,450 (0% lên 15%)",
+          "b": 0,
+          "why": "Phần lãi nằm dưới vạch vẫn hưởng 0%."
+        },
+        {
+          "t": "Taxable income California qua $75,197 (8% lên 9.3%)",
+          "b": 0,
+          "why": "Vẫn là bậc thang, chỉ khác bảng."
+        }
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "calc",
+      "title": "Bonus $10,000 còn lại bao nhiêu",
+      "hint": "Bốn lớp, cộng phần trăm lại trước.",
+      "q": "Vẫn người lương $90,000 ở trên. Cuối năm 2026 có thêm bonus $10,000 tiền lương. Taxable income sau bonus vẫn nằm trong bậc 22% liên bang và 9.3% California.",
+      "data": [
+        [
+          "Liên bang",
+          "22%"
+        ],
+        [
+          "California",
+          "9.3%"
+        ],
+        [
+          "FICA",
+          "7.65%"
+        ],
+        [
+          "SDI",
+          "1.3%"
+        ]
+      ],
+      "fields": [
+        {
+          "label": "Tổng marginal rate",
+          "unit": "%",
+          "answer": 40.25,
+          "tol": 0.05
+        },
+        {
+          "label": "Giữ lại",
+          "unit": "$",
+          "answer": 5975,
+          "tol": 5
+        },
+        {
+          "label": "Nếu bỏ cả $10,000 vào traditional 401(k), thuế thu nhập hai cấp hoãn được",
+          "unit": "$",
+          "answer": 3130,
+          "tol": 5
+        }
+      ],
+      "solution": [
+        "22 + 9.3 + 7.65 + 1.3 = 40.25%.",
+        "10,000 × (1 − 0.4025) = $5,975.",
+        "401(k) hoãn liên bang và bang: 10,000 × 31.3% = $3,130. FICA và SDI vẫn phải đóng."
+      ],
+      "meaning": "Cùng $10,000: lấy tiền mặt thì còn $5,975, bỏ 401(k) thì gần như cả khoản đi làm việc cho bạn trước, thuế thu nhập tính sau lúc rút."
+    },
+    {
+      "id": "e5",
+      "type": "write",
+      "title": "Gỡ rối cho đồng nghiệp trong 60 giây",
+      "hint": "Dùng hình cái thang hoặc cái xô, và một con số cụ thể.",
+      "q": "Đồng nghiệp nói: 'Mình không nhận thêm ca đâu, nhảy bậc là tiền về ít hơn.' Giải thích lại bằng một ví dụ số, giữ thể diện cho họ, và chỉ ra khi nào nỗi lo đó lại đúng.",
+      "voice": true,
+      "minWords": 45,
+      "rubric": [
+        {
+          "c": "Nói rõ mức mới chỉ áp vào phần vượt vạch",
+          "pts": 3
+        },
+        {
+          "c": "Có một ví dụ số tính ra được số tiền giữ lại",
+          "pts": 3
+        },
+        {
+          "c": "Nêu ít nhất một vách đá thật (credit hoặc trợ cấp mất khi lố)",
+          "pts": 2
+        },
+        {
+          "c": "Giọng ngang hàng, người nghe không mất mặt",
+          "pts": 2
+        }
+      ],
+      "model": "Nhiều người tin vậy, và nghe cũng có lý. Thật ra nó giống mấy cái xô: xô 12% đầy thì phần dôi mới chảy qua xô 22%, phần trong xô cũ không đổi. Ví dụ bạn làm thêm được $1,000 và cả khoản đó nằm ở xô 22%, liên bang lấy $220, cộng phần của bang, FICA và SDI thì bạn vẫn cầm về khoảng $600. Chỉ có một trường hợp nên dè chừng: nhà bạn đang nhận trợ cấp bảo hiểm marketplace mà thu nhập sát mức trần, vì lố là mất trợ cấp. Nhà bạn có đang nhận khoản đó không?"
+    }
+  ],
+  "cards": [
+    {
+      "id": "c1",
+      "q": "Taxable income 2026 của bạn (độc thân) là $50,000, kiếm thêm $3,000. Thuế liên bang tăng bao nhiêu?",
+      "a": "$620: $400 ở bậc 12% và $2,600 ở bậc 22%. Phần cũ không bị tính lại."
+    },
+    {
+      "id": "c2",
+      "q": "Quyết định góp 401(k) thì nhìn marginal hay effective?",
+      "a": "Marginal, vì khoản góp cắt đúng những đồng trên cùng. Effective chỉ để biết gánh nặng chung."
+    },
+    {
+      "id": "c3",
+      "q": "Một đồng lương thêm ở California đi qua những lớp nào?",
+      "a": "Thuế liên bang, thuế bang, FICA 7.65%, SDI (1.3% năm 2026, 1.4% năm 2027)."
+    }
+  ],
+  "mission": {
+    "do": "Mở paystub cuối năm 2026. Tìm 4 lớp: Federal, CA, Social Security + Medicare, SDI. Cộng lại rồi chia cho gross pay của cả năm.",
+    "report": "Tỷ lệ thật của bạn là bao nhiêu phần trăm? Nó cao hay thấp hơn con số bạn vẫn tưởng?"
+  },
+  "changelog": [
+    {
+      "v": 1,
+      "date": "2026-12-31",
+      "note": "Bản đầu."
+    },
+    {
+      "date": "2026-12-31",
+      "note": "Viết lại phần mở bài."
+    }
+  ]
+}

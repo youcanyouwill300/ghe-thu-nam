@@ -1,0 +1,424 @@
+{
+  "id": "sales-04-cau-hoi-spin",
+  "subject": "sales",
+  "order": 4,
+  "module": "Hỏi và đọc người",
+  "title": "Bốn loại câu hỏi làm khách tự nói ra lý do mua",
+  "minutes": 15,
+  "version": 5,
+  "verified": "2026-12-31",
+  "hook": "Bạn giải thích mười phút, khách gật mười phút, rồi nói \"để chị coi lại\". Hôm sau chị mua của một người chỉ hỏi năm câu. Người đó không giỏi hơn. Chị ấy chỉ tin lời của một người: chính chị.",
+  "outcome": "Sau bài này bạn làm được: dẫn một cuộc nói chuyện qua bốn loại câu hỏi, và để khách tự nói ra con số họ đang mất trước khi bạn nhắc tới sản phẩm.",
+  "idea": [
+    "Bạn nói \"lãi cao lắm chị\", chị nghĩ: người bán nào chẳng nói vậy. Chị tự nói \"hai năm rồi mà y chang\", thì không còn ai để cãi. Việc của bạn là hỏi cho tới khi chị nghe được câu đó từ miệng mình.",
+    "Khung **SPIN** của Neil Rackham là bốn bậc: tình huống, vấn đề, hệ quả, giá trị (xem hình). Đa số người bán đứng mãi ở bậc một vì nó an toàn. Khách trả lời hết và không cảm thấy gì. **Tiền nằm ở bậc ba**, câu hỏi về hệ quả, nơi khách ngừng một nhịp trước khi trả lời.",
+    "Loại câu hỏi có bằng chứng tốt nhất thì không cần học thuộc: **câu hỏi nối tiếp**, bám vào đúng chữ họ vừa nói. Trong ba nghiên cứu trò chuyện thật, người hỏi nhiều hơn, nhất là hỏi nối tiếp, được người đối diện thích hơn.",
+    "Mẹo giữ nhịp: **mỗi chủ đề ba tầng**. Họ nói \"tháng nào cũng hụt\". Tầng 1: \"Hụt cỡ nào chị?\" Tầng 2: \"Tháng hụt thì chị xoay chỗ nào?\" Tầng 3: \"Xoay vậy mấy tháng rồi?\" Tầng 3 mới là chuyện thật."
+  ],
+  "visual": {
+    "type": "flow",
+    "title": "Từ chuyện đời tới lý do mua",
+    "steps": [
+      {
+        "t": "S: Tình huống",
+        "d": "\"Chị đang trả mấy thẻ?\" Tối đa ba câu."
+      },
+      {
+        "t": "P: Vấn đề",
+        "d": "\"Thẻ nào làm chị mệt nhất?\""
+      },
+      {
+        "t": "I: Hệ quả",
+        "d": "\"Trả vậy thì chuyện nhà phải dời gì?\""
+      },
+      {
+        "t": "N: Giá trị",
+        "d": "\"Nếu biết ngày hết nợ, chị làm gì trước?\""
+      }
+    ],
+    "note": "Chưa có câu I mà đã giới thiệu sản phẩm là bán thuốc trước khi hỏi đau ở đâu."
+  },
+  "example": {
+    "title": "Chị Thu và ba cái thẻ",
+    "body": [
+      "Giả sử chị Thu gọi hỏi \"bên em lấy phí bao nhiêu\". Trả lời ngay thì chị so giá rồi cúp máy. Bạn hứa sẽ trả lời, rồi xin hỏi trước. Để ý: mốc thời gian đau nhất là do chị tự nói."
+    ],
+    "script": [
+      {
+        "who": "Bạn",
+        "say": "Dạ em nói phí liền. Cho em hỏi hai câu để khỏi nói sai: chị đang trả mấy thẻ?"
+      },
+      {
+        "who": "Chị Thu",
+        "say": "Ba cái. Trả minimum không à."
+      },
+      {
+        "who": "Bạn",
+        "say": "Trả minimum mà số nợ có xuống không chị?"
+      },
+      {
+        "who": "Chị Thu",
+        "say": "Không. Hai năm rồi mà y chang."
+      },
+      {
+        "who": "Bạn",
+        "say": "Hai năm... Lúc bắt đầu, chị định khi nào xong?"
+      },
+      {
+        "who": "Chị Thu",
+        "say": "Chị tính năm ngoái là xong để còn lo cho con vô đại học."
+      },
+      {
+        "who": "Bạn",
+        "say": "Dạ. Giờ em nói phí, và chị so nó với chuyện đó, khoan so với chỗ khác."
+      }
+    ]
+  },
+  "steps": [
+    "Trước cuộc gọi: viết sẵn 3 câu S, 2 câu P, 2 câu I, 1 câu N.",
+    "Xin phép hỏi, và nói vì sao hỏi.",
+    "Mỗi khi họ dùng một chữ có cảm xúc (\"mệt\", \"y chang\"), dừng danh sách và hỏi tiếp chữ đó.",
+    "Tóm lại bằng lời của họ, hỏi \"em hiểu vậy đúng chưa chị?\"",
+    "Chỉ giới thiệu thứ giải đúng câu họ vừa nói. Phần còn lại để dành."
+  ],
+  "twist": [
+    {
+      "when": "Người đa nghi: \"Hỏi chi nhiều vậy?\"",
+      "do": "Nói thẳng lý do và cho họ quyền dừng: \"Để em biết có nên nói tiếp không. Câu nào chị không muốn trả lời cứ bỏ qua.\""
+    },
+    {
+      "when": "Người có quyền, ít thời gian",
+      "do": "Bỏ câu S. Tra trước. Vào thẳng: \"Trong hai việc này, cái nào đang tốn của anh nhiều hơn?\""
+    },
+    {
+      "when": "Khách Mỹ",
+      "do": "Câu I nên nhẹ: \"What does that end up costing you?\" Hỏi chuyện gia đình quá sớm dễ bị thấy là tò mò."
+    }
+  ],
+  "line": "Câu hỏi hệ quả giúp khách thấy cái giá có thật. Vẽ ra hậu quả không có thật (\"không làm là họ xiết nhà\") thì không còn là câu hỏi, đó là hù doạ và có thể thành lời nói sai sự thật trong bán hàng.",
+  "evidence": {
+    "strength": "moderate",
+    "finding": "Huang và cộng sự (2017), ba nghiên cứu hội thoại thật: người hỏi nhiều hơn, nhất là hỏi nối tiếp, được thích hơn; trong speed dating, họ được đồng ý hẹn lần hai nhiều hơn. Khung SPIN dựa trên việc quan sát khoảng 35,000 cuộc bán hàng của nhóm Rackham.",
+    "limits": "Bài 2017 có bản đính chính năm 2025: một cuộc kiểm toán độc lập tìm thấy lỗi nhỏ trong cách ghi số liệu, các kết luận giữ nguyên. Nghiên cứu này đo \"được thích\", không đo doanh số. Số liệu SPIN do chính công ty bán khoá SPIN công bố, nên xem như kinh nghiệm nghề.",
+    "sources": [
+      {
+        "title": "Huang và cộng sự: It doesn't hurt to ask",
+        "url": "https://europepmc.org/article/MED/28447835",
+        "year": 2017
+      },
+      {
+        "title": "Bản đính chính 2025 của bài trên",
+        "url": "https://europepmc.org/article/MED/40111841",
+        "year": 2025
+      },
+      {
+        "title": "Huthwaite International: Neil Rackham on the SPIN research",
+        "url": "https://www.huthwaiteinternational.com/blog/neil-rackham-research-spin",
+        "year": 2026
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "sort",
+      "title": "Gọi tên câu hỏi",
+      "hint": "Câu P hỏi về cái đau. Câu I hỏi cái đau đó kéo theo gì.",
+      "q": "Xếp từng câu vào đúng loại SPIN.",
+      "buckets": [
+        "S: tình huống",
+        "P: vấn đề",
+        "I: hệ quả",
+        "N: giá trị"
+      ],
+      "items": [
+        {
+          "t": "\"Chị đang trả mấy thẻ, tổng cỡ bao nhiêu?\"",
+          "b": 0,
+          "why": "Hỏi dữ kiện. Cần, nhưng ba câu là khách đã thấy như điền đơn."
+        },
+        {
+          "t": "\"Trong ba thẻ, cái nào làm chị bực nhất?\"",
+          "b": 1,
+          "why": "Mời khách chỉ ra chỗ đau và tự xếp hạng nó."
+        },
+        {
+          "t": "\"Tháng nào hụt thì anh phải dời khoản gì?\"",
+          "b": 2,
+          "why": "Nối cái đau sang phần khác của đời sống."
+        },
+        {
+          "t": "\"Nếu mỗi tháng dư lại $400, chị để vào đâu trước?\"",
+          "b": 3,
+          "why": "Khách tự vẽ ra lợi ích. Bạn không cần quảng cáo."
+        },
+        {
+          "t": "\"Người ta gọi đòi giờ làm, sếp anh có nói gì không?\"",
+          "b": 2,
+          "why": "Hệ quả sang công việc. Hỏi nhẹ, và chỉ hỏi khi họ đã nhắc chuyện bị gọi."
+        },
+        {
+          "t": "\"Biết chắc tháng nào xong thì chuyện gì dễ hơn cho chị?\"",
+          "b": 3,
+          "why": "Hỏi giá trị của sự rõ ràng, thường đáng tiền hơn cả lãi suất."
+        }
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "title": "Câu hỏi nối tiếp nào?",
+      "hint": "Chữ nào trong câu của khách nặng nhất?",
+      "passage": "Khách, chú Lâm, 58 tuổi: \"Thì chú cũng trả được. Có điều tháng nào vợ chú cũng hỏi, chú cứ nói đại là gần xong rồi.\"",
+      "q": "Câu nào nên hỏi tiếp?",
+      "options": [
+        {
+          "t": "\"Dạ để con tính cho chính xác, hiện giờ tổng nợ của chú là bao nhiêu vậy chú?\"",
+          "ok": false,
+          "why": "Câu này cần, nhưng hỏi lúc này là bước ngang qua điều chú vừa thú nhận. Chú sẽ đóng cửa lại."
+        },
+        {
+          "t": "\"Chú nói gần xong... còn thật ra thì chú thấy còn bao lâu nữa?\"",
+          "ok": true,
+          "why": "Bám đúng chữ của chú, mở cánh cửa mà không phán xét. Câu trả lời sẽ là lý do thật để chú làm gì đó."
+        },
+        {
+          "t": "\"Bên con giúp nhiều chú giống vậy rồi, chuyện này thường lắm, chú yên tâm nha chú.\"",
+          "ok": false,
+          "why": "Trấn an sớm là cắt ngang. Bạn chưa biết chú lo cái gì mà đã bảo chú yên tâm."
+        },
+        {
+          "t": "\"Sao chú không nói thật với cô luôn cho nhẹ lòng?\"",
+          "ok": false,
+          "why": "Nghe chân thành, nhưng là lời khuyên núp trong dấu hỏi. Chú sẽ phải tự bào chữa."
+        }
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "calc",
+      "title": "Tính trước con số khách sẽ tự nói",
+      "hint": "Lãi một tháng = nợ × lãi suất năm / 12.",
+      "q": "Khách nói: nợ thẻ $18,000, lãi 26% một năm, mỗi tháng trả $450. Bạn tính nháp để biết câu I nào đáng hỏi. Tính cho tháng đầu.",
+      "data": [
+        [
+          "Dư nợ",
+          "$18,000"
+        ],
+        [
+          "Lãi suất năm",
+          "26%"
+        ],
+        [
+          "Trả mỗi tháng",
+          "$450"
+        ]
+      ],
+      "fields": [
+        {
+          "label": "Tiền lãi tháng đầu",
+          "unit": "$",
+          "answer": 390,
+          "tol": 1
+        },
+        {
+          "label": "Phần thật sự trừ vào nợ",
+          "unit": "$",
+          "answer": 60,
+          "tol": 1
+        },
+        {
+          "label": "Phần trăm của $450 chạy vào lãi",
+          "unit": "%",
+          "answer": 86.7,
+          "tol": 0.5
+        }
+      ],
+      "solution": [
+        "18,000 × 26% / 12 = $390.",
+        "450 − 390 = $60.",
+        "390 / 450 = 86.7%."
+      ],
+      "meaning": "Đừng đọc bài giảng lãi suất. Hỏi: \"Tháng rồi chị trả $450, chị đoán bao nhiêu vào nợ gốc?\" Khách đoán $300, nhìn statement thấy $60. Khoảng cách đó tự nói phần còn lại."
+    },
+    {
+      "id": "e4",
+      "type": "dialogue",
+      "title": "\"Phí bao nhiêu, nói lẹ đi\"",
+      "hint": "Khách hỏi giá vì chưa có gì khác để hỏi.",
+      "scene": "Chị Diễm gọi tới từ một quảng cáo, đang trong giờ nghỉ trưa. Bạn làm về sắp xếp nợ thẻ.",
+      "them": "Chị Diễm, 45 tuổi, thợ nail",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "say": "Chị có mười phút à. Phí bao nhiêu em nói lẹ đi.",
+          "options": [
+            {
+              "t": "Phí tuỳ hồ sơ chị ơi. Em cần họ tên, địa chỉ, tổng nợ với thu nhập. Chị đọc cho em được không?",
+              "pts": 0,
+              "react": "Né câu hỏi rồi bắt điền đơn. Chị Diễm vừa nghe đúng thứ làm người ta cúp máy.",
+              "next": "n2b"
+            },
+            {
+              "t": "Dạ phí tính theo phần trăm số nợ, chỉ thu khi đã dàn xếp xong từng món. Món nào chưa xong thì chưa tính phí.",
+              "pts": 2,
+              "react": "Trả lời thẳng là được điểm tin tưởng. Nhưng giờ chị chỉ có một con số để so với chỗ khác.",
+              "next": "n2b"
+            },
+            {
+              "t": "Dạ em hứa nói phí trước khi chị cúp máy. Chuyện gì về nợ làm chị phải gọi hôm nay?",
+              "pts": 3,
+              "react": "Hứa rõ câu trả lời, rồi hỏi thẳng vào \"vì sao hôm nay\". Đó là câu P mạnh nhất cho một cuộc gọi tới.",
+              "next": "n2a"
+            }
+          ]
+        },
+        "n2a": {
+          "say": "Thì... sáng nay họ gọi vô tiệm. Trước mặt khách.",
+          "options": [
+            {
+              "t": "Trước mặt khách... Rồi lúc đó chị làm sao?",
+              "pts": 3,
+              "react": "Nhắc lại ba chữ nặng nhất, rồi hỏi tiếp. Chị sẽ kể điều chưa kể với ai.",
+              "next": "n3"
+            },
+            {
+              "t": "Luật có nói họ được gọi tới đâu đó chị. Để em giải thích cho chị nghe nha.",
+              "pts": 1,
+              "react": "Có ích, nhưng sai lúc. Chị vừa kể chuyện mất mặt mà bạn mở bài giảng.",
+              "next": "n3"
+            },
+            {
+              "t": "Dạ em hiểu. Vậy tổng nợ của chị là bao nhiêu? Chia ra mấy thẻ chị?",
+              "pts": 1,
+              "react": "\"Em hiểu\" rồi đổi đề tài là dấu hiệu chưa hiểu.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n2b": {
+          "say": "Ừa... chỗ khác cũng nói y vậy. Thôi để chị coi.",
+          "options": [
+            {
+              "t": "Dạ chị coi kỹ là đúng. Mà chuyện gì làm chị gọi hôm nay, không phải tháng trước?",
+              "pts": 3,
+              "react": "Cứu cuộc gọi: đồng ý với chị, rồi hỏi câu P mà lẽ ra phải hỏi từ đầu.",
+              "next": "n3"
+            },
+            {
+              "t": "Dạ bên em uy tín hơn chỗ kia nhiều chị ơi. Chị có muốn nghe mấy khách cũ nói về bên em không?",
+              "pts": 0,
+              "react": "Chỗ kia cũng nói câu đó.",
+              "next": "n3"
+            },
+            {
+              "t": "Dạ chị cứ coi cho kỹ. Chị cho em số, chiều em gọi lại hỏi thăm chị nha.",
+              "pts": 1,
+              "react": "Lịch sự, nhưng bạn đang hẹn một người chưa có lý do gì để bắt máy.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "say": "Chị nói đại là người ta gọi lộn số. Mà con bé làm chung nó biết hết rồi.",
+          "options": [
+            {
+              "t": "Vậy để em trình bày chương trình bên em ha chị, gồm ba bước. Chị nghe hết là hình dung được liền, không khó đâu.",
+              "pts": 1,
+              "react": "Có đủ lý do mua rồi mà lại quay về bài thuộc lòng. Chị đang nói về sự xấu hổ, không phải ba bước.",
+              "next": "end"
+            },
+            {
+              "t": "Nếu mấy cuộc gọi đó không còn là chuyện chị phải né nữa, ngày làm của chị khác đi sao?",
+              "pts": 3,
+              "react": "Câu N. Chị tự nói ra thứ chị muốn mua: được yên ở chỗ làm. Nhớ đừng hứa là cuộc gọi sẽ dừng, vì bạn không kiểm soát được chủ nợ.",
+              "next": "end"
+            },
+            {
+              "t": "Trời, tội chị quá. Mấy người đó ác thật chứ. Ai đời gọi vô tận chỗ làm người ta như vậy hả chị?",
+              "pts": 1,
+              "react": "Có tình, nhưng dừng ở than chung. Đồng cảm xong phải mở đường đi tiếp.",
+              "next": "end"
+            }
+          ]
+        }
+      },
+      "debrief": "Chị Diễm hỏi phí nhưng thứ chị muốn mua là khỏi phải nói dối ở chỗ làm. Phải hỏi mới ra."
+    },
+    {
+      "id": "e6",
+      "type": "write",
+      "title": "Bộ câu hỏi cho một người thật",
+      "hint": "Câu I hay thường bắt đầu bằng \"lúc đó thì...\" hoặc \"rồi chuyện gì phải dời?\"",
+      "q": "Chọn một khách hoặc một người bạn sắp gặp. Viết 1 câu S, 2 câu P, 2 câu I, 1 câu N bằng đúng giọng bạn hay nói. Dưới câu I hay nhất, đoán xem họ trả lời gì và viết câu hỏi nối tiếp.",
+      "voice": false,
+      "minWords": 50,
+      "rubric": [
+        {
+          "c": "Đủ bốn loại, đúng loại",
+          "pts": 3
+        },
+        {
+          "c": "Không câu nào trả lời được bằng \"có\" hoặc \"không\" rồi thôi, trừ câu S",
+          "pts": 2
+        },
+        {
+          "c": "Câu I nối cái đau sang một phần khác của đời sống, không doạ",
+          "pts": 3
+        },
+        {
+          "c": "Câu nối tiếp dùng lại một chữ trong câu trả lời dự đoán",
+          "pts": 2
+        }
+      ],
+      "model": "Khách: anh Tín, tiệm giặt ủi. S: \"Máy sấy anh xài mấy năm rồi?\" P: \"Lúc nào nó làm anh bực nhất?\" \"Có hôm nào phải trả đồ trễ không?\" I: \"Trả trễ thì khách mối họ nói sao?\" \"Hôm máy hư, ai đứng ra gọi từng người?\" N: \"Nếu cả tháng không phải gọi xin lỗi ai thì anh rảnh ra để làm gì?\" Đoán: \"Bà xã anh gọi, bả cằn nhằn quá trời.\" Nối: \"Cằn nhằn... chị đứng tiệm chung với anh mỗi ngày hả?\""
+    }
+  ],
+  "cards": [
+    {
+      "id": "c1",
+      "q": "Khách nói \"hai năm rồi mà y chang\". Hỏi tiếp câu gì?",
+      "a": "Bám vào chữ của họ: \"Hai năm... lúc đầu chị định khi nào xong?\" Đừng nhảy sang giới thiệu."
+    },
+    {
+      "id": "c2",
+      "q": "Bạn đã hỏi bốn câu dữ kiện liên tiếp. Dấu hiệu gì, sửa sao?",
+      "a": "Đang điền đơn. Chuyển ngay sang câu P: \"Trong mấy cái đó, cái nào làm mình mệt nhất?\""
+    },
+    {
+      "id": "c3",
+      "q": "Câu I khác hù doạ ở đâu?",
+      "a": "Câu I để khách nói ra hệ quả có thật của họ. Hù doạ là bạn vẽ ra hệ quả giùm họ."
+    }
+  ],
+  "mission": {
+    "do": "Trong một cuộc nói chuyện hôm nay, hỏi ba câu nối tiếp liền nhau, mỗi câu dùng lại một chữ người kia vừa nói. Không kể chuyện của mình.",
+    "report": "Tầng thứ ba họ nói ra điều gì mà tầng một chưa có?"
+  },
+  "changelog": [
+    {
+      "v": 1,
+      "date": "2026-12-31",
+      "note": "Bản đầu."
+    },
+    {
+      "date": "2026-12-31",
+      "note": "Bớt một bài luyện trùng với hình để bài gọn hơn."
+    },
+    {
+      "v": 3,
+      "date": "2026-12-31",
+      "note": "Viết lại câu nhiễu cho dài và hợp lý ngang câu hay, để không đoán được theo độ dài."
+    },
+    {
+      "v": 4,
+      "date": "2026-12-31",
+      "note": "Thêm câu hỏi dở làm nhiễu, để không đoán được theo dấu hỏi."
+    },
+    {
+      "v": 5,
+      "date": "2026-12-31",
+      "note": "Câu dở viết như lời người khá nghề, để không đoán được theo hình thức."
+    }
+  ]
+}

@@ -1,0 +1,482 @@
+{
+  "id": "taxes-05-schedule-c",
+  "subject": "taxes",
+  "order": 5,
+  "module": "Đòn bẩy hợp pháp",
+  "title": "1099 và Schedule C: khoản trừ đứng vững khi bị hỏi",
+  "minutes": 20,
+  "version": 4,
+  "verified": "2026-12-31",
+  "expires": "2027-12-31",
+  "hook": "Thử so hai người làm 1099, cùng chạy 1,800 dặm trong năm, từ nhà tới người khách đầu tiên của ngày. Vì sao một người trừ được từng dặm, còn người kia trừ được $0 vì IRS coi đó là đi làm? Khác nhau đúng một góc phòng 100 square feet.",
+  "outcome": "Bạn điền được một Schedule C từ doanh thu tới SE tax, và với mỗi khoản trừ biết trước tờ giấy nào sẽ bảo vệ nó.",
+  "idea": [
+    "Có 1099 là bạn vừa là nhân viên vừa là chủ, nên đóng cả hai nửa FICA. Tên của nó là **self-employment tax**: 15.3% trên 92.35% lợi nhuận ròng, tức khoảng 14.13%. Bắt đầu từ $400 lời ròng, kể cả khi bạn không nợ thuế thu nhập.",
+    "Đổi lại, mỗi đồng chi phí hợp lệ cắt **ba lớp cùng lúc**. Ở bậc 22% và 9.3%, $100 chi phí làm thuế giảm khoảng $39. Không phải $100. Mua một món không cần để 'write off' là tiêu $100 để tiết kiệm $39.",
+    "**Giá trị ẩn của home office.** Bản thân khoản trừ nhỏ: cách đơn giản là $5 mỗi square foot, tối đa 300, tức $1,500. Phần đáng tiền là nó biến nhà bạn thành **nơi kinh doanh chính**. Từ đó, dặm từ nhà tới khách không còn là commute mà là dặm kinh doanh.",
+    "Người mất khoản trừ khi bị audit thường không phải vì bịa, mà vì **ghi lại sau**. IRS chấp nhận sổ ghi theo tuần là kịp thời. Cuốn sổ viết một mạch vào tháng 4 trông đúng như một cuốn sổ viết một mạch vào tháng 4."
+  ],
+  "visual": {
+    "type": "stack",
+    "title": "$100 chi phí hợp lệ làm được gì (bậc 22% + 9.3%, có QBI, 2026)",
+    "unit": "$",
+    "parts": [
+      {
+        "label": "Giảm SE tax",
+        "value": 14.13,
+        "tone": "a"
+      },
+      {
+        "label": "Giảm thuế liên bang",
+        "value": 16.36,
+        "tone": "b"
+      },
+      {
+        "label": "Giảm thuế California",
+        "value": 8.64,
+        "tone": "c"
+      },
+      {
+        "label": "Bạn vẫn tự trả",
+        "value": 60.87,
+        "tone": "d"
+      }
+    ],
+    "note": "Phần liên bang chỉ còn 16.36 vì chi phí cũng làm QBI deduction và khoản trừ nửa SE tax nhỏ đi."
+  },
+  "example": {
+    "title": "Schedule C của Quân, năm thuế 2026",
+    "body": [
+      "Quân có việc W-2, vợ và một con nhỏ, làm thêm 1099 thu $42,000. Anh chạy 3,000 dặm nửa đầu năm và 2,500 dặm nửa cuối. Năm 2026 IRS đổi giá giữa chừng: 72.5¢ tới 30/6, 76¢ từ 1/7. Tiền xe là $2,175 + $1,900 = $4,075.",
+      "Phòng làm việc 150 square feet: $750. Phần mềm $600. Ăn với khách $480, chỉ trừ một nửa là $240. Lời ròng: **$36,335**. SE tax: $5,134.",
+      "Thứ giữ hồ sơ này đứng vững: sổ dặm ghi mỗi tối Chủ nhật, ảnh góc phòng chỉ có bàn làm việc, và tên khách viết ngay trên hoá đơn nhà hàng."
+    ]
+  },
+  "steps": [
+    "Mở một tài khoản ngân hàng và một thẻ chỉ dùng cho việc kinh doanh. Đây là bộ sổ sách rẻ nhất.",
+    "Xe của bạn: muốn dùng standard mileage thì phải chọn nó ngay năm đầu đưa xe vào việc kinh doanh. Những năm sau vẫn đổi được sang chi phí thật.",
+    "Mỗi Chủ nhật 5 phút: ngày, nơi đến, mục đích, số dặm. Ghi số odometer ngày 1/1 và 31/12.",
+    "Chọn một khu vực chỉ dùng cho công việc, đều đặn. Đo, chụp ảnh có ngày.",
+    "Hoá đơn ăn uống: viết tên khách và chuyện đã bàn, trừ 50%.",
+    "Để riêng khoảng 30% mỗi khoản tiền về. Đó là tiền của IRS và FTB đang nằm nhờ."
+  ],
+  "twist": [
+    {
+      "when": "Bạn chỉ có W-2 và làm ở nhà",
+      "do": "Không có khoản home office nào ở tờ liên bang, dù công ty yêu cầu làm ở nhà. California còn cho itemize chi phí nhân viên chưa được hoàn, phần vượt 2% federal AGI. Xin công ty hoàn tiền thường đáng hơn."
+    },
+    {
+      "when": "Khách trả dưới $2,000 và không gửi 1099-NEC",
+      "do": "Ngưỡng gửi 1099-NEC cho tiền trả trong 2026 đã lên $2,000. Ngưỡng đó dành cho người trả. Bạn vẫn phải khai từng đồng."
+    },
+    {
+      "when": "Lỗ mấy năm liền",
+      "do": "IRS sẽ hỏi đây là kinh doanh hay thú vui. Giữ bằng chứng bạn làm như người muốn lời: tài khoản riêng, sổ sách, thay đổi cách làm khi lỗ."
+    }
+  ],
+  "line": "Khoản trừ có thật mà thiếu giấy thì mất tiền. Khoản trừ không có thật mà vẫn khai thì có thể bị phạt gian lận 75% phần thuế thiếu, và với tờ khai gian lận thì IRS không bị giới hạn thời gian.",
+  "evidence": {
+    "strength": "strong",
+    "finding": "IRS Topic 554 đặt ngưỡng $400 và công thức 92.35%. Publication 463 cho trừ quãng đường từ home office đủ chuẩn làm nơi kinh doanh chính tới nơi làm việc khác trong cùng nghề; không có văn phòng nào thì chặng tới khách đầu tiên là commute.",
+    "limits": "Tỷ lệ 39% là ví dụ cho một mức thu nhập cụ thể, dưới trần Social Security và có QBI. Publication 463 và 587 đọc là bản năm 2025.",
+    "sources": [
+      {
+        "title": "IRS Topic 554: Self-employment tax",
+        "url": "https://www.irs.gov/taxtopics/tc554",
+        "year": 2026
+      },
+      {
+        "title": "IRS: Standard mileage rates (72.5¢ và 76¢ năm 2026)",
+        "url": "https://www.irs.gov/tax-professionals/standard-mileage-rates",
+        "year": 2026
+      },
+      {
+        "title": "IRS Publication 463: Travel, Gift, and Car Expenses",
+        "url": "https://www.irs.gov/pub/irs-pdf/p463.pdf",
+        "year": 2025
+      },
+      {
+        "title": "IRS Topic 509: Business use of home",
+        "url": "https://www.irs.gov/taxtopics/tc509",
+        "year": 2026
+      },
+      {
+        "title": "IRS Publication 587: Business Use of Your Home",
+        "url": "https://www.irs.gov/pub/irs-pdf/p587.pdf",
+        "year": 2025
+      },
+      {
+        "title": "IRS: Am I required to file a Form 1099",
+        "url": "https://www.irs.gov/businesses/small-businesses-self-employed/am-i-required-to-file-a-form-1099-or-other-information-return",
+        "year": 2026
+      },
+      {
+        "title": "FTB: Deductions (chi phí nhân viên ở CA)",
+        "url": "https://www.ftb.ca.gov/file/personal/deductions/index.html",
+        "year": 2026
+      },
+      {
+        "title": "IRS Publication 17: penalties",
+        "url": "https://www.irs.gov/pub/irs-pdf/p17.pdf",
+        "year": 2025
+      },
+      {
+        "title": "IRS Topic 305: Recordkeeping",
+        "url": "https://www.irs.gov/taxtopics/tc305",
+        "year": 2026
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "calc",
+      "title": "Điền Schedule C của Quân",
+      "hint": "Tách dặm theo hai giá, và ăn uống chỉ một nửa.",
+      "q": "Năm thuế 2026. Tính từng dòng.",
+      "data": [
+        [
+          "Gross receipts (dòng 1)",
+          "$42,000"
+        ],
+        [
+          "Dặm 1/1–30/6, giá 72.5¢",
+          "3,000"
+        ],
+        [
+          "Dặm 1/7–31/12, giá 76¢",
+          "2,500"
+        ],
+        [
+          "Home office, $5/sq ft",
+          "150 sq ft"
+        ],
+        [
+          "Phần mềm",
+          "$600"
+        ],
+        [
+          "Ăn với khách (trước khi cắt 50%)",
+          "$480"
+        ],
+        [
+          "SE tax",
+          "lời ròng × 92.35% × 15.3%"
+        ]
+      ],
+      "fields": [
+        {
+          "label": "Dòng 9: Car expenses",
+          "unit": "$",
+          "answer": 4075,
+          "tol": 1
+        },
+        {
+          "label": "Dòng 24b: Meals được trừ",
+          "unit": "$",
+          "answer": 240,
+          "tol": 1
+        },
+        {
+          "label": "Dòng 30: Home office",
+          "unit": "$",
+          "answer": 750,
+          "tol": 1
+        },
+        {
+          "label": "Dòng 31: Net profit",
+          "unit": "$",
+          "answer": 36335,
+          "tol": 2
+        },
+        {
+          "label": "Schedule SE: SE tax",
+          "unit": "$",
+          "answer": 5134,
+          "tol": 3
+        },
+        {
+          "label": "Khoản trừ nửa SE tax",
+          "unit": "$",
+          "answer": 2567,
+          "tol": 2
+        }
+      ],
+      "solution": [
+        "3,000 × 0.725 = 2,175. 2,500 × 0.76 = 1,900. Tổng $4,075.",
+        "480 × 50% = $240.",
+        "150 × 5 = $750.",
+        "42,000 − 4,075 − 240 − 750 − 600 = $36,335.",
+        "36,335 × 0.9235 ≈ 33,555. × 0.153 ≈ $5,134.",
+        "Một nửa là $2,567, trừ ở Schedule 1 trước AGI."
+      ],
+      "meaning": "$5,134 này chưa phải thuế thu nhập. Nó là lý do năm 1099 đầu tiên thường kết thúc bằng một hoá đơn bất ngờ vào tháng 4."
+    },
+    {
+      "id": "e2",
+      "type": "sort",
+      "title": "Trừ hết, trừ một phần, hay không",
+      "hint": "Hỏi: đây là chi phí của việc kinh doanh hay của cuộc sống?",
+      "q": "Bạn làm 1099 môi giới, có home office đủ chuẩn, dùng standard mileage. Xếp các khoản năm 2026.",
+      "buckets": [
+        "Trừ hết",
+        "Trừ một phần",
+        "Không trừ được"
+      ],
+      "items": [
+        {
+          "t": "Tiền xăng, khi đã dùng standard mileage",
+          "b": 2,
+          "why": "Giá mỗi dặm đã gồm xăng, bảo hiểm, sửa xe. Trừ thêm là trừ hai lần."
+        },
+        {
+          "t": "Bữa trưa bàn hồ sơ với khách",
+          "b": 1,
+          "why": "Ăn uống kinh doanh được trừ 50%."
+        },
+        {
+          "t": "Phí đậu xe khi tới gặp khách",
+          "b": 0,
+          "why": "Đậu xe và phí cầu đường cho việc kinh doanh được trừ thêm ngoài standard mileage."
+        },
+        {
+          "t": "Quà cuối năm $80 cho một khách",
+          "b": 1,
+          "why": "Quà kinh doanh trừ tối đa $25 mỗi người mỗi năm."
+        },
+        {
+          "t": "Hoá đơn điện thoại dùng chung việc và nhà",
+          "b": 1,
+          "why": "Chỉ phần dùng cho công việc. Giữ lại cách tính phần trăm."
+        },
+        {
+          "t": "Phần mềm quản lý khách hàng trả hàng tháng",
+          "b": 0,
+          "why": "Chi phí thường và cần thiết của nghề."
+        },
+        {
+          "t": "Khai cả phòng ngủ của con vì có bàn làm việc ở góc",
+          "b": 2,
+          "why": "Vướng luật dùng riêng. Chỉ phần diện tích dùng riêng cho công việc mới tính được."
+        }
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "spot",
+      "title": "Bốn chỗ yếu của cuốn sổ dặm",
+      "hint": "Hỏi mỗi dòng: tới đâu, để làm gì, ghi lúc nào?",
+      "q": "Đây là ghi chú gửi cho auditor. Người này không có home office và cũng không có văn phòng. Bấm vào 4 chỗ yếu.",
+      "parts": [
+        {
+          "t": "Sổ dặm 2026. Odometer 1/1: 41,220. Odometer 31/12: 52,870. "
+        },
+        {
+          "t": "Sổ này tôi lập lại vào tháng 4/2027 theo trí nhớ. ",
+          "hit": true,
+          "why": "Mất tính kịp thời. Bằng chứng ghi gần thời điểm xảy ra mới có sức nặng."
+        },
+        {
+          "t": "3/3: từ khách Lâm tới văn phòng luật sư ở Irvine gặp khách Trần, ký hồ sơ, 18 dặm. "
+        },
+        {
+          "t": "4/3: đi công việc, 60 dặm. ",
+          "hit": true,
+          "why": "Không có nơi đến và mục đích, nên không chứng minh được gì."
+        },
+        {
+          "t": "5/3: từ văn phòng luật sư qua ngân hàng nộp hồ sơ khách Trần, 7 dặm. "
+        },
+        {
+          "t": "6/3: từ nhà tới khách đầu tiên trong ngày, 22 dặm. ",
+          "hit": true,
+          "why": "Không có home office thì chặng này là commute, không trừ được."
+        },
+        {
+          "t": "Các tháng còn lại, mỗi tháng đúng 500 dặm. ",
+          "hit": true,
+          "why": "Số tròn và giống nhau là dấu hiệu ước lượng."
+        },
+        {
+          "t": "Đính kèm lịch hẹn Google Calendar cả năm."
+        }
+      ],
+      "why": "Sổ yếu vẫn có thể cứu một phần: lịch hẹn và email giúp dựng lại. Nhưng gọi đúng tên nó là bản dựng lại, đừng trình như sổ gốc."
+    },
+    {
+      "id": "e4",
+      "type": "dialogue",
+      "title": "Auditor nói: 'Show me'",
+      "hint": "Trả lời đúng câu được hỏi, bằng giấy tờ.",
+      "scene": "Audit tại văn phòng IRS cho Schedule C năm 2026. Bạn khai $4,075 tiền xe và $750 home office. Sổ dặm thiếu tháng 8.",
+      "them": "Ms. Reyes, IRS examiner",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "say": "I'd like to start with the car expenses on line 9. How did you arrive at $4,075?",
+          "options": [
+            {
+              "t": "I drive for work almost every day, to clients, suppliers, the bank. If anything, I claimed too little.",
+              "pts": 0,
+              "react": "Không có con số nào, lại còn gợi ý rằng bạn ước lượng.",
+              "next": "n2b"
+            },
+            {
+              "t": "Standard mileage: 3,000 miles at 72.5 cents through June, 2,500 at 76 cents after. Here is the log with both odometer readings.",
+              "pts": 3,
+              "react": "Phép tính, hai mức giá đúng của 2026, và giấy tờ. Cô ấy đối chiếu được ngay.",
+              "next": "n2a"
+            },
+            {
+              "t": "My preparer worked it out. I gave her my miles, and she applied the 2026 rates. I can ask her for the breakdown and call you tomorrow.",
+              "pts": 1,
+              "react": "Có thể đúng, nhưng chữ ký trên tờ khai là của bạn. Câu hỏi còn nguyên.",
+              "next": "n2b"
+            }
+          ]
+        },
+        "n2a": {
+          "say": "The log looks good, but I don't see any entries for August.",
+          "options": [
+            {
+              "t": "I missed August. I can rebuild it from my calendar and client emails, and label it as a reconstruction. Would that work?",
+              "pts": 3,
+              "react": "Nhận lỗ hổng, đưa cách vá, gọi đúng tên. Uy tín của mười một tháng kia được giữ.",
+              "next": "n3"
+            },
+            {
+              "t": "August looks just like July: same clients, same routes. Could you use the July total for both months?",
+              "pts": 1,
+              "react": "Ước lượng không có gì chống lưng. Có thể mất cả tháng.",
+              "next": "n3"
+            },
+            {
+              "t": "That's odd. I logged every trip that month, 31 days with no gaps, so the app must have deleted it.",
+              "pts": 0,
+              "react": "Nếu không đúng sự thật, đây là lúc hồ sơ chuyển từ thiếu giấy sang thiếu trung thực.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n2b": {
+          "say": "I'll need something in writing. Do you have a mileage log or any records from the time?",
+          "options": [
+            {
+              "t": "Yes. A weekly log, plus calendar entries that match. August is missing, and I'll reconstruct it from emails.",
+              "pts": 3,
+              "react": "Quay lại đường chính: giấy tờ trước, lỗ hổng nói trước khi bị hỏi.",
+              "next": "n3"
+            },
+            {
+              "t": "Could we settle on half? That's about $2,000, and I know I drove at least that much for work.",
+              "pts": 0,
+              "react": "Bạn vừa mặc cả như thể con số được bịa ra.",
+              "next": "n3"
+            },
+            {
+              "t": "I should have something at home, receipts or maybe a calendar. I'll go through my files and get back to you.",
+              "pts": 1,
+              "react": "Không sai, nhưng hẹn một ngày cụ thể thì chuyên nghiệp hơn.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "say": "Now the home office. Is that space used for anything else?",
+          "options": [
+            {
+              "t": "It's 150 square feet, mostly for work. The kids do homework there maybe twice a week, but I'm in there every day.",
+              "pts": 0,
+              "react": "'Mostly' làm hỏng điều kiện dùng riêng. Nếu đó là sự thật thì khoản này không nên được khai ngay từ đầu.",
+              "next": "end"
+            },
+            {
+              "t": "The part I claimed is used only for work, and nothing else is kept there. Here are the measurements and a dated photo.",
+              "pts": 3,
+              "react": "Bạn trả lời đúng điều luật hỏi: phần diện tích riêng, có bằng chứng.",
+              "next": "end"
+            },
+            {
+              "t": "No, it's just my office.",
+              "pts": 2,
+              "react": "Ngắn và đúng. Thêm số đo và ảnh thì đóng được câu hỏi luôn.",
+              "next": "end"
+            }
+          ]
+        }
+      },
+      "debrief": "Auditor không chấm bạn có đáng tin không, họ chấm giấy tờ có đủ không. Số trước, giấy sau, lỗ hổng thì nói sớm và gọi đúng tên. Các câu mẫu chỉ dùng khi chúng là sự thật của bạn."
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "title": "Mua laptop cuối năm để 'write off'?",
+      "hint": "Tính số tiền thật sự ra khỏi túi sau thuế.",
+      "q": "Ngày 28/12, bạn có thu nhập 1099 khá, marginal gộp khoảng 39%. Bạn bè khuyên mua laptop $2,000 'vì được trừ thuế'. Laptop cũ vẫn chạy tốt. Nên nghĩ thế nào?",
+      "options": [
+        {
+          "t": "Mua, vì đằng nào số tiền đó cũng về tay IRS",
+          "ok": false,
+          "why": "Chỉ khoảng $780 là tiền thuế. $1,220 còn lại là tiền của bạn."
+        },
+        {
+          "t": "Mua, miễn là trả bằng thẻ của doanh nghiệp",
+          "ok": false,
+          "why": "Thẻ nào trả cũng vậy. Câu hỏi là bạn có cần nó không."
+        },
+        {
+          "t": "Không mua gì lớn cuối năm, vì khoản trừ lớn dễ bị audit",
+          "ok": false,
+          "why": "Mua thứ thật sự cần vào tháng 12 là bình thường."
+        },
+        {
+          "t": "Chỉ mua nếu đằng nào cũng cần trong vài tháng tới",
+          "ok": true,
+          "why": "Nếu sắp cần, mua trước 31/12 là kéo khoản trừ sớm một năm. Nếu không cần, bạn vừa mất khoảng $1,220 thật."
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "c1",
+      "q": "Vì sao home office nhỏ lại có thể đáng giá hơn $1,500?",
+      "a": "Nó biến nhà thành nơi kinh doanh chính, nên dặm từ nhà tới khách được trừ thay vì là commute."
+    },
+    {
+      "id": "c2",
+      "q": "SE tax tính trên gì, bắt đầu từ bao nhiêu?",
+      "a": "15.3% trên 92.35% lời ròng, từ $400 trở lên. Một nửa được trừ trước AGI."
+    },
+    {
+      "id": "c3",
+      "q": "Ở mức gộp 39%, $1,000 chi phí kinh doanh tốn bạn thật bao nhiêu?",
+      "a": "Khoảng $610. Khoản trừ giảm thu nhập chịu thuế, không hoàn tiền mua."
+    }
+  ],
+  "mission": {
+    "do": "Tối nay chụp số odometer và lưu kèm ngày. Đầu năm là lúc tốt nhất để bắt đầu cuốn sổ dặm.",
+    "report": "Số odometer là bao nhiêu, và bạn sẽ ghi sổ vào ngày nào mỗi tuần?"
+  },
+  "changelog": [
+    {
+      "v": 1,
+      "date": "2026-12-31",
+      "note": "Bản đầu."
+    },
+    {
+      "date": "2026-12-31",
+      "note": "Viết lại phần mở bài."
+    },
+    {
+      "v": 3,
+      "date": "2026-12-31",
+      "note": "Viết lại câu nhiễu cho dài và hợp lý ngang câu hay, để không đoán được theo độ dài."
+    },
+    {
+      "v": 4,
+      "date": "2026-12-31",
+      "note": "Câu dở viết như lời người khá rành, để không đoán được theo hình thức."
+    }
+  ]
+}

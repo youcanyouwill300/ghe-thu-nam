@@ -1,0 +1,546 @@
+{
+  "id": "sales-13-loi-moi-lam-viec",
+  "subject": "sales",
+  "order": 13,
+  "module": "Thế trận nâng cao",
+  "title": "Lương mới: họ không được hỏi, bạn đừng tự khai",
+  "minutes": 16,
+  "version": 4,
+  "verified": "2026-12-31",
+  "added": "2026-12-31",
+  "expires": "2027-12-31",
+  "hook": "Giả sử Thảo, 38 tuổi, nghe recruiter hỏi: \"What are you hoping to make?\" Chị đáp: \"I'm at 92 now, so anything around 100 would be great.\" Lời mời tới: $104,000. Chị mừng, vì hơn cả số mình xin. Tin tuyển người ghi $104,000 tới $138,000. California cấm họ hỏi lương cũ. Họ đâu có hỏi. Thảo tự nói.",
+  "outcome": "Sau bài này bạn làm được: trả lời câu hỏi lương mà không lộ lương cũ, so hai chỗ làm bằng tiền cả năm, và xin thêm một lần, cả gói, có lý do.",
+  "idea": [
+    "Ở California, chủ và recruiter thường không được hỏi lương hay phúc lợi cũ của bạn. Nhưng họ **được hỏi bạn muốn bao nhiêu**. Và nếu bạn tự nói lương cũ khi không ai hỏi, luật cho họ dùng số đó để định lương bạn. Cái khiên có thật. Người bỏ nó xuống thường là bạn.",
+    "Vậy lấy gì làm thước? Lấy **khung lương của việc này**. Công ty từ 15 người phải ghi khung trong tin tuyển. Không thấy thì bạn hỏi, và họ phải đưa. Khung đó là mức họ thật lòng dự tính trả **lúc nhận người**, không phải đích sau mười năm. Nửa trên là chỗ xin được, nếu bạn chỉ ra mình đã làm phần khó nhất của việc.",
+    "Sợ xin thêm thì mất việc? Trong một khảo sát, người tuyển kể đã đưa trung bình 26.9 lời mời trong đời, và 1.73 lời bị rút sau khi ứng viên thương lượng. Có xảy ra, và ít hơn ứng viên tưởng.",
+    "Từ 35 tuổi, lương chỉ là một dòng. Bảo hiểm cả nhà, thưởng sắp lãnh, phần chủ góp quỹ hưu có thể nuốt hết khoản tăng. Nên **cộng cả gói trước, rồi xin một lần cho cả gói**. Xin nhỏ giọt bốn lần thì lần nào cũng như đòi thêm."
+  ],
+  "visual": {
+    "type": "range",
+    "title": "Cùng một tin tuyển, hai chỗ đứng",
+    "unit": "$",
+    "min": 90000,
+    "max": 145000,
+    "spans": [
+      {
+        "label": "Khung trong tin tuyển",
+        "from": 104000,
+        "to": 138000,
+        "tone": "a"
+      },
+      {
+        "label": "Nửa trên: xin được nếu có bằng chứng",
+        "from": 121000,
+        "to": 138000,
+        "tone": "b"
+      }
+    ],
+    "marks": [
+      {
+        "label": "Lời mời",
+        "at": 104000
+      },
+      {
+        "label": "Số có lý do",
+        "at": 129000
+      }
+    ],
+    "note": "Nói $92,000 ra thì cả cuộc nói chuyện xoay quanh $92,000. Không nói thì nó xoay quanh cái khung."
+  },
+  "example": {
+    "title": "Thảo làm lại cuộc gọi đó",
+    "body": [
+      "Vẫn câu hỏi ấy. Lần này Thảo kéo cuộc nói chuyện về cái khung. Khi bị hỏi thẳng lương cũ, chị không bắt lỗi ai, chỉ bước qua."
+    ],
+    "script": [
+      {
+        "who": "Recruiter",
+        "say": "What are you hoping to make?"
+      },
+      {
+        "who": "Thảo",
+        "say": "The posting says 104 to 138. I've opened two branches from scratch, so I'm looking at the upper half. (Tôi đã mở hai chi nhánh từ số không, nên tôi nhắm nửa trên.)"
+      },
+      {
+        "who": "Recruiter",
+        "say": "Okay. And what are you making now?"
+      },
+      {
+        "who": "Thảo",
+        "say": "I'd rather stick to this role. Is 129 workable for someone who's done the opening twice? (Tôi muốn nói về việc này thôi. Người đã mở chi nhánh hai lần thì 129 ổn không?)"
+      }
+    ]
+  },
+  "steps": [
+    "Tìm khung lương trong tin tuyển. Không có thì viết: \"Could you share the pay scale for this role?\"",
+    "Cộng gói hiện tại một năm: lương, thưởng, phần chủ góp quỹ hưu, trừ tiền bảo hiểm bạn tự trả. Làm y vậy với gói mới. Ghi điểm dừng ra giấy, giữ cho riêng mình.",
+    "Chọn một con số trong nửa trên, đỡ bằng một việc bạn đã làm mà tin tuyển đang cần.",
+    "Chờ có lời mời rồi mới xin. Nói bạn muốn nhận, rồi xin một lần: lương, một hai món phụ, ngày bạn ký được.",
+    "Lương hết chỗ thì hỏi: \"What else can move?\" Thưởng ký, ngày bắt đầu, ngày làm ở nhà, hẹn xét lương sau sáu tháng.",
+    "Mọi thứ nằm trong thư mời, hai bên ký xong, rồi mới báo nghỉ chỗ cũ."
+  ],
+  "twist": [
+    {
+      "when": "Lương cũ của bạn đã cao hơn nửa khung",
+      "do": "Khai ra lúc này có thể có lợi: nó nói rằng số thấp sẽ không kéo được bạn. Khai thì khai đúng, và khai vì bạn chọn, không phải vì lỡ miệng."
+    },
+    {
+      "when": "Bạn không đổi chỗ, chỉ muốn tăng lương",
+      "do": "Bạn có quyền xin khung lương của chính vị trí mình đang giữ. Hỏi: \"Could you share the pay scale for my position?\" Rồi mới hẹn sếp."
+    },
+    {
+      "when": "Họ hỏi bạn tốt nghiệp năm nào",
+      "do": "Ở California, hỏi tuổi, ngày sinh hay năm tốt nghiệp lúc tuyển người thường là trái luật. Đáp vào điều họ cần: \"I have the degree. The recent work is what fits this role.\""
+    },
+    {
+      "when": "Công ty nhỏ, chủ tự phỏng vấn",
+      "do": "Dưới 15 người thì họ khỏi ghi khung trong tin, nhưng bạn hỏi thì vẫn phải đưa. Quỹ lương mỏng thì xin giờ giấc và một ngày xét lương ghi trong thư."
+    }
+  ],
+  "line": "Im về lương cũ là quyền của bạn. Khai láo lương cũ hay bịa một lời mời khác thì một cuộc gọi là đủ mất việc. Bài này là luật chung, không thay luật sư lao động khi bạn có tranh chấp.",
+  "evidence": {
+    "strength": "moderate",
+    "finding": "Phần luật lấy từ trang hỏi đáp của Labor Commissioner California, đề ngày 24/8/2026. Hart, Bear và Ren (2024), bảy nghiên cứu, 3,338 người: ứng viên ước nguy cơ mất lời mời vì thương lượng cao hơn phía tuyển người. Marks và Harold (2011), 149 người mới nhận việc: người có thương lượng tăng lương khởi điểm trung bình $5,000. Pew (2023): trong số người từng xin cao hơn, 28% được đúng số xin, 38% được thêm một phần, 35% không được thêm.",
+    "limits": "Ba bài báo khoa học chỉ đọc được tóm tắt. 26.9 và 1.73 là số người tuyển tự nhớ, tính trên mọi lời mời, không riêng những lời có thương lượng. Người chọn thương lượng có thể vốn đã khác người không, nên $5,000 không chắc là do thương lượng. Về lương cũ, bằng chứng còn trái chiều: một báo cáo hội nghị 2026 thấy người từ chối khai có lương cao hơn khoảng 1.5%, nhưng cũng dẫn nghiên cứu thấy khai ra làm lương trung bình tăng. Tôi chưa thấy nghiên cứu nào riêng cho người từ 35 tuổi.",
+    "sources": [
+      {
+        "title": "California Labor Commissioner: Equal Pay Act và luật minh bạch lương, hỏi đáp",
+        "url": "https://www.dir.ca.gov/dlse/california_equal_pay_act.htm",
+        "year": 2026
+      },
+      {
+        "title": "2 CCR 11079: câu hỏi trước khi tuyển và tuổi tác (Cornell LII)",
+        "url": "https://www.law.cornell.edu/regulations/california/2-CCR-11079",
+        "year": 2026
+      },
+      {
+        "title": "Hart, Bear & Ren: But what if I lose the offer? (tóm tắt)",
+        "url": "https://ideas.repec.org/a/eee/jobhdp/v181y2024ics0749597824000116.html",
+        "year": 2024
+      },
+      {
+        "title": "George Mason University: Scared to negotiate job offers? (số 26.9 và 1.73)",
+        "url": "https://business.gmu.edu/news/2024-07/scared-negotiate-job-offers-do-it-anyway-heres-why",
+        "year": 2024
+      },
+      {
+        "title": "Marks & Harold: Who asks and who receives in salary negotiation (tóm tắt)",
+        "url": "https://doi.org/10.1002/job.671",
+        "year": 2011
+      },
+      {
+        "title": "Pew Research Center: When negotiating starting salaries",
+        "url": "https://www.pewresearch.org/short-reads/2023/04/05/when-negotiating-starting-salaries-most-us-women-and-men-dont-ask-for-higher-pay/",
+        "year": 2023
+      },
+      {
+        "title": "It Pays to Refuse: từ chối khai lương cũ (báo cáo hội nghị, tóm tắt)",
+        "url": "https://doi.org/10.5465/amproc.2026.256bp",
+        "year": 2026
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "spot",
+      "title": "Phúc tự mất $14,000 trong một email",
+      "hint": "Có một chỗ không nhắc lương cũ mà vẫn tính ngược ra được.",
+      "q": "Phúc, 41 tuổi, quản lý kho, trả lời một lời mời. Email lịch sự, và có bốn chỗ Phúc tự đánh mất thế. Tìm đủ bốn.",
+      "parts": [
+        {
+          "t": "Hi Dana, thank you for the offer. I'd like to take this job. "
+        },
+        {
+          "t": "The posting lists $96,000 to $124,000, and the offer is $101,000. "
+        },
+        {
+          "t": "That's only 6% above what I make now, ",
+          "hit": true,
+          "why": "Lộ lương cũ mà không hay. $101,000 chia 1.06 ra khoảng $95,300. Dana không hỏi, và luật cho cô dùng số Phúc tự đưa."
+        },
+        {
+          "t": "and with two kids in daycare I really need more. ",
+          "hit": true,
+          "why": "Lý do của Phúc, không phải của công ty. Dana có thể thương, nhưng cô không mang câu này đi xin sếp duyệt được."
+        },
+        {
+          "t": "At my last site I cut late shipments from 9% to 3% in one year. "
+        },
+        {
+          "t": "Could you do $115,000, or even $108,000? ",
+          "hit": true,
+          "why": "Tự trả giá ngay trong một câu. $115,000 chỉ sống được vài chữ, Dana sẽ bắt đầu từ $108,000."
+        },
+        {
+          "t": "I'd also like to start on March 22. "
+        },
+        {
+          "t": "If that works, I can sign by Friday. "
+        },
+        {
+          "t": "If not, I'll take the original offer.",
+          "hit": true,
+          "why": "Phúc báo trước rằng nói \"không\" chẳng mất gì. Dana chỉ việc chọn cách rẻ nhất, là $101,000."
+        }
+      ],
+      "why": "Bỏ bốn chỗ đó, email còn lại rất mạnh: muốn nhận việc, có khung, có bằng chứng 9% xuống 3%, một con số $115,000, và ngày ký. Phúc không thiếu lý lẽ. Phúc nói dư."
+    },
+    {
+      "id": "e2",
+      "type": "sort",
+      "title": "Ai được hỏi, ai phải trả lời",
+      "hint": "Quá khứ của bạn và mong muốn của bạn là hai chuyện khác nhau.",
+      "q": "Công ty tư nhân ở California. Xếp từng câu hỏi vào đúng chỗ theo luật.",
+      "buckets": [
+        "Họ không được hỏi bạn",
+        "Họ được hỏi bạn",
+        "Bạn hỏi, họ phải đưa",
+        "Bạn hỏi, họ khỏi đưa"
+      ],
+      "items": [
+        {
+          "t": "\"What salary are you looking for?\"",
+          "b": 1,
+          "why": "Hỏi mức bạn mong cho việc mới thì hợp pháp. Đây là câu dễ làm bạn buột miệng khai lương cũ nhất."
+        },
+        {
+          "t": "\"How big was your bonus last year?\"",
+          "b": 0,
+          "why": "Luật tính cả phúc lợi và tiền thưởng cũ, không riêng lương. Có ngoại lệ cho lương đã công khai theo luật, như lương công chức."
+        },
+        {
+          "t": "Bạn đang xin việc: \"What's the pay scale for this role?\"",
+          "b": 2,
+          "why": "Ứng viên hỏi hợp lý thì họ phải đưa, dù công ty có mấy người."
+        },
+        {
+          "t": "HR gọi chỗ làm cũ hỏi bạn từng lãnh bao nhiêu",
+          "b": 0,
+          "why": "Đi vòng vẫn là tìm lương cũ của ứng viên. Luật cấm cả việc hỏi qua người khác."
+        },
+        {
+          "t": "Bạn đang làm ở đó: \"What's the pay scale for my position?\"",
+          "b": 2,
+          "why": "Nhân viên hỏi khung lương của vị trí mình đang giữ thì chủ phải đưa. Ít ai biết quyền này."
+        },
+        {
+          "t": "Bạn đang làm ở đó: \"How much does Kevin make?\"",
+          "b": 3,
+          "why": "Bạn được hỏi và họ không được trả đũa. Nhưng không luật nào buộc họ nói lương của một người cụ thể."
+        },
+        {
+          "t": "\"What would make you leave your current job?\"",
+          "b": 1,
+          "why": "Hợp pháp, và là cái bẫy êm. Đáp bằng việc bạn muốn làm, đừng đáp bằng số bạn đang lãnh."
+        }
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "calc",
+      "title": "Tăng $10,000 mà nghèo đi",
+      "hint": "Phần trăm nhân với lương của chính chỗ đó. Bảo hiểm là tiền mỗi tháng.",
+      "q": "Giả sử bạn đang lãnh $118,000 và được mời $128,000. Nhà bốn người, dùng bảo hiểm của chủ. So hai gói trong một năm, trước thuế.",
+      "data": [
+        [
+          "Lương gốc: cũ / mới",
+          "$118,000 / $128,000"
+        ],
+        [
+          "Thưởng mỗi năm: cũ / mới",
+          "10% lương / không có"
+        ],
+        [
+          "Chủ góp quỹ hưu: cũ / mới",
+          "5% lương / 3% lương"
+        ],
+        [
+          "Bảo hiểm cả nhà, bạn trả mỗi tháng: cũ / mới",
+          "$310 / $890"
+        ]
+      ],
+      "fields": [
+        {
+          "label": "Gói cũ, cả năm",
+          "unit": "$",
+          "answer": 131980,
+          "tol": 5
+        },
+        {
+          "label": "Gói mới, cả năm",
+          "unit": "$",
+          "answer": 121160,
+          "tol": 5
+        },
+        {
+          "label": "Lương gốc mới phải là bao nhiêu để hai gói bằng nhau",
+          "unit": "$",
+          "answer": 138505,
+          "tol": 60
+        }
+      ],
+      "solution": [
+        "Gói cũ: 118,000 + 11,800 thưởng + 5,900 quỹ hưu − 310 × 12 = 131,980.",
+        "Gói mới: 128,000 + 3,840 quỹ hưu − 890 × 12 = 121,160. Thấp hơn $10,820.",
+        "Để huề: lương × 1.03 − 10,680 = 131,980. Lương = 142,660 / 1.03 ≈ $138,505."
+      ],
+      "meaning": "Khoản \"tăng\" $10,000 thật ra là bớt $10,820. Con số $138,505 để bạn biết điểm dừng, không phải để đọc cho họ nghe: đọc ra là tự khai gói cũ. Muốn nhắc bảo hiểm thì nói về gói của họ: \"Your family premium is $890 a month. Can the base reflect that?\""
+    },
+    {
+      "id": "e4",
+      "type": "write",
+      "title": "Email xin thêm, một lần cho cả gói",
+      "hint": "Dò lại bài của bạn: có phần trăm nào tính ngược ra lương cũ không?",
+      "q": "Viết email trả lời một lời mời, bằng tiếng Anh, dưới 100 chữ. Có lời mời thật thì dùng. Chưa có thì dùng đề này: một credit union tuyển Loan Operations Lead, tin ghi $112,000 tới $144,000, họ mời $119,000. Việc cần nhất là dẫn các đợt kiểm tra chi nhánh, và bạn đã dẫn hai đợt. Bạn muốn bắt đầu ngày 22 tháng 3.",
+      "voice": false,
+      "minWords": 45,
+      "rubric": [
+        {
+          "c": "Nói rõ muốn nhận việc trước khi xin",
+          "pts": 1
+        },
+        {
+          "c": "Đúng một con số lương, đặt trong khung của tin tuyển",
+          "pts": 3
+        },
+        {
+          "c": "Lý do là việc họ cần mà bạn đã làm, không phải hoàn cảnh của bạn",
+          "pts": 3
+        },
+        {
+          "c": "Không lộ lương cũ, kể cả qua phần trăm",
+          "pts": 2
+        },
+        {
+          "c": "Xin cả gói một lần và nói ngày bạn ký được",
+          "pts": 1
+        }
+      ],
+      "model": "Hi Rachel, thank you for the offer. I want this role. The posting lists $112,000 to $144,000, and what your team needs most, leading branch audits, is work I've already done twice. I'd like to ask for $134,000, one remote day a week, and a start date of March 22. With those in place, I can sign by Friday. Do you have ten minutes today? (Một con số, một bằng chứng, hai món phụ, một ngày ký. Không có chữ nào về lương cũ.)"
+    },
+    {
+      "id": "e5",
+      "type": "dialogue",
+      "title": "Rachel gọi lại",
+      "hint": "Mỗi lần cô đưa một con số, hỏi con số đó đứng trên cái gì.",
+      "scene": "Bạn vừa gửi email xin $134,000 cho việc có khung $112,000 tới $144,000. Lời mời đang là $119,000. Điểm dừng của bạn, chỉ mình bạn biết: $126,000. Chỗ cũ trả thưởng ngày 15 tháng 3. Bạn không có lời mời nào khác.",
+      "them": "Rachel, recruiter của credit union",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "say": "Thanks for the email! Before I take 134 to the hiring manager, what are you making now?",
+          "options": [
+            {
+              "t": "I'm at 98 right now. Honestly, I've been underpaid there for a couple of years. Does that change anything?",
+              "pts": 0,
+              "react": "(Tôi đang lãnh 98, bị trả thấp lâu rồi.) Phần than thở bay mất, số 98 ở lại. Từ đây mọi con số sẽ được so với nó.",
+              "next": "n2b"
+            },
+            {
+              "t": "I'd rather stick to this role. My number comes from the range and the audits I've already led.",
+              "pts": 3,
+              "react": "(Tôi muốn nói về việc này thôi.) Không khai, không bắt lỗi, và đưa cho cô đúng câu cô cần để nói lại với sếp.",
+              "next": "n2a"
+            },
+            {
+              "t": "You can't legally ask me that in California. Do you want to rephrase the question?",
+              "pts": 1,
+              "react": "Đúng luật, sai ván. Rachel là người sắp đi xin tiền giùm bạn, và bạn vừa làm cô phải thủ.",
+              "next": "n2a"
+            }
+          ]
+        },
+        "n2a": {
+          "say": "Fair enough. 134 is a stretch, though. The manager was thinking around 122.",
+          "options": [
+            {
+              "t": "Okay, 122 works for me. I know you're doing what you can, and I don't want to make this difficult for anyone.",
+              "pts": 0,
+              "react": "Dưới điểm dừng $4,000, chỉ để cho êm. Cô nói sếp \"đang nghĩ\", chưa hề nói là hết.",
+              "next": "n3b"
+            },
+            {
+              "t": "Could we just meet in the middle, then? Something like 128 would be fine.",
+              "pts": 1,
+              "react": "Trên điểm dừng, nhưng bạn bỏ $6,000 trong một câu và chưa biết 122 từ đâu ra.",
+              "next": "n3"
+            },
+            {
+              "t": "What does 122 assume? If it's someone who still has to learn audits, I don't.",
+              "pts": 3,
+              "react": "(122 là tính cho người nào?) Bạn bắt con số đó phải đứng trên lý do. Nó đứng không vững.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n2b": {
+          "say": "Got it, 98. So 119 is already a 21% raise for you. That's pretty generous, right?",
+          "options": [
+            {
+              "t": "That number belongs to a different job. This one is posted at 112 to 144, with audits.",
+              "pts": 3,
+              "react": "(Số đó là của một việc khác.) Lỡ khai rồi vẫn gỡ được: trả 98 về chỗ cũ, kéo cái khung trở lại bàn.",
+              "next": "n3"
+            },
+            {
+              "t": "It is generous, and I appreciate it. If 134 is too much, could we still get a little closer to it?",
+              "pts": 1,
+              "react": "Lịch sự, nhưng bạn vừa đồng ý lấy 98 làm thước. \"A little closer\" thì cô thêm chút đỉnh là xong.",
+              "next": "n3"
+            },
+            {
+              "t": "When you put it that way, sure. Could you maybe round it up to 120 for me?",
+              "pts": 0,
+              "react": "Cô đổi thước, bạn đi theo. Bạn vừa đổi một lời xin $15,000 lấy $1,000.",
+              "next": "n3b"
+            }
+          ]
+        },
+        "n3": {
+          "say": "Okay, I talked to her. I can get you 127. That's the ceiling on base.",
+          "options": [
+            {
+              "t": "127 is more than I need, so let's do it. Can you send the paperwork today?",
+              "pts": 1,
+              "react": "Trên điểm dừng thật. Nhưng bạn khai là còn dư, và quên hẳn ngày bắt đầu.",
+              "next": "n4b"
+            },
+            {
+              "t": "If base stops at 127, can you add a 6,000 sign-on and a March 22 start? I'd sign Friday.",
+              "pts": 3,
+              "react": "(Lương dừng ở 127 thì thêm thưởng ký và ngày bắt đầu nhé?) Nhận cái trần, đổi sang túi tiền khác, và trả lại cô một chữ ký.",
+              "next": "n4a"
+            },
+            {
+              "t": "I actually have another offer at 135, so you'd have to beat that one, I'm afraid.",
+              "pts": 0,
+              "react": "Lời mời đó không có thật. Cô chỉ cần nói \"send it over\" là bạn hết đường, và lòng tin đi trước cả số tiền.",
+              "next": "n4b"
+            }
+          ]
+        },
+        "n3b": {
+          "say": "Great, so we have a number. Anything else before I write it up?",
+          "options": [
+            {
+              "t": "No, that's everything. Thank you for all your help with this, Rachel. When will I get the letter?",
+              "pts": 0,
+              "react": "Cô mở cửa cho bạn sửa, bạn cảm ơn rồi khép lại. Con số dưới điểm dừng sắp thành chữ.",
+              "next": "end"
+            },
+            {
+              "t": "Yes. I agreed too quickly. With the audits in this role, the base has to be 127.",
+              "pts": 3,
+              "react": "(Tôi gật vội quá.) Rút lại hơi ngượng, nhưng chỉ ngượng một phút. Nhận sai, đưa lý do, đưa số trên điểm dừng.",
+              "next": "n4b"
+            },
+            {
+              "t": "Is there any chance of a sign-on bonus? 1,000, 2,000, anything at all would be nice.",
+              "pts": 1,
+              "react": "Biết đổi túi tiền là tốt. Nhưng \"anything at all\" thì cô cho bao nhiêu cũng xong, và lương vẫn dưới điểm dừng.",
+              "next": "end"
+            }
+          ]
+        },
+        "n4a": {
+          "say": "I can do 4,000 and March 22. You'd have to pay the 4,000 back if you leave within a year.",
+          "options": [
+            {
+              "t": "Perfect. 4,000 and March 22, it's a deal. I'll give notice this afternoon. Anything else you need?",
+              "pts": 1,
+              "react": "Mọi thứ mới là lời nói qua điện thoại. Báo nghỉ lúc này là bỏ cửa thoát trước khi có cửa vào.",
+              "next": "end"
+            },
+            {
+              "t": "Why would I pay back the 4,000? I'm the one leaving a job for this. Don't you trust me?",
+              "pts": 0,
+              "react": "Điều khoản trả lại đi kèm thưởng ký là chuyện hay gặp. Hỏi nó chạy ra sao thì được, giận nó thì mất $4,000.",
+              "next": "end"
+            },
+            {
+              "t": "That works. Please put all of it in the letter, payback terms too, and I'll sign Friday.",
+              "pts": 3,
+              "react": "(Ghi hết vào thư, cả điều khoản trả lại.) Lương, thưởng ký, ngày bắt đầu đều thành chữ trước khi bạn báo nghỉ chỗ cũ.",
+              "next": "end"
+            }
+          ]
+        },
+        "n4b": {
+          "say": "Well, 127 is what I can put in writing. Could you start February 22?",
+          "options": [
+            {
+              "t": "I'm committed here through March 15. Please put 127 and March 22 in the letter.",
+              "pts": 3,
+              "react": "(Tôi còn bận ở đây tới 15 tháng 3.) Giữ được khoản thưởng chỗ cũ mà không phải khai nó ra, và xin luôn bằng chữ.",
+              "next": "end"
+            },
+            {
+              "t": "February 22 works. I'll make it happen on my end. Can you send the letter today?",
+              "pts": 0,
+              "react": "Bạn vừa bỏ khoản thưởng ngày 15 tháng 3 để cho cô bốn tuần mà cô chỉ mới hỏi thử.",
+              "next": "end"
+            },
+            {
+              "t": "Can I sign first, and then we figure out the start date together later?",
+              "pts": 1,
+              "react": "Ký xong thì bạn hết quân bài. Ngày bắt đầu dễ xin nhất là lúc họ còn đang chờ chữ ký.",
+              "next": "end"
+            }
+          ]
+        }
+      },
+      "debrief": "Rachel đưa ra ba cái thước: lương cũ của bạn, ý của sếp, rồi cái trần. Mỗi lần, việc của bạn là kéo về cái khung và phần việc bạn đã làm. Khi lương dừng thật thì đổi sang túi khác. Người ở bên kia không phải đối thủ: cô cần một câu để nói lại với sếp, và bạn là người viết câu đó."
+    }
+  ],
+  "cards": [
+    {
+      "id": "c1",
+      "q": "Recruiter ở California hỏi: \"What are you making now?\" Bạn đáp gì mà không khai, không gây gổ?",
+      "a": "\"I'd rather stick to this role.\" Rồi quay về khung lương và một việc họ cần mà bạn đã làm."
+    },
+    {
+      "id": "c2",
+      "q": "\"That's only 5% above what I make now.\" Câu này hỏng ở đâu?",
+      "a": "Tính ngược ra lương cũ của bạn. Bạn tự khai thì ở California họ được dùng nó để định lương."
+    },
+    {
+      "id": "c3",
+      "q": "Lời mời cao hơn lương cũ $10,000. Cộng trừ gì trước khi mừng?",
+      "a": "Thưởng, phần chủ góp quỹ hưu, tiền bảo hiểm cả nhà bạn tự trả. So tổng cả năm, không so lương gốc."
+    },
+    {
+      "id": "c4",
+      "q": "Họ nói: \"That's the ceiling on base.\" Bước tiếp theo?",
+      "a": "Đổi túi tiền: thưởng ký, ngày bắt đầu, ngày làm ở nhà, hẹn xét lương. Kèm ngày bạn ký. Rồi xin tất cả bằng chữ."
+    }
+  ],
+  "mission": {
+    "do": "Dù chưa định đổi việc, hôm nay tìm một tin tuyển ở California cho đúng việc bạn đang làm, có ghi khung lương. Đặt lương gốc của bạn cạnh khung đó, rồi viết một câu bằng chứng đáng nửa trên.",
+    "report": "Bạn đang đứng ở đâu trong khung? Câu bằng chứng của bạn là gì (đừng ghi tên công ty hay số lương)?"
+  },
+  "changelog": [
+    {
+      "v": 1,
+      "date": "2026-12-31",
+      "note": "Bản đầu"
+    },
+    {
+      "v": 2,
+      "date": "2026-12-31",
+      "note": "Viết lại câu nhiễu cho dài và hợp lý ngang câu hay, để không đoán được theo độ dài."
+    },
+    {
+      "v": 3,
+      "date": "2026-12-31",
+      "note": "Thêm câu hỏi dở làm nhiễu, để không đoán được theo dấu hỏi."
+    },
+    {
+      "v": 4,
+      "date": "2026-12-31",
+      "note": "Câu dở viết như lời người khá nghề, để không đoán được theo hình thức."
+    }
+  ]
+}

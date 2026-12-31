@@ -1,0 +1,371 @@
+{
+  "id": "sales-01-batna",
+  "subject": "sales",
+  "order": 1,
+  "module": "Nền móng thế mạnh",
+  "title": "BATNA: quyền lực nằm ở cánh cửa thoát",
+  "minutes": 14,
+  "version": 3,
+  "verified": "2026-12-31",
+  "hook": "Hai người cùng ngồi xuống hỏi tăng lương, cùng năng lực, cùng câu chữ. Một người có thư mời làm việc trong túi. Sếp không hề biết lá thư đó tồn tại, vậy mà người này vẫn ra về với nhiều tiền hơn. Lá thư làm việc của nó trước khi ai kịp nói câu nào.",
+  "outcome": "Trước bất kỳ cuộc nói chuyện nào có thứ bạn muốn, bạn viết ra được trong 3 phút: cửa thoát của mình, điểm bỏ đi, và cửa thoát của người kia.",
+  "idea": [
+    "**BATNA** (Best Alternative To a Negotiated Agreement) là việc tốt nhất bạn sẽ làm nếu cuộc này không thành. Không phải điều bạn mơ, mà là điều bạn **thật sự làm được** vào sáng mai.",
+    "Từ BATNA bạn suy ra **điểm bỏ đi** (reservation point): mức tệ nhất vẫn còn hơn cửa thoát. Dưới mức đó thì đứng dậy, không cần tức giận, vì ngoài kia có thứ tốt hơn.",
+    "Người kia cũng có hai con số đó. Khoảng chồng nhau giữa hai điểm bỏ đi gọi là **ZOPA**. Có ZOPA thì chuyện còn lại là ai lấy được phần nào. Không có ZOPA thì nói hay đến mấy cũng chỉ ra một thoả thuận bạn sẽ hối hận.",
+    "Cú lật mà ít người để ý: **thế mạnh không đứng yên**. Bạn nâng nó bằng việc làm trước cuộc gặp, gọi thêm hai chỗ, hỏi thêm một báo giá, để dành ba tháng chi phí. Một giờ đi tìm cửa thoát thường đáng giá hơn một giờ tập nói."
+  ],
+  "visual": {
+    "type": "range",
+    "title": "Mua lại chiếc xe cũ: tiền nằm ở khoảng chồng nhau",
+    "unit": "$",
+    "min": 8000,
+    "max": 13000,
+    "spans": [
+      {
+        "label": "Người bán chịu bán (dealer trả $9,200)",
+        "from": 9200,
+        "to": 13000,
+        "tone": "a"
+      },
+      {
+        "label": "Bạn chịu mua (xe tương tự $10,800)",
+        "from": 8000,
+        "to": 10800,
+        "tone": "b"
+      }
+    ],
+    "marks": [
+      {
+        "label": "ZOPA giữa",
+        "at": 10000
+      }
+    ],
+    "note": "ZOPA từ $9,200 tới $10,800. Chốt ở $9,400 hay $10,700 đều là 'thành công', nhưng lệch nhau $1,300."
+  },
+  "example": {
+    "title": "Đàm phán hoa hồng với một công ty đối tác",
+    "body": [
+      "Giả sử bạn đang nhận $300 mỗi hồ sơ. Công ty A muốn giữ nguyên. Trước cuộc gặp bạn gọi công ty B và C: B trả $340 nhưng giải ngân chậm 30 ngày, C trả $320.",
+      "Cửa thoát thật của bạn là C ở $320, vì tiền chậm 30 ngày của B gây kẹt dòng tiền. Vậy điểm bỏ đi với A là khoảng $320. Bạn chưa cần khoe C. Bạn chỉ cần **biết** nó tồn tại, giọng nói của bạn đã khác."
+    ],
+    "script": [
+      {
+        "who": "Công ty A",
+        "say": "Mức $300 là chuẩn cho mọi đối tác rồi."
+      },
+      {
+        "who": "Bạn",
+        "say": "Mình hiểu. Với lượng hồ sơ quý này, mình đang xem lại nên dồn về đâu. Để mình ở lại với bên anh thì con số cần nhúc nhích."
+      },
+      {
+        "who": "Công ty A",
+        "say": "Nhúc nhích là bao nhiêu?"
+      },
+      {
+        "who": "Bạn",
+        "say": "$360 cho hồ sơ đủ giấy tờ ngay lần đầu. Bên anh đỡ một vòng xử lý, mình đỡ phải tính chuyện khác."
+      }
+    ]
+  },
+  "steps": [
+    "Viết ra 3 việc bạn sẽ làm nếu cuộc này đổ. Gạch bỏ cái bạn sẽ không thật sự làm.",
+    "Chọn cái tốt nhất còn lại, quy nó ra tiền hoặc thời gian. Đó là điểm bỏ đi.",
+    "Đoán BATNA của họ: nếu bạn đứng dậy, ngày mai họ phải làm gì, tốn bao nhiêu, mất bao lâu?",
+    "Dành 30 phút làm cửa thoát của bạn tốt lên trước khi bước vào.",
+    "Trong phòng: hỏi để biết cửa thoát của họ, đừng tự khai cửa thoát của mình khi nó yếu."
+  ],
+  "twist": [
+    {
+      "when": "Cửa thoát của bạn rất tệ",
+      "do": "Đừng nói dối là có. Chuyển câu chuyện sang chi phí của họ nếu không có bạn: thời gian tìm người, việc bị trễ. Và kéo dài lịch để kịp tạo thêm cửa."
+    },
+    {
+      "when": "Người kia có quyền lực hơn hẳn",
+      "do": "Họ có nhiều lựa chọn nhưng ít thời gian. Hãy là phương án làm họ đỡ phải suy nghĩ: sẵn giấy tờ, sẵn kế hoạch, bắt đầu được ngay."
+    },
+    {
+      "when": "Là bạn bè hoặc người nhà",
+      "do": "BATNA vẫn tồn tại, nhưng nói bằng giới hạn thay vì đe doạ: 'Cuối tuần này mình chỉ giúp được tới 3 giờ', chứ đừng 'không thì thôi'."
+    },
+    {
+      "when": "Người kia không chịu đàm phán",
+      "do": "'Giá này là giá chót' chỉ là một câu nói cho tới khi bạn đứng dậy. Hỏi: 'Nếu giá không đổi được thì điều gì đổi được?'"
+    }
+  ],
+  "line": "Nói mình có lựa chọn khác khi thật sự có là đàm phán. Bịa ra một offer không tồn tại là nói dối về dữ kiện: bị hỏi 'cho xem' là mất trắng uy tín, và trong hợp đồng có thể thành chuyện pháp lý.",
+  "evidence": {
+    "strength": "moderate",
+    "finding": "Chương trình Đàm phán của Harvard Law School xếp BATNA là một trong ba nguồn sức mạnh chính trên bàn đàm phán, và khuyên đánh giá kỹ BATNA của mình trước lẫn trong khi đàm phán.",
+    "limits": "Hai trang này là hướng dẫn nghề, không phải một thí nghiệm. Việc tính luôn BATNA của phía bên kia trong bài là suy ra từ cách tính ZOPA, không phải lời của hai trang nguồn. Khoe cửa thoát sai lúc có thể bị nghe thành đe doạ.",
+    "sources": [
+      {
+        "title": "Harvard PON: BATNA and Other Sources of Power at the Negotiation Table",
+        "url": "https://www.pon.harvard.edu/daily/batna/negotiation-skills-three-sources-of-power-at-the-bargaining-table/",
+        "year": 2026
+      },
+      {
+        "title": "Harvard PON: What is BATNA?",
+        "url": "https://www.pon.harvard.edu/daily/batna/translate-your-batna-to-the-current-deal/",
+        "year": 2026
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "choice",
+      "title": "Đâu mới là BATNA?",
+      "hint": "Hỏi: sáng mai việc nào thật sự xảy ra được, và tốt nhất?",
+      "passage": "Bạn thuê văn phòng nhỏ $2,100/tháng, sắp hết hạn, chủ muốn tăng lên $2,500. Bạn đã xem hai chỗ: một chỗ $2,250, đi xa hơn 10 phút, ký được ngay. Một chỗ $1,900 rất đẹp nhưng người thuê cũ chưa chắc dọn đi. Bạn cũng nghĩ tới chuyện làm ở nhà, nhưng khách của bạn cần chỗ gặp mặt.",
+      "q": "BATNA của bạn lúc này là gì?",
+      "options": [
+        {
+          "t": "Chỗ $1,900, vì đó là lựa chọn rẻ và đẹp nhất",
+          "ok": false,
+          "why": "Đây là hy vọng. Nó phụ thuộc vào một người khác có dọn đi hay không. Dựa vào nó, bạn sẽ bỏ đi quá sớm."
+        },
+        {
+          "t": "Trả $2,500 cho chủ cũ, vì đỡ phải dọn",
+          "ok": false,
+          "why": "Đó là chấp nhận yêu cầu của họ, không phải việc bạn làm khi cuộc này không thành."
+        },
+        {
+          "t": "Chỗ $2,250, cộng thêm phí dọn và 10 phút đi",
+          "ok": true,
+          "why": "Ký được ngay, dùng được ngay. Nhớ cộng chi phí dọn: điểm bỏ đi thật có thể là khoảng $2,300 chứ không phải $2,250."
+        },
+        {
+          "t": "Làm việc ở nhà, vì chi phí gần như bằng 0",
+          "ok": false,
+          "why": "Khách cần chỗ gặp, nên bạn sẽ không thật sự làm. Phương án không dám làm thì không cho bạn sức mạnh nào."
+        }
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "calc",
+      "title": "Tính ZOPA và phần bạn vừa để lại",
+      "hint": "Quy cửa thoát của mỗi bên ra tiền, nhớ cộng/trừ chi phí đi kèm.",
+      "q": "Bạn bán một danh sách thiết bị văn phòng cũ. Cửa thoát của bạn: tiệm đồ cũ trả $1,400 nhưng bạn phải tự chở, tốn $100. Người mua có thể mua bộ tương tự trên mạng giá $2,000 cộng $150 phí giao. Hai bên chốt $1,500.",
+      "data": [
+        [
+          "Tiệm đồ cũ trả",
+          "$1,400"
+        ],
+        [
+          "Phí chở của bạn",
+          "$100"
+        ],
+        [
+          "Giá mua trên mạng",
+          "$2,000"
+        ],
+        [
+          "Phí giao",
+          "$150"
+        ],
+        [
+          "Giá chốt",
+          "$1,500"
+        ]
+      ],
+      "fields": [
+        {
+          "label": "Điểm bỏ đi của bạn",
+          "unit": "$",
+          "answer": 1300,
+          "tol": 1
+        },
+        {
+          "label": "Điểm bỏ đi của người mua",
+          "unit": "$",
+          "answer": 2150,
+          "tol": 1
+        },
+        {
+          "label": "Bạn lấy được bao nhiêu % của ZOPA",
+          "unit": "%",
+          "answer": 23.5,
+          "tol": 1
+        }
+      ],
+      "solution": [
+        "Cửa thoát của bạn: 1,400 − 100 = $1,300.",
+        "Cửa thoát của người mua: 2,000 + 150 = $2,150.",
+        "ZOPA rộng 2,150 − 1,300 = $850.",
+        "Bạn được 1,500 − 1,300 = $200, tức 200 / 850 ≈ 23.5%."
+      ],
+      "meaning": "Bạn 'lời $200 so với tiệm đồ cũ' nên thấy vui, nhưng người mua lấy hơn ba phần tư. Cảm giác thắng không đo được phần bạn bỏ lại, chỉ có ZOPA đo được."
+    },
+    {
+      "id": "e3",
+      "type": "dialogue",
+      "title": "Chủ nhà nói 'giá chót'",
+      "hint": "Đừng khoe cửa thoát quá sớm, cũng đừng để họ tin bạn không có.",
+      "scene": "Gia hạn thuê văn phòng. Bạn đang trả $2,100. Cửa thoát thật của bạn tương đương $2,300.",
+      "them": "Cô Hạnh, chủ toà nhà",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "say": "Năm sau là $2,500 nha con. Chỗ nào cũng tăng, giá này là giá chót rồi.",
+          "options": [
+            {
+              "t": "Dạ cao quá cô ơi. Con ở với cô hai năm rồi, giờ tăng một lần nhiều vậy con không kham nổi.",
+              "pts": 0,
+              "react": "Than khó chỉ cho cô biết bạn muốn ở lại mà không có đường khác. Cửa thoát của bạn vừa biến mất trong mắt cô.",
+              "next": "n2b"
+            },
+            {
+              "t": "Cô ơi, phòng trống ở lầu 2 cô để bao lâu rồi?",
+              "pts": 3,
+              "react": "Bạn hỏi thẳng vào cửa thoát của cô. Một phòng trống là chi phí cô đang trả mỗi tháng.",
+              "next": "n2a"
+            },
+            {
+              "t": "Con có chỗ khác $2,250 rồi, cô không bớt thì con dọn. Cô tính sao cô?",
+              "pts": 1,
+              "react": "Có sức mạnh, nhưng bắn quá sớm và nghe như doạ. Cô sẽ phòng thủ hoặc hỏi ngược chi tiết.",
+              "next": "n2b"
+            }
+          ]
+        },
+        "n2a": {
+          "say": "Thì... cũng bốn tháng. Mà lầu 2 khác, lầu đó ít người đi lên.",
+          "options": [
+            {
+              "t": "Vậy là bốn tháng cô mất khoảng mười ngàn. Con thì trả đúng ngày hai năm nay.",
+              "pts": 3,
+              "react": "Bạn quy cửa thoát của cô ra tiền, rồi đặt mình cạnh nó. Không câu nào là đe doạ.",
+              "next": "n3"
+            },
+            {
+              "t": "Đó, cô thấy chưa, thị trường đang xuống mà. Bốn tháng không ai thuê thì $2,500 sao được cô.",
+              "pts": 1,
+              "react": "Đúng ý nhưng làm cô mất mặt. Người lớn tuổi mà bị bắt bí thì sẽ giữ giá để giữ mặt.",
+              "next": "n3"
+            },
+            {
+              "t": "Dạ, vậy cô giảm cho con xuống lại $2,100 đi, mình giữ giá cũ thêm một năm nữa nha cô.",
+              "pts": 1,
+              "react": "Có thông tin tốt mà nhảy thẳng tới xin, chưa cho cô lý do để nhượng bộ.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n2b": {
+          "say": "Cô cũng muốn con ở lại. Nhưng $2,500 là đúng giá khu này.",
+          "options": [
+            {
+              "t": "Con cũng muốn vậy. Mình tính thử con đi thì cô mất gì, con mất gì, rồi chọn số ở giữa nha cô?",
+              "pts": 3,
+              "react": "Cứu thế rất tốt: đưa cả hai cửa thoát lên bàn như một bài toán chung.",
+              "next": "n3"
+            },
+            {
+              "t": "Thôi cô lấy $2,400 đi cho lẹ. Cô cháu mình quen rồi, kỳ kèo hoài cũng ngại.",
+              "pts": 0,
+              "react": "Bạn vừa đưa ra con số tệ hơn cửa thoát của mình ($2,300). Đây là lúc cần đứng dậy, không phải nhượng thêm.",
+              "next": "n3"
+            },
+            {
+              "t": "Cô cho con xem giá mấy phòng tương tự được không? Có số trước mặt thì mình dễ nói hơn.",
+              "pts": 2,
+              "react": "Đòi căn cứ là tốt, buộc con số phải có lý do. Nhưng bạn vẫn chưa hé lộ mình có đường khác.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "say": "Vậy con muốn sao, nói cô nghe thử.",
+          "options": [
+            {
+              "t": "$2,200, con ký luôn hai năm trong tuần này. Cô khỏi lo thêm một phòng trống.",
+              "pts": 3,
+              "react": "Con số cụ thể, dưới điểm bỏ đi của bạn, kèm thứ cô quý nhất: sự chắc chắn.",
+              "next": "end"
+            },
+            {
+              "t": "Cô cho con giá nào tốt nhất có thể đi. Cô thương con thì cô nói giùm.",
+              "pts": 1,
+              "react": "Bạn trao lại cây bút cho cô. Người ra số cụ thể trước, có lý do, thường kéo được điểm chốt về phía mình.",
+              "next": "end"
+            },
+            {
+              "t": "Dưới $2,300 thì con ở, trên thì con đi. Con nói thẳng vậy cho cô dễ tính.",
+              "pts": 1,
+              "react": "Bạn vừa khai điểm bỏ đi. Từ giờ cô biết chính xác lấy của bạn được tới đâu: $2,299.",
+              "next": "end"
+            }
+          ]
+        }
+      },
+      "debrief": "Thứ tự thắng: hỏi ra cửa thoát của họ, quy nó thành tiền, rồi mới ra con số kèm lý do. Cửa thoát của bạn nên được cảm thấy, chưa cần được đọc lên."
+    },
+    {
+      "id": "e4",
+      "type": "write",
+      "title": "BATNA cho một cuộc thật của bạn",
+      "hint": "Chọn chuyện nhỏ cũng được: giá sửa xe, lịch làm, chia việc nhà.",
+      "q": "Chọn một cuộc nói chuyện có thật trong 7 ngày tới mà bạn muốn được điều gì đó. Viết: (1) cửa thoát tốt nhất của bạn, (2) điểm bỏ đi bằng con số hoặc điều kiện rõ ràng, (3) cửa thoát của người kia và nó làm họ tốn gì, (4) một việc làm trong 30 phút để cửa thoát của bạn tốt hơn.",
+      "minWords": 50,
+      "rubric": [
+        {
+          "c": "Cửa thoát là việc làm được ngay, không phụ thuộc may rủi",
+          "pts": 3
+        },
+        {
+          "c": "Điểm bỏ đi là con số hoặc điều kiện kiểm được",
+          "pts": 3
+        },
+        {
+          "c": "Nêu được cửa thoát của người kia và chi phí của nó",
+          "pts": 2
+        },
+        {
+          "c": "Việc 30 phút là cụ thể: gọi ai, hỏi gì",
+          "pts": 2
+        }
+      ],
+      "model": "Sửa xe ở tiệm quen, họ báo $780. (1) Cửa thoát: tiệm thứ hai cách 2 dặm, sáng mai còn chỗ, báo miệng $690. (2) Điểm bỏ đi: $710, vì chở qua tiệm kia mất thêm khoảng $20 tiền thời gian. (3) Tiệm quen mà mất tôi thì trống một khung giờ sáng mai và mất một khách mỗi năm ghé ba lần. (4) 30 phút tới: gọi thêm hai tiệm, xin báo giá bằng tin nhắn để có chữ, hỏi luôn bảo hành bao lâu."
+    }
+  ],
+  "cards": [
+    {
+      "id": "c1",
+      "q": "Bạn bè khoe 'BATNA của tao là chỗ kia trả gấp đôi, đang chờ họ gọi lại'. Sai ở đâu?",
+      "a": "Đó là hy vọng. BATNA là việc tốt nhất làm được chắc chắn nếu cuộc này đổ, không phụ thuộc người khác gọi lại."
+    },
+    {
+      "id": "c2",
+      "q": "Còn một giờ trước cuộc đàm phán. Tập nói thêm hay làm gì?",
+      "a": "Làm cửa thoát tốt lên: gọi thêm một chỗ, xin thêm một báo giá. Thế mạnh đến từ lựa chọn, không từ câu chữ."
+    },
+    {
+      "id": "c3",
+      "q": "Người bán chịu từ $9,200, bạn chịu tới $10,800. ZOPA rộng bao nhiêu, và chốt $10,700 nghĩa là gì?",
+      "a": "Rộng $1,600. Chốt $10,700 là bạn chỉ lấy $100, tức khoảng 6% phần chồng nhau."
+    }
+  ],
+  "mission": {
+    "do": "Hôm nay hỏi một người bán hàng hoặc nhà cung cấp bất kỳ: 'Nếu giá không đổi được thì điều gì đổi được?' rồi im lặng 5 giây.",
+    "report": "Họ đưa ra thứ gì? Nó đáng giá khoảng bao nhiêu với bạn?"
+  },
+  "changelog": [
+    {
+      "v": 1,
+      "date": "2026-12-31",
+      "note": "Bản đầu"
+    },
+    {
+      "v": 2,
+      "date": "2026-12-31",
+      "note": "Viết lại câu nhiễu cho dài và hợp lý ngang câu hay, để không đoán được theo độ dài."
+    },
+    {
+      "v": 3,
+      "date": "2026-12-31",
+      "note": "Thêm câu hỏi dở làm nhiễu, để không đoán được theo dấu hỏi."
+    }
+  ]
+}

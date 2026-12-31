@@ -1,0 +1,380 @@
+{
+  "id": "social-10-gio-nguoc",
+  "subject": "social",
+  "order": 10,
+  "module": "Giáp và giọng",
+  "title": "Gió ngược: im lặng, ghen tị, bị cho ra rìa",
+  "minutes": 15,
+  "version": 5,
+  "verified": "2026-12-31",
+  "hook": "Bạn báo tin vừa được lên chức. Bàn ăn im hai giây. Rồi một người nói: 'Ủa, công ty đó dạo này dễ vậy hả?' Mọi người nhìn vào chén. Mười chữ tiếp theo của bạn sẽ quyết định bữa cơm, và có khi cả mấy cái Tết sau.",
+  "outcome": "Sau bài này bạn làm được: gọi đúng tên ba loại gió ngược và đáp mỗi loại bằng một câu, không nuốt giận cũng không làm vỡ mối quan hệ.",
+  "idea": [
+    "**Im lặng.** Giữa người lạ, khoảng trống trên hai giây bị thấy là gượng. Giữa bạn bè, nó lại hay đi cùng tiếng cười thật và lúc gần nhau hơn. Cùng ba giây, khác người ngồi đối diện. Đừng vội lấp, hãy xem mình đang ngồi với ai.",
+    "**Ghen tị** có hai loại: muốn **đi lên** cho bằng bạn, và muốn **kéo bạn xuống**. Loại thứ hai dịu đi khi người ta thấy cả những lần bạn rớt. Chỉ kể toàn cúp là châm dầu.",
+    "**Bị cho ra rìa** thì đau nhanh hơn suy nghĩ. Trong 120 nghiên cứu dùng một trò chuyền bóng trên máy tính, chỉ cần không được chuyền là người ta đã thấy tệ rõ rệt. Vậy **cơn đau không phải bằng chứng**. Nó tới trước khi bạn biết đó là cố ý hay sơ sót.",
+    "Cả ba cần cùng một phản xạ: chậm một nhịp, nói điều bạn **thấy**, rồi hỏi hoặc xin. Chuyện nặng thì đổi từ chữ sang giọng nói: khi bất đồng, nghe một người giải thích khiến ta thấy họ biết suy nghĩ hơn là đọc đúng những lời đó. Còn mười chữ ở bàn ăn kia, bạn sẽ tự chọn ngay ở bài luyện đầu tiên."
+  ],
+  "visual": {
+    "type": "table",
+    "title": "Ba loại gió, ba câu dùng được",
+    "head": [
+      "Gió",
+      "Phản xạ hay hại ta",
+      "Câu dùng được"
+    ],
+    "rows": [
+      [
+        "Im lặng",
+        "Nói đại cho kín",
+        "'Mình đang nghĩ câu bạn vừa nói.'"
+      ],
+      [
+        "Câu móc",
+        "Cười trừ, hoặc móc lại",
+        "'Ý anh là sao, em chưa hiểu?'"
+      ],
+      [
+        "Ra rìa",
+        "Im, rồi xa dần",
+        "'Em thấy hình, hơi hụt. Lần sau nhớ kêu em.'"
+      ]
+    ],
+    "note": "Câu ở giữa bàn tiệc phải nói bằng giọng tò mò thật. Nói bằng giọng lạnh thì nó thành câu móc thứ hai."
+  },
+  "example": {
+    "title": "Cái ảnh nhóm không có mình",
+    "body": [
+      "Giả sử bạn mở điện thoại, thấy năm phụ huynh trong nhóm của lớp con đi ăn sáng với nhau, có cả chị Diễm, người bạn quý. Không ai nhắn bạn. Phim tự quay: 'họ không ưa mình'. Dữ kiện: một tấm hình.",
+      "Bạn chờ qua buổi sáng, rồi gửi một tin thoại cho đúng một người. Không gửi vào nhóm."
+    ],
+    "script": [
+      {
+        "who": "Bạn",
+        "say": "Diễm ơi, mình thấy hình sáng nay, nhìn vui ghê. Nói thật là mình hơi hụt một chút. Lần sau có đi thì ới mình một tiếng nha."
+      },
+      {
+        "who": "Diễm",
+        "say": "Trời, tụi mình gặp nhau ở bãi xe rồi kéo đi luôn đó. Mình tưởng bạn đi làm sáng thứ Sáu."
+      },
+      {
+        "who": "Bạn",
+        "say": "Thứ Sáu mình làm ở nhà. Vậy thứ Sáu tới, mình đặt bàn, tám giờ rưỡi."
+      }
+    ]
+  },
+  "steps": [
+    "Gọi tên gió: im lặng, câu móc, hay ra rìa.",
+    "Thở ra một nhịp. Tách dữ kiện khỏi phim tự quay, như ở bài 1.",
+    "Câu móc: đừng nhận, cũng đừng đánh lại. Hỏi lại bằng giọng tò mò, đúng một lần, rồi nghe xem bên trong là chuyện gì.",
+    "Bị bỏ sót: nói riêng với một người, một câu cảm xúc, một câu xin cụ thể.",
+    "Lặp lại ba lần với cùng một người thì đó là mẫu hình. Bớt chia sẻ với họ, không cần tuyên chiến."
+  ],
+  "twist": [
+    {
+      "when": "Người móc là bậc trên trong nhà",
+      "do": "Không hỏi vặn trước mặt mọi người. Cười, nhận nửa đúng, đổi hướng: 'Dạ con cũng hên một phần. Mà hồi chú mới lên trưởng ca thì sao chú?' Muốn nói thẳng thì nói riêng, sau bữa ăn."
+    },
+    {
+      "when": "Người ghen là bạn thân",
+      "do": "Nói gần hơn, đừng né: 'Mình thấy dạo này nhắc chuyện công việc là tụi mình khựng. Có phải mình kể hơi nhiều không?' Người thân ghen thường là đang lo bị bỏ lại."
+    },
+    {
+      "when": "Im lặng trong buổi họp với khách",
+      "do": "Sau một con số hoặc một câu hỏi khó, im lặng thường là lúc họ đang nghĩ. Đếm thầm tới bốn. Người vội lấp chỗ trống dễ nói nhiều hơn mình định nói, có khi tự giảm giá."
+    },
+    {
+      "when": "Bạn là người đang ghen",
+      "do": "Ghen là tấm bản đồ: nó chỉ đúng thứ bạn muốn. Hỏi họ một câu đi lên: 'Bạn làm bước nào đầu tiên?' Bạn ra về với một bước để làm thay vì một cục tức."
+    }
+  ],
+  "line": "Có người dùng 'đùa thôi mà' để hạ bạn đều đặn trước đám đông, hoặc dùng im lặng để phạt cho tới khi bạn xin lỗi. Đó không còn là gió, đó là cách họ điều khiển. Không cần khéo hơn, cần xa hơn.",
+  "evidence": {
+    "strength": "strong",
+    "finding": "Templeton và cộng sự (2023): khoảng trống trên 2 giây báo hiệu xa cách giữa người lạ, nhưng giữa bạn bè lại đi cùng lúc gắn kết hơn. Phân tích gộp 120 nghiên cứu Cyberball (gần 12.000 người): tác động trung bình của việc bị loại ra là lớn. Brooks và cộng sự (2019): kể cả thất bại lẫn thành công làm giảm ghen tị ác ý so với chỉ kể thành công.",
+    "limits": "Cyberball là trò chơi vài phút với người lạ, đời thật phức tạp hơn. Phần thử ở đời thật của nghiên cứu ghen tị chỉ có bằng chứng gợi ý. Các nghiên cứu này không thử những câu đáp trong bài: câu hỏi tò mò, câu 'hơi hụt', con số ba lần là kinh nghiệm nghề.",
+    "sources": [
+      {
+        "title": "Templeton và cộng sự: Long gaps between turns are awkward for strangers but not for friends",
+        "url": "https://europepmc.org/article/MED/36871595",
+        "year": 2023
+      },
+      {
+        "title": "The Ordinal Effects of Ostracism: a meta-analysis of 120 Cyberball studies",
+        "url": "https://europepmc.org/article/MED/26023925",
+        "year": 2015
+      },
+      {
+        "title": "Brooks và cộng sự: Mitigating malicious envy",
+        "url": "https://europepmc.org/article/MED/30829524",
+        "year": 2019
+      },
+      {
+        "title": "van de Ven và cộng sự: The experiences of benign and malicious envy",
+        "url": "https://europepmc.org/article/MED/19485619",
+        "year": 2009
+      },
+      {
+        "title": "Schroeder, Kardas & Epley: The Humanizing Voice",
+        "url": "https://europepmc.org/article/MED/29068763",
+        "year": 2017
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "e3",
+      "type": "dialogue",
+      "title": "Quân ở đám giỗ",
+      "hint": "Câu móc đầu tiên thường không phải là chuyện thật. Tìm chuyện thật.",
+      "scene": "Đám giỗ ông ngoại, mười bốn người. Bạn vừa được lên quản lý. Quân, em họ bằng tuổi, năm nay bị cắt giảm. Hồi nhỏ hai người thân nhau.",
+      "them": "Quân, em họ",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "say": "Lên quản lý rồi hả? Công ty đó dạo này dễ vậy ta.",
+          "options": [
+            {
+              "t": "Chắc cũng hên thôi. Đúng lúc người ta thiếu người nên mới tới lượt tôi. Chứ tôi đâu có giỏi hơn ai.",
+              "pts": 1,
+              "react": "Giữ yên bàn ăn, và đồng ý rằng bạn không xứng. Mười hai người kia vừa nghe bạn xác nhận.",
+              "next": "n2b"
+            },
+            {
+              "t": "Dễ hả? Vậy sao Quân không nộp đơn thử đi. Hay để tôi gửi link cho?",
+              "pts": 0,
+              "react": "Trúng chỗ đau nhất, trước mặt cả nhà. Bạn thắng câu này và mất người em họ.",
+              "next": "n2b"
+            },
+            {
+              "t": "Không dễ đâu, hai năm trước tôi rớt đúng vị trí này. Rớt đau lắm. Quân dạo này sao?",
+              "pts": 3,
+              "react": "Không nhận chữ 'dễ', mà cũng không đánh lại. Bạn đặt một lần rớt lên bàn, chỗ Quân có thể ngồi xuống cạnh.",
+              "next": "n2a"
+            }
+          ]
+        },
+        "n2a": {
+          "say": "...Rớt hả? Có nghe ai kể đâu. Thì... tôi cũng đang nộp lung tung.",
+          "options": [
+            {
+              "t": "Tại tôi mắc cỡ nên giấu. Lát ra sau hè ngồi, kể tôi nghe nộp chỗ nào.",
+              "pts": 3,
+              "react": "Bạn hiểu vì sao Quân nói nhỏ lại: mười bốn người đang nghe. Đổi chỗ là món quà lớn nhất lúc này.",
+              "next": "n3"
+            },
+            {
+              "t": "Nộp lung tung vậy không được. Phải nhắm đúng ngành trước. CV đâu, gửi tôi sửa cho?",
+              "pts": 0,
+              "react": "Đúng, và vừa lấy lại cái ghế 'người thành công' mà bạn mới bước xuống.",
+              "next": "n3"
+            },
+            {
+              "t": "Để tôi hỏi bên công ty cho, tôi nói một tiếng chắc được. Quân muốn vô phòng nào?",
+              "pts": 1,
+              "react": "Tốt bụng, mà nói giữa bàn giỗ thì thành ban ơn trước mặt họ hàng. Câu này để dành sau hè.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n2b": {
+          "say": "(cười nhạt) Người ta có số hết mà. Tôi thì năm nay ở nhà trông nhà.",
+          "options": [
+            {
+              "t": "Thôi nào Quân. Giỗ ông mà. Lâu lâu cả nhà mới đông đủ, vui lên chút được không?",
+              "pts": 0,
+              "react": "Bạn vừa bảo một người đang đau là đừng làm phiền không khí.",
+              "next": "n3"
+            },
+            {
+              "t": "Tôi nghe rồi. Hai năm trước tôi rớt, cũng ngồi nhà ba tuần. Lát mình ra sau hè nha.",
+              "pts": 3,
+              "react": "Trong câu đùa có chữ thật là 'ở nhà', và bạn nghe ra. Cứu được cú lỡ lúc đầu.",
+              "next": "n3"
+            },
+            {
+              "t": "Rồi cũng qua mà. Quân giỏi vậy lo gì. Nghỉ ngơi ít bữa, vài tháng là có chỗ mới chứ mấy?",
+              "pts": 1,
+              "react": "Muốn nâng lên, nhưng 'lo gì' đóng nắp nỗi lo lại. Quân sẽ gật và gắp đồ ăn.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "say": "(sau hè) Nói thật, nghe tin lên chức tôi... khó chịu. Tôi thấy mình tệ quá.",
+          "options": [
+            {
+              "t": "Có gì đâu mà tệ. Bị cắt giảm đâu phải lỗi của Quân. Sao Quân nghĩ nhiều quá vậy?",
+              "pts": 1,
+              "react": "Bạn muốn Quân nhẹ lòng, nhưng câu này cãi lại điều khó nói nhất anh ấy từng nói với bạn.",
+              "next": "end"
+            },
+            {
+              "t": "Quân nói được câu đó là tôi nể. Hồi rớt tôi cũng khó chịu với người được nhận. Giờ Quân cần người nghe hay người sửa CV, tôi làm được cả hai.",
+              "pts": 3,
+              "react": "Nhận lời thú thật như món quà, nói mình cũng từng vậy, rồi để Quân chọn kiểu giúp. Từ đây hai người lại là người nhà.",
+              "next": "end"
+            },
+            {
+              "t": "Tôi cũng thấy vậy từ hồi trong bàn. Tôi không giận. Lần sau Quân đừng nói móc trước mặt mọi người, được không?",
+              "pts": 1,
+              "react": "Đòi hỏi chính đáng, sai thời điểm. Hôm khác hãy nói, khi Quân không còn đang mở vết thương.",
+              "next": "end"
+            }
+          ]
+        }
+      },
+      "debrief": "Câu móc là lớp vỏ. Bên trong là 'tôi thấy mình bị bỏ lại'. Bạn không phải chịu đựng câu móc, bạn chỉ cần không trả lời lớp vỏ. Nghe ra ghen tị thì kể một lần rớt thật, rồi hỏi về họ."
+    },
+    {
+      "id": "e1",
+      "type": "sort",
+      "title": "Muốn đi lên, muốn kéo xuống, hay chưa đủ dữ kiện?",
+      "hint": "Để ý câu nói kéo về đâu: về việc họ sẽ làm, hay về việc bạn không xứng.",
+      "q": "Bạn vừa mua được nhà. Sáu người phản ứng. Xếp vào rổ.",
+      "buckets": [
+        "Muốn đi lên",
+        "Muốn kéo xuống",
+        "Chưa đủ dữ kiện"
+      ],
+      "items": [
+        {
+          "t": "Nói thật là mình ghen tị đó. Bạn để dành mấy năm vậy?",
+          "b": 0,
+          "why": "Người dám nói 'mình ghen' rồi hỏi cách làm là người bạn nên giữ."
+        },
+        {
+          "t": "Khu đó hả? Nghe nói sắp rớt giá. Mà thôi, chúc mừng.",
+          "b": 1,
+          "why": "Lời chúc đi sau một nhát cắt. Một lần thì cho qua, đều đặn thì là mẫu hình."
+        },
+        {
+          "t": "Ờ. Chúc mừng nha.",
+          "b": 2,
+          "why": "Cụt, nhưng có thể họ mệt, đang lái xe, hoặc vừa bị từ chối khoản vay. Đừng viết kịch bản từ bốn chữ."
+        },
+        {
+          "t": "Chắc ba mẹ cho nhiều lắm mới mua nổi.",
+          "b": 1,
+          "why": "Gạch công sức của bạn ra khỏi câu chuyện. Đáp bằng dữ kiện, giọng bình thường: 'Mình để dành sáu năm.'"
+        },
+        {
+          "t": "Cho mình xin tên người làm hồ sơ vay được không?",
+          "b": 0,
+          "why": "Cảm giác gì bên trong không biết, nhưng hướng đi là đi lên. Trả lời thật kỹ."
+        },
+        {
+          "t": "(đã xem, không trả lời)",
+          "b": 2,
+          "why": "Không có gì để đọc hết. Đa số tin 'đã xem' là do người ta đang đứng xếp hàng ở đâu đó."
+        }
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "write",
+      "title": "Tin thoại cho người đã bỏ sót bạn",
+      "hint": "Một câu điều bạn thấy, một câu cảm xúc, một câu xin. Không chữ 'luôn luôn', không chữ 'ai cũng'.",
+      "q": "Nghĩ tới một lần gần đây bạn thấy bị bỏ sót hoặc bị nói móc. Viết rồi nói to tin thoại dưới 30 giây gửi riêng cho đúng một người, để giữ mối quan hệ chứ không phải để thắng.",
+      "voice": true,
+      "minWords": 35,
+      "rubric": [
+        {
+          "c": "Nêu dữ kiện, không đoán ý đồ của người kia",
+          "pts": 3
+        },
+        {
+          "c": "Gọi tên cảm xúc bằng chữ nhẹ và thật, không buộc tội",
+          "pts": 3
+        },
+        {
+          "c": "Có một lời xin cụ thể, làm được",
+          "pts": 2
+        },
+        {
+          "c": "Giọng đọc lên nghe như muốn gần lại, không như bản kiểm điểm",
+          "pts": 2
+        }
+      ],
+      "model": "Anh Khôi, em đây. Hôm họp thứ Ba anh nói 'để người có kinh nghiệm trả lời', rồi chuyển câu của khách qua chỗ khác. Em biết lúc đó gấp. Mà em hơi khựng, vì hồ sơ đó em làm ba tháng nay. Lần sau anh cho em nói trước một phút nha, thiếu gì anh bổ sung. Cảm ơn anh."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "title": "Bốn giây, rồi một câu thật",
+      "hint": "Gọi tên cơn gió của chị trước. Rồi xem câu nào để chỗ cho chị, câu nào lấy mất chỗ.",
+      "passage": "Ăn tối với một khách mới, chị Whitman. Bạn hỏi: 'What made you leave your last firm?' Chị đặt nĩa xuống. Bốn giây, và bạn chờ được. Rồi chị nói nhỏ: 'I didn't leave. They cut my position.' Chị lại im, tay xoay ly nước.",
+      "q": "Câu tiếp theo quyết định phần còn lại của bữa tối. Bạn nói gì?",
+      "options": [
+        {
+          "t": "I got passed over for a promotion two years ago, so I know that feeling.",
+          "ok": false,
+          "why": "Câu này hợp với Quân, không hợp ở đây. Kể lần rớt là để dịu người đang ghen tị với bạn, còn chị vừa bị loại ra. Chị sẽ hỏi lại cho phải phép, và phần còn lại của bữa tối nói về công ty bạn."
+        },
+        {
+          "t": "That's happening everywhere these days. Honestly, it sounds like their loss.",
+          "ok": false,
+          "why": "Tử tế, và đóng nắp: chuyện của chị thành chuyện ai cũng gặp. Chị nói 'thank you', cầm nĩa lên, rồi hai người bàn về món cá."
+        },
+        {
+          "t": "Thank you for telling me. Happy to hear more, or we can leave it there.",
+          "ok": true,
+          "why": "Bạn nhận câu khó nói nhất của chị, rồi trả quyền chọn. Kể tiếp hay đổi đề tài, chị đều không mất mặt. Nói xong thì im thêm lần nữa: người chọn là chị."
+        },
+        {
+          "t": "Did they give you a reason? Was it the whole team, or only your position?",
+          "ok": false,
+          "why": "Tò mò thật, nhưng là hai câu hỏi dữ kiện đặt lên chỗ đang đau. Chị trả lời ngắn, giọng họp hành, và từ đó giữ mọi chuyện ở mức trong CV."
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "c1",
+      "q": "Ai đó nói móc bạn giữa bàn tiệc. Một câu dùng được ngay?",
+      "a": "'Ý anh là sao, em chưa hiểu?' bằng giọng tò mò thật, một lần. Họ sẽ rút lại hoặc nói ra chuyện thật."
+    },
+    {
+      "id": "c2",
+      "q": "Bạn có tin vui và biết bạn mình đang khó. Kể sao cho đỡ châm dầu?",
+      "a": "Kể cả lần rớt trên đường đi, rồi hỏi về họ. Thấy cả thất bại thì ghen tị ác ý giảm."
+    },
+    {
+      "id": "c3",
+      "q": "Thấy hình nhóm bạn đi chơi không có mình, ngực thắt lại. Cơn đau đó chứng minh điều gì?",
+      "a": "Chỉ chứng minh bạn là người. Bị loại khỏi trò chuyền bóng trên máy cũng đau. Hỏi riêng một người trước khi kết luận."
+    }
+  ],
+  "mission": {
+    "do": "Hôm nay, trong một cuộc nói chuyện, để yên một khoảng im ít nhất ba giây sau khi bạn hỏi một câu thật.",
+    "report": "Ai nói trước? Điều họ nói sau khoảng im khác gì điều họ nói trước đó?"
+  },
+  "changelog": [
+    {
+      "v": 1,
+      "date": "2026-12-31",
+      "note": "Bản đầu"
+    },
+    {
+      "v": 2,
+      "date": "2026-12-31",
+      "note": "Đổi nhịp luyện: câu móc ở đầu bài giờ bạn đáp ngay ở bài luyện đầu tiên. Bài cuối là một khoảng im khó hơn bản cũ, vì chỉ biết chờ thì chưa đủ."
+    },
+    {
+      "v": 3,
+      "date": "2026-12-31",
+      "note": "Viết lại câu nhiễu cho dài và hợp lý ngang câu hay, để không đoán được theo độ dài."
+    },
+    {
+      "v": 4,
+      "date": "2026-12-31",
+      "note": "Câu dở viết như lời người khéo, để không đoán được theo hình thức."
+    },
+    {
+      "v": 5,
+      "date": "2026-12-31",
+      "note": "Câu dở viết như lời người khéo, để không đoán được theo hình thức."
+    }
+  ]
+}

@@ -1,0 +1,403 @@
+{
+  "id": "taxes-08-salt-pte-khoan-tru-moi",
+  "subject": "taxes",
+  "module": "Đòn bẩy hợp pháp",
+  "verified": "2026-12-31",
+  "expires": "2027-12-31",
+  "order": 8,
+  "title": "Mua nhà: tiền lãi thật sự cắt được bao nhiêu thuế?",
+  "minutes": 15,
+  "version": 2,
+  "hook": "Tối trước ngày ký giấy mua nhà, hình dung bạn đọc lại tờ chào vay: 'Tiền lãi được trừ thuế hết.' Dòng đó đúng, và thiếu một nửa. Năm 2026 vợ chồng nào cũng có sẵn $32,200 khoản trừ liên bang, kể cả khi thuê nhà cả đời. Căn nhà chỉ được tính công cho phần nằm trên mức đó.",
+  "outcome": "Bạn quyết được nên itemize hay dùng standard ở từng cấp, và biết một căn nhà giảm thuế thật bao nhiêu mỗi tháng.",
+  "idea": [
+    "Khoản itemize chỉ có giá trị ở phần **vượt con đường không itemize**. Năm 2026, vợ chồng khai chung có sẵn standard $32,200 ở liên bang và $11,800 ở California. Từ năm nay, người dùng standard liên bang còn được trừ thêm tối đa $2,000 quyên góp tiền mặt ($1,000 nếu độc thân).",
+    "Bạn **quyết hai lần**, mỗi cấp một lần. California cho itemize dù liên bang bạn dùng standard. Vì standard của bang thấp hơn nhiều, nhà có mortgage nhỏ thường rơi đúng vào cảnh đó.",
+    "**SALT** (thuế bang và property tax) có trần liên bang $40,400 cho năm 2026, giảm dần khi MAGI vượt $505,000. California ngược lại: không cho trừ thuế thu nhập bang và SDI, nhưng property tax thì không bị trần này.",
+    "Khi itemize liên bang, phần quyên góp nằm dưới 0.5% AGI không được tính. California không theo mức sàn này."
+  ],
+  "visual": {
+    "type": "table",
+    "title": "Cùng một căn nhà, hai bộ luật (khai chung, 2026)",
+    "head": [
+      "Khoản",
+      "Liên bang",
+      "California"
+    ],
+    "rows": [
+      [
+        "Standard có sẵn",
+        "$32,200",
+        "$11,800"
+      ],
+      [
+        "Thuế thu nhập bang",
+        "Trừ, trong trần SALT",
+        "Không"
+      ],
+      [
+        "Property tax",
+        "Trừ, trong trần SALT",
+        "Trừ, không có trần SALT"
+      ],
+      [
+        "Lãi vay mua nhà",
+        "Trên nợ tới $750,000",
+        "Trên nợ tới $1,000,000"
+      ],
+      [
+        "Quyên góp",
+        "Bỏ 0.5% AGI đầu",
+        "Không có sàn 0.5%"
+      ]
+    ],
+    "note": "Trần SALT 2026 là $40,400. Khoản vay từ 15/12/2017 trở về trước có mức nợ liên bang cao hơn."
+  },
+  "example": {
+    "title": "Căn nhà đầu tiên của nhà Phúc",
+    "body": [
+      "Giả sử vợ chồng Phúc có AGI $210,000 năm 2026. Lãi mortgage $38,000, property tax $9,500, thuế thu nhập California $14,000, quyên góp tiền mặt $2,000.",
+      "Liên bang: SALT $23,500, dưới trần. Quyên góp phải vượt 0.5% AGI nên chỉ tính $950. Tổng itemize $62,450. Nếu không itemize, họ vẫn có $32,200 cộng $2,000 quyên góp. Phần hơn thật là **$28,250**, tiết kiệm $6,215 ở bậc 22%.",
+      "California: bỏ thuế bang ra, còn $49,500. Hơn standard $37,700, tiết kiệm $3,506. Cộng lại khoảng $9,721 mỗi năm. Con số thật, đủ để đưa vào bảng tính mua nhà, và khác xa '$38,000 được trừ hết'."
+    ]
+  },
+  "steps": [
+    "Kẻ hai cột: liên bang, California. Cột nào cũng cộng lãi mortgage, property tax, quyên góp. Thuế thu nhập bang chỉ cộng vào cột liên bang.",
+    "Trừ đi con đường không itemize của từng cấp. Âm thì dùng standard ở cấp đó.",
+    "Nhân phần vượt với marginal của cấp đó, chia 12. Đưa số này, không phải số lãi, vào bảng tính mua nhà.",
+    "Dùng standard ở liên bang mà itemize ở California: vẫn điền Schedule A, rồi đánh ô đầu Part II của Schedule CA."
+  ],
+  "twist": [
+    {
+      "when": "Itemize chỉ hơn hoặc kém standard một chút",
+      "do": "Dồn hai năm quyên góp vào một năm: năm này itemize, năm sau dùng standard. Tổng tiền cho không đổi, tổng khoản trừ tăng."
+    },
+    {
+      "when": "Thu nhập hộ trên $505,000",
+      "do": "Trần SALT giảm 30 cents cho mỗi đồng vượt, thấp nhất còn $10,000. MAGI $525,000 thì trần còn $34,400."
+    },
+    {
+      "when": "Khoản vay lớn hơn $750,000",
+      "do": "Liên bang chỉ tính phần lãi ứng với $750,000 nợ, California tới $1,000,000. Tính hai số lãi khác nhau cho hai cột."
+    }
+  ],
+  "line": "Itemize khác nhau ở hai cấp và dồn quyên góp vào một năm đều là lựa chọn luật cho phép. Khai lãi của khoản vay không dùng để mua, xây hay sửa nhà như lãi mua nhà ở tờ liên bang là khai sai.",
+  "evidence": {
+    "strength": "strong",
+    "finding": "Luật liên bang, 26 U.S.C. § 164(b)(7), ghi thẳng cho năm 2026: trần SALT $40,400 và ngưỡng MAGI $505,000. IRS Publication 505 bản 2026 in cùng hai số đó. FTB ghi California không theo trần này, không cho trừ thuế thu nhập bang và không theo sàn quyên góp 0.5%.",
+    "limits": "Hướng dẫn Schedule A 2026 của IRS còn là bản nháp, nhưng hai số SALT đã có trong luật. Trang tóm tắt của FTB ghi ngưỡng 2026 là $500,000, khác luật và IRS, nên bài theo luật. Hướng dẫn Schedule CA đọc ở bản 2025.",
+    "sources": [
+      {
+        "title": "26 U.S.C. § 164(b)(6)–(7), bản đăng ở Cornell LII",
+        "url": "https://www.law.cornell.edu/uscode/text/26/164",
+        "year": 2025
+      },
+      {
+        "title": "IRS Publication 505 (2026): Tax Withholding and Estimated Tax",
+        "url": "https://www.irs.gov/pub/irs-pdf/p505.pdf",
+        "year": 2026
+      },
+      {
+        "title": "IRS (bản nháp): 2026 Instructions for Schedule A",
+        "url": "https://www.irs.gov/pub/irs-dft/i1040sca--dft.pdf",
+        "year": 2026
+      },
+      {
+        "title": "FTB: Summary of Federal Income Tax Changes",
+        "url": "https://www.ftb.ca.gov/about-ftb/data-reports-plans/summary-of-federal-income-tax-changes/index.html",
+        "year": 2026
+      },
+      {
+        "title": "FTB: Deductions",
+        "url": "https://www.ftb.ca.gov/file/personal/deductions/index.html",
+        "year": 2026
+      },
+      {
+        "title": "FTB: 2025 Instructions for Schedule CA (540)",
+        "url": "https://www.ftb.ca.gov/forms/2025/2025-540-ca-instructions.html",
+        "year": 2025
+      },
+      {
+        "title": "FTB Tax News 10/2026: standard deduction 2026",
+        "url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/2026/10.html",
+        "year": 2026
+      },
+      {
+        "title": "IRS: 2026 Form 1040-ES",
+        "url": "https://www.irs.gov/pub/irs-pdf/f1040es.pdf",
+        "year": 2026
+      },
+      {
+        "title": "IRS Rev. Proc. 2025-32: các con số năm thuế 2026",
+        "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+        "year": 2025
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "calc",
+      "title": "Căn nhà tiết kiệm thật bao nhiêu",
+      "hint": "So với con đường không itemize: standard cộng khoản quyên góp vẫn được trừ. Làm hai lần cho hai cấp.",
+      "q": "Vợ chồng Phúc, khai chung, năm thuế 2026, AGI $210,000. Khoản vay nằm trong mức được trừ hết lãi ở cả hai cấp.",
+      "data": [
+        [
+          "Lãi mortgage",
+          "$38,000"
+        ],
+        [
+          "Property tax",
+          "$9,500"
+        ],
+        [
+          "Thuế thu nhập CA",
+          "$14,000"
+        ],
+        [
+          "Quyên góp tiền mặt",
+          "$2,000 (itemize liên bang bỏ 0.5% AGI đầu)"
+        ],
+        [
+          "Nếu không itemize, liên bang",
+          "$32,200 standard + tối đa $2,000 quyên góp"
+        ],
+        [
+          "Standard CA",
+          "$11,800"
+        ],
+        [
+          "Marginal",
+          "22% liên bang / 9.3% CA"
+        ]
+      ],
+      "fields": [
+        {
+          "label": "Itemize liên bang",
+          "unit": "$",
+          "answer": 62450,
+          "tol": 1
+        },
+        {
+          "label": "Phần vượt đường không itemize, liên bang",
+          "unit": "$",
+          "answer": 28250,
+          "tol": 1
+        },
+        {
+          "label": "Tiết kiệm liên bang",
+          "unit": "$",
+          "answer": 6215,
+          "tol": 2
+        },
+        {
+          "label": "Itemize California",
+          "unit": "$",
+          "answer": 49500,
+          "tol": 1
+        },
+        {
+          "label": "Tiết kiệm California",
+          "unit": "$",
+          "answer": 3506,
+          "tol": 2
+        },
+        {
+          "label": "Tổng tiết kiệm mỗi tháng",
+          "unit": "$",
+          "answer": 810,
+          "tol": 2
+        }
+      ],
+      "solution": [
+        "SALT: 9,500 + 14,000 = 23,500, dưới trần 40,400.",
+        "Quyên góp khi itemize: 2,000 − 0.5% × 210,000 = 950.",
+        "38,000 + 23,500 + 950 = $62,450.",
+        "Đường không itemize: 32,200 + 2,000 = 34,200. Vượt 62,450 − 34,200 = $28,250. × 22% = $6,215.",
+        "California: 38,000 + 9,500 + 2,000 = $49,500. Vượt 11,800 là $37,700. × 9.3% ≈ $3,506.",
+        "(6,215 + 3,506) / 12 ≈ $810."
+      ],
+      "meaning": "Dùng $810 mỗi tháng khi so mua với thuê. Con số này giảm dần khi lãi mortgage giảm theo năm."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "title": "Hai cấp, hai câu trả lời",
+      "hint": "Cộng riêng từng cột. Có một khoản không được vào cột California.",
+      "q": "Vợ chồng Hà khai chung năm 2026, không quyên góp: lãi mortgage $15,000, property tax $7,000, thuế thu nhập California $9,000. Nên khai thế nào?",
+      "options": [
+        {
+          "t": "Standard ở liên bang, itemize ở California",
+          "ok": true,
+          "why": "Liên bang: $31,000 thua $32,200. California: $22,000 hơn hẳn $11,800. Mỗi cấp chọn đường có lợi riêng."
+        },
+        {
+          "t": "Itemize cả hai cấp, vì đã có mortgage",
+          "ok": false,
+          "why": "Có mortgage không có nghĩa là vượt standard. Ở liên bang, $31,000 vẫn thua $32,200."
+        },
+        {
+          "t": "Standard cả hai cấp, để bang khớp liên bang",
+          "ok": false,
+          "why": "California không bắt khớp. Làm vậy là bỏ $10,200 khoản trừ ở tờ bang."
+        },
+        {
+          "t": "Itemize ở liên bang, standard ở California",
+          "ok": false,
+          "why": "Ngược. Liên bang thua $1,200, còn California mất $10,200 khoản trừ."
+        }
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "calc",
+      "title": "Dồn hai năm quyên góp",
+      "hint": "Năm không quyên góp thì chỉ còn standard. Sàn 0.5% AGI chỉ trừ một lần ở năm dồn.",
+      "q": "Vợ chồng Lam khai chung, AGI $200,000, mỗi năm cho $7,000 tiền mặt. So hai cách trong hai năm, chỉ xét liên bang. Để dễ so, dùng số năm 2026 cho cả hai năm.",
+      "data": [
+        [
+          "Lãi mortgage mỗi năm",
+          "$14,000"
+        ],
+        [
+          "SALT mỗi năm",
+          "$12,000"
+        ],
+        [
+          "Quyên góp",
+          "$7,000 mỗi năm, hoặc $14,000 dồn năm đầu"
+        ],
+        [
+          "Sàn quyên góp khi itemize",
+          "0.5% AGI"
+        ],
+        [
+          "Nếu không itemize",
+          "$32,200 + tối đa $2,000 quyên góp"
+        ],
+        [
+          "Marginal liên bang",
+          "22%"
+        ]
+      ],
+      "fields": [
+        {
+          "label": "Itemize mỗi năm nếu cho đều",
+          "unit": "$",
+          "answer": 32000,
+          "tol": 1
+        },
+        {
+          "label": "Khoản trừ tốt nhất hai năm, cho đều",
+          "unit": "$",
+          "answer": 68400,
+          "tol": 1
+        },
+        {
+          "label": "Itemize năm dồn",
+          "unit": "$",
+          "answer": 39000,
+          "tol": 1
+        },
+        {
+          "label": "Khoản trừ hai năm, khi dồn",
+          "unit": "$",
+          "answer": 71200,
+          "tol": 1
+        },
+        {
+          "label": "Thuế liên bang giảm thêm",
+          "unit": "$",
+          "answer": 616,
+          "tol": 1
+        }
+      ],
+      "solution": [
+        "Cho đều: 14,000 + 12,000 + (7,000 − 1,000) = $32,000, thua 32,200 + 2,000 = $34,200.",
+        "Dùng đường không itemize cả hai năm: 34,200 × 2 = $68,400.",
+        "Dồn: 14,000 + 12,000 + (14,000 − 1,000) = $39,000.",
+        "Năm sau không cho nữa: $32,200. Cộng hai năm: $71,200.",
+        "(71,200 − 68,400) × 22% = $616."
+      ],
+      "meaning": "$616 cho việc đổi ngày chuyển tiền, không cho thêm đồng nào. Chỉ đáng làm khi bạn vốn đã định quyên góp và có sẵn tiền mặt."
+    },
+    {
+      "id": "e4",
+      "type": "sort",
+      "title": "Cấp nào cho trừ?",
+      "hint": "California bỏ thuế thu nhập của chính mình, nhưng rộng hơn liên bang ở vài chỗ khác.",
+      "q": "Năm thuế 2026, nhà này itemize ở cả hai cấp. Xếp từng khoản.",
+      "buckets": [
+        "Chỉ liên bang",
+        "Chỉ California",
+        "Cả hai cấp",
+        "Không cấp nào"
+      ],
+      "items": [
+        {
+          "t": "Thuế thu nhập California, trong trần",
+          "b": 0,
+          "why": "California không cho trừ chính thuế thu nhập của mình."
+        },
+        {
+          "t": "Phần property tax nằm trên trần SALT",
+          "b": 1,
+          "why": "Trần SALT chỉ có ở liên bang. FTB cho cộng lại phần bị cắt."
+        },
+        {
+          "t": "Lãi mortgage khoản vay $600,000 mua nhà",
+          "b": 2,
+          "why": "Nằm trong mức $750,000 của liên bang và $1,000,000 của California."
+        },
+        {
+          "t": "Lãi của phần nợ từ $750,000 tới $1,000,000, vay mua nhà năm 2026",
+          "b": 1,
+          "why": "Liên bang dừng ở $750,000. California vẫn giữ mức $1,000,000."
+        },
+        {
+          "t": "Phần quyên góp nằm dưới 0.5% AGI",
+          "b": 1,
+          "why": "Sàn 0.5% là luật liên bang từ 2026. FTB ghi California không theo."
+        },
+        {
+          "t": "Tiền gốc trả hằng tháng cho mortgage",
+          "b": 3,
+          "why": "Chỉ tiền lãi mới có thể trừ. Tiền gốc là trả nợ của chính bạn, không phải chi phí."
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "c1",
+      "q": "Lãi mortgage $38,000 'được trừ hết'. Hỏi lại câu gì?",
+      "a": "Tổng itemize vượt standard bao nhiêu? Năm 2026 vợ chồng đã có sẵn $32,200, chỉ phần vượt mới giảm thuế."
+    },
+    {
+      "id": "c2",
+      "q": "Liên bang dùng standard rồi, California còn itemize được không?",
+      "a": "Được. Hai cấp quyết riêng. Vẫn điền Schedule A rồi điều chỉnh ở Schedule CA. Standard của bang chỉ $11,800 cho vợ chồng năm 2026."
+    },
+    {
+      "id": "c3",
+      "q": "Khoản nào vào cột liên bang mà không vào cột California khi itemize?",
+      "a": "Thuế thu nhập California và SDI. Property tax thì cả hai cấp đều cho trừ, và trần SALT chỉ có ở liên bang."
+    }
+  ],
+  "mission": {
+    "do": "Lập bảng hai cột, liên bang và California. Điền lãi nhà, property tax, quyên góp năm nay (hoặc con số của căn nhà bạn đang nhắm). So với standard từng cột.",
+    "report": "Itemize có lợi ở cấp nào? Phần vượt nhân marginal ra bao nhiêu mỗi tháng?"
+  },
+  "changelog": [
+    {
+      "v": 1,
+      "date": "2026-12-31",
+      "note": "Bản đầu."
+    },
+    {
+      "date": "2026-12-31",
+      "note": "Tách thành ba bài. Sửa một chỗ thiếu: từ 2026, người không itemize khai chung vẫn trừ được tới $2,000 quyên góp tiền mặt, nên phần tiết kiệm trong ca mẫu giảm từ $847 xuống $810 mỗi tháng.",
+      "fix": true
+    }
+  ]
+}

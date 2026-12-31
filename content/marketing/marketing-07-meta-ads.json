@@ -1,0 +1,322 @@
+{
+  "id": "marketing-07-meta-ads",
+  "subject": "marketing",
+  "order": 7,
+  "module": "Chạy máy",
+  "title": "Meta Ads từ số không, nhất là khi bán tài chính",
+  "minutes": 15,
+  "version": 2,
+  "verified": "2026-12-31",
+  "expires": "2027-06-30",
+  "hook": "Giả sử có người bán bảo hiểm mở chiến dịch đầu tiên: phụ nữ 35–50, ba mã ZIP nhiều người Việt, câu mở đầu 'Bạn đang ngập trong nợ?'. Cả ba lựa chọn đều hợp lý theo thói quen nghề. Cả ba đều đụng luật của Meta.",
+  "outcome": "Sau bài này bạn làm được: dựng một chiến dịch lead cho sản phẩm tài chính đúng category, đủ ngân sách để ra khỏi learning phase, và biết sửa gì thì không phải học lại từ đầu.",
+  "idea": [
+    "Ở Mỹ, quảng cáo sản phẩm và dịch vụ tài chính phải khai **Special Ad Category** 'Financial products and services' ngay ở cấp campaign. Khai rồi thì mất hoặc bị giới hạn: tuổi, giới tính, ZIP code, loại trừ, lookalike. Không khai thì quảng cáo có thể bị từ chối.",
+    "Mất nhắm chọn không phải thảm hoạ. **Mẫu quảng cáo trở thành công cụ nhắm.** Video nói tiếng Việt về chuyện mua nhà lần đầu tự chọn ra người xem, không cần ô tuổi nào.",
+    "**Learning phase** thường xong sau khoảng 50 kết quả trong một tuần kể từ lần sửa đáng kể gần nhất. Suy ra ngân sách tối thiểu mỗi ngày: **CPL × 50 ÷ 7**, cho MỖI ad set. Chia nhỏ ngân sách ra năm ad set là tự nhốt cả năm trong 'Learning limited'.",
+    "Đổi đối tượng, đổi mẫu, đổi sự kiện tối ưu, thêm quảng cáo mới, hoặc tắt từ 7 ngày trở lên đều khởi động lại việc học. Đổi ngân sách $100 lên $101 thì thường không, $100 lên $1,000 thì có thể có. Con số '20%' mà ai cũng truyền nhau không có trên trang hướng dẫn này của Meta."
+  ],
+  "visual": {
+    "type": "flow",
+    "title": "Từ trống không tới chiến dịch chạy được",
+    "steps": [
+      {
+        "t": "Nền",
+        "d": "Business account, xác minh, giấy phép, trang có privacy policy"
+      },
+      {
+        "t": "Đo",
+        "d": "Pixel + Conversions API, thử một lead thật chạy vào CRM"
+      },
+      {
+        "t": "Campaign",
+        "d": "Mục tiêu Leads, khai Special Ad Category, quốc gia"
+      },
+      {
+        "t": "Ad set",
+        "d": "Một ad set rộng, ngân sách ≥ CPL × 50 ÷ 7"
+      },
+      {
+        "t": "Quảng cáo",
+        "d": "3–5 mẫu khác nhau về Ý, không phải về màu"
+      },
+      {
+        "t": "Để yên",
+        "d": "7 ngày. Chỉ sửa nếu có thứ hỏng"
+      }
+    ],
+    "note": "Bước 'Đo' đứng trước bước tiêu tiền. Làm ngược lại là mất dữ liệu của chính tuần tốn kém nhất."
+  },
+  "example": {
+    "title": "$60 một ngày, ba ad set, không cái nào qua learning phase",
+    "body": [
+      "Giả sử CPL khoảng $25, ngân sách $60 mỗi ngày chia đều ba ad set. Mỗi tuần cả tài khoản được chừng 17 lead, mỗi ad set 5–6 lead. Cần 50. Ba tháng nữa vẫn 'Learning limited'.",
+      "Gộp thành một ad set: 17 lead một tuần, vẫn thiếu. Giờ có ba lối: tăng ngân sách lên khoảng $179 mỗi ngày, hạ CPL, hoặc tối ưu cho một sự kiện xảy ra nhiều hơn. Lối thứ ba rẻ nhất nhưng nguy hiểm: tối ưu cho 'mở form' thì bạn sẽ được rất nhiều người... mở form.",
+      "Learning limited cũng không phải án phạt. Nếu CPL đang tốt và khách đang chốt, cứ để nó chạy."
+    ]
+  },
+  "steps": [
+    "Kiểm giấy phép và xác minh doanh nghiệp trước. Meta yêu cầu nhà quảng cáo tài chính xác minh, và có thể đòi bằng chứng được phép hoạt động.",
+    "Tự gửi một lead thử, theo nó từ quảng cáo tới CRM tới điện thoại người gọi.",
+    "Tạo campaign Leads, chọn Special Ad Category, chọn United States.",
+    "Tính CPL × 50 ÷ 7. Không đủ tiền cho hai ad set thì chỉ mở một.",
+    "Viết 3–5 mẫu, mỗi mẫu một nỗi lo khác nhau, không câu nào khẳng định tình trạng của người đọc.",
+    "Để yên 7 ngày, rồi đọc theo bài 4."
+  ],
+  "twist": [
+    {
+      "when": "Bạn chỉ có $20 mỗi ngày",
+      "do": "Đừng tối ưu cho khách chốt. Một ad set, một mẫu mạnh, gửi vào tin nhắn hoặc form, và tự gọi từng người. Thuật toán chưa giúp được bạn, nhưng các cuộc gọi thì có."
+    },
+    {
+      "when": "Bán cho người Việt ở Mỹ",
+      "do": "Không còn lookalike hay ZIP hẹp thì dùng ngôn ngữ làm bộ lọc: tiếng Việt trong 2 giây đầu, chữ có dấu trên hình, bối cảnh quen. Người không hiểu sẽ tự lướt qua."
+    },
+    {
+      "when": "Lead nhiều mà rác",
+      "do": "Thêm một câu hỏi phải tự gõ vào form. Khi có từ khoảng 200 lead mỗi tháng, gửi kết quả từ CRM ngược về Meta và tối ưu cho lead chất lượng."
+    }
+  ],
+  "line": "Dán nhãn sai category, dùng khéo ngôn ngữ để né giới hạn tuổi hay chủng tộc, hoặc hỏi số SSN trong form quảng cáo: mất tài khoản là chuyện nhẹ. Phân biệt đối xử trong cho vay còn là chuyện của luật liên bang, không chỉ luật của Meta.",
+  "evidence": {
+    "strength": "practice",
+    "finding": "Trang trợ giúp của Meta nêu rõ: từ tháng 1/2025 category tài chính là bắt buộc với nhà quảng cáo ở Mỹ hoặc nhắm người ở Mỹ, kèm giới hạn tuổi, giới tính, ZIP, loại trừ và lookalike. Learning phase thường xong sau khoảng 50 kết quả trong tuần kể từ lần sửa đáng kể cuối. Chính sách cấm quảng cáo ám chỉ tình trạng tài chính khó khăn của người xem.",
+    "limits": "Đây là luật của nền tảng, không phải nghiên cứu về hiệu quả, và Meta đổi thường xuyên: trang chính sách tài chính có hai lần cập nhật chỉ trong tháng 10/2026. Mở lại các trang này trước khi chạy. Lời khuyên 'mẫu là công cụ nhắm' là thông lệ nghề.",
+    "sources": [
+      {
+        "title": "Meta Business Help: How to choose a Special Ad Category",
+        "url": "https://www.facebook.com/business/help/298000447747885",
+        "year": 2026
+      },
+      {
+        "title": "Meta Business Help: About the learning phase",
+        "url": "https://www.facebook.com/business/help/112167992830700",
+        "year": 2026
+      },
+      {
+        "title": "Meta Business Help: Significant edits and the learning phase",
+        "url": "https://www.facebook.com/business/help/316478108955072",
+        "year": 2026
+      },
+      {
+        "title": "Meta Transparency Center: Financial and Insurance Products and Services",
+        "url": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/financial-services/",
+        "year": 2026
+      },
+      {
+        "title": "Meta Transparency Center: Privacy Violations and Personal Attributes",
+        "url": "https://transparency.meta.com/policies/ad-standards/objectionable-content/privacy-violations-personal-attributes/",
+        "year": 2026
+      },
+      {
+        "title": "Meta for Developers: Conversion Leads integration",
+        "url": "https://developers.facebook.com/documentation/ads-commerce/conversions-api/conversion-leads-integration",
+        "year": 2026
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "e3",
+      "type": "spot",
+      "title": "Duyệt chiến dịch trước khi bấm Publish",
+      "hint": "Nghĩ như người kiểm duyệt: thứ nào nhắm vào con người thay vì nói về dịch vụ?",
+      "q": "Một chiến dịch cho dịch vụ tư vấn vay mua nhà tại California. Tìm 4 chỗ sẽ gây rắc rối.",
+      "parts": [
+        {
+          "t": "Mục tiêu campaign: Leads. "
+        },
+        {
+          "t": "Special Ad Category: để trống, 'vì mình chỉ tư vấn'. ",
+          "hit": true,
+          "why": "Quảng cáo dịch vụ tài chính tại Mỹ phải khai. Để trống là quảng cáo có thể bị từ chối, và thành thói quen thì rủi ro cho cả tài khoản."
+        },
+        {
+          "t": "Khu vực: California. "
+        },
+        {
+          "t": "Đối tượng: 28–45 tuổi, loại trừ người trên 45. ",
+          "hit": true,
+          "why": "Tuổi và loại trừ nằm trong nhóm bị giới hạn của category này, và loại người lớn tuổi khỏi cơ hội vay là chuyện nghiêm trọng về luật."
+        },
+        {
+          "t": "Ngân sách $150 mỗi ngày cho một ad set. "
+        },
+        {
+          "t": "Câu mở đầu: 'Credit của bạn tệ quá nên bị từ chối vay?' ",
+          "hit": true,
+          "why": "Ám chỉ tình trạng tài chính của người đọc. Đổi thành nói về dịch vụ: 'Tư vấn vay mua nhà bằng tiếng Việt, kể cả khi hồ sơ từng bị trả lại.'"
+        },
+        {
+          "t": "Form hỏi tên, số điện thoại, thành phố, "
+        },
+        {
+          "t": "và 4 số cuối SSN để 'xử lý nhanh hơn'.",
+          "hit": true,
+          "why": "Quảng cáo không được xin thông tin định danh cá nhân hoặc tài chính như vậy. Thu sau, trong hệ thống bảo mật của bên cho vay."
+        }
+      ],
+      "why": "Bốn lỗi đều xuất phát từ ý tốt: nhắm trúng hơn, nhanh hơn. Trong ngành tài chính, 'trúng hơn' chính là thứ luật soi kỹ nhất."
+    },
+    {
+      "id": "e1",
+      "type": "calc",
+      "title": "Bao nhiêu tiền thì máy học xong?",
+      "hint": "Lead mỗi tuần = ngân sách ngày × 7 ÷ CPL.",
+      "q": "Tài khoản có $120 mỗi ngày, chia đều 4 ad set. CPL trung bình $20.",
+      "data": [
+        [
+          "Ngân sách ngày",
+          "$120"
+        ],
+        [
+          "Số ad set",
+          "4"
+        ],
+        [
+          "CPL",
+          "$20"
+        ],
+        [
+          "Mốc learning phase",
+          "khoảng 50 kết quả / tuần"
+        ]
+      ],
+      "fields": [
+        {
+          "label": "Lead mỗi tuần, MỖI ad set",
+          "unit": "lead",
+          "answer": 10.5,
+          "tol": 0.3
+        },
+        {
+          "label": "Lead mỗi tuần nếu gộp thành một ad set",
+          "unit": "lead",
+          "answer": 42,
+          "tol": 0.5
+        },
+        {
+          "label": "Ngân sách ngày cần để một ad set đạt 50",
+          "unit": "$",
+          "answer": 142.86,
+          "tol": 1.5
+        }
+      ],
+      "solution": [
+        "Cả tài khoản: 120 × 7 / 20 = 42 lead mỗi tuần.",
+        "Chia 4: 10.5 lead mỗi ad set, bằng một phần năm mức cần.",
+        "Cần: 50 × 20 / 7 ≈ $143 mỗi ngày cho một ad set."
+      ],
+      "meaning": "Gộp lại là từ 10.5 lên 42, gần chạm mốc mà không tốn thêm đồng nào. Thêm $23 mỗi ngày là đủ. Người khác sẽ nói 'cần tăng ngân sách gần gấp năm', bạn chỉ cần xoá ba ad set."
+    },
+    {
+      "id": "e2",
+      "type": "sort",
+      "title": "Sửa cái này có phải học lại không?",
+      "hint": "Hỏi: thay đổi này có làm hệ thống phải tìm người khác không?",
+      "q": "Xếp từng thao tác theo trang trợ giúp hiện hành của Meta.",
+      "buckets": [
+        "Học lại",
+        "Tuỳ mức độ",
+        "Không sao"
+      ],
+      "items": [
+        {
+          "t": "Thêm một quảng cáo mới vào ad set đang chạy",
+          "b": 0,
+          "why": "Có trong danh sách sửa đáng kể. Vì vậy nên lên mẫu mới theo đợt, đừng nhỏ giọt mỗi ngày."
+        },
+        {
+          "t": "Tăng ngân sách từ $100 lên $101",
+          "b": 2,
+          "why": "Meta dùng đúng ví dụ này: ít khả năng phải học lại."
+        },
+        {
+          "t": "Tăng ngân sách từ $100 lên $1,000",
+          "b": 1,
+          "why": "Có thể phải học lại, tuỳ độ lớn. Meta không công bố một con số phần trăm cố định trên trang này."
+        },
+        {
+          "t": "Tắt ad set 10 ngày rồi bật lại",
+          "b": 0,
+          "why": "Tắt từ 7 ngày trở lên là học lại khi bật."
+        },
+        {
+          "t": "Đổi câu chữ trong quảng cáo đang chạy tốt",
+          "b": 0,
+          "why": "Bất kỳ thay đổi nào về mẫu cũng tính. Muốn thử câu mới thì tạo quảng cáo riêng, đừng mổ cái đang sống."
+        },
+        {
+          "t": "Nâng mức cost per result goal từ $20 lên $26",
+          "b": 1,
+          "why": "Nằm trong nhóm 'có thể', tuỳ mức thay đổi."
+        },
+        {
+          "t": "Thêm một ad set mới vào campaign đang dùng Advantage+ campaign budget",
+          "b": 2,
+          "why": "Các ad set cũ không phải học lại vì việc này."
+        }
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "write",
+      "title": "Viết quảng cáo qua được kiểm duyệt mà vẫn có lực",
+      "hint": "Nói về dịch vụ và khoảnh khắc, đừng nói về khuyết điểm của người đọc.",
+      "q": "Viết một quảng cáo Meta bằng tiếng Việt cho một dịch vụ tài chính bạn biết: 2 câu mở đầu, 2–3 câu thân bài, một lời kêu gọi. Không ám chỉ tình trạng của người đọc, không hứa kết quả.",
+      "voice": true,
+      "minWords": 40,
+      "rubric": [
+        {
+          "c": "Hai câu đầu có một cảnh hoặc chi tiết cụ thể, tự lọc đúng người",
+          "pts": 3
+        },
+        {
+          "c": "Không khẳng định hay ám chỉ người đọc nợ, nghèo, credit xấu",
+          "pts": 3
+        },
+        {
+          "c": "Không hứa kết quả chắc chắn (được duyệt, lãi thấp nhất)",
+          "pts": 2
+        },
+        {
+          "c": "Lời kêu gọi nói rõ chuyện gì xảy ra sau khi bấm",
+          "pts": 2
+        }
+      ],
+      "model": "Ba mươi trang giấy tờ, toàn tiếng Anh, và ngân hàng muốn chữ ký trước thứ Sáu. Đó là lúc nhiều gia đình ước có người ngồi cạnh. Bên mình đọc hồ sơ vay mua nhà cùng bạn bằng tiếng Việt: từng khoản phí, từng ngày hạn, câu nào nên hỏi lại ngân hàng. Bấm để chọn giờ. Một người thật sẽ gọi trong 10 phút, từ số có đầu 408, và cuộc gọi đầu tiên miễn phí."
+    }
+  ],
+  "cards": [
+    {
+      "id": "c1",
+      "q": "CPL $30. Một ad set cần khoảng bao nhiêu mỗi ngày để ra khỏi learning phase?",
+      "a": "30 × 50 ÷ 7 ≈ $214."
+    },
+    {
+      "id": "c2",
+      "q": "Quảng cáo tài chính ở Mỹ không nhắm được tuổi, giới tính, ZIP. Nhắm bằng gì?",
+      "a": "Bằng mẫu: ngôn ngữ, cảnh, nỗi lo cụ thể trong 2 giây đầu. Người không liên quan tự lướt qua."
+    },
+    {
+      "id": "c3",
+      "q": "Bốn ad set đều 'Learning limited'. Việc rẻ nhất nên thử?",
+      "a": "Gộp chúng lại. Dữ liệu dồn về một chỗ mà không tốn thêm tiền."
+    }
+  ],
+  "mission": {
+    "do": "Mở Meta Ad Library (công khai), tìm quảng cáo tài chính đang chạy bằng tiếng Việt. Chọn một cái, đọc như người kiểm duyệt.",
+    "report": "Câu nào có thể vi phạm? Câu nào hay tới mức bạn muốn học theo?"
+  },
+  "changelog": [
+    {
+      "v": 1,
+      "date": "2026-12-31",
+      "note": "Bản đầu."
+    },
+    {
+      "date": "2026-12-31",
+      "note": "Đổi nhịp luyện: mở bằng dạng bài khác, bớt bài trùng ý."
+    }
+  ]
+}

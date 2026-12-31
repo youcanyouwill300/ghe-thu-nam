@@ -1,0 +1,348 @@
+{
+  "id": "taxes-11-lay-lai-tien",
+  "subject": "taxes",
+  "order": 13,
+  "module": "Nói chuyện với IRS và FTB",
+  "title": "Lấy lại tiền: 1040-X và hạn chót",
+  "minutes": 18,
+  "version": 1,
+  "verified": "2026-12-31",
+  "expires": "2027-12-31",
+  "hook": "Nếu bạn khai thuế năm 2023 đúng hạn, tờ khai đó có một ngày hết hạn: 15/4/2027. Tìm thấy khoản trừ bị quên vào ngày 14, IRS trả lại tiền. Tìm thấy vào ngày 16, vẫn đúng từng con số, và gần như chắc chắn không lấy lại được đồng nào.",
+  "outcome": "Bạn quét lại các năm cũ trong một buổi tối, biết năm nào còn lấy lại được ở IRS và FTB, và nộp một bản sửa có lời giải thích đứng vững.",
+  "idea": [
+    "Luật liên bang cho **3 năm kể từ ngày khai hoặc 2 năm kể từ ngày trả thuế**, lấy ngày muộn hơn. Khai sớm thì tính như khai đúng hạn tháng 4. Khai có gia hạn thì ba năm chạy từ ngày thật sự nộp.",
+    "Còn một luật thứ hai ít người biết: **lookback**. Kịp hạn ba năm thì chỉ lấy lại được tiền đã trả trong ba năm trước ngày nộp đơn, cộng thời gian gia hạn. Mà tiền công ty giữ suốt năm được coi là trả vào ngày 15/4. Trễ một chút, khoản được trả có thể là $0.",
+    "California rộng hơn: thường **4 năm** từ hạn khai gốc, hoặc từ ngày nộp nếu nộp trong thời gian gia hạn. Cửa liên bang đóng rồi vẫn nên hỏi cửa bang.",
+    "Khi còn chờ một việc khác ngã ngũ mà hạn sắp hết, bạn có thể nộp **protective claim** để giữ chỗ. Nói rõ năm nào, lý do gì, đang chờ gì."
+  ],
+  "visual": {
+    "type": "table",
+    "title": "Hạn đòi refund, giả sử khai đúng hạn và không gia hạn",
+    "head": [
+      "Năm thuế",
+      "IRS",
+      "FTB"
+    ],
+    "rows": [
+      [
+        "2022",
+        "Đã đóng",
+        "15/4/2027"
+      ],
+      [
+        "2023",
+        "15/4/2027",
+        "15/4/2028"
+      ],
+      [
+        "2024",
+        "15/4/2028",
+        "15/4/2029"
+      ],
+      [
+        "2025",
+        "15/4/2029",
+        "15/4/2030"
+      ]
+    ],
+    "note": "Vùng thiên tai có thể có ngày khác, và nhiều nơi ở California từng được dời hạn. Ngày trên account transcript của bạn mới là ngày để tính."
+  },
+  "example": {
+    "title": "$5,200 chi phí bị bỏ quên",
+    "body": [
+      "Giả sử chị Nhã làm 1099 năm 2023, nộp đúng hạn. Dọn email, chị thấy $5,200 phí phần mềm và quảng cáo chưa từng khai. Giả sử năm đó chị ở bậc 22% và 9.3%.",
+      "SE tax giảm $735. Vì nửa SE tax cũng giảm, thu nhập chịu thuế giảm $4,833, nên thuế liên bang giảm $1,063 và California giảm $449. Tổng khoảng **$2,247**, chưa tính QBI.",
+      "Chị nộp 1040-X và bản sửa California trong tháng 1, không đợi mùa thuế. Phần giải thích ba câu, kèm hoá đơn và sao kê."
+    ]
+  },
+  "steps": [
+    "Tải account transcript cho các năm 2023, 2024, 2025. Ghi ngày nộp và ngày trả.",
+    "Quét danh sách quên phổ biến: chi phí 1099, giá vốn cổ phiếu, basis Form 8606, HSA tự góp, credit cho con, withholding trên 1099.",
+    "Tính thử số tiền lấy lại. Dưới $100 thì cân nhắc thời gian của bạn. Trên đó, làm.",
+    "Nộp 1040-X cho từng năm riêng. Phần Explanation of Changes viết: đổi dòng nào, vì sao, giấy gì.",
+    "Nộp bản sửa California kèm Schedule X. IRS không tự làm việc này giúp bạn.",
+    "Đợi 8 tới 12 tuần, có khi 16. Tra Where's My Amended Return thay vì nộp lại lần nữa."
+  ],
+  "twist": [
+    {
+      "when": "Bạn chưa từng khai năm đó",
+      "do": "Năm 2023 có withholding dư mà chưa khai: nộp tờ gốc trước 15/4/2027 vẫn lấy lại được. Sau ngày đó tiền thường về hẳn kho bạc."
+    },
+    {
+      "when": "Cổ phiếu hoặc khoản vay mất trắng",
+      "do": "Với nợ xấu và chứng khoán thành vô giá trị, liên bang cho tới 7 năm từ hạn khai. Đừng áp hạn ba năm rồi bỏ qua."
+    },
+    {
+      "when": "IRS vừa sửa tờ khai của bạn theo hướng có lợi",
+      "do": "California cho 2 năm từ ngày kết luận cuối cùng của liên bang để đòi phần bang tương ứng."
+    },
+    {
+      "when": "Bản sửa làm bạn nợ thêm",
+      "do": "Nộp sớm và trả luôn để cắt lãi. Tự sửa trước khi bị hỏi thường đặt bạn ở vị trí tốt hơn nhiều."
+    }
+  ],
+  "line": "Đòi lại phần mình đóng dư là quyền. Đòi khoản không có căn cứ thì có thể bị phạt 20% số bị từ chối. Bản sửa về S corp, nhiều năm liền, hoặc trên vài chục ngàn đô nên có CPA hoặc EA ký.",
+  "evidence": {
+    "strength": "strong",
+    "finding": "IRS và luật 26 U.S.C. § 6511 đặt hạn 3 năm từ ngày khai hoặc 2 năm từ ngày trả, kèm giới hạn lookback. FTB cho thường 4 năm từ hạn khai gốc và 2 năm sau khi IRS điều chỉnh.",
+    "limits": "Ngày 15/4/2027 là áp luật chung cho tờ khai 2023 nộp đúng hạn. Vùng thiên tai và người nộp có gia hạn có ngày khác, nên hãy xem ngày trên account transcript.",
+    "sources": [
+      {
+        "title": "IRS: Time you can claim a credit or refund",
+        "url": "https://www.irs.gov/filing/time-you-can-claim-a-credit-or-refund",
+        "year": 2026
+      },
+      {
+        "title": "26 U.S.C. § 6511: Limitations on credit or refund",
+        "url": "https://www.law.cornell.edu/uscode/text/26/6511",
+        "year": 2026
+      },
+      {
+        "title": "IRS Topic 308: Amended returns",
+        "url": "https://www.irs.gov/taxtopics/tc308",
+        "year": 2026
+      },
+      {
+        "title": "IRS: Instructions for Form 1040-X",
+        "url": "https://www.irs.gov/instructions/i1040x",
+        "year": 2026
+      },
+      {
+        "title": "FTB: Claim for refund",
+        "url": "https://www.ftb.ca.gov/help/disagree-or-resolve-an-issue/claim-for-refund.html",
+        "year": 2026
+      },
+      {
+        "title": "FTB: Amend an income tax return",
+        "url": "https://www.ftb.ca.gov/file/after-you-file/amend-a-return/index.html",
+        "year": 2026
+      },
+      {
+        "title": "IRS Publication 17: penalty for erroneous refund claim",
+        "url": "https://www.irs.gov/pub/irs-pdf/p17.pdf",
+        "year": 2025
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "calc",
+      "title": "Chị Nhã lấy lại bao nhiêu?",
+      "hint": "Giảm chi phí kéo theo SE tax, rồi nửa SE tax, rồi mới tới thuế thu nhập.",
+      "q": "Bỏ quên $5,200 chi phí trên Schedule C năm 2023. Giả sử bậc 22% liên bang và 9.3% California. Bỏ qua QBI.",
+      "data": [
+        [
+          "Chi phí quên",
+          "$5,200"
+        ],
+        [
+          "SE tax",
+          "× 92.35% × 15.3%"
+        ],
+        [
+          "Thuế liên bang",
+          "22%"
+        ],
+        [
+          "Thuế California",
+          "9.3%"
+        ]
+      ],
+      "fields": [
+        {
+          "label": "SE tax giảm",
+          "unit": "$",
+          "answer": 735,
+          "tol": 2
+        },
+        {
+          "label": "Thu nhập chịu thuế giảm",
+          "unit": "$",
+          "answer": 4833,
+          "tol": 2
+        },
+        {
+          "label": "Thuế liên bang giảm",
+          "unit": "$",
+          "answer": 1063,
+          "tol": 2
+        },
+        {
+          "label": "Thuế California giảm",
+          "unit": "$",
+          "answer": 449,
+          "tol": 2
+        },
+        {
+          "label": "Tổng lấy lại",
+          "unit": "$",
+          "answer": 2247,
+          "tol": 4
+        }
+      ],
+      "solution": [
+        "5,200 × 0.9235 × 0.153 ≈ $735.",
+        "Nửa SE tax: 367. 5,200 − 367 = $4,833.",
+        "4,833 × 22% ≈ $1,063.",
+        "4,833 × 9.3% ≈ $449.",
+        "735 + 1,063 + 449 = $2,247."
+      ],
+      "meaning": "$449 của California chỉ về nếu chị nộp cả bản sửa cho FTB. Nhiều người dừng ở liên bang."
+    },
+    {
+      "id": "e2",
+      "type": "calc",
+      "title": "Bẫy lookback",
+      "hint": "Withholding được coi là trả ngày 15/4 của năm sau, dù thật ra trừ rải rác cả năm.",
+      "q": "Anh Sang có $4,000 withholding dư cho năm thuế 2023 nhưng chưa bao giờ khai. Không có gia hạn. Anh nộp tờ khai đầu tiên cho năm đó. So hai ngày nộp.",
+      "data": [
+        [
+          "Withholding được coi là trả ngày",
+          "15/4/2024"
+        ],
+        [
+          "Lookback",
+          "3 năm trước ngày nộp đơn"
+        ],
+        [
+          "Refund đáng lẽ có",
+          "$4,000"
+        ]
+      ],
+      "fields": [
+        {
+          "label": "Nộp ngày 1/3/2027, được trả",
+          "unit": "$",
+          "answer": 4000,
+          "tol": 1
+        },
+        {
+          "label": "Nộp ngày 20/4/2027, được trả",
+          "unit": "$",
+          "answer": 0,
+          "tol": 1
+        },
+        {
+          "label": "Số ngày từ 31/12/2026 tới 15/4/2027",
+          "unit": "ngày",
+          "answer": 105,
+          "tol": 1
+        }
+      ],
+      "solution": [
+        "1/3/2027: nhìn lại ba năm tới 1/3/2024. Ngày trả 15/4/2024 nằm trong khoảng đó: $4,000.",
+        "20/4/2027: nhìn lại tới 20/4/2024. Ngày trả nằm ngoài: $0.",
+        "Tháng 1 có 31 ngày, tháng 2 có 28, tháng 3 có 31, tháng 4 tính 15: tổng 105."
+      ],
+      "meaning": "Cùng tờ khai, cùng con số, chênh nhau 50 ngày và $4,000. Hỏi người thân xem ai còn năm 2023 chưa khai."
+    },
+    {
+      "id": "e3",
+      "type": "order",
+      "title": "Nộp bản sửa cho đúng",
+      "hint": "Chắc tờ gốc đã xử lý xong, rồi mới sửa. Liên bang trước, bang sau.",
+      "q": "Xếp thứ tự hợp lý cho bản sửa năm 2023 của chị Nhã.",
+      "items": [
+        "Lấy account transcript, xác nhận tờ gốc đã xử lý và ngày nộp",
+        "Tính lại Schedule C, Schedule SE và thuế",
+        "Điền 1040-X, viết phần Explanation of Changes",
+        "Nộp cho IRS trước hạn ba năm, giữ xác nhận",
+        "Nộp bản sửa California kèm Schedule X",
+        "Theo dõi trạng thái, không nộp trùng"
+      ],
+      "why": "Bản California dựa vào số liên bang đã sửa, nên làm sau. Nộp trùng làm hồ sơ chậm thêm."
+    },
+    {
+      "id": "e4",
+      "type": "write",
+      "title": "Phần Explanation of Changes",
+      "hint": "Ba câu: đổi gì, vì sao, giấy gì. Không kể lể.",
+      "q": "Viết phần giải thích tiếng Anh trên 1040-X cho chị Nhã: thêm $5,200 chi phí phần mềm và quảng cáo đã trả trong 2023, ảnh hưởng tới Schedule C, Schedule SE và khoản trừ nửa SE tax.",
+      "minWords": 35,
+      "rubric": [
+        {
+          "c": "Nêu đúng dòng hoặc schedule thay đổi và số tiền",
+          "pts": 3
+        },
+        {
+          "c": "Nêu lý do bỏ sót, một câu, không biện minh dài",
+          "pts": 2
+        },
+        {
+          "c": "Nêu tác động dây chuyền: SE tax và khoản trừ của nó",
+          "pts": 3
+        },
+        {
+          "c": "Nhắc giấy tờ có sẵn hoặc đính kèm",
+          "pts": 2
+        }
+      ],
+      "model": "The original Schedule C omitted $5,200 of ordinary business expenses paid in 2023: $3,100 for software subscriptions and $2,100 for advertising. The invoices were sent to an email address I no longer check and were found during a records review. Net profit decreases by $5,200. Schedule SE, the deduction for one-half of self-employment tax, and taxable income are recalculated accordingly. Corrected Schedules C and SE are attached. Invoices and bank statements are available on request."
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "title": "Năm nào còn mở cửa?",
+      "hint": "Xét riêng IRS và FTB.",
+      "passage": "Hôm nay 31/12/2026. Bạn nộp tờ khai năm thuế 2022 vào ngày 10/4/2023, trả đủ lúc đó, không gia hạn, không thuộc vùng thiên tai nào. Bạn vừa tìm ra một khoản trừ bị quên, đúng cho cả hai cấp.",
+      "q": "Lấy lại được ở đâu?",
+      "options": [
+        {
+          "t": "Cả IRS lẫn FTB, vì chưa quá bốn năm",
+          "ok": false,
+          "why": "Liên bang chỉ có ba năm. Cửa đó đã đóng vào tháng 4/2026."
+        },
+        {
+          "t": "Chỉ FTB, và nên nộp trước 15/4/2027",
+          "ok": true,
+          "why": "California thường cho bốn năm từ hạn gốc. Liên bang đã hết từ tháng 4/2026."
+        },
+        {
+          "t": "Chỉ IRS, vì bang chỉ theo kết quả liên bang",
+          "ok": false,
+          "why": "Ngược lại. FTB có hạn riêng và nhận đơn riêng."
+        },
+        {
+          "t": "Không nơi nào, vì năm đó đã khoá sổ",
+          "ok": false,
+          "why": "Bỏ cuộc sớm. Cửa California còn mở hơn ba tháng."
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "c1",
+      "q": "Khai năm thuế 2023 đúng hạn. Hạn đòi refund của IRS và FTB?",
+      "a": "IRS: 15/4/2027. FTB: thường 15/4/2028."
+    },
+    {
+      "id": "c2",
+      "q": "Withholding cả năm 2023 được coi là trả ngày nào, và vì sao quan trọng?",
+      "a": "15/4/2024. Nộp đơn quá ba năm sau ngày đó thì lookback làm số được trả thành $0."
+    },
+    {
+      "id": "c3",
+      "q": "Vừa nộp 1040-X và được chấp nhận. Còn việc gì?",
+      "a": "Nộp bản sửa California kèm Schedule X. FTB không tự làm giúp."
+    },
+    {
+      "id": "c4",
+      "q": "Cổ phiếu thành vô giá trị 5 năm trước, chưa khai lỗ. Hết hạn chưa?",
+      "a": "Có thể chưa. Liên bang cho 7 năm từ hạn khai của năm nó thành vô giá trị."
+    }
+  ],
+  "mission": {
+    "do": "Mở tờ khai 2023. Dành 15 phút tìm trong email các chữ 'receipt', 'invoice', '1099' của năm đó. Hỏi thêm một người thân xem họ có năm 2023 chưa khai không.",
+    "report": "Bạn tìm thấy khoản nào? Ước lượng lấy lại bao nhiêu, và ngày nào bạn nộp?"
+  },
+  "changelog": [
+    {
+      "v": 1,
+      "date": "2026-12-31",
+      "note": "Bản đầu."
+    }
+  ]
+}

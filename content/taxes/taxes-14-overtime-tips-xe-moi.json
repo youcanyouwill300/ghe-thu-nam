@@ -1,0 +1,383 @@
+{
+ "id": "taxes-14-overtime-tips-xe-moi",
+ "subject": "taxes",
+ "module": "Đòn bẩy hợp pháp",
+ "verified": "2026-12-31",
+ "expires": "2027-12-31",
+ "order": 10,
+ "title": "Overtime, tips, xe mới: khoản trừ trả lại bao nhiêu",
+ "minutes": 15,
+ "version": 1,
+ "hook": "Trên một payslip mẫu, một giờ thường là $38, một giờ overtime là $57. 'No tax on overtime' chỉ chạm tới $19 trong số đó. Ở bậc 22% liên bang, câu khẩu hiệu ấy đáng đúng $4.18 mỗi giờ. Vẫn là tiền thật, miễn là bạn không ký mua chiếc xe mới dựa trên con số to hơn.",
+ "outcome": "Trước khi nhận thêm ca hay ký vay mua xe, bạn tính được khoản trừ mới trả lại bao nhiêu tiền thật, và có đủ điều kiện không.",
+ "idea": [
+  "Luật 2025 thêm bốn khoản trừ **không cần itemize**, cho năm thuế 2025 tới 2028: tips, phần phụ trội overtime, lãi vay xe mới lắp ráp tại Mỹ, và người từ 65 tuổi. Tất cả nằm trên **Schedule 1-A**, chỉ giảm thuế thu nhập liên bang. FICA vẫn tính. California không theo khoản nào.",
+  "**Overtime:** chỉ phần 'nửa' của giờ rưỡi theo luật lao động liên bang, cho giờ vượt 40 trong tuần. **Tips:** khách tự quyết số tiền, và nghề của bạn nằm trong danh sách IRS.",
+  "**Lãi vay xe:** xe mới, lắp ráp cuối ở Mỹ, dùng cá nhân, vay sau 31/12/2024. Khoản này tan nhanh nhất: MAGI vượt ngưỡng mỗi $1,000, tính cả phần lẻ, mất $200.",
+  "Khoản trừ **không phải giảm giá**. Ở bậc 22%, $1,000 lãi xe được trừ trả lại $220, bạn vẫn mất $780. Quyết định mua xe hay nhận ca phải đứng vững khi chưa có khoản trừ."
+ ],
+ "visual": {
+  "type": "table",
+  "title": "Schedule 1-A, năm thuế 2026 (chỉ liên bang)",
+  "head": [
+   "Khoản",
+   "Tối đa",
+   "Giảm khi MAGI vượt"
+  ],
+  "rows": [
+   [
+    "Tips",
+    "$25,000",
+    "$150k / $300k chung"
+   ],
+   [
+    "Overtime premium",
+    "$12,500 / $25,000 chung",
+    "$150k / $300k chung"
+   ],
+   [
+    "Lãi vay xe mới",
+    "$10,000",
+    "$100k / $200k chung"
+   ],
+   [
+    "Từ 65 tuổi",
+    "$6,000 mỗi người",
+    "$75k / $150k chung"
+   ]
+  ],
+  "note": "Overtime và tips giảm $100 cho mỗi $1,000 vượt trọn. Lãi xe giảm $200, làm tròn lên. Khoản từ 65 tuổi giảm 6% phần vượt."
+ },
+ "example": {
+  "title": "Thêm một ca thứ Bảy của nhà Phương",
+  "body": [
+   "Giả sử Phương được mời thêm một ca 8 giờ, cả ca vượt 40 giờ trong tuần. Lương $38, overtime $57, nhận $456. Hộ của Phương ở bậc 22% liên bang và 9.3% California, năm 2026.",
+   "Phần phụ trội $152 được trừ, nên liên bang chỉ tính trên $304: $66.88. FICA, thuế California và SDI vẫn tính trên cả $456. Phương giữ **$305.90**, tức 67% số tiền ca đó.",
+   "Không có khoản trừ mới thì giữ được $272.46. Luật mới thêm $33.44 cho cả ca. Câu hỏi thật vẫn là: $306 có đáng một ngày thứ Bảy không?"
+  ]
+ },
+ "steps": [
+  "Trước hết, ước MAGI cả năm. So với ngưỡng của từng khoản trong bảng.",
+  "Làm thêm giờ: tìm code TT ở box 12 của W-2 2026. Tips thì tìm code TP. Đối chiếu với payslip cuối năm.",
+  "Mua xe mới trả góp: kiểm nơi lắp ráp cuối cùng và giữ VIN, mẫu Schedule 1-A hỏi cả hai.",
+  "Lấy khoản trừ nhân marginal liên bang. Đó là số tiền về, dùng nó để quyết định.",
+  "Muốn nhận tiền dần trong năm: nộp W-4 mới, điền worksheet của Step 4(b). Công ty không tự giảm withholding giúp bạn."
+ ],
+ "twist": [
+  {
+   "when": "Overtime do luật California (trên 8 giờ mỗi ngày)",
+   "do": "Có thể không được trừ nếu tuần đó không quá 40 giờ, vì khoản trừ dựa theo luật lao động liên bang."
+  },
+  {
+   "when": "Bố mẹ từ 65 tuổi",
+   "do": "Mỗi người tới $6,000, không cần làm gì thêm. Ngưỡng thấp: vợ chồng khai chung MAGI $170,000 thì hai người còn $9,600 thay vì $12,000."
+  },
+  {
+   "when": "Vợ chồng đang định khai riêng",
+   "do": "Tips, overtime và khoản từ 65 tuổi đòi khai chung. Tính cả phần mất này trước khi tách tờ khai."
+  }
+ ],
+ "line": "Khai lãi vay xe cũ là xe mới, hoặc gọi lương thường là overtime, là khai sai. Tờ khai đòi VIN và W-2 ghi riêng số overtime, nên IRS có thứ để đối chiếu.",
+ "evidence": {
+  "strength": "strong",
+  "finding": "Schedule 1-A 2026 của IRS ghi mức tối đa, ngưỡng và cách giảm của cả bốn khoản. FS-2026-13 xác nhận chỉ phần overtime do FLSA bắt buộc, vượt trên lương thường, mới được trừ. FTB ghi California không theo cả bốn.",
+  "limits": "Định nghĩa chi tiết về tips và lãi xe đọc từ bản nháp hướng dẫn Form 1040 năm 2026. FAQ của IRS không phải luật. Có dự luật California về tips và overtime trong năm 2026, bài này chưa xác nhận được kết quả; trang FTB hiện vẫn ghi không theo.",
+  "sources": [
+   {
+    "title": "IRS: 2026 Schedule 1-A (Form 1040)",
+    "url": "https://www.irs.gov/pub/irs-pdf/f1040s1a.pdf",
+    "year": 2026
+   },
+   {
+    "title": "IRS: Deductions for working Americans and seniors",
+    "url": "https://www.irs.gov/newsroom/working-families-tax-cuts-tax-deductions-for-working-americans-and-seniors",
+    "year": 2025
+   },
+   {
+    "title": "IRS FS-2026-13: Overtime deduction FAQ",
+    "url": "https://www.irs.gov/pub/taxpros/fs-2026-13.pdf",
+    "year": 2026
+   },
+   {
+    "title": "IRS (bản nháp): 2026 Instructions for Form 1040",
+    "url": "https://www.irs.gov/pub/irs-dft/i1040gi--dft.pdf",
+    "year": 2026
+   },
+   {
+    "title": "FTB: Summary of Federal Income Tax Changes",
+    "url": "https://www.ftb.ca.gov/about-ftb/data-reports-plans/summary-of-federal-income-tax-changes/index.html",
+    "year": 2026
+   },
+   {
+    "title": "IRS: Form W-4 (Step 4(b) Deductions Worksheet)",
+    "url": "https://www.irs.gov/pub/irs-pdf/fw4.pdf",
+    "year": 2027
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "id": "e1",
+   "type": "calc",
+   "title": "Một ca thứ Bảy đáng bao nhiêu",
+   "hint": "Chỉ thuế thu nhập liên bang được bỏ phần phụ trội ra. Ba lớp kia tính trên cả ca.",
+   "q": "Năm thuế 2026. Ca 8 giờ, cả 8 giờ đều vượt 40 giờ trong tuần. MAGI hộ dưới ngưỡng overtime.",
+   "data": [
+    [
+     "Lương giờ thường",
+     "$38"
+    ],
+    [
+     "Overtime",
+     "$57 mỗi giờ"
+    ],
+    [
+     "Marginal",
+     "22% liên bang / 9.3% CA"
+    ],
+    [
+     "FICA + SDI",
+     "7.65% + 1.3%"
+    ]
+   ],
+   "fields": [
+    {
+     "label": "Tiền ca trước thuế",
+     "unit": "$",
+     "answer": 456,
+     "tol": 0.5
+    },
+    {
+     "label": "Phần được trừ ở liên bang",
+     "unit": "$",
+     "answer": 152,
+     "tol": 0.5
+    },
+    {
+     "label": "Bạn giữ lại",
+     "unit": "$",
+     "answer": 305.9,
+     "tol": 1
+    },
+    {
+     "label": "Khoản trừ mới góp vào",
+     "unit": "$",
+     "answer": 33.44,
+     "tol": 0.3
+    }
+   ],
+   "solution": [
+    "57 × 8 = $456.",
+    "38 × 0.5 × 8 = $152.",
+    "Liên bang: (456 − 152) × 22% = 66.88. Ba lớp kia: 456 × (7.65% + 9.3% + 1.3%) = 83.22.",
+    "456 − 66.88 − 83.22 = $305.90.",
+    "152 × 22% = $33.44."
+   ],
+   "meaning": "Bạn giữ khoảng 67 cents mỗi đồng của ca này. Dùng con số đó để quyết, không dùng câu khẩu hiệu."
+  },
+  {
+   "id": "e2",
+   "type": "calc",
+   "title": "Overtime và xe mới trên Schedule 1-A",
+   "hint": "Overtime chỉ lấy phần nửa. Lãi xe giảm $200 cho mỗi $1,000 vượt, làm tròn lên.",
+   "q": "Vợ chồng khai chung, MAGI 2026 là $209,400. Một người làm 200 giờ overtime đúng chuẩn liên bang, lương $38 mỗi giờ. Lãi vay chiếc xe mới đủ điều kiện là $3,400.",
+   "data": [
+    [
+     "Overtime được trừ",
+     "một nửa giờ công × số giờ"
+    ],
+    [
+     "Ngưỡng lãi xe, khai chung",
+     "$200,000"
+    ],
+    [
+     "Ngưỡng overtime, khai chung",
+     "$300,000"
+    ],
+    [
+     "Marginal liên bang",
+     "22%"
+    ]
+   ],
+   "fields": [
+    {
+     "label": "Overtime được trừ",
+     "unit": "$",
+     "answer": 3800,
+     "tol": 1
+    },
+    {
+     "label": "Lãi xe bị giảm",
+     "unit": "$",
+     "answer": 2000,
+     "tol": 1
+    },
+    {
+     "label": "Lãi xe được trừ",
+     "unit": "$",
+     "answer": 1400,
+     "tol": 1
+    },
+    {
+     "label": "Thuế liên bang giảm",
+     "unit": "$",
+     "answer": 1144,
+     "tol": 1
+    },
+    {
+     "label": "Thuế California giảm",
+     "unit": "$",
+     "answer": 0,
+     "tol": 0.5
+    }
+   ],
+   "solution": [
+    "38 × 0.5 × 200 = $3,800. MAGI dưới $300,000 nên không giảm.",
+    "Vượt 209,400 − 200,000 = 9,400, thành 10 phần nghìn. 10 × 200 = $2,000.",
+    "3,400 − 2,000 = $1,400.",
+    "(3,800 + 1,400) × 22% = $1,144.",
+    "California không theo hai khoản này: $0."
+   ],
+   "meaning": "'No tax on overtime' đáng $836 cho gia đình này, không phải toàn bộ tiền overtime. FICA và thuế California vẫn tính trên từng đồng."
+  },
+  {
+   "id": "e3",
+   "type": "choice",
+   "title": "Ai thật sự trừ được lãi vay xe?",
+   "hint": "Qua cửa điều kiện xe trước, rồi mới tính MAGI.",
+   "q": "Bốn người độc thân, năm thuế 2026, ngưỡng MAGI $100,000. Ai còn khoản trừ lớn hơn 0?",
+   "options": [
+    {
+     "t": "Hân: xe cũ lắp ở Texas, vay năm 2026, lãi $2,500, MAGI $80,000",
+     "ok": false,
+     "why": "Thu nhập và nơi lắp ráp đều ổn, nhưng xe cũ không đủ điều kiện."
+    },
+    {
+     "t": "Khoa: xe mới lắp ở Michigan, lãi $4,000, MAGI $112,300",
+     "ok": true,
+     "why": "Vượt $12,300, tính 13 phần nghìn. Giảm $2,600, còn $1,400 được trừ."
+    },
+    {
+     "t": "My: xe mới lắp ở Michigan, lãi $4,000, MAGI $121,000",
+     "ok": false,
+     "why": "Vượt 21 phần nghìn, giảm $4,200, nhiều hơn cả tiền lãi. Còn $0."
+    },
+    {
+     "t": "Tín: thuê dài hạn xe mới lắp ở Ohio, trả $4,000, MAGI $90,000",
+     "ok": false,
+     "why": "Tiền lease không phải lãi vay mua xe, nên không vào Schedule 1-A."
+    }
+   ]
+  },
+  {
+   "id": "e4",
+   "type": "sort",
+   "title": "Đồng nào vào Schedule 1-A?",
+   "hint": "Hỏi hai câu: luật liên bang có bắt trả không, và khách có thật sự được chọn không.",
+   "q": "Năm thuế 2026. Thu nhập dưới mọi ngưỡng, nghề nằm trong danh sách tips của IRS.",
+   "buckets": [
+    "Được trừ ở liên bang",
+    "Không được trừ"
+   ],
+   "items": [
+    {
+     "t": "Phần 'nửa' của 5 giờ vượt 40 trong tuần",
+     "b": 0,
+     "why": "Đúng phần phụ trội mà luật lao động liên bang bắt trả."
+    },
+    {
+     "t": "Phụ trội giờ thứ 9 trong ngày, tuần đó làm 38 giờ",
+     "b": 1,
+     "why": "California bắt trả, liên bang thì không. Khoản trừ dựa theo liên bang."
+    },
+    {
+     "t": "Khách bấm chọn tip 18% trên máy, có nút No tip",
+     "b": 0,
+     "why": "Khách được quyền chọn số tiền, kể cả không cho."
+    },
+    {
+     "t": "18% nhà hàng tự cộng cho bàn sáu người",
+     "b": 1,
+     "why": "Khách không được chọn, nên đây là phí phục vụ, không phải tip đủ điều kiện."
+    },
+    {
+     "t": "Phần double time trả cao hơn giờ rưỡi",
+     "b": 1,
+     "why": "Liên bang chỉ bắt giờ rưỡi. Phần trả thêm là công ty tự nguyện hoặc luật bang."
+    },
+    {
+     "t": "Lãi khoản vay mua SUV mới, lắp ở Mỹ, đi làm và chở con",
+     "b": 0,
+     "why": "Xe mới, dùng cá nhân, lắp ráp ở Mỹ: đúng loại."
+    }
+   ]
+  },
+  {
+   "id": "e5",
+   "type": "spot",
+   "title": "Tin nhắn của đồng nghiệp",
+   "hint": "Hai câu sai về phạm vi của khoản trừ, hai câu sai về ai và xe nào đủ điều kiện.",
+   "q": "Đồng nghiệp nhắn cho bạn về năm thuế 2026. Bấm vào 4 chỗ sai.",
+   "parts": [
+    {
+     "t": "Năm nay tiền overtime không bị đóng thuế gì hết. ",
+     "hit": true,
+     "why": "Chỉ phần phụ trội được trừ, và chỉ khỏi thuế thu nhập liên bang. FICA, SDI và thuế California vẫn tính."
+    },
+    {
+     "t": "Không cần itemize vẫn lấy được. "
+    },
+    {
+     "t": "Tờ 540 của bang cũng cho trừ y vậy. ",
+     "hit": true,
+     "why": "FTB ghi California không theo khoản này."
+    },
+    {
+     "t": "Con số nằm ở W-2, box 12, code TT. "
+    },
+    {
+     "t": "Hai vợ chồng mình khai riêng, mỗi người tự lấy phần overtime. ",
+     "hit": true,
+     "why": "Người có gia đình phải khai chung mới được trừ overtime."
+    },
+    {
+     "t": "Chiếc xe mình mua lại của người ta lắp ở Ohio, nên lãi vay cũng được trừ. ",
+     "hit": true,
+     "why": "Xe phải mới với bạn là người dùng đầu tiên. Lắp ở Mỹ thôi chưa đủ."
+    },
+    {
+     "t": "Mấy khoản này áp dụng tới hết năm thuế 2028."
+    }
+   ],
+   "why": "Mỗi câu sai đều có một nửa đúng. Schedule 1-A hỏi thẳng những chỗ này: khai chung chưa, xe mới không, lắp ráp ở đâu."
+  }
+ ],
+ "cards": [
+  {
+   "id": "c1",
+   "q": "Overtime 100 giờ, lương $40. Trừ được bao nhiêu ở liên bang?",
+   "a": "$2,000, tức phần nửa của giờ rưỡi, nếu là overtime theo luật liên bang. California: không."
+  },
+  {
+   "id": "c2",
+   "q": "Độc thân, MAGI $121,000, trả $4,000 lãi vay xe mới lắp ở Mỹ. Trừ được bao nhiêu?",
+   "a": "$0. Vượt ngưỡng $100,000 là 21 phần nghìn, mỗi phần mất $200, thành $4,200."
+  },
+  {
+   "id": "c3",
+   "q": "Nhà hàng tự cộng 18% vào bill nhóm đông. Đó có phải tip được trừ không?",
+   "a": "Không, nếu khách không được chọn bỏ hay sửa. Tip được trừ phải do khách tự nguyện quyết số tiền."
+  }
+ ],
+ "mission": {
+  "do": "Mở payslip cuối năm. Tìm tổng giờ overtime và lương giờ thường, tính phần nửa rồi nhân marginal liên bang. Không có overtime thì làm với lãi vay xe, hoặc với bố mẹ từ 65 tuổi.",
+  "report": "Khoản trừ nào là của nhà bạn, và nó đáng bao nhiêu tiền thật?"
+ },
+ "changelog": [
+  {
+   "v": 1,
+   "date": "2026-12-31",
+   "note": "Tách từ taxes-08. Thêm bài tính một ca overtime, lãi vay xe, tips."
+  }
+ ]
+}

@@ -1,0 +1,452 @@
+{
+  "id": "sales-02-dam-phan-an",
+  "subject": "sales",
+  "order": 2,
+  "module": "Nền móng thế mạnh",
+  "title": "Bạn vừa đàm phán bốn lần mà không biết",
+  "minutes": 17,
+  "version": 5,
+  "verified": "2026-12-31",
+  "hook": "\"Gửi em trước 5 giờ nha.\" Bạn gõ \"ok\". Cuộc đàm phán đó dài bốn giây, và chỉ một bên biết nó đang diễn ra. Người kia vừa lấy được buổi chiều của bạn mà không phải trả gì.",
+  "outcome": "Sau bài này bạn làm được: nghe một câu bình thường, chỉ ra thứ đang được mặc cả trong đó, và đáp lại bằng một câu xin hoặc một câu đổi trong 10 giây.",
+  "idea": [
+    "Đàm phán không bắt đầu ở con số. Nó bắt đầu khi **hai người muốn hai thứ khác nhau và một người đã nói trước cách giải quyết**. \"Bên em trước giờ vẫn làm vậy\" là một lời đề nghị. \"Họp 30 phút nha\" là một lời đề nghị. Im lặng là bạn ký tên.",
+    "Có bốn dấu hiệu để bắt: **hạn chót không kèm lý do**, **\"quy định bên em\"**, **\"như mọi khi\"**, và **\"nhanh thôi mà\"**. Chúng ăn thời gian, công sức và quyền chọn của bạn, nên bạn không thấy đau như khi mất tiền.",
+    "Vì sao mình bỏ qua? Vì đoán trước là họ sẽ từ chối. Trong ba nghiên cứu đầu của Flynn và Lake, người đi nhờ **đoán thấp tới 50%** khả năng người khác đồng ý. Lý do: mình chỉ nghĩ tới việc giúp tốn công ra sao, quên mất rằng nói \"không\" vào mặt người khác cũng khó chịu lắm.",
+    "Cú lật: đừng \"đàm phán\" gì cả, cứ **xin**. Câu xin nhẹ, cụ thể, có lý do thì không ai thấy mình đang bị ép. Người kia có thể không bao giờ biết vừa có một cuộc đàm phán. Bạn thì biết."
+  ],
+  "visual": {
+    "type": "table",
+    "title": "Nghe câu này, hiểu câu kia",
+    "head": [
+      "Họ nói",
+      "Thứ đang bị lấy",
+      "Bạn đáp"
+    ],
+    "rows": [
+      [
+        "\"Gửi trước 5 giờ nha\"",
+        "Buổi chiều của bạn",
+        "\"Phần nào cần trước 5 giờ?\""
+      ],
+      [
+        "\"Quy định bên em vậy\"",
+        "Quyền hỏi tiếp",
+        "\"Ai duyệt ngoại lệ được?\""
+      ],
+      [
+        "\"Như mọi khi hen\"",
+        "Quyền đổi điều khoản",
+        "\"Lần này mình đổi một chỗ\""
+      ],
+      [
+        "\"Nhanh thôi, 5 phút\"",
+        "Công của bạn",
+        "\"Được, đổi lại anh giúp em...\""
+      ]
+    ],
+    "note": "Cả bốn câu đáp đều lịch sự. Không câu nào có chữ \"đàm phán\"."
+  },
+  "example": {
+    "title": "Khoản phí trễ hạn $39",
+    "body": [
+      "Giả sử bạn quên trả thẻ đúng một ngày và bị phí $39. Màn hình ghi con số đó như định luật vật lý. Đa số trả rồi bực cả tối.",
+      "Bạn gọi tổng đài. Không cãi, không kể khổ. Chỉ một câu xin có lý do, rồi im. Để ý chữ \"one-time\": bạn cho nhân viên một ngoại lệ dễ ghi vào máy."
+    ],
+    "script": [
+      {
+        "who": "Bạn",
+        "say": "Hi, I've paid on time for two years and I missed this one by a day. Could you waive the late fee as a one-time courtesy?"
+      },
+      {
+        "who": "Tổng đài",
+        "say": "Let me see... That's normally our policy, sir."
+      },
+      {
+        "who": "Bạn",
+        "say": "I understand. Is there someone who can approve a one-time exception? (Mình hiểu. Ai duyệt được một lần ngoại lệ?)"
+      },
+      {
+        "who": "Tổng đài",
+        "say": "I can do it this time."
+      }
+    ]
+  },
+  "steps": [
+    "Bắt câu: gặp hạn chót, \"quy định\", \"như mọi khi\", \"nhanh thôi\" thì dừng một nhịp trước khi gõ \"ok\".",
+    "Gọi tên thứ bị lấy: tiền, giờ, công, hay quyền quyết định?",
+    "Quyết trong ba giây: bỏ qua, xin, hay đổi. Không phải trận nào cũng đáng.",
+    "Nếu xin: một câu cụ thể, một lý do, rồi im.",
+    "Nếu cho: nói ra là mình đang cho. \"Lần này em làm luôn, tuần sau chị ưu tiên hồ sơ của em nha.\""
+  ],
+  "twist": [
+    {
+      "when": "Bạn bè, người nhà",
+      "do": "Đếm theo tháng, đừng theo lần. Chỉ lên tiếng khi một kiểu nhờ lặp lại ba lần, và nói về nếp chung: \"Mình chia lại việc đưa đón con đi.\""
+    },
+    {
+      "when": "Người có quyền trên bạn",
+      "do": "Đừng xin bớt việc. Xin họ xếp hạng: \"Em làm được hai trong ba cái trước thứ Sáu. Anh chọn hai cái nào?\""
+    },
+    {
+      "when": "Người lạ, gặp đúng một lần",
+      "do": "Đây là phòng tập miễn phí. Bị từ chối cũng không mất gì, nên hãy xin thứ bạn thấy hơi ngượng."
+    },
+    {
+      "when": "Người chưa từng nghĩ mình đang đàm phán",
+      "do": "Nói tên lợi ích của họ giùm họ. Lấy hết phần hơn từ người không biết thì lần sau họ kể với mọi người."
+    }
+  ],
+  "line": "Thấy cuộc đàm phán mà người kia không thấy là lợi thế. Nhưng nếu bị hỏi thẳng \"em đang tính gì đó hả?\" mà bạn chối, bạn mất nhiều hơn món vừa lấy được.",
+  "evidence": {
+    "strength": "moderate",
+    "finding": "Flynn và Lake (2008), sáu nghiên cứu: ở ba nghiên cứu đầu, người đi nhờ đoán thấp tới 50% khả năng người khác đồng ý với lời nhờ trực tiếp. Small và cộng sự (2007): chênh lệch nam nữ trong việc chủ động mở lời biến mất khi tình huống được gọi là cơ hội để \"xin\" thay vì để \"đàm phán\".",
+    "limits": "Flynn và Lake đo lời nhờ giúp đỡ, không phải đòi giảm giá, và \"tới 50%\" là mức cao nhất, không phải trung bình. Bốn dấu hiệu trong bài là kinh nghiệm nghề, chưa có thí nghiệm riêng.",
+    "sources": [
+      {
+        "title": "Flynn & Lake: If you need help, just ask",
+        "url": "https://europepmc.org/article/MED/18605856",
+        "year": 2008
+      },
+      {
+        "title": "Small và cộng sự: Who goes to the bargaining table?",
+        "url": "https://europepmc.org/article/MED/17892334",
+        "year": 2007
+      },
+      {
+        "title": "California Civil Code 1788.302 (dùng ở bài tập 1)",
+        "url": "https://california.public.law/codes/ca_civ_code_section_1788.302",
+        "year": 2022
+      },
+      {
+        "title": "California Penal Code 632 (dùng ở bài tập 1)",
+        "url": "https://codes.findlaw.com/ca/penal-code/pen-sect-632/",
+        "year": 2026
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "sort",
+      "title": "Tường thật hay tường vẽ?",
+      "hint": "Hỏi: nếu người đối diện muốn chiều bạn, họ có được phép không?",
+      "q": "Kéo từng câu vào đúng rổ. Đòi đổi tường thật chỉ tốn thời gian; tin tường vẽ thì tốn tiền.",
+      "buckets": [
+        "Tường thật (luật)",
+        "Tường vẽ (thói quen, chính sách)"
+      ],
+      "items": [
+        {
+          "t": "\"Khách sạn checkout 11 giờ\"",
+          "b": 1,
+          "why": "Quầy lễ tân thường xoay được nếu phòng chưa có người vào. Cứ hỏi."
+        },
+        {
+          "t": "\"Ở California, hợp đồng debt settlement phải đưa bản chưa ký cho khách xem ít nhất 3 ngày trước khi ký\"",
+          "b": 0,
+          "why": "Civil Code 1788.302 ghi rõ ba ngày lịch. Không ai trong công ty có quyền cho qua."
+        },
+        {
+          "t": "\"Hoa hồng bên em trả vào ngày 30, ai cũng vậy\"",
+          "b": 1,
+          "why": "\"Ai cũng vậy\" là thói quen kế toán. Ngày trả tiền là điều khoản."
+        },
+        {
+          "t": "\"Ghi âm cuộc nói chuyện riêng tư ở California phải được mọi bên đồng ý\"",
+          "b": 0,
+          "why": "Penal Code 632, có phạt tiền và có thể phạt tù."
+        },
+        {
+          "t": "\"Phí nộp đơn $75 không hoàn lại\"",
+          "b": 1,
+          "why": "Có khi không hoàn, nhưng có thể được trừ vào tháng đầu hoặc miễn từ trước nếu bạn hỏi."
+        },
+        {
+          "t": "\"Báo giá chỉ có hiệu lực hôm nay\"",
+          "b": 1,
+          "why": "Hãy hỏi: \"Sáng mai tôi gọi thì điều gì thay đổi?\" Câu trả lời cho biết tường làm bằng gì."
+        }
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "spot",
+      "title": "Ba lần nhượng trong một đoạn chat",
+      "hint": "Tìm chỗ \"bạn\" nhận điều kiện mà không ai phải trả gì.",
+      "q": "Đọc đoạn chat giữa bạn và một đối tác. Bấm vào những chỗ bạn vừa nhượng mà không nhận lại gì.",
+      "parts": [
+        {
+          "t": "Đối tác: Em ơi, tuần này gửi chị 12 hồ sơ nha. "
+        },
+        {
+          "t": "Bạn: Dạ được chị, chừng nào chị cần em cũng ráng. ",
+          "hit": true,
+          "why": "Bạn vừa trao luôn quyền đặt hạn chót. Nên hỏi: \"Chị cần mấy cái trước, còn lại thứ Hai được không?\""
+        },
+        {
+          "t": "Đối tác: Giấy tờ em soát luôn giùm chị hen, như lần trước. "
+        },
+        {
+          "t": "Bạn: Dạ để em soát. ",
+          "hit": true,
+          "why": "\"Như lần trước\" biến một lần giúp thành nghĩa vụ cố định. Đây là công việc có giá."
+        },
+        {
+          "t": "Đối tác: Phí thì giữ như cũ nha. "
+        },
+        {
+          "t": "Bạn: Dạ, chị cho em hỏi quý này bên chị dự tính bao nhiêu hồ sơ? "
+        },
+        {
+          "t": "Đối tác: Chắc cũng gấp đôi quý trước. "
+        },
+        {
+          "t": "Bạn: Dạ vậy phí như cũ cũng được. ",
+          "hit": true,
+          "why": "Bạn vừa moi được thông tin đắt nhất (lượng gấp đôi) rồi bỏ xó. Lượng tăng là lý do đẹp nhất để bàn lại phí hoặc ngày trả tiền."
+        },
+        {
+          "t": "Đối tác: Cảm ơn em, em dễ thương ghê. "
+        }
+      ],
+      "why": "Câu hỏi về lượng hồ sơ là câu duy nhất bạn làm đúng. Hỏi hay mà không dùng câu trả lời thì cũng như không hỏi. Để ý cả lời khen cuối: \"dễ thương\" đôi khi là biên lai của một người vừa được cho không."
+    },
+    {
+      "id": "e5",
+      "type": "write",
+      "title": "Khai quật ngày hôm qua",
+      "hint": "Bắt đầu từ tin nhắn. Tìm chữ \"ok\" bạn đã gửi.",
+      "q": "Mở lại tin nhắn hôm qua. Tìm hai chỗ bạn đã nhận điều kiện của người khác mà không để ý. Với mỗi chỗ viết: câu họ nói, thứ bạn đã nhượng, và câu bạn sẽ đáp nếu làm lại. Cuối cùng chọn một chỗ nên bỏ qua thật và nói vì sao.",
+      "voice": false,
+      "minWords": 50,
+      "rubric": [
+        {
+          "c": "Trích hai câu có thật, không phải ví dụ chung chung",
+          "pts": 2
+        },
+        {
+          "c": "Gọi đúng thứ bị lấy: tiền, giờ, công hoặc quyền quyết định",
+          "pts": 3
+        },
+        {
+          "c": "Câu đáp lại nói được ngay, dưới 20 chữ, có lý do hoặc món đổi",
+          "pts": 3
+        },
+        {
+          "c": "Biết chọn một chỗ để bỏ qua và nêu lý do hợp lý",
+          "pts": 2
+        }
+      ],
+      "model": "(1) Khách nhắn: \"Tối nay em gọi chị 9 giờ rưỡi nha.\" Tôi gõ \"dạ\". Tôi nhượng buổi tối. Làm lại: \"9 giờ rưỡi em đang cho con ngủ, chị tiện 7 giờ hay 12 giờ trưa mai?\" (2) Đối tác: \"Form cũ điền lại giùm chị.\" Tôi nhượng 40 phút công. Làm lại: \"Em điền được, chị duyệt trước 3 hồ sơ đang chờ cho em nha.\" Chỗ bỏ qua: em gái nhờ mua giùm hộp sữa. Có đi ngang tiệm, và nó vừa giữ con cho tôi hôm Chủ nhật."
+    },
+    {
+      "id": "e3",
+      "type": "dialogue",
+      "title": "\"Nhanh thôi, năm phút\"",
+      "hint": "Bạn không cần từ chối. Bạn cần nó có giá.",
+      "scene": "4 giờ chiều thứ Sáu. Bạn còn việc của mình. Thứ Tư tuần sau bạn phải đưa mẹ đi tái khám, cần Long trực giùm ca sáng.",
+      "them": "Anh Long, đồng nghiệp cùng cấp",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "say": "Em coi giùm anh cái báo cáo này với. Nhanh thôi, năm phút à.",
+          "options": [
+            {
+              "t": "Dạ em đang ngập việc luôn anh. Năm phút của anh lần nào cũng thành nửa tiếng.",
+              "pts": 1,
+              "react": "Than bận là mời Long trả lời \"có năm phút mà\". Bạn đang cãi về thời lượng, chưa nói tới giá.",
+              "next": "n2b"
+            },
+            {
+              "t": "Cần soát số hay soát chữ? Hạn của anh là mấy giờ?",
+              "pts": 3,
+              "react": "Hai câu hỏi biến \"năm phút\" thành một khối việc thật. Long sẽ tự thấy nó không nhỏ.",
+              "next": "n2a"
+            },
+            {
+              "t": "Được anh, gửi qua đi. Em gác việc em lại, nửa tiếng nữa có cho anh được không?",
+              "pts": 0,
+              "react": "Long quen được giúp không. Lần sau vẫn là 4 giờ chiều thứ Sáu.",
+              "next": "n2b"
+            }
+          ]
+        },
+        "n2a": {
+          "say": "Ờ... soát số. Sếp đòi tối nay. Chắc cũng... ba chục phút.",
+          "options": [
+            {
+              "t": "Hồi nãy năm phút, giờ ba chục phút. Lát nữa chắc một tiếng hả anh? Thôi gửi em đi, em làm luôn cho rồi.",
+              "pts": 1,
+              "react": "Bạn thắng điểm nói rồi vẫn làm không công. Mỉa mai mà không đòi gì là cách nhượng đắt nhất.",
+              "next": "n3"
+            },
+            {
+              "t": "Ba chục phút em làm được. Thứ Tư tuần sau em đưa mẹ đi khám, anh trực giùm em ca sáng nha?",
+              "pts": 3,
+              "react": "Đổi thẳng, cùng cỡ, có ngày giờ. Và nói lúc Long đang cần, không phải sau khi xong.",
+              "next": "n3"
+            },
+            {
+              "t": "Dạ ba chục phút thì em không kịp. Anh tự soát nha, kẹt chỗ nào thì hỏi em.",
+              "pts": 1,
+              "react": "Giữ được giờ nhưng bỏ lỡ một món đổi rất hời: ca thứ Tư đáng hơn 30 phút.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n2b": {
+          "say": "Giúp anh đi, có em soát anh mới yên tâm.",
+          "options": [
+            {
+              "t": "Dạ thôi được, nốt lần này nha anh. Lần sau anh nói em sớm sớm một chút, chứ thứ Sáu nào cũng vậy.",
+              "pts": 0,
+              "react": "\"Nốt lần này\" nói lần thứ tư thì không ai tin.",
+              "next": "n3"
+            },
+            {
+              "t": "Em soát phần số, anh soát phần chữ. Chia đôi vậy là 5 giờ hai anh em mình cùng xong.",
+              "pts": 2,
+              "react": "Cắt nhỏ phạm vi là phản đòn tốt. Còn thiếu thứ bạn cần: ca thứ Tư.",
+              "next": "n3"
+            },
+            {
+              "t": "Dạ được. Em cũng cần anh một chuyện: ca sáng thứ Tư, em đưa mẹ đi khám.",
+              "pts": 3,
+              "react": "Gỡ lại thế rất gọn. Lời khen của Long không được tính là thanh toán.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "say": "Ca thứ Tư hả... để anh coi lại lịch rồi nói nha.",
+          "options": [
+            {
+              "t": "Anh mở lịch coi luôn đi, em mở file. Mình làm song song.",
+              "pts": 3,
+              "react": "Hai bên giao cùng lúc. Không đe doạ, không để nợ treo.",
+              "next": "end"
+            },
+            {
+              "t": "Dạ, khi nào anh coi xong thì nói em. Giờ để em soát cho anh trước, kẻo trễ hạn của sếp.",
+              "pts": 1,
+              "react": "Sau khi báo cáo xong, động lực của Long gần bằng không. \"Để coi\" sẽ kéo tới thứ Ba.",
+              "next": "end"
+            },
+            {
+              "t": "Anh không trực giùm thì em không coi file đâu.",
+              "pts": 1,
+              "react": "Đúng về lực, sai về giọng. Với đồng nghiệp gặp mỗi ngày, câu này được ca thứ Tư nhưng mất nhiều hơn.",
+              "next": "end"
+            }
+          ]
+        }
+      },
+      "debrief": "Lúc họ cần bạn nhất là lúc yêu cầu của bạn rẻ nhất với họ. Hỏi cho rõ khối việc, đặt món đổi cùng cỡ, rồi giao cùng lúc."
+    },
+    {
+      "id": "e4",
+      "type": "calc",
+      "title": "Một câu xin đáng bao nhiêu tiền một giờ?",
+      "hint": "Tính tổng lời cả năm, rồi chia cho tổng giờ bỏ ra.",
+      "q": "Giả sử mỗi tuần bạn thử xin ba lần: bớt phí, thêm ngày, giao miễn phí. Bốn trong mười lần được. Mỗi lần được đáng trung bình $12. Mỗi lần xin mất 2 phút. Tính cho 50 tuần.",
+      "data": [
+        [
+          "Số lần xin mỗi tuần",
+          "3"
+        ],
+        [
+          "Tỷ lệ được",
+          "40%"
+        ],
+        [
+          "Giá trị mỗi lần được",
+          "$12"
+        ],
+        [
+          "Thời gian mỗi lần",
+          "2 phút"
+        ],
+        [
+          "Số tuần",
+          "50"
+        ]
+      ],
+      "fields": [
+        {
+          "label": "Tổng giá trị một năm",
+          "unit": "$",
+          "answer": 720,
+          "tol": 1
+        },
+        {
+          "label": "Tổng thời gian",
+          "unit": "giờ",
+          "answer": 5,
+          "tol": 0.05
+        },
+        {
+          "label": "Đáng giá mỗi giờ",
+          "unit": "$",
+          "answer": 144,
+          "tol": 1
+        }
+      ],
+      "solution": [
+        "Số lần xin: 3 × 50 = 150. Số lần được: 150 × 40% = 60.",
+        "Giá trị: 60 × 12 = $720.",
+        "Thời gian: 150 × 2 = 300 phút = 5 giờ.",
+        "720 / 5 = $144 mỗi giờ."
+      ],
+      "meaning": "90 lần bị từ chối nằm sẵn trong con số $144. Bị từ chối 60% vẫn là việc trả lương cao nhất bạn làm trong tuần. Và phần lời thật là phản xạ mở miệng, dùng cho những cuộc đáng $5,000."
+    }
+  ],
+  "cards": [
+    {
+      "id": "c1",
+      "q": "Đối tác nói \"quy định bên em vậy\". Hỏi lại câu gì để biết tường thật hay tường vẽ?",
+      "a": "\"Ai duyệt được ngoại lệ?\" Có tên người là tường vẽ. Có số điều luật là tường thật."
+    },
+    {
+      "id": "c2",
+      "q": "Bạn định không hỏi vì \"chắc họ không cho đâu\". Con số nào đáng nhớ?",
+      "a": "Người đi nhờ đoán thấp tới 50% khả năng được đồng ý. Cái \"chắc không\" trong đầu bạn bị lệch."
+    },
+    {
+      "id": "c3",
+      "q": "Lúc nào nên nêu món đổi: trước, trong hay sau khi giúp?",
+      "a": "Trước khi bắt tay làm, lúc họ đang cần. Xong việc rồi thì động lực của họ gần bằng không."
+    }
+  ],
+  "mission": {
+    "do": "Hôm nay xin một thứ nhỏ mà bình thường bạn bỏ qua: bớt phí, đổi giờ, thêm ngày. Một câu, một lý do, rồi im 3 giây.",
+    "report": "Trước khi hỏi bạn đoán mấy phần trăm là được? Kết quả ra sao?"
+  },
+  "changelog": [
+    {
+      "v": 1,
+      "date": "2026-12-31",
+      "note": "Bản đầu"
+    },
+    {
+      "v": 2,
+      "date": "2026-12-31",
+      "note": "Đổi nhịp: tự viết trước khi vào hội thoại, kết bằng con số đáng giá của một câu xin."
+    },
+    {
+      "v": 3,
+      "date": "2026-12-31",
+      "note": "Viết lại câu nhiễu cho dài và hợp lý ngang câu hay, để không đoán được theo độ dài."
+    },
+    {
+      "v": 4,
+      "date": "2026-12-31",
+      "note": "Thêm câu hỏi dở làm nhiễu, để không đoán được theo dấu hỏi."
+    },
+    {
+      "v": 5,
+      "date": "2026-12-31",
+      "note": "Câu dở viết như lời người khá nghề, để không đoán được theo hình thức."
+    }
+  ]
+}

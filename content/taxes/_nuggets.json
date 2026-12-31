@@ -1,0 +1,122 @@
+[
+ {
+  "id": "taxes-n01",
+  "title": "Năm 2026 có hai giá mỗi dặm xe",
+  "body": "IRS đổi standard mileage giữa năm: 72.5¢ cho dặm chạy tới 30/6/2026, 76¢ từ 1/7. Sổ dặm chỉ ghi tổng cả năm thì không biết dặm nào giá nào. Chạy 4,000 dặm trong nửa cuối năm, tính nhầm giá đầu năm là mất $140 khoản trừ.",
+  "use": "Hôm nay thử: mở sổ dặm 2026, kẻ một đường ở ngày 30/6 và cộng riêng hai nửa.",
+  "source": {
+   "title": "IRS: Standard mileage rates",
+   "url": "https://www.irs.gov/tax-professionals/standard-mileage-rates"
+  }
+ },
+ {
+  "id": "taxes-n02",
+  "title": "Tờ khai 2023 sắp hết hạn đòi tiền",
+  "body": "Luật cho ba năm từ ngày khai để đòi refund. Tờ khai năm thuế 2023 nộp đúng hạn thì cửa liên bang đóng ngày 15/4/2027. Qua ngày đó, tiền đúng là của bạn cũng thường không lấy lại được.",
+  "use": "Hôm nay thử: tìm trong email năm 2023 chữ 'invoice' và '1099', xem có khoản nào bị quên.",
+  "source": {
+   "title": "IRS: Time you can claim a credit or refund",
+   "url": "https://www.irs.gov/filing/time-you-can-claim-a-credit-or-refund"
+  }
+ },
+ {
+  "id": "taxes-n03",
+  "title": "Tiền thuế trừ trong tháng 12 được tính như từ tháng 4",
+  "body": "Withholding mặc định được coi là đóng đều bốn kỳ, dù thật ra bị trừ vào cuối năm. Tiền tạm nộp thì tính đúng ngày gửi. Vì vậy phát hiện thiếu vào mùa thu, tăng withholding vá được cả những quý đã qua.",
+  "use": "Hôm nay thử: đặt nhắc lịch 1/11/2027: kiểm withholding so với thuế năm trước.",
+  "source": {
+   "title": "IRS: Instructions for Form 2210",
+   "url": "https://www.irs.gov/pub/irs-pdf/i2210.pdf"
+  }
+ },
+ {
+  "id": "taxes-n04",
+  "title": "California không thu tạm nộp vào tháng 9",
+  "body": "Lịch của FTB là 30%, 40%, 0%, 30%. Ai chia bốn phần đều như liên bang sẽ thiếu ở kỳ tháng 6, dù cả năm đóng đủ.",
+  "use": "Hôm nay thử: nếu bạn tạm nộp cho California, sửa bốn dòng lịch 2027 thành 30, 40, 0, 30.",
+  "source": {
+   "title": "FTB: 2027 Form 540-ES Instructions",
+   "url": "https://www.ftb.ca.gov/forms/2027/2027-540-es-instructions.html"
+  }
+ },
+ {
+  "id": "taxes-n05",
+  "title": "Vẫn còn cắt được thuế năm vừa qua",
+  "body": "Traditional IRA góp được tới hạn khai thuế năm sau, nên tới giữa tháng 4/2027 bạn vẫn có thể góp cho năm 2026. Trần 2026 là $7,500. Có 401(k) ở công ty thì khoản trừ tan dần, độc thân từ MAGI $81,000.",
+  "use": "Hôm nay thử: tra MAGI của bạn rồi xem mình còn được trừ bao nhiêu.",
+  "source": {
+   "title": "IRS: 401(k) và IRA 2026",
+   "url": "https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500"
+  }
+ },
+ {
+  "id": "taxes-n06",
+  "title": "HSA có hai bộ mặt",
+  "body": "Liên bang cho HSA miễn thuế. California coi như nó không tồn tại: khoản công ty góp phải cộng lại vào thu nhập, tiền lãi bên trong cũng chịu thuế bang mỗi năm. Vẫn đáng góp với nhiều người, nhưng phải khai đúng ở Schedule CA.",
+  "use": "Hôm nay thử: nhìn W-2 box 12 tìm code W. Có số ở đó thì California có việc phải cộng.",
+  "source": {
+   "title": "FTB: Schedule CA (540) Instructions",
+   "url": "https://www.ftb.ca.gov/forms/2025/2025-540-ca-instructions.html"
+  }
+ },
+ {
+  "id": "taxes-n07",
+  "title": "Không có 1099 vẫn là thu nhập",
+  "body": "Từ tiền trả trong năm 2026, khách chỉ phải gửi 1099-NEC khi trả từ $2,000, thay vì $600. Đó là ngưỡng giấy tờ của người trả. Người nhận vẫn khai từng đồng, kể cả khoản $400 không ai báo.",
+  "use": "Hôm nay thử: lập danh sách tiền 1099 của năm 2026 từ sao kê ngân hàng, đừng đợi giấy.",
+  "source": {
+   "title": "IRS: Am I required to file a Form 1099",
+   "url": "https://www.irs.gov/businesses/small-businesses-self-employed/am-i-required-to-file-a-form-1099-or-other-information-return"
+  }
+ },
+ {
+  "id": "taxes-n08",
+  "title": "Trả trước mà vẫn giữ quyền cãi",
+  "body": "FTB đề nghị đánh thêm thuế, bạn không đồng ý nhưng sợ lãi chạy. Có một lối giữa: gửi tiền dưới dạng Tax Deposit. Lãi bị chặn trên số đó, quyền protest trong 60 ngày vẫn còn.",
+  "use": "Hôm nay thử: ghi chữ 'Tax Deposit, FTB 3576' vào hồ sơ thuế để nhớ khi cần.",
+  "source": {
+   "title": "FTB 7275: Notice of Proposed Assessment",
+   "url": "https://www.ftb.ca.gov/forms/misc/7275.html"
+  }
+ },
+ {
+  "id": "taxes-n09",
+  "title": "IRS bắt đầu tự tha phạt",
+  "body": "Từ mùa hè 2026, với tờ khai năm thuế 2025 trở đi, IRS không tính phạt nộp trễ hay trả trễ nếu ba năm trước bạn đều đúng hạn. Trước đây bạn phải tự gọi xin. Lãi trên tiền thuế thì vẫn chạy.",
+  "use": "Hôm nay thử: kiểm ba năm gần nhất của mình có sạch không. Sạch thì đó là một tài sản đáng giữ.",
+  "source": {
+   "title": "IRS: Administrative penalty relief",
+   "url": "https://www.irs.gov/payments/administrative-penalty-relief"
+  }
+ },
+ {
+  "id": "taxes-n10",
+  "title": "Có một mức thuế lãi vốn là 0%",
+  "body": "Năm 2027, vợ chồng có taxable income tới $102,100 chịu 0% liên bang trên lãi dài hạn nằm dưới mức đó. Người nghỉ hưu hoặc năm nghỉ giữa hai việc thường rơi vào vùng này. California vẫn tính thuế như thu nhập thường.",
+  "use": "Hôm nay thử: hỏi bố mẹ taxable income năm ngoái (dòng 15) và khoản lãi chưa chốt.",
+  "source": {
+   "title": "IRS Rev. Proc. 2026-35",
+   "url": "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf"
+  }
+ },
+ {
+  "id": "taxes-n11",
+  "title": "Paycheck tháng 1 sẽ nhỏ đi một chút",
+  "body": "SDI của California lên 1.4% cho năm 2027, từ 1.3%, và tính trên toàn bộ lương, không trần. Lương $120,000 là thêm $120 mỗi năm. Người lương cao trước đây quen có trần thì đừng chờ nó dừng giữa năm.",
+  "use": "Hôm nay thử: so dòng CA SDI trên paycheck đầu tháng 1 với tháng 12.",
+  "source": {
+   "title": "EDD: Rates and Withholding",
+   "url": "https://edd.ca.gov/en/payroll_taxes/rates_and_withholding/"
+  }
+ },
+ {
+  "id": "taxes-n12",
+  "title": "Sắp mở LLC? Nhìn lịch trước",
+  "body": "Annual tax năm đầu của LLC ở California giảm còn $400, thay vì $800, cho năm thuế bắt đầu từ 1/1/2027 tới trước 1/1/2030. LLC một chủ vẫn không giảm thuế thu nhập cho bạn đồng nào, nên hãy mở vì lý do pháp lý.",
+  "use": "Hôm nay thử: viết một câu trả lời cho câu hỏi: tôi cần LLC để bảo vệ khỏi chuyện gì?",
+  "source": {
+   "title": "FTB: What's new",
+   "url": "https://www.ftb.ca.gov/forms/whats-new.html"
+  }
+ }
+]

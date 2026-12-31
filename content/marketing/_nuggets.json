@@ -1,0 +1,86 @@
+[
+ {
+  "id": "marketing-n01",
+  "title": "Từ khoá phủ định không biết số nhiều",
+  "body": "Trên Google Ads, chặn từ 'job' không chặn được 'jobs'. Google tự xử lý viết hoa và lỗi chính tả cho từ phủ định, nhưng không tự thêm từ đồng nghĩa hay dạng số ít, số nhiều.",
+  "use": "Hôm nay thử: mở danh sách từ phủ định, thêm dạng còn thiếu của 5 từ tốn tiền nhất.",
+  "source": { "title": "Google Ads Help: About negative keywords", "url": "https://support.google.com/google-ads/answer/2453972?hl=en" }
+ },
+ {
+  "id": "marketing-n02",
+  "title": "Ngân sách ngày không phải là trần của ngày",
+  "body": "Meta có thể chi vượt tới 75% ngân sách ngày vào hôm nhiều cơ hội, rồi chi ít hơn vào hôm khác. Tính cả tuần thì không quá 7 lần ngân sách ngày. Một ngày chi nhiều chưa phải là lỗi.",
+  "use": "Hôm nay thử: thay cột 'chi hôm qua' trong báo cáo bằng 'chi 7 ngày / ngân sách 7 ngày'.",
+  "source": { "title": "Meta Business Help: Understand fluctuations in ad performance", "url": "https://www.facebook.com/business/help/1364841787225722" }
+ },
+ {
+  "id": "marketing-n03",
+  "title": "Hai bản giống hệt nhau vẫn có 'người thắng'",
+  "body": "Evan Miller tính rằng nếu dừng A/B test ngay lần đầu thấy 'có ý nghĩa', tỷ lệ báo động giả có thể lên 26.1% thay vì 5%, trong trường hợp gần xấu nhất. Kỷ luật chọn trước ngày đọc kết quả quan trọng hơn công cụ bạn dùng.",
+  "use": "Hôm nay thử: với test đang chạy, ghi ngày đọc kết quả lên lịch và ngừng mở nó trước ngày đó.",
+  "source": { "title": "Evan Miller: How Not To Run an A/B Test", "url": "https://www.evanmiller.org/how-not-to-run-an-ab-test.html" }
+ },
+ {
+  "id": "marketing-n04",
+  "title": "Tắt quảng cáo tên mình, gần như không mất gì",
+  "body": "Thí nghiệm lớn ở eBay thấy quảng cáo trên từ khoá thương hiệu không có lợi ích ngắn hạn đo được. eBay là cái tên ai cũng biết, nên doanh nghiệp nhỏ có thể khác. Bài học là cách làm: tắt thử ở một nơi rồi đo.",
+  "use": "Hôm nay thử: tìm trong tài khoản xem bao nhiêu phần trăm chuyển đổi đến từ người đã gõ sẵn tên doanh nghiệp.",
+  "source": { "title": "Blake, Nosko & Tadelis (NBER w20171)", "url": "https://www.nber.org/papers/w20171" }
+ },
+ {
+  "id": "marketing-n05",
+  "title": "Có tiền tỷ, có thí nghiệm, vẫn khó đo",
+  "body": "Lewis và Rao phân tích 25 thí nghiệm quảng cáo lớn với các nhà bán lẻ và công ty môi giới ở Mỹ. Khoảng tin cậy trung vị của ROI rộng hơn 100 điểm phần trăm. Ai báo ROI tới hai chữ số thập phân nên được hỏi thêm vài câu.",
+  "use": "Hôm nay thử: làm tròn mọi ROAS trong báo cáo về một chữ số thập phân và ghi số chuyển đổi bên cạnh.",
+  "source": { "title": "Lewis & Rao, Quarterly Journal of Economics 2015", "url": "https://ideas.repec.org/a/oup/qjecon/v130y2015i4p1941-1973.html" }
+ },
+ {
+  "id": "marketing-n06",
+  "title": "Quality Score không vào phiên đấu giá",
+  "body": "Google nói thẳng: Quality Score là công cụ chẩn đoán, không phải đầu vào của phiên đấu giá, và không nên lấy làm mục tiêu. Nó cho biết nên nhìn vào quảng cáo, trang đích hay từ khoá.",
+  "use": "Hôm nay thử: mở ba thành phần của điểm này cho từ khoá tốn tiền nhất, sửa đúng thành phần 'Below average'.",
+  "source": { "title": "Google Ads Help: About Quality Score", "url": "https://support.google.com/google-ads/answer/6167118?hl=en" }
+ },
+ {
+  "id": "marketing-n07",
+  "title": "Dấu tiếng Việt làm tin nhắn đắt gấp ba",
+  "body": "SMS thường chứa 160 ký tự. Chỉ cần một ký tự nằm ngoài bảng mã cơ bản, cả tin chuyển sang UCS-2 và còn 70. Tin dài bị cắt thành từng đoạn 67 ký tự, mỗi đoạn tính phí riêng.",
+  "use": "Hôm nay thử: viết lại tin nhắn tự động của doanh nghiệp xuống dưới 70 ký tự, giữ nguyên dấu.",
+  "source": { "title": "Twilio: SMS character limit", "url": "https://www.twilio.com/docs/glossary/what-sms-character-limit" }
+ },
+ {
+  "id": "marketing-n08",
+  "title": "Chỉ thêm một cái tên vào tiêu đề email",
+  "body": "Trong thí nghiệm ngẫu nhiên của Sahni, Wheeler và Chintagunta, thêm tên người nhận vào tiêu đề đưa tỷ lệ mở từ 9.05% lên 10.80%, lead từ 0.39% lên 0.51%, và người huỷ giảm từ 1.2% xuống 1.0%. Cái tên không nói gì về sản phẩm, nhưng có vẻ khiến người ta đọc kỹ hơn.",
+  "use": "Hôm nay thử: kiểm trường tên trong danh sách email. Sai tên còn tệ hơn không có tên.",
+  "source": { "title": "Sahni, Wheeler & Chintagunta, Marketing Science 2018", "url": "https://ideas.repec.org/a/inm/ormksc/v37y2018i2p236-258.html" }
+ },
+ {
+  "id": "marketing-n09",
+  "title": "Nghỉ đăng không làm kênh bị phạt",
+  "body": "YouTube xem hàng ngàn kênh từng tạm nghỉ và không thấy tương quan giữa độ dài kỳ nghỉ và thay đổi lượt xem. Tăng trưởng lượt xem cũng không tương quan với khoảng cách giữa các lần đăng.",
+  "use": "Hôm nay thử: đổi lịch 'đăng ba video mỗi tuần' thành 'một video đủ tốt để gửi cho một khách cụ thể'.",
+  "source": { "title": "YouTube Help: Performance FAQ", "url": "https://support.google.com/youtube/answer/141805?hl=en" }
+ },
+ {
+  "id": "marketing-n10",
+  "title": "Meta gọi tên bệnh 'mòn quảng cáo' bằng tiền",
+  "body": "Khi người xem đã thấy một mẫu quá nhiều lần, Ads Manager có thể hiện 'Creative limited' nếu chi phí mỗi kết quả cao hơn quảng cáo cũ của bạn, và 'Creative fatigue' khi gấp đôi trở lên. Meta còn gợi ý để mẫu cũ chạy tiếp cạnh mẫu mới thay vì tắt ngay.",
+  "use": "Hôm nay thử: xem cột Delivery của các quảng cáo chạy trên 30 ngày.",
+  "source": { "title": "Meta Business Help: Creative fatigue", "url": "https://www.facebook.com/business/help/1346816142327858" }
+ },
+ {
+  "id": "marketing-n11",
+  "title": "Nút 'paid partnership' chưa chắc đủ",
+  "body": "FTC nói trách nhiệm công khai quan hệ trả tiền thuộc về người quay và nhãn hàng, không thuộc về nền tảng. Công khai phải bằng đúng ngôn ngữ của nội dung, và để ở cuối video thì nhiều người không thấy.",
+  "use": "Hôm nay thử: thêm một câu công khai vào brief gửi creator, ghi rõ đặt ở 5 giây đầu và bằng tiếng gì.",
+  "source": { "title": "FTC's Endorsement Guides: What People Are Asking", "url": "https://www.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking" }
+ },
+ {
+  "id": "marketing-n12",
+  "title": "LTV:CAC bằng 3 không phải định luật",
+  "body": "Mốc 3:1 đến từ lời khuyên cho công ty SaaS. Chính bài viết phổ biến nó trên forEntrepreneurs nhắc rằng tỷ lệ này để dùng, không phải để tin, và nên quyết bằng con số cận biên. Với công ty còn nhỏ, thời gian thu hồi vốn nói nhiều hơn.",
+  "use": "Hôm nay thử: tính số tháng thu hồi vốn cho nhóm khách mới nhất của bạn.",
+  "source": { "title": "forEntrepreneurs: LTV/CAC", "url": "https://www.forentrepreneurs.com/ltv-cac/" }
+ }
+]

@@ -1,0 +1,335 @@
+{
+ "id": "taxes-13-pte-election",
+ "subject": "taxes",
+ "module": "Đòn bẩy hợp pháp",
+ "verified": "2026-12-31",
+ "expires": "2027-12-31",
+ "order": 9,
+ "title": "PTE: để công ty đóng thuế bang thay bạn?",
+ "minutes": 15,
+ "version": 1,
+ "hook": "Cùng $13,950 thuế California, cùng một chủ tiệm dùng standard deduction. Chuyển từ tài khoản S corp trước nửa đêm 31/12, thuế liên bang năm đó giảm được khoảng $2,678. Chuyển từ tài khoản cá nhân, giảm $0. Trong ca minh hoạ này, khác biệt nằm ở tên người trả.",
+ "outcome": "Bạn quyết được năm nay có nên hỏi CPA làm PTE election không, dựa trên một phép so hai đường, và biết ba mốc ngày không được quên.",
+ "idea": [
+  "**PTE election** là lựa chọn mỗi năm của S corp hoặc công ty khai partnership: đóng 9.3% cho California ở cấp công ty, trừ nó như chi phí liên bang, rồi chủ nhận credit trên tờ 540. Tổng thuế California gần như không đổi. Cái lợi nằm ở tờ liên bang.",
+  "Khoản này không tính vào trần SALT cá nhân, nên có lợi **kể cả khi bạn dùng standard**. Schedule C và LLC một chủ mặc định thì không chọn được.",
+  "Câu hỏi quyết định: **thuế bang của bạn đang được trừ ở liên bang chưa?** Dùng standard, hoặc đã vượt trần SALT $40,400 của năm 2026, thì chưa: PTE đáng tính. Đang itemize và còn dưới trần thì rồi: PTE có thể chẳng thêm gì, có khi còn kém.",
+  "Ba mốc. **15/6**: trả số lớn hơn giữa $1,000 và 50% PTE năm trước. **31/12**: IRS cho công ty trừ trong năm tiền được trả. **Hạn khai của công ty**: phần còn lại phải trả xong, không tính gia hạn, và election nằm trên tờ khai gốc nộp đúng hạn. Đã chọn thì không rút lại được cho năm đó."
+ ],
+ "visual": {
+  "type": "table",
+  "title": "$13,950 thuế bang: PTE hơn tự trả bao nhiêu? (bậc 24%, có QBI, 2026)",
+  "head": [
+   "Bạn đang",
+   "Tự trả giảm",
+   "PTE giảm",
+   "PTE hơn"
+  ],
+  "rows": [
+   [
+    "Dùng standard",
+    "$0",
+    "$2,678",
+    "+$2,678"
+   ],
+   [
+    "Itemize, đã vượt trần SALT",
+    "$0",
+    "$2,678",
+    "+$2,678"
+   ],
+   [
+    "Itemize, còn dưới trần",
+    "$3,348",
+    "$2,678",
+    "−$670"
+   ]
+  ],
+  "note": "Chỉ tính thuế liên bang, chưa trừ phí khai thêm. PTE giảm ít hơn 24% vì nó cũng làm QBI deduction nhỏ đi."
+ },
+ "example": {
+  "title": "Hai cặp vợ chồng, cùng một công ty mẫu",
+  "body": [
+   "Giả sử hai S corp giống hệt nhau, mỗi công ty lời $150,000 năm 2026, bậc liên bang 24%. PTE của mỗi bên là $13,950.",
+   "Nhà Oanh thuê nhà, dùng standard. Tự trả thuế bang thì liên bang không giảm đồng nào. Qua PTE, thuế liên bang giảm **$2,678**. Trừ phí CPA, vẫn đáng.",
+   "Nhà Bảo có mortgage lớn, SALT tổng cộng $31,950, còn dưới trần. Họ vốn đã trừ $13,950 đó trên Schedule A, giảm $3,348. Chuyển sang PTE thì khoản trừ đổi chỗ và **kém đi $670**. Cùng một mẹo, hai kết quả."
+  ]
+ },
+ "steps": [
+  "Xác nhận loại công ty: S corp, hoặc LLC/công ty khai partnership. Không phải thì dừng ở đây.",
+  "Nhìn tờ 1040 năm trước: standard hay itemize, và dòng SALT đã chạm trần chưa.",
+  "Nhờ CPA chạy hai phương án, có và không có PTE, tính cả QBI và phí khai thêm.",
+  "Có lợi thì ghi **15/6** và **31/12** vào lịch, trả bằng Web Pay của FTB, chọn đúng loại PTE elective tax."
+ ],
+ "twist": [
+  {
+   "when": "Tiệm của bạn là LLC một chủ",
+   "do": "Không vào được PTE theo mặc định. Đừng đổi sang S corp chỉ vì PTE: cộng cả hai vào bảng tính ở bài 6 rồi mới quyết."
+  },
+  {
+   "when": "Đã lỡ kỳ 15/6 của năm 2026 trở đi",
+   "do": "Vẫn chọn được. Credit bị giảm 12.5% phần thiếu của kỳ đó. Trước 2026 thì lỡ kỳ này là mất lựa chọn cả năm."
+  },
+  {
+   "when": "Công ty có nhiều chủ",
+   "do": "Từng chủ tự quyết có đưa phần của mình vào không. Chủ đang itemize dưới trần có thể trả lời khác chủ dùng standard."
+  },
+  {
+   "when": "Thuế bang của bạn nhỏ hơn credit",
+   "do": "Credit không hoàn tiền, chỉ mang sang tối đa 5 năm. Tính trước xem có dùng hết không."
+  }
+ ],
+ "line": "PTE là lựa chọn luật cho phép, và phải trả tiền thật từ tài khoản công ty. Việc này cần CPA làm: election không làm được trên tờ khai sửa, và đã chọn thì không rút lại cho năm đó.",
+ "evidence": {
+  "strength": "strong",
+  "finding": "IRS Notice 2020-75 cho công ty pass-through trừ thuế thu nhập bang đóng ở cấp công ty, trong năm trả tiền, và không tính vào trần SALT của chủ. FTB gia hạn PTE tới các năm thuế bắt đầu trước 1/1/2031 và từ 2026, thiếu kỳ 15/6 chỉ làm giảm credit 12.5% phần thiếu.",
+  "limits": "Phép so standard, dưới trần và vượt trần là bài toán của giáo sư từ các luật trên, không phải con số IRS hay FTB công bố. Nó giả định thuế bang tự trả giảm đúng bằng credit. Notice là hướng dẫn chờ quy định chính thức; cách ghi năm trừ của công ty bạn cần CPA xác nhận.",
+  "sources": [
+   {
+    "title": "FTB: Pass-through entity elective tax",
+    "url": "https://www.ftb.ca.gov/file/business/credits/pass-through-entity-elective-tax/index.html",
+    "year": 2026
+   },
+   {
+    "title": "IRS Notice 2020-75",
+    "url": "https://www.irs.gov/pub/irs-drop/n-20-75.pdf",
+    "year": 2020
+   },
+   {
+    "title": "26 U.S.C. § 164(b)(6)–(7), bản đăng ở Cornell LII",
+    "url": "https://www.law.cornell.edu/uscode/text/26/164",
+    "year": 2025
+   },
+   {
+    "title": "IRS Publication 505 (2026): Tax Withholding and Estimated Tax",
+    "url": "https://www.irs.gov/pub/irs-pdf/p505.pdf",
+    "year": 2026
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "id": "e1",
+   "type": "calc",
+   "title": "Bài tính PTE của một S corp",
+   "hint": "Credit trả lại phần thuế California. Lợi thật là phần liên bang giảm.",
+   "q": "Vợ chồng Oanh sở hữu một S corp ở California và dùng standard deduction ở liên bang. Qualified net income 2026 là $150,000. Bậc liên bang 24%, giả sử có QBI nên mỗi đồng khoản trừ chỉ giảm 80% thu nhập chịu thuế. PTE năm trước là $11,000. Ngày 15/6 công ty chỉ trả $2,000, phần còn lại trả trước 31/12.",
+   "data": [
+    [
+     "Thuế suất PTE",
+     "9.3%"
+    ],
+    [
+     "Kỳ 15/6 phải trả",
+     "số lớn hơn giữa $1,000 và 50% PTE năm trước"
+    ],
+    [
+     "Phạt thiếu kỳ 15/6 (từ 2026)",
+     "credit giảm 12.5% phần thiếu"
+    ]
+   ],
+   "fields": [
+    {
+     "label": "PTE tax cả năm",
+     "unit": "$",
+     "answer": 13950,
+     "tol": 1
+    },
+    {
+     "label": "Kỳ 15/6 đáng lẽ phải trả",
+     "unit": "$",
+     "answer": 5500,
+     "tol": 1
+    },
+    {
+     "label": "Credit bị giảm",
+     "unit": "$",
+     "answer": 437.5,
+     "tol": 1
+    },
+    {
+     "label": "Thuế liên bang giảm",
+     "unit": "$",
+     "answer": 2678,
+     "tol": 3
+    },
+    {
+     "label": "Lợi ròng sau phần credit mất",
+     "unit": "$",
+     "answer": 2241,
+     "tol": 4
+    }
+   ],
+   "solution": [
+    "150,000 × 9.3% = $13,950.",
+    "50% × 11,000 = 5,500, lớn hơn 1,000.",
+    "Thiếu 5,500 − 2,000 = 3,500. × 12.5% = $437.50.",
+    "13,950 × 80% × 24% ≈ $2,678.",
+    "2,678 − 437.50 ≈ $2,241."
+   ],
+   "meaning": "Trễ một kỳ tốn $437.50 nhưng không còn giết cả lựa chọn như trước 2026. Lợi thật là $2,678, không phải $13,950: phần kia chỉ là thuế California đổi chỗ đóng."
+  },
+  {
+   "id": "e2",
+   "type": "calc",
+   "title": "Cùng công ty, chủ khác",
+   "hint": "Tự trả thì trừ trọn trên Schedule A. Qua PTE thì chỉ 80% có tác dụng vì QBI nhỏ đi.",
+   "q": "Vợ chồng Bảo có S corp y hệt, PTE là $13,950. Họ itemize năm 2026, MAGI dưới $505,000, và vẫn itemize ở bậc 24% trong cả hai đường. Nếu tự trả, $13,950 đó vào Schedule A cùng $18,000 SALT khác.",
+   "data": [
+    [
+     "Trần SALT 2026",
+     "$40,400"
+    ],
+    [
+     "SALT khác",
+     "$18,000"
+    ],
+    [
+     "Thuế bang trên lời công ty",
+     "$13,950"
+    ],
+    [
+     "Bậc liên bang",
+     "24%"
+    ],
+    [
+     "Tác dụng của khoản trừ PTE khi có QBI",
+     "80%"
+    ]
+   ],
+   "fields": [
+    {
+     "label": "Tổng SALT nếu tự trả",
+     "unit": "$",
+     "answer": 31950,
+     "tol": 1
+    },
+    {
+     "label": "Thuế liên bang giảm nếu tự trả",
+     "unit": "$",
+     "answer": 3348,
+     "tol": 2
+    },
+    {
+     "label": "Thuế liên bang giảm nếu qua PTE",
+     "unit": "$",
+     "answer": 2678,
+     "tol": 3
+    },
+    {
+     "label": "PTE kém tự trả",
+     "unit": "$",
+     "answer": 670,
+     "tol": 3
+    }
+   ],
+   "solution": [
+    "18,000 + 13,950 = $31,950, dưới trần 40,400, nên $13,950 được trừ trọn.",
+    "13,950 × 24% = $3,348.",
+    "13,950 × 80% × 24% ≈ $2,678.",
+    "3,348 − 2,678 = $670."
+   ],
+   "meaning": "Khi trần SALT còn $10,000, PTE gần như luôn thắng với chủ có thu nhập khá. Trần lên $40,400 làm câu trả lời tuỳ người. Phải chạy lại mỗi năm."
+  },
+  {
+   "id": "e3",
+   "type": "choice",
+   "title": "Ai hợp với PTE?",
+   "hint": "Nhìn loại công ty trước, rồi mới nhìn số tiền.",
+   "q": "Bốn người ở California hỏi về PTE election cho năm 2027. Ai có thể chọn và có khả năng có lợi?",
+   "options": [
+    {
+     "t": "Vân, LLC một chủ, khai Schedule C, lời $180,000",
+     "ok": false,
+     "why": "Bị coi như không tồn tại riêng về thuế, nên tự nó không chọn được PTE."
+    },
+    {
+     "t": "Hai anh em Lộc, LLC khai partnership, lời $240,000",
+     "ok": true,
+     "why": "Partnership là loại được chọn, chủ là cá nhân, lời đủ để phần trừ liên bang vượt chi phí giấy tờ."
+    },
+    {
+     "t": "Ngọc, lương W-2 $240,000, có mortgage lớn",
+     "ok": false,
+     "why": "W-2 không có công ty nào để đóng thay. Ngọc dùng itemize."
+    },
+    {
+     "t": "Duy, S corp, năm nay lỗ và không rút tiền",
+     "ok": false,
+     "why": "Đúng loại công ty nhưng không có qualified net income thì không có gì để trừ."
+    }
+   ]
+  },
+  {
+   "id": "e4",
+   "type": "order",
+   "title": "Một năm PTE theo đúng thứ tự",
+   "hint": "Tiền đi trước, giấy đi sau. Chủ chỉ nhận credit khi công ty đã khai xong.",
+   "q": "S corp của bạn, năm thuế 2027. Xếp các việc theo thứ tự.",
+   "items": [
+    "Chạy thử hai đường, có và không có PTE, trên số ước tính của năm",
+    "Trả kỳ đầu: số lớn hơn giữa $1,000 và 50% PTE năm trước",
+    "Trả phần còn lại trước 31/12, nếu muốn trừ trong năm liên bang đó",
+    "Nộp tờ khai công ty đúng hạn, kèm FTB 3804 để chọn PTE",
+    "Nộp tờ 540 của chủ, kèm FTB 3804-CR để nhận credit"
+   ],
+   "why": "Quyết trước 15/6 để kỳ đầu đủ số. Trả trước 31/12 vì liên bang cho trừ trong năm trả tiền. Election chỉ nằm trên tờ khai gốc nộp đúng hạn của công ty, và credit của chủ dựa vào tờ đó."
+  },
+  {
+   "id": "e5",
+   "type": "write",
+   "title": "Email cho CPA",
+   "hint": "CPA cần biết bạn itemize hay không, và bạn muốn nhận lại một phép so.",
+   "q": "Viết email tiếng Anh ngắn cho CPA, hỏi về PTE election cho năm 2027. Nêu loại công ty, bạn đang dùng standard hay itemize, và yêu cầu một phép so cụ thể.",
+   "voice": false,
+   "minWords": 40,
+   "rubric": [
+    {
+     "c": "Nêu loại công ty và năm thuế",
+     "pts": 2
+    },
+    {
+     "c": "Nói rõ đang dùng standard hay itemize, SALT đã chạm trần chưa",
+     "pts": 3
+    },
+    {
+     "c": "Xin so sánh có và không có PTE, tính cả QBI và phí",
+     "pts": 3
+    },
+    {
+     "c": "Hỏi số phải trả ngày 15/6 hoặc hạn trả để trừ trong năm",
+     "pts": 2
+    }
+   ],
+   "model": "Hi Dana,\n\nCould you run the California PTE election for our S corp for tax year 2027? We took the federal standard deduction last year, so our state income tax isn't giving us any federal benefit right now.\n\nPlease compare our total federal and California tax with and without the election, including the effect on our QBI deduction and your added fee. If it makes sense, tell me the exact June 15 payment and what we should pay by December 31 to deduct it in 2027.\n\nThank you."
+  }
+ ],
+ "cards": [
+  {
+   "id": "c1",
+   "q": "PTE có ích cho người dùng standard deduction không? Vì sao?",
+   "a": "Có. Công ty trừ khoản thuế đó trước khi lợi nhuận về tới tờ 1040, nên không cần itemize."
+  },
+  {
+   "id": "c2",
+   "q": "Khi nào PTE có thể kém hơn tự trả thuế bang?",
+   "a": "Khi bạn itemize và SALT còn dưới trần ($40,400 năm 2026). Bạn vốn đã trừ khoản đó, còn PTE lại làm QBI nhỏ đi."
+  },
+  {
+   "id": "c3",
+   "q": "Ngày nào trong năm quan trọng nhất với PTE?",
+   "a": "15/6: trả số lớn hơn giữa $1,000 và 50% PTE năm trước. Thiếu thì credit giảm 12.5% phần thiếu."
+  }
+ ],
+ "mission": {
+  "do": "Mở tờ 1040 gần nhất. Tìm hai thứ: dùng standard hay itemize, và SALT đã chạm trần chưa. Nếu có S corp hoặc partnership, ghi 15/6 vào lịch. Không có công ty thì hỏi một người quen có tiệm hai câu đó.",
+  "report": "Bạn (hoặc người quen) đứng ở dòng nào trong bảng? PTE có đáng hỏi CPA không?"
+ },
+ "changelog": [
+  {
+   "v": 1,
+   "date": "2026-12-31",
+   "note": "Tách từ taxes-08. Thêm trường hợp itemize dưới trần SALT và mốc 31/12."
+  }
+ ]
+}

@@ -1,0 +1,436 @@
+{
+  "id": "taxes-12-khong-roi-vao-tron-thue",
+  "subject": "taxes",
+  "order": 14,
+  "module": "Giữ mình",
+  "title": "Mẹo hợp pháp và mẹo nguy hiểm khác nhau ở đâu",
+  "minutes": 18,
+  "version": 4,
+  "verified": "2026-12-31",
+  "expires": "2027-12-31",
+  "hook": "Hai mẹo thuế lướt qua màn hình trong cùng một buổi tối, cái nào cũng hứa bớt $3,300. Một cái được luật mời bạn dùng. Cái kia có thể trả về hoá đơn $5,775 cộng lãi, và một câu hỏi về ý định. Nhìn trên điện thoại, chúng giống hệt nhau.",
+  "outcome": "Gặp bất kỳ mẹo thuế nào, bạn cho nó qua ba câu hỏi trong 2 phút, và biết cách phỏng vấn người khai thuế trước khi ký.",
+  "idea": [
+    "**Tránh thuế** là sắp xếp việc thật để chịu ít thuế hơn. **Trốn thuế** là nói sai về việc đã xảy ra. Mọi mẹo trong khoá này thuộc loại đầu: bạn thật sự góp, thật sự giữ hơn một năm, thật sự họp.",
+    "Giữa hai thứ đó có một vùng: giấy tờ có đủ nhưng **không có gì thay đổi ngoài thuế**. Luật gọi là economic substance. Giao dịch phải làm vị thế kinh tế của bạn thay đổi đáng kể, **và** bạn phải có mục đích đáng kể ngoài thuế. Thiếu một vế thì khoản lợi bị xoá.",
+    "Giá của ba bậc sai: bất cẩn hoặc thiếu nhiều, phạt **20%** phần thuế thiếu. Giao dịch rỗng mà không khai rõ, **40%**. Gian lận, **75%**, và cố ý trốn thuế là tội hình sự. Lãi chạy riêng.",
+    "Danh sách Dirty Dozen 2026 của IRS nhắc tới lời khuyên thuế sai trên mạng xã hội, 'self-employment tax credit' bịa, khai khống withholding, và **ghost preparer**: người làm tờ khai lấy tiền mà không ký tên. Bạn vẫn là người chịu trách nhiệm cho tờ khai đó."
+  ],
+  "visual": {
+    "type": "matrix",
+    "title": "Đặt mẹo thuế vào ô nào?",
+    "x": [
+      "Không",
+      "Có"
+    ],
+    "y": [
+      "Không",
+      "Có"
+    ],
+    "xLabel": "Việc đó thật sự xảy ra",
+    "yLabel": "Có lý do ngoài thuế",
+    "cells": [
+      [
+        "Khai láo: đừng đụng",
+        "Giao dịch rỗng: dễ bị xoá"
+      ],
+      [
+        "Kể sai sự thật: vẫn là khai láo",
+        "Vùng an toàn: giữ giấy tờ"
+      ]
+    ],
+    "note": "Vài ưu đãi được luật tạo ra chính vì thuế, như 401(k), HSA hay chốt lỗ. Dùng đúng điều kiện thì không cần lý do khác."
+  },
+  "example": {
+    "title": "Ba câu hỏi cho một video 40 giây",
+    "body": [
+      "Giả sử video nói: 'Lập LLC, trả con $16,000 tiền lương, con không đóng thuế, bạn trừ hết.' Nghe giống mẹo hay. Cho nó qua ba câu.",
+      "**Có thật không?** Con có làm việc thật, giờ thật, tuổi phù hợp không. **Có giá thị trường không?** Bạn có trả người lạ bằng chừng đó cho việc ấy không. **Có giấy lúc nó xảy ra không?** Bảng giờ, chuyển khoản, W-2.",
+      "Với đứa con 15 tuổi quản lý ảnh sản phẩm mỗi tuần 6 giờ, có thể là chi phí thật. Với đứa con 3 tuổi 'làm người mẫu' cả năm, đó là một câu chuyện bạn sẽ phải kể cho auditor nghe."
+    ]
+  },
+  "steps": [
+    "Hỏi: điều này có **thật sự xảy ra** không? Không thì dừng.",
+    "Hỏi: nếu bỏ phần thuế đi, có ai tỉnh táo vẫn làm không? Nếu không, luật có cho phép đích danh không?",
+    "Hỏi: giấy tờ có được làm **đúng lúc** nó xảy ra không?",
+    "Tìm tên mẹo cộng 'site:irs.gov'. Không có trang nào của IRS nhắc tới, hoặc chỉ có trong trang cảnh báo, là một dấu hiệu.",
+    "Thuê người khai: tra PTIN và bằng cấp trong directory của IRS, hỏi cách tính phí, và không bao giờ ký tờ khai trống."
+  ],
+  "twist": [
+    {
+      "when": "Người bán mẹo là người quen",
+      "do": "Đừng tranh luận về luật. Hỏi: 'Anh có ký tên lên tờ khai của tôi không?' Người thật sẽ ký, người bán khoá học thì không."
+    },
+    {
+      "when": "Bạn đã lỡ dùng một mẹo sai",
+      "do": "Nộp 1040-X sửa lại trước khi IRS liên hệ, trả phần thiếu. Nếu có yếu tố cố ý thì nói chuyện với luật sư thuế trước khi nộp gì thêm."
+    },
+    {
+      "when": "Công ty quảng cáo 'xoá nợ thuế còn vài xu'",
+      "do": "Offer in Compromise là chương trình thật, nhưng có điều kiện chặt. IRS cảnh báo các công ty hứa trước kết quả. Tự làm payment plan với IRS thường là bước đầu rẻ hơn."
+    },
+    {
+      "when": "Bố mẹ tin một người khai thuế quen lâu năm",
+      "do": "Xem tờ khai cũ của họ: phần Paid Preparer có tên, chữ ký, PTIN không. Trống là lý do đủ để đổi người, khỏi cần tranh cãi."
+    }
+  ],
+  "line": "Mẹo đúng chịu được câu 'cho tôi xem'. Mẹo sai cần bạn giữ kín. Nhận thư hỏi về ý định, hoặc có người tự xưng IRS Criminal Investigation, thì chỉ nói qua luật sư thuế.",
+  "evidence": {
+    "strength": "strong",
+    "finding": "26 U.S.C. § 7701(o) đòi cả thay đổi kinh tế đáng kể lẫn mục đích đáng kể ngoài thuế. § 6662 đặt phạt 20% và 40%, Publication 17 nêu phạt gian lận 75%, § 7201 xử cố ý trốn thuế là tội hình sự.",
+    "limits": "Mức phạt cụ thể tuỳ hồ sơ, và có ngoại lệ khi có lý do hợp lý. IRS không công bố danh sách 'mẹo an toàn'.",
+    "sources": [
+      {
+        "title": "26 U.S.C. § 7701(o): economic substance",
+        "url": "https://www.law.cornell.edu/uscode/text/26/7701",
+        "year": 2026
+      },
+      {
+        "title": "26 U.S.C. § 6662: Accuracy-related penalty",
+        "url": "https://www.law.cornell.edu/uscode/text/26/6662",
+        "year": 2026
+      },
+      {
+        "title": "26 U.S.C. § 7201: Attempt to evade or defeat tax",
+        "url": "https://www.law.cornell.edu/uscode/text/26/7201",
+        "year": 2026
+      },
+      {
+        "title": "IRS Publication 17",
+        "url": "https://www.irs.gov/pub/irs-pdf/p17.pdf",
+        "year": 2025
+      },
+      {
+        "title": "IRS: Dirty Dozen tax scams for 2026",
+        "url": "https://www.irs.gov/newsroom/dirty-dozen-tax-scams-for-2026-irs-reminds-taxpayers-to-watch-out-for-dangerous-threats",
+        "year": 2026
+      },
+      {
+        "title": "IRS: Choosing a tax professional",
+        "url": "https://www.irs.gov/tax-professionals/choosing-a-tax-professional",
+        "year": 2026
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "calc",
+      "title": "Giá thật của một khoản trừ bịa",
+      "hint": "Phạt tính trên phần thuế thiếu, không tính trên khoản trừ.",
+      "q": "Một người khai khống $15,000 chi phí. Thuế liên bang giảm 22%. Hai năm sau IRS phát hiện. Bỏ qua lãi và thuế bang.",
+      "data": [
+        [
+          "Khoản trừ bịa",
+          "$15,000"
+        ],
+        [
+          "Thuế suất",
+          "22%"
+        ],
+        [
+          "Phạt bất cẩn",
+          "20%"
+        ],
+        [
+          "Phạt gian lận",
+          "75%"
+        ]
+      ],
+      "fields": [
+        {
+          "label": "Thuế đã né",
+          "unit": "$",
+          "answer": 3300,
+          "tol": 1
+        },
+        {
+          "label": "Phải trả nếu coi là bất cẩn",
+          "unit": "$",
+          "answer": 3960,
+          "tol": 1
+        },
+        {
+          "label": "Phải trả nếu coi là gian lận",
+          "unit": "$",
+          "answer": 5775,
+          "tol": 1
+        }
+      ],
+      "solution": [
+        "15,000 × 22% = $3,300.",
+        "3,300 + 20% × 3,300 = $3,960.",
+        "3,300 + 75% × 3,300 = $5,775."
+      ],
+      "meaning": "Tính cả khả năng bị phát hiện thì vẫn chưa đủ. Với tờ khai gian lận, IRS không bị giới hạn thời gian, nên rủi ro không hết hạn sau ba năm."
+    },
+    {
+      "id": "e2",
+      "type": "sort",
+      "title": "Ba rổ",
+      "hint": "Thật không, luật cho phép không, giấy có lúc đó không?",
+      "q": "Xếp từng việc vào rổ hợp nhất.",
+      "buckets": [
+        "Hợp pháp, làm được",
+        "Được khi có đủ sự kiện và giấy",
+        "Sai: đừng làm"
+      ],
+      "items": [
+        {
+          "t": "Góp IRA năm 2026 vào tháng 3/2027",
+          "b": 0,
+          "why": "Luật cho tới hạn khai."
+        },
+        {
+          "t": "Công ty thuê nhà mình họp 10 ngày trong năm",
+          "b": 1,
+          "why": "280A(g) là thật. Cần họp thật, giá địa phương và biên bản."
+        },
+        {
+          "t": "Khai 'self-employment tax credit' cho năm 2026 vì có 1099",
+          "b": 2,
+          "why": "Nằm trong Dirty Dozen 2026. Không có một credit chung như vậy."
+        },
+        {
+          "t": "Trả lương con 16 tuổi làm việc cuối tuần ở tiệm",
+          "b": 1,
+          "why": "Được khi việc, giờ, mức lương và giấy tờ đều thật."
+        },
+        {
+          "t": "Ghi thêm withholding không có trên W-2 để refund lớn",
+          "b": 2,
+          "why": "Khai khống withholding, cũng có trong Dirty Dozen."
+        },
+        {
+          "t": "Bán lỗ quỹ này, mua quỹ theo chỉ số khác",
+          "b": 0,
+          "why": "Chốt lỗ là cách luật cho phép, miễn không dính wash sale."
+        },
+        {
+          "t": "Nhân viên W-2 khai home office ở tờ liên bang",
+          "b": 2,
+          "why": "Nhân viên không được trừ khoản này ở liên bang."
+        }
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "spot",
+      "title": "Kịch bản video thuế: tìm 4 câu sai",
+      "hint": "Câu nào biến điều kiện thành lời hứa?",
+      "q": "Đọc lời thoại của một video. Bấm vào 4 câu nguy hiểm.",
+      "parts": [
+        {
+          "t": "Nếu bạn có thu nhập 1099, bạn có thể trừ chi phí kinh doanh. "
+        },
+        {
+          "t": "Chỉ cần lập LLC là mọi thứ bạn mua đều trừ được. ",
+          "hit": true,
+          "why": "LLC không đổi bản chất chi phí. Phải là chi phí thường và cần thiết của việc kinh doanh."
+        },
+        {
+          "t": "Nhớ giữ hoá đơn và sổ dặm. "
+        },
+        {
+          "t": "Mua xe G-Wagon cuối tháng 12, trừ 100%, khỏi cần đi khách. ",
+          "hit": true,
+          "why": "Khoản trừ xe theo tỷ lệ dùng thật cho kinh doanh. Không dùng thì không trừ."
+        },
+        {
+          "t": "Góp SEP-IRA trước hạn khai có thể giảm thuế năm trước. "
+        },
+        {
+          "t": "Khai lỗ vài năm liền cũng không sao, IRS không để ý. ",
+          "hit": true,
+          "why": "IRS có tiêu chí xét kinh doanh hay thú vui, và lỗ nhiều năm là điều họ hỏi."
+        },
+        {
+          "t": "Đội của tôi làm tờ khai cho bạn, nhưng bạn tự ký phần người khai nhé. ",
+          "hit": true,
+          "why": "Ghost preparer. Người được trả tiền phải ký và ghi PTIN."
+        }
+      ],
+      "why": "Video tốt pha câu đúng vào câu sai. Hãy xét từng câu một, vì câu đúng ở trước làm bạn dễ tin câu sau."
+    },
+    {
+      "id": "e4",
+      "type": "dialogue",
+      "title": "Buổi tư vấn miễn phí của 'chuyên gia'",
+      "hint": "Hỏi ba thứ: căn cứ, chữ ký, phí tính theo gì.",
+      "scene": "Một người quen giới thiệu Brandon, bán gói 'zero tax' $6,500. Vợ chồng bạn có W-2 và một LLC nhỏ.",
+      "them": "Brandon, tax strategist",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "say": "With our trust structure, clients like you typically pay zero. I just need a yes today to lock in the price.",
+          "options": [
+            {
+              "t": "Zero sounds great, and our friend speaks highly of you. If the price is only good today, what do we need to sign?",
+              "pts": 0,
+              "react": "Bạn vừa mua một kết quả trước khi hỏi nó dựa vào điều luật nào.",
+              "next": "n2b"
+            },
+            {
+              "t": "Which code section does it rely on, and could you send me a written summary our CPA can review?",
+              "pts": 3,
+              "react": "Bạn chuyển từ lời hứa sang giấy tờ. Mẹo thật chịu được bước này.",
+              "next": "n2a"
+            },
+            {
+              "t": "That sounds illegal, honestly. If paying zero were that easy, everyone would be doing it.",
+              "pts": 1,
+              "react": "Có thể đúng, nhưng bạn kết án trước khi có bằng chứng, và anh ta có sẵn bài trả lời câu này.",
+              "next": "n2b"
+            }
+          ]
+        },
+        "n2a": {
+          "say": "Most CPAs don't understand it. They're trained to be conservative. We don't share documents before enrollment.",
+          "options": [
+            {
+              "t": "Then I'll pass for now. If the strategy holds up, a written explanation shouldn't be a problem.",
+              "pts": 3,
+              "react": "Từ chối gọn, nêu đúng điều kiện. Không cần thắng tranh luận.",
+              "next": "n3"
+            },
+            {
+              "t": "Okay, I understand you need to protect your material. Can you at least give me a rough idea of how it works?",
+              "pts": 1,
+              "react": "Bạn đang hạ tiêu chuẩn của chính mình.",
+              "next": "n3"
+            },
+            {
+              "t": "I guess that's fair. Our CPA is pretty conservative, and she has never brought up anything like this with us.",
+              "pts": 0,
+              "react": "Anh ta vừa tách bạn khỏi người duy nhất có thể cản, và bạn đồng ý.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n2b": {
+          "say": "It's 100% legal. Thousands of business owners use it. The IRS just doesn't advertise it.",
+          "options": [
+            {
+              "t": "Would you sign our return as the paid preparer, with your PTIN?",
+              "pts": 3,
+              "react": "Một câu hỏi tách người chịu trách nhiệm khỏi người bán khoá học.",
+              "next": "n3"
+            },
+            {
+              "t": "You said thousands. How many of them were audited, and how did those audits turn out?",
+              "pts": 1,
+              "react": "Câu hỏi hay nhưng không kiểm được câu trả lời.",
+              "next": "n3"
+            },
+            {
+              "t": "Thousands of owners, and it's still around after all these years. I suppose it's fine for us too.",
+              "pts": 0,
+              "react": "Số đông không phải là căn cứ. Dirty Dozen tồn tại vì có hàng ngàn người dùng.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "say": "Look, the price goes up tomorrow. Your friend already joined. What's holding you back?",
+          "options": [
+            {
+              "t": "Nothing, really. If our friend is already in, let's do the deposit today and figure out the rest with you next week.",
+              "pts": 0,
+              "react": "Áp lực thời gian cộng với tên người quen đã làm xong việc của nó.",
+              "next": "end"
+            },
+            {
+              "t": "Our rule is no tax decision without something in writing and a second opinion. If the price changes, that's fine.",
+              "pts": 3,
+              "react": "Bạn trả lời bằng quy tắc của gia đình, không bằng ý kiến về anh ta. Rất khó ép.",
+              "next": "end"
+            },
+            {
+              "t": "I need to think about it and talk it over at home. Maybe call me next week and we can pick it up from there.",
+              "pts": 1,
+              "react": "Bạn thoát hôm nay nhưng để cửa mở cho vòng ép sau.",
+              "next": "end"
+            }
+          ]
+        }
+      },
+      "debrief": "Ba câu đủ cho mọi buổi tư vấn: căn cứ là điều luật nào, ai ký tên, đưa bản viết được không. Kết quả 0 đồng, giá chỉ hôm nay và 'đừng hỏi CPA' là ba dấu hiệu, thấy hai là đứng dậy."
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "title": "Chọn ai khai thuế cho gia đình?",
+      "hint": "Bằng cấp, chữ ký, cách tính phí, câu hỏi họ đặt cho bạn.",
+      "q": "Vợ chồng bạn có W-2, một con, tiệm nhỏ khai Schedule C. Bốn người báo giá. Ai đáng tin nhất?",
+      "options": [
+        {
+          "t": "Anh Tony: phí 10% refund, hứa refund cao nhất khu",
+          "ok": false,
+          "why": "Phí theo refund tạo động lực thổi phồng nó. Lời hứa đến trước khi anh xem giấy."
+        },
+        {
+          "t": "Chú Lâm: khai thuế 20 năm trong khu, nhận tiền mặt, không ký tên",
+          "ok": false,
+          "why": "Kinh nghiệm không thay chữ ký và PTIN. Đây là ghost preparer."
+        },
+        {
+          "t": "Một app miễn phí: tự nhập, không hỏi gì về tiệm",
+          "ok": false,
+          "why": "Ổn cho tờ khai đơn giản. Ở đây phần tiệm cần người hỏi đúng câu."
+        },
+        {
+          "t": "Chị Mai: EA, phí cố định, hỏi xem sổ dặm và hoá đơn",
+          "ok": true,
+          "why": "Có bằng cấp tra được, phí không dính refund, và chị đòi bằng chứng trước khi tính."
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "c1",
+      "q": "Hai vế của economic substance là gì?",
+      "a": "Giao dịch làm vị thế kinh tế thay đổi đáng kể, và có mục đích đáng kể ngoài thuế. Phải đủ cả hai."
+    },
+    {
+      "id": "c2",
+      "q": "Ba câu hỏi cho mọi mẹo thuế?",
+      "a": "Có thật sự xảy ra không? Giá có như với người lạ không? Giấy có làm đúng lúc đó không?"
+    },
+    {
+      "id": "c3",
+      "q": "Người khai thuế làm xong bảo bạn tự ký phần preparer. Nghĩa là gì?",
+      "a": "Ghost preparer. Người được trả tiền phải ký và ghi PTIN. Tờ khai sai thì bạn vẫn chịu."
+    },
+    {
+      "id": "c4",
+      "q": "Khoản trừ bịa làm giảm $3,300 thuế. Bị coi là gian lận thì trả bao nhiêu, chưa kể lãi?",
+      "a": "$5,775: $3,300 thuế cộng 75% phạt là $2,475."
+    }
+  ],
+  "mission": {
+    "do": "Chọn một mẹo thuế bạn từng nghe hoặc lưu lại. Cho nó qua ba câu hỏi, rồi tìm tên nó trên IRS.gov.",
+    "report": "Mẹo đó vào rổ nào: làm được, cần đủ giấy, hay sai? Trang nào của IRS nói về nó?"
+  },
+  "changelog": [
+    {
+      "v": 1,
+      "date": "2026-12-31",
+      "note": "Bản đầu."
+    },
+    {
+      "date": "2026-12-31",
+      "note": "Viết lại phần mở bài."
+    },
+    {
+      "v": 3,
+      "date": "2026-12-31",
+      "note": "Viết lại câu nhiễu cho dài và hợp lý ngang câu hay, để không đoán được theo độ dài."
+    },
+    {
+      "v": 4,
+      "date": "2026-12-31",
+      "note": "Câu dở viết như lời người khá rành, để không đoán được theo hình thức."
+    }
+  ]
+}

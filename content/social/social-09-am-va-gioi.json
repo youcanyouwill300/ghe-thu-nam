@@ -1,0 +1,387 @@
+{
+  "id": "social-09-am-va-gioi",
+  "subject": "social",
+  "order": 9,
+  "module": "Mạng lưới và vị thế",
+  "title": "Được nể mà không phải khoe",
+  "minutes": 14,
+  "version": 5,
+  "verified": "2026-12-31",
+  "hook": "Đi picnic làm quen bạn mới, bạn mặc áo thun nào: áo in chữ Walmart hay áo in chữ Saks Fifth Avenue? 76% chọn Saks. Phía bên kia, trong số những người đi tìm bạn, 64% muốn làm quen với người mặc Walmart.",
+  "outcome": "Sau bài này bạn làm được: trả lời câu 'dạo này làm gì?' trong 30 giây sao cho người nghe vừa thấy bạn giỏi vừa thấy dễ gần.",
+  "idea": [
+    "Gặp ai, đầu ta chấm ngay hai điểm: người này **ấm** không (ý tốt hay xấu), và **giỏi** không (làm được việc không). Có cả hai thì được quý trọng. Giỏi mà lạnh thì người ta nể và dè chừng. Ấm mà giấu nghề thì được thương và bị quên.",
+    "Người kín tiếng thường kẹt ở ô cuối. Sợ bị nói khoe nên giấu luôn. Hoặc tệ hơn, khoe trá hình: 'Mệt quá, sếp cứ bắt mình thuyết trình hoài.' Đây là **humblebrag**, và nó thua cả khoe thẳng, vì nghe không thật.",
+    "Khoe thẳng mà không khó chịu có công thức: **một người, một việc, một cái giá**. 'Tháng này mình giúp được một chú trả xong thẻ tín dụng, mất 14 tháng.' Người nghe tự kết luận bạn giỏi. Kết luận tự rút ra thì bền.",
+    "Một đường nữa: **xin lời khuyên về chuyện khó, từ đúng người rành**. Ta sợ làm vậy trông kém. Nghiên cứu thấy ngược lại: người hỏi được đánh giá giỏi hơn khi việc khó, khi hỏi chính họ, và khi họ thật sự rành."
+  ],
+  "visual": {
+    "type": "matrix",
+    "title": "Bốn ô, một căn phòng",
+    "x": [
+      "giấu nghề",
+      "thấy được giỏi"
+    ],
+    "y": [
+      "lạnh",
+      "ấm"
+    ],
+    "xLabel": "Giỏi",
+    "yLabel": "Ấm",
+    "cells": [
+      [
+        "Bị bỏ qua",
+        "Được nể, bị dè chừng"
+      ],
+      [
+        "Được thương, hay bị quên",
+        "Được quý trọng"
+      ]
+    ],
+    "note": "Đứng ô trên trái: thêm một việc cụ thể. Đứng ô dưới phải: thêm một câu hỏi về người kia."
+  },
+  "example": {
+    "title": "'So what do you do?' ở bữa tối với khách",
+    "body": [
+      "Giả sử bạn ăn tối cùng nhóm khách, một kiến trúc sư tên Neil quay qua hỏi. Ba kiểu trả lời hay gặp: 'Just office stuff' (giấu), 'Integrated financial solutions' (bức tường), 'Ugh, they keep putting me on stage' (trá hình).",
+      "Kiểu thứ tư là một người, một việc, một cái giá. Neil sẽ quên chức danh của bạn trước món tráng miệng, nhưng không quên cuốn vở."
+    ],
+    "script": [
+      {
+        "who": "Neil",
+        "say": "And what do you do?"
+      },
+      {
+        "who": "Bạn",
+        "say": "I help small shops stop running out of cash. Last month, a florist who kept two years of payroll in her kid's homework notebook."
+      },
+      {
+        "who": "Neil",
+        "say": "No. Did it add up?"
+      },
+      {
+        "who": "Bạn",
+        "say": "Off by nine dollars. She was better than the software. What's the strangest thing a client has ever handed you?"
+      }
+    ]
+  },
+  "steps": [
+    "Viết sẵn một chuyện 'một người, một việc, một cái giá' dưới 30 giây. Đổi chi tiết để không ai bị nhận ra.",
+    "Khoe thì khoe thẳng: 'Mình vui vì...' Bỏ hết 'mệt quá', 'không hiểu sao'.",
+    "Chia công đúng người, gọi tên họ.",
+    "Xin lời khuyên một chuyện khó từ người rành nhất trong phòng. Rồi làm theo và báo lại.",
+    "Khen người khác bằng việc họ làm: 'Lúc nãy anh để bà ngoại nói hết câu, em để ý.'"
+  ],
+  "twist": [
+    {
+      "when": "Phòng toàn người giỏi hơn",
+      "do": "Đừng cố bằng họ. Một câu hỏi thật sắc trong lĩnh vực của họ là đủ để được nhớ là người đáng nói chuyện."
+    },
+    {
+      "when": "Bên nhà vợ hoặc nhà chồng, bàn có người lớn",
+      "do": "Để người khác khoe giùm. Thoả thuận trước với người đi cùng: 'Em kể vụ của anh, anh kể vụ của em.' Tự khoe trước người lớn dễ mất điểm ấm."
+    },
+    {
+      "when": "Phỏng vấn, họp với khách Mỹ",
+      "do": "Khiêm tốn quá bị đọc là không có gì. Nói 'I led', 'I built', có số, rồi 'with a great team of three'. Thẳng và ngắn được xem là bình thường."
+    },
+    {
+      "when": "Người bạn có cảm tình",
+      "do": "Đồng hồ và xe là tín hiệu cho đối tác hơn là cho người muốn gần bạn. Kể một lần bạn tính sai, miễn là họ đã thấy bạn làm được việc ở đâu đó rồi."
+    }
+  ],
+  "line": "Phóng đại một lần, đúng một người trong phòng biết sự thật, là đủ để mọi điều thật của bạn bị nghi. Trong nghề tài chính, thổi phồng thành tích trước khách còn có thể thành khiếu nại.",
+  "evidence": {
+    "strength": "moderate",
+    "finding": "Fiske và cộng sự (2007) tổng hợp rằng ấm và giỏi là hai trục chính khi ta đánh giá người khác. Sezer và cộng sự (2018, chín nghiên cứu) thấy khoe trá hình thua khoe thẳng vì nghe thiếu chân thành. Garcia và cộng sự thấy người đi kết bạn chọn đồ sang, còn người chọn bạn lại thích đồ bình thường. Brooks và cộng sự (2015) thấy xin lời khuyên việc khó làm người hỏi trông giỏi hơn.",
+    "limits": "Bài humblebrag và bài xin lời khuyên có Francesca Gino là đồng tác giả, người bị Harvard kết luận sửa dữ liệu ở ít nhất bốn nghiên cứu (bà phủ nhận). Tôi chưa kiểm được hai bài này có nằm trong số đó không, nên hãy giữ chúng ở mức 'khá tin'. Chuyện 'giỏi mà vấp ngã thì đáng yêu hơn' (1966) dựa trên nam sinh viên và đổi theo người nhìn: đừng dàn dựng chuyện làm đổ cà phê.",
+    "sources": [
+      {
+        "title": "Fiske, Cuddy & Glick: Universal dimensions of social cognition",
+        "url": "https://europepmc.org/article/MED/17188552",
+        "year": 2007
+      },
+      {
+        "title": "Sezer, Gino & Norton: Humblebragging",
+        "url": "https://europepmc.org/article/MED/28922000",
+        "year": 2018
+      },
+      {
+        "title": "The Status Signals Paradox (EurekAlert)",
+        "url": "https://www.eurekalert.org/news-releases/814180",
+        "year": 2018
+      },
+      {
+        "title": "Brooks, Gino & Schweitzer: Smart People Ask for (My) Advice",
+        "url": "https://ideas.repec.org/a/inm/ormnsc/v61y2015i6p1421-1435.html",
+        "year": 2015
+      },
+      {
+        "title": "GBH News: Harvard thu hồi tenure của Francesca Gino",
+        "url": "https://www.wgbh.org/news/education-news/2025-05-25/in-extremely-rare-move-harvard-revokes-tenure-and-cuts-ties-with-star-business-professor",
+        "year": 2025
+      },
+      {
+        "title": "Pratfall effect (tổng quan thứ cấp, Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Pratfall_effect",
+        "year": 2026
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "sort",
+      "title": "Khoe thẳng, khoe trá hình, hay giấu nghề?",
+      "hint": "Trá hình luôn có một lời than hoặc một câu khiêm tốn đứng gác cửa.",
+      "q": "Nghe sáu câu ở một bữa tiệc. Xếp vào rổ.",
+      "buckets": [
+        "Khoe thẳng, nghe được",
+        "Khoe trá hình",
+        "Giấu nghề"
+      ],
+      "items": [
+        {
+          "t": "Mình vừa đậu bằng hành nghề, học bảy tháng, giờ ngủ bù.",
+          "b": 0,
+          "why": "Nói ra kết quả, nói luôn cái giá. Không ai phải đoán bạn đang muốn gì."
+        },
+        {
+          "t": "Mệt ghê, đi đâu người ta cũng nhận ra mình từ cái video đó.",
+          "b": 1,
+          "why": "Lời than làm vỏ, tự hào làm ruột. Người nghe không biết nên chia buồn hay chúc mừng, nên họ khó chịu."
+        },
+        {
+          "t": "Dạ em làm mấy việc lặt vặt trong văn phòng thôi à.",
+          "b": 2,
+          "why": "Nghe dễ thương và làm người ta hết chuyện để hỏi. Bạn vừa đóng cánh cửa duy nhất tới năng lực của mình."
+        },
+        {
+          "t": "I have no idea why they picked me to speak, I'm so not an expert.",
+          "b": 1,
+          "why": "Khiêm tốn làm vỏ. Muốn khoe thì nói: 'I'm speaking on Friday and I'm excited.'"
+        },
+        {
+          "t": "Tháng này nhóm mình giữ được 40 khách định bỏ đi, Hạnh là người nghĩ ra cách gọi.",
+          "b": 0,
+          "why": "Có số, có tên người. Bạn vừa giỏi vừa ấm trong đúng một câu."
+        },
+        {
+          "t": "Cũng không có gì, ai làm cũng được mà.",
+          "b": 2,
+          "why": "Phản xạ được dạy từ nhỏ. Người ta khen bạn, bạn cãi lại họ. Thử: 'Cảm ơn anh, vụ đó mình mất ngủ hai tuần.'"
+        }
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "title": "Người giỏi nhất phòng",
+      "hint": "Lời khuyên bạn xin phải khó, thuộc nghề họ, và bạn thật sự cần.",
+      "passage": "Bạn gặp bà Marian, 30 năm quản lý rủi ro ở ngân hàng, tại một buổi ăn trưa hội nghề. Bạn muốn bà nhớ bạn là người đáng tin về chuyên môn.",
+      "q": "Câu nào làm được việc đó nhất?",
+      "options": [
+        {
+          "t": "I read your 2019 paper twice. When a client hides a second loan, do you confront them or let the file show it?",
+          "ok": true,
+          "why": "Khó, đúng nghề bà, hỏi chính bà, và cho thấy bạn đã đụng chuyện thật. Người được hỏi đúng tầm thường nâng tầm người hỏi."
+        },
+        {
+          "t": "Any advice for someone who wants to grow in this field over the next few years?",
+          "ok": false,
+          "why": "Lễ phép, và bà đã trả lời nó 400 lần. Câu hỏi dễ thì không làm bạn trông giỏi hơn."
+        },
+        {
+          "t": "We just cut our default rate by a third with a new review process, so I think you and I look at risk in much the same way.",
+          "ok": false,
+          "why": "Có số, nhưng đặt mình ngang vai người 30 năm trong nghề ở câu đầu tiên. Giỏi có thể có, ấm thì chưa."
+        },
+        {
+          "t": "Honestly I'm a little intimidated, I feel like I don't belong at this table.",
+          "ok": false,
+          "why": "Thật và dễ mến, nhưng giao cho bà việc trấn an bạn. Bà sẽ nhớ một người cần an ủi, không phải một người trong nghề."
+        }
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "dialogue",
+      "title": "Bàn tân gia, anh Bảo hỏi",
+      "hint": "Một người, một việc, một cái giá. Rồi trả bóng.",
+      "scene": "Tân gia ở Fountain Valley, chừng mười người. Anh Bảo mới quen, bán xe, vui tính, đang nói về chiếc xe mới của anh. Anh quay qua bạn.",
+      "them": "Anh Bảo, bán xe",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "say": "Còn bạn làm gì? Nhìn vầy chắc làm lớn lắm.",
+          "options": [
+            {
+              "t": "Đâu có anh. Em làm nhỏ thôi, đâu bằng anh. Đi chiếc xe đó mới là làm lớn chứ?",
+              "pts": 0,
+              "react": "Phản xạ ngoan. Anh cười, và quay qua người khác, vì không còn gì để hỏi.",
+              "next": "n2b"
+            },
+            {
+              "t": "Lớn gì anh. Em ngồi với người nợ ngập đầu. Tuần rồi có cô mang nguyên hộp bánh đựng 11 cái thẻ tín dụng.",
+              "pts": 3,
+              "react": "Một câu đùa, một cảnh. Anh Bảo đặt đũa xuống.",
+              "next": "n2a"
+            },
+            {
+              "t": "Em làm tư vấn tài chính. Cũng khá anh. Năm rồi công ty 40 người, em đứng top ba.",
+              "pts": 2,
+              "react": "Khoe thẳng, không có gì sai. Nhưng 'top ba' là con số của công ty, người ngoài không thấy được bạn làm gì cho ai.",
+              "next": "n2b"
+            }
+          ]
+        },
+        "n2a": {
+          "say": "Mười một cái! Rồi bạn làm sao cho cổ?",
+          "options": [
+            {
+              "t": "Cũng nhờ may thôi anh. Cô chịu nghe lời nên mới xong. Ai ngồi chỗ em cũng làm được mà.",
+              "pts": 0,
+              "react": "Anh vừa mời bạn kể mà bạn trả lại thiệp mời. Chuyện đang hay thì xẹp.",
+              "next": "n3"
+            },
+            {
+              "t": "Xếp hết ra bàn, gọi từng nơi. Mất bốn tháng, giờ còn ba cái. Cô giữ cái hộp làm kỷ niệm.",
+              "pts": 3,
+              "react": "Việc cụ thể, thời gian thật, kết cục nhỏ mà thương. Không một tính từ nào tự khen.",
+              "next": "n3"
+            },
+            {
+              "t": "Bên em có quy trình 3 bước: đàm phán với chủ nợ, gộp nợ, rồi tái cấu trúc dòng tiền theo từng giai đoạn.",
+              "pts": 1,
+              "react": "Giỏi thì có, mà bàn tiệc vừa thành phòng họp. Anh Bảo gật và nhìn đĩa gỏi.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n2b": {
+          "say": "Ờ ờ. Mà nghề đó gặp nhiều chuyện lắm hả?",
+          "options": [
+            {
+              "t": "Nhiều anh. Có cô tới với hộp bánh, em tưởng quà, mở ra 11 cái thẻ tín dụng. Bốn tháng sau còn ba.",
+              "pts": 3,
+              "react": "Cơ hội thứ hai và bạn bắt được. Có bất ngờ, có kết quả, không câu nào tự khen.",
+              "next": "n3"
+            },
+            {
+              "t": "Cũng bình thường anh. Hồ sơ khách là bảo mật. Em không kể được đâu.",
+              "pts": 1,
+              "react": "Giữ kín cho khách là đúng, nhưng đổi hết chi tiết thì vẫn kể được. Câu này nghe như cửa đóng.",
+              "next": "n3"
+            },
+            {
+              "t": "Mệt lắm anh. Tuần rồi 9 khách đòi gặp đúng em. Đưa qua người khác là họ không chịu, anh coi có khổ không?",
+              "pts": 0,
+              "react": "Humblebrag nguyên chất. Anh Bảo bán xe 15 năm, anh nghe ra liền.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "say": "Hay á. Chứ nghề anh thì ký xong là khách quên mặt mình luôn.",
+          "options": [
+            {
+              "t": "Em lại nghĩ khách của anh nhớ dai lắm. Có ai mấy năm sau dắt con tới mua xe không anh?",
+              "pts": 3,
+              "react": "Anh vừa hé một nỗi buồn nghề. Bạn không an ủi, bạn mời anh nhớ lại lúc nghề mình có ý nghĩa. Giỏi và ấm trong cùng một câu.",
+              "next": "end"
+            },
+            {
+              "t": "Tại bán xe thì nó vậy đó anh. Bên em theo khách lâu dài nên khác, có người 6 năm rồi vẫn gọi hỏi thăm. Anh có tính đổi nghề không?",
+              "pts": 0,
+              "react": "Có thể đúng, và đẩy anh xuống dưới bạn. Điểm giỏi tăng một, điểm ấm mất năm.",
+              "next": "end"
+            },
+            {
+              "t": "Nghề nào cũng có cái khó của nó anh ha. Bên em cũng vậy thôi. Làm riết rồi cũng quen, phải không anh?",
+              "pts": 1,
+              "react": "Không mất lòng ai, không gần thêm ai. Anh vừa đưa một mẩu thật, bạn trả bằng câu cửa miệng.",
+              "next": "end"
+            }
+          ]
+        }
+      },
+      "debrief": "Không lần nào bạn nói 'em giỏi'. Anh Bảo tự thấy qua cái hộp bánh, rồi thấy thêm là bạn nhìn ra cái hay của anh. Người ta nể người làm được việc, và quý người làm họ thấy nghề mình cũng đáng."
+    },
+    {
+      "id": "e4",
+      "type": "write",
+      "title": "30 giây cho câu 'dạo này làm gì?'",
+      "hint": "Tìm một đồ vật trong câu chuyện. Hộp bánh thắng 'giải pháp tài chính'.",
+      "q": "Viết rồi nói to câu trả lời dưới 30 giây (50–80 từ), gồm: một người (đã đổi chi tiết), một việc bạn làm, một cái giá hoặc con số, và một câu trả bóng về phía người hỏi.",
+      "voice": true,
+      "minWords": 40,
+      "rubric": [
+        {
+          "c": "Có một cảnh hoặc đồ vật nhìn thấy được",
+          "pts": 3
+        },
+        {
+          "c": "Năng lực lộ ra qua việc làm, không qua tính từ hay chức danh",
+          "pts": 3
+        },
+        {
+          "c": "Không có lời than hoặc khiêm tốn giả đứng trước phần khoe",
+          "pts": 2
+        },
+        {
+          "c": "Trả bóng bằng câu hỏi dính với câu chuyện, không phải 'còn anh?'",
+          "pts": 2
+        }
+      ],
+      "model": "Mình giúp mấy tiệm nhỏ sắp tiền cho khỏi hụt. Bữa trước có anh chủ quán cơm giữ hoá đơn trong nồi cơm điện hư, thiệt luôn. Hai anh em ngồi đổ ra sàn, mất ba tối, tìm được 2.600 đô nhà cung cấp tính trùng. Ảnh đãi mình cơm tấm cả tháng. Chỗ bạn làm, cái 'nồi cơm hư' nằm ở đâu?"
+    }
+  ],
+  "cards": [
+    {
+      "id": "c1",
+      "q": "Bạn vui vì được chọn đi nói chuyện ở hội thảo. Nói sao cho khỏi thành humblebrag?",
+      "a": "Nói thẳng: 'Thứ Sáu mình lên nói, hồi hộp mà vui.' Bỏ 'không hiểu sao họ chọn mình'."
+    },
+    {
+      "id": "c2",
+      "q": "Muốn người 30 năm trong nghề nhớ mình là người có nghề. Làm gì?",
+      "a": "Xin họ một lời khuyên khó, đúng lĩnh vực của họ, về chuyện bạn đang gặp thật. Làm theo rồi báo lại."
+    },
+    {
+      "id": "c3",
+      "q": "Đi gặp nhóm bạn mới, có nên đeo đồng hồ đắt tiền cho dễ kết thân?",
+      "a": "Ta hay nghĩ vậy, nhưng người đi tìm bạn lại nghiêng về người dùng đồ bình thường. Gặp để làm ăn thì chuyện khác."
+    }
+  ],
+  "mission": {
+    "do": "Hôm nay khen một người bằng đúng một việc bạn thấy họ làm, không dùng tính từ 'giỏi', 'tuyệt', 'đỉnh'.",
+    "report": "Bạn đã nói câu gì? Họ gạt đi, cảm ơn, hay kể thêm?"
+  },
+  "changelog": [
+    {
+      "v": 1,
+      "date": "2026-12-31",
+      "note": "Bản đầu"
+    },
+    {
+      "v": 2,
+      "date": "2026-12-31",
+      "note": "Viết lại câu nhiễu cho dài và hợp lý ngang câu hay, để không đoán được theo độ dài."
+    },
+    {
+      "v": 3,
+      "date": "2026-12-31",
+      "note": "Thêm câu hỏi dở làm nhiễu, để không đoán được theo dấu hỏi."
+    },
+    {
+      "v": 4,
+      "date": "2026-12-31",
+      "note": "Câu dở viết như lời người khéo, để không đoán được theo hình thức."
+    },
+    {
+      "v": 5,
+      "date": "2026-12-31",
+      "note": "Câu dở viết như lời người khéo, để không đoán được theo hình thức."
+    }
+  ]
+}

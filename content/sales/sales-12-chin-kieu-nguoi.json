@@ -1,0 +1,380 @@
+{
+  "id": "sales-12-chin-kieu-nguoi",
+  "subject": "sales",
+  "order": 12,
+  "module": "Thế trận nâng cao",
+  "title": "Hai câu đầu của họ nói gì với bạn",
+  "minutes": 14,
+  "version": 5,
+  "verified": "2026-12-31",
+  "hook": "Hai người gọi hỏi cùng một dịch vụ. Người thứ nhất: \"Em có giấy phép không?\" Người thứ hai: \"Nói lẹ đi, chị đang có khách.\" Bạn đọc cho cả hai cùng một bài mở đầu và mất cả hai trong một phút. Bài đó không dở. Nó chỉ trả lời một câu không ai hỏi.",
+  "outcome": "Sau bài này bạn làm được: nghe hai câu đầu của người kia, đoán họ đang giữ điều gì, đưa đúng thứ đó lên trước, và kiểm lại bằng một câu hỏi.",
+  "idea": [
+    "Hai câu đầu thường cho biết người ta đang **giữ** cái gì. Bốn thứ hay gặp: **an toàn** (đừng gạt tôi), **thể diện** (đừng coi thường tôi), **quyền quyết** (đừng đẩy tôi), **thời gian** (đừng bắt tôi chờ). Đừng xếp họ vào một kiểu người. Cùng một người, sáng giữ giờ, chiều giữ thể diện.",
+    "Nghe **chữ**, đừng nghe giọng. Giọng gắt có thể là sợ, bận, hay tự ái. Chữ thì rõ hơn: \"giấy phép\", \"chỗ trước\", \"lẹ đi\", \"tôi làm nghề này hai mươi năm\". Chờ câu thứ hai, vì câu đầu có khi chỉ là chào.",
+    "Nghe ra rồi thì **đổi thứ đi trước**. Giá giữ nguyên, sự thật giữ nguyên, phần xấu vẫn phải nói. Người giữ thời gian nghe kết luận trước, lý do sau. Người giữ an toàn nghe đường ra trước, lợi ích sau. Cùng một nội dung, khác cửa vào.",
+    "Và bạn sẽ đoán sai. Trong 25 thí nghiệm, cố đặt mình vào vị trí người khác không giúp đoán đúng hơn một cách nhất quán. Nói chuyện thẳng với họ thì có. Nên luôn kèm **một câu kiểm hai ngả**: \"Anh cần chắc trước, hay cần nhanh trước?\""
+  ],
+  "visual": {
+    "type": "table",
+    "title": "Họ giữ gì, bạn đưa gì lên trước",
+    "head": [
+      "Bạn nghe",
+      "Họ giữ",
+      "Đi trước"
+    ],
+    "rows": [
+      [
+        "\"Chỗ trước cũng nói vậy\"",
+        "An toàn",
+        "Cách kiểm và đường ra, rồi mới lợi ích"
+      ],
+      [
+        "\"Cái này tôi rành\"",
+        "Thể diện",
+        "Ý kiến của họ, rồi mới tới ý bạn"
+      ],
+      [
+        "\"Đừng ép tôi\"",
+        "Quyền quyết",
+        "Các lựa chọn, rồi mới đề nghị"
+      ],
+      [
+        "\"Tôi có ba phút\"",
+        "Thời gian",
+        "Kết luận, rồi mới lý do"
+      ]
+    ],
+    "note": "Nghe ra hai thứ cùng lúc là chuyện thường. Hỏi xem cái nào nặng hơn."
+  },
+  "example": {
+    "title": "Một dịch vụ, hai cửa vào",
+    "body": [
+      "Giả sử bạn rà sổ sách cho tiệm nhỏ: $200, hai tiếng. Chị Hường và anh Quân gọi cùng buổi sáng. Giá và phần việc y như nhau.",
+      "Đổi chéo hai câu trả lời thì hỏng cả hai. Chị Hường sẽ nghe thấy một người vội lấy tiền. Anh Quân sẽ nghe thấy một bài tự giới thiệu."
+    ],
+    "script": [
+      {
+        "who": "Chị Hường",
+        "say": "Chỗ trước làm sai, chị bị phạt. Lấy gì biết em làm đúng?"
+      },
+      {
+        "who": "Bạn",
+        "say": "Dạ em gửi số hai tiệm em đang làm, chị gọi hỏi thẳng. Buổi đầu chưa ưng thì chị dừng. Lần trước họ sai ở khâu nào chị?"
+      },
+      {
+        "who": "Anh Quân",
+        "say": "Anh có ba phút. Em làm gì, bao nhiêu?"
+      },
+      {
+        "who": "Bạn",
+        "say": "Dạ $200. Thứ Năm anh có danh sách chỗ sai. Anh cần biết thêm gì để quyết?"
+      }
+    ]
+  },
+  "steps": [
+    "Im trong hai câu đầu. Ghi lại đúng chữ họ dùng, không ghi nhận xét của bạn.",
+    "Chọn một: an toàn, thể diện, quyền quyết, hay thời gian.",
+    "Đưa thứ đó lên câu đầu tiên bạn nói. Giá, phạm vi, rủi ro để nguyên.",
+    "Kiểm bằng một câu hai ngả: \"Anh ngại chỗ giá, hay ngại bị ràng buộc?\"",
+    "Họ sửa bạn thì mừng, và đi theo chữ mới."
+  ],
+  "twist": [
+    {
+      "when": "Bạn bè, người nhà",
+      "do": "Họ giữ tình. Đưa con số lên sớm để tình khỏi phải gánh: \"Khách ngoài mình lấy $800, bạn thì $500, trả nửa trước, để khỏi ai ngại.\""
+    },
+    {
+      "when": "Họ mở lời bằng cơn giận",
+      "do": "Trong thí nghiệm, người ta nhượng nhiều hơn trước đối thủ đang giận. Tự hỏi: mình sắp nhượng vì lý lẽ hay vì tiếng lớn? Hỏi chuyện gì đã xảy ra, rồi xin năm phút."
+    },
+    {
+      "when": "Họ tự nhận \"tôi không rành\"",
+      "do": "Có thể họ sợ hớ mà ngại nói. Đưa giá thị trường ra trước khi báo giá của bạn, và chỉ chỗ để họ tự kiểm."
+    }
+  ],
+  "line": "Nghe ra họ cần gì là để nói cho đúng cửa, không phải để biết chỗ yếu mà ép. Với người lớn tuổi, người chưa quen đàm phán, người đang khủng hoảng, bạn phải nói rõ hơn, không phải lấy nhiều hơn.",
+  "evidence": {
+    "strength": "practice",
+    "finding": "Eyal, Steffel và Epley (2018), 25 thí nghiệm: tự đặt mình vào vị trí người khác không giúp đoán đúng hơn một cách nhất quán, nói chuyện trực tiếp thì có. Galinsky (2008), ba nghiên cứu: người nghĩ theo góc nhìn đối phương tìm ra thoả thuận ẩn và lấy được giá trị nhiều hơn, thấu cảm thì không lợi bằng và có lúc gây hại. Van Kleef (2004): người ta nhượng nhiều hơn trước đối thủ giận so với đối thủ vui.",
+    "limits": "Chưa có thí nghiệm nào kiểm bốn nhóm nhu cầu này hay cách nghe \"hai câu đầu\". Đó là kinh nghiệm nghề. Hiệu ứng cơn giận đo qua máy tính, và biến mất khi người giận đã nhượng nhiều.",
+    "sources": [
+      {
+        "title": "Eyal, Steffel & Epley: Perspective mistaking",
+        "url": "https://europepmc.org/article/MED/29620401",
+        "year": 2018
+      },
+      {
+        "title": "Galinsky và cộng sự: Why it pays to get inside the head of your opponent",
+        "url": "https://europepmc.org/article/MED/18399891",
+        "year": 2008
+      },
+      {
+        "title": "Van Kleef và cộng sự: The interpersonal effects of anger and happiness",
+        "url": "https://europepmc.org/article/MED/14717628",
+        "year": 2004
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "sort",
+      "title": "Họ đang giữ cái gì?",
+      "hint": "Bỏ qua giọng điệu. Tìm chữ nặng nhất trong hai câu.",
+      "q": "Đây là hai câu đầu của sáu người. Mỗi người đang giữ điều gì nhất?",
+      "buckets": [
+        "An toàn",
+        "Thể diện",
+        "Quyền quyết",
+        "Thời gian"
+      ],
+      "items": [
+        {
+          "t": "\"Ừ, chào em. Gửi anh nửa trang thôi, anh đọc trong thang máy.\"",
+          "b": 3,
+          "why": "Kết luận nằm ở dòng đầu. Lý do để dòng cuối, ai cần thì đọc."
+        },
+        {
+          "t": "\"Em bên nào? Lỡ chị ngưng giữa chừng thì sao?\"",
+          "b": 0,
+          "why": "Chưa mua đã hỏi đường ra. Trả lời đường ra trước, rồi mới nói tiếp."
+        },
+        {
+          "t": "\"Tôi mở tiệm hồi em còn đi học. Em tính chỉ tôi hả?\"",
+          "b": 1,
+          "why": "Hỏi ý kiến họ về một chỗ cụ thể trước khi đưa ý của bạn."
+        },
+        {
+          "t": "\"Giá bên tôi cố định. Tôi không thích trả qua trả lại.\"",
+          "b": 2,
+          "why": "Họ dựng luật để khỏi bị đẩy. Tôn trọng luật, rồi hỏi: \"Vậy điều gì đổi được?\""
+        },
+        {
+          "t": "\"Khỏi giảng, cái đó ai chẳng biết. Rồi sao nữa?\"",
+          "b": 1,
+          "why": "Dễ nhầm với thời gian. Chữ nặng là \"ai chẳng biết\": họ không muốn bị coi là người chưa biết."
+        },
+        {
+          "t": "\"Để đó tôi coi. Cần thì tôi gọi, đừng gọi tôi.\"",
+          "b": 2,
+          "why": "Nghe như từ chối, nhưng họ đang giành quyền chọn lúc nào. Để họ định ngày."
+        }
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "title": "\"I don't like being sold to\"",
+      "hint": "Ba câu nói lời tôn trọng. Chỉ một câu làm điều đó.",
+      "passage": "Ashley, quản lý một phòng khám, mở lời: \"Hi. Just so you know, I don't like being sold to. I'll decide on my own time.\" (Tôi không thích bị chào mời. Tôi tự quyết, lúc nào tôi muốn.)",
+      "q": "Câu nào đưa đúng thứ lên trước?",
+      "options": [
+        {
+          "t": "\"Totally fair. Take your time, I'd want the same. This price is good until Friday, so there's no rush at all before then.\"",
+          "ok": false,
+          "why": "Nói \"cứ từ từ\" rồi đặt hạn chót ngay sau đó. Ashley nghe được cả hai, và tin câu thứ hai."
+        },
+        {
+          "t": "\"No pressure at all. Let me just walk you through what we do, start to finish, and then you can decide on your own time.\"",
+          "ok": false,
+          "why": "Lời thì không ép, việc thì bắt cô ngồi nghe hết bài. Quyền quyết của cô bị dời ra sau."
+        },
+        {
+          "t": "\"Fair enough. There are two ways to do this, or you can leave things as they are. Which is worth a look?\"",
+          "ok": true,
+          "why": "Lựa chọn đi trước đề nghị, và \"để nguyên như cũ\" là một lựa chọn thật. Cô cầm lái từ câu đầu."
+        },
+        {
+          "t": "\"Got it. I'll send our license and three references first, so you know we're legit.\"",
+          "ok": false,
+          "why": "Câu hay cho người giữ an toàn. Ashley không nghi bạn gian, cô không muốn bị đẩy."
+        }
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "dialogue",
+      "title": "Chú Phát \"nói lẹ đi\"",
+      "hint": "Câu của chú có hai nửa. Nửa nào nặng hơn?",
+      "scene": "Bạn gọi lại cho chú Phát, người để số trên trang của bạn. Dịch vụ sổ sách: $300 một tháng. Mục tiêu: một buổi gặp 15 phút, không giảm giá.",
+      "them": "Chú Phát, 58 tuổi, chủ tiệm cắt tóc",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "say": "Ừ, chú đang bận, nói lẹ đi. Mà đừng có hỏi số tài khoản của chú nha.",
+          "options": [
+            {
+              "t": "Dạ lẹ thôi: $300 một tháng, con lo hết sổ sách, chú khỏi đụng tới giấy tờ gì. Chú làm luôn tháng này nha?",
+              "pts": 1,
+              "react": "Bạn nghe đúng nửa đầu. Nửa sau, chuyện số tài khoản, chú nói ra mà không ai đáp.",
+              "next": "n2b"
+            },
+            {
+              "t": "Dạ một phút, và con không cần số tài khoản. Chú muốn nghe giá trước, hay cách kiểm con trước?",
+              "pts": 3,
+              "react": "Đáp cả hai nửa, rồi để chú chọn nửa nào nặng hơn.",
+              "next": "n2a"
+            },
+            {
+              "t": "Dạ chú yên tâm, bên con làm ăn đàng hoàng, uy tín mười năm nay rồi chú.",
+              "pts": 0,
+              "react": "Đoán đúng chỗ chú lo, nhưng đáp bằng lời tự khen. Chú không có gì để kiểm.",
+              "next": "n2b"
+            }
+          ]
+        },
+        "n2a": {
+          "say": "Kiểm con? Kiểm sao? Chỗ trước nó cũng nói hay lắm.",
+          "options": [
+            {
+              "t": "Dạ chú gọi hai tiệm con đang làm, khỏi báo con. Còn chỗ trước, nó hỏng ở đâu vậy chú?",
+              "pts": 3,
+              "react": "Cách kiểm không đi qua bạn, rồi hỏi tiếp đúng chữ \"chỗ trước\".",
+              "next": "n3"
+            },
+            {
+              "t": "Dạ con gửi hợp đồng qua cho chú coi, trong đó người ta ghi rõ hết rồi, chú đọc từng dòng một cũng được.",
+              "pts": 1,
+              "react": "Có giấy là tốt. Nhưng chỗ trước chắc cũng có giấy, và bạn chưa hỏi chuyện gì đã xảy ra.",
+              "next": "n3"
+            },
+            {
+              "t": "Dạ con đâu có giống mấy chỗ đó. Chú làm với con một tháng đi rồi chú thấy khác liền, được không chú?",
+              "pts": 0,
+              "react": "Người trước cũng nói vậy. Bạn vừa xin chú tin trước, kiểm sau.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n2b": {
+          "say": "Đó, nghe y chang chỗ trước. Thôi, chú có khách.",
+          "options": [
+            {
+              "t": "Dạ vậy con bớt chú còn $250, chú làm thử một tháng thôi cũng được, không ưng thì mình ngưng.",
+              "pts": 0,
+              "react": "Chú chưa chê giá. Giảm lúc này chỉ làm chú nghi thêm.",
+              "next": "n3"
+            },
+            {
+              "t": "Dạ cho con xin 30 giây nữa được không? Con nói nhanh mấy cái lợi thôi.",
+              "pts": 1,
+              "react": "Vẫn đang chữa chuyện thời gian. Chú còn giờ để nghi, chỉ không còn giờ nghe quảng cáo.",
+              "next": "n3"
+            },
+            {
+              "t": "Dạ con nghe sót. Chỗ trước làm gì mà chú phải dặn con vụ số tài khoản?",
+              "pts": 3,
+              "react": "Nhận là nghe sót, rồi quay lại đúng chữ nặng nhất. Đoán sai mà sửa liền thì vẫn còn cuộc gọi.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "say": "Nó rút tiền hai tháng mà không làm gì. Đòi hoài không được. Rồi giờ con muốn sao?",
+          "options": [
+            {
+              "t": "Con hiểu. Mỗi tháng bên con làm ba việc: ghi sổ, soát hoá đơn, gửi báo cáo. Chú nghe con nói từng việc nha?",
+              "pts": 0,
+              "react": "Chú vừa nói chỗ đau, bạn quay về bài mở đầu.",
+              "next": "end"
+            },
+            {
+              "t": "Dạ cuối tháng cầm báo cáo rồi chú mới trả $300, ngưng lúc nào cũng được. Con xin ghé 15 phút sáng thứ Hai.",
+              "pts": 3,
+              "react": "Đường ra đi trước, gắn đúng chuyện chú từng bị. Giá không đổi, và có ngày.",
+              "next": "end"
+            },
+            {
+              "t": "Dạ chú cứ nghĩ cho kỹ, một tuần cũng được. Thấy cần thì chú gọi lại con.",
+              "pts": 1,
+              "react": "Không ép là tốt. Nhưng chú vừa hỏi \"con muốn sao\", nghĩa là đang chờ một đề nghị.",
+              "next": "end"
+            }
+          ]
+        }
+      },
+      "debrief": "Chữ \"lẹ\" nghe to hơn, chữ \"số tài khoản\" nặng hơn. Ai chỉ nghe nửa đầu sẽ nói nhanh hơn, và mất chú nhanh hơn. Giá vẫn $300, chỉ có đường ra đi trước."
+    },
+    {
+      "id": "e4",
+      "type": "write",
+      "title": "Viết trước hai câu đầu của họ",
+      "hint": "Viết câu của họ bằng đúng chữ họ hay dùng, đừng tóm ý.",
+      "q": "Chọn một người bạn sẽ nói chuyện trong tuần này. Viết: (1) hai câu đầu bạn đoán họ sẽ nói, (2) họ đang giữ gì, chữ nào cho bạn biết, (3) câu đáp đưa thứ đó lên trước, (4) câu kiểm hai ngả, (5) nếu đoán sai thì bạn đổi sang câu nào. Đọc to câu 3 và 4.",
+      "voice": true,
+      "minWords": 50,
+      "rubric": [
+        {
+          "c": "Hai câu của họ nghe như người thật nói, có chữ cụ thể",
+          "pts": 2
+        },
+        {
+          "c": "Chọn một nhu cầu và chỉ ra đúng chữ làm căn cứ",
+          "pts": 2
+        },
+        {
+          "c": "Câu đáp đưa thứ đó lên trước mà không đổi giá, không giấu phần xấu",
+          "pts": 3
+        },
+        {
+          "c": "Câu kiểm có hai ngả thật, và có lối đi khác nếu đoán sai",
+          "pts": 3
+        }
+      ],
+      "model": "Người: anh Sơn, chủ nhà cho thuê văn phòng, sắp tăng giá. (1) \"Ở đâu cũng lên giá hết em. Anh cho thuê hai chục năm nay rồi.\" (2) Thể diện, chữ \"hai chục năm\". (3) \"Anh rành khu này hơn em. Theo anh, người thuê trả đúng ngày 18 tháng liền thì nên tính sao cho phải?\" (4) \"Anh cần tổng tiền cao hơn, hay cần chắc phòng không trống?\" (5) Nếu anh gạt đi, \"thôi nói lẹ, anh có hẹn\", thì là thời gian: \"Dạ em xin giữ $650, ký một năm. Được thì thứ Sáu em mang giấy qua.\""
+    }
+  ],
+  "cards": [
+    {
+      "id": "c1",
+      "q": "Họ mở lời: \"Nói lẹ đi, tôi có họp.\" Thứ gì đi trước?",
+      "a": "Kết luận: con số, ngày, một việc để gật. Lý do để sau. Nhớ nghe nốt nửa câu còn lại, có khi nó nặng hơn chữ \"lẹ\"."
+    },
+    {
+      "id": "c2",
+      "q": "Bạn vừa đoán được người kia đang giữ gì. Làm gì trước khi tin vào điều đó?",
+      "a": "Hỏi một câu hai ngả: \"Anh cần chắc trước, hay cần nhanh trước?\" Hỏi thì đúng hơn, ngồi đoán thì không."
+    },
+    {
+      "id": "c3",
+      "q": "Người cứ sửa lưng bạn. Câu nào biến họ thành đồng minh?",
+      "a": "\"Anh chỉ em chỗ nào yếu nhất được không?\" Họ giữ thể diện, và phải đọc bản của bạn mới chấm được."
+    },
+    {
+      "id": "c4",
+      "q": "Họ nói \"giá cố định, không đàm phán\". Họ giữ gì, bạn hỏi gì?",
+      "a": "Giữ quyền quyết. \"Hiểu. Vậy cái gì đổi được?\" Số lượng, thời hạn, ngày trả, gói đi kèm."
+    }
+  ],
+  "mission": {
+    "do": "Trong cuộc nói chuyện kế tiếp có việc cần, im trong hai câu đầu của họ. Nhớ đúng một chữ nặng nhất, đưa thứ họ giữ lên câu đầu của bạn, rồi hỏi một câu hai ngả.",
+    "report": "Chữ nào cho bạn biết? Câu kiểm cho thấy bạn đoán đúng hay sai?"
+  },
+  "changelog": [
+    {
+      "v": 1,
+      "date": "2026-12-31",
+      "note": "Bản đầu."
+    },
+    {
+      "date": "2026-12-31",
+      "note": "Viết lại quanh một kỹ năng: nghe hai câu đầu. Từ 24 xuống 14 phút."
+    },
+    {
+      "v": 3,
+      "date": "2026-12-31",
+      "note": "Viết lại câu nhiễu cho dài và hợp lý ngang câu hay, để không đoán được theo độ dài."
+    },
+    {
+      "v": 4,
+      "date": "2026-12-31",
+      "note": "Thêm câu hỏi dở làm nhiễu, để không đoán được theo dấu hỏi."
+    },
+    {
+      "v": 5,
+      "date": "2026-12-31",
+      "note": "Câu dở viết như lời người khá nghề, để không đoán được theo hình thức."
+    }
+  ]
+}

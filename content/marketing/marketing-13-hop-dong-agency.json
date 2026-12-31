@@ -1,0 +1,492 @@
+{
+  "id": "marketing-13-hop-dong-agency",
+  "subject": "marketing",
+  "order": 13,
+  "module": "Giữ khách và giữ nhịp",
+  "title": "Hợp đồng agency: ai thật sự giữ chìa khoá",
+  "minutes": 16,
+  "version": 3,
+  "verified": "2026-12-31",
+  "added": "2026-12-31",
+  "expires": "2027-06-30",
+  "hook": "Giả sử bạn đổi agency. Hợp đồng ghi rõ tài khoản quảng cáo là của bạn. Agency cũ vui vẻ, hứa chuyển ngay trong ngày. Rồi họ gọi lại: không chuyển được. Họ đã tạo tài khoản Meta trong portfolio của họ, và Meta không cho chuyển sang portfolio của doanh nghiệp khác. Bạn có chữ ký, họ có thiện chí, còn ba năm dữ liệu vẫn nằm ở nhà họ.",
+  "outcome": "Sau bài này bạn làm được: đọc một hợp đồng agency trong 10 phút, chỉ ra câu nào làm bạn mất tài khoản, dữ liệu hoặc mẫu quảng cáo, và xin sửa mà không làm hỏng quan hệ.",
+  "idea": [
+    "'Của bạn' là ba chuyện khác nhau. **Tài khoản** theo luật của nền tảng. **Dữ liệu** theo chỗ nó được lưu. **Mẫu quảng cáo** theo luật bản quyền. Một câu 'Client owns everything' không tự giải quyết cả ba.",
+    "**Tài khoản: ai tạo quan trọng hơn ai trả tiền.** Với Meta, hãy tạo trong portfolio của doanh nghiệp bạn rồi mời agency vào làm partner. Google dễ thở hơn: agency tạo tài khoản thì manager account của họ tự thành owner, nhưng tài khoản khách vẫn giữ dữ liệu và gỡ họ ra được. Điều kiện là phía bạn có người giữ quyền admin.",
+    "**Mẫu quảng cáo: trả tiền chưa phải là mua bản quyền.** Agency không phải nhân viên của bạn, nên bản quyền thường ở lại với họ cho tới khi có văn bản chuyển nhượng, có chữ ký.",
+    "Cái bẫy nằm ở câu nghe chắc nhất: **work made for hire**. Với người ngoài, nó chỉ có hiệu lực cho chín loại tác phẩm. Video có thể lọt vào, ảnh tĩnh và chữ quảng cáo thường thì không. Ở California, câu này còn có thể biến người sáng tác thành nhân viên theo luật của bên đặt hàng, kéo theo bảo hiểm và thuế lương. Thứ bạn cần thường là điều khoản **chuyển nhượng bản quyền** (copyright assignment)."
+  ],
+  "visual": {
+    "type": "compare",
+    "title": "Cùng một agency, hai cách dựng",
+    "left": {
+      "head": "Ngày chia tay mới biết",
+      "items": [
+        "Tài khoản Meta tạo trong portfolio của agency",
+        "Google Ads: phía bạn không ai có quyền admin",
+        "Mẫu quảng cáo: hợp đồng im lặng về bản quyền",
+        "Bàn giao: 'sẽ hỗ trợ khi cần'"
+      ]
+    },
+    "right": {
+      "head": "Ngày ký đã xong",
+      "items": [
+        "Tài khoản Meta trong portfolio của bạn, agency là partner",
+        "Google Ads: hai người của bạn là admin, agency link vào",
+        "Mẫu quảng cáo: có điều khoản chuyển nhượng, có chữ ký",
+        "Bàn giao: có số ngày và danh sách"
+      ]
+    },
+    "note": "Bên phải không tốn thêm tiền quảng cáo. Nó chỉ rẻ khi làm trước."
+  },
+  "example": {
+    "title": "Trả gần $56,000, vẫn không sở hữu",
+    "body": [
+      "Đạo diễn Larry Cohen thuê hãng Effects Associates làm cảnh kỹ xảo cho phim kinh dị The Stuff. Hai bên không ai nhắc tới bản quyền. Ông chê cảnh nổ nhà máy, trả thiếu, rồi vẫn đưa cảnh quay vào phim. Hãng kiện.",
+      "Năm 1990, toà phúc thẩm khu vực 9, nơi phụ trách cả California, xử hai vế. Cohen **được dùng** cảnh quay trong phim đó, vì hãng đã làm theo yêu cầu và giao cho ông. Nhưng bản quyền **vẫn của hãng**: họ được bán hay cấp phép phần quyền còn lại cho người khác.",
+      "Đem sang quảng cáo: hợp đồng im lặng thì có thể bạn vẫn chạy được mẫu đã đặt, nhưng khó cấm agency bán lại nó. Muốn chuyển hẳn thì sao? Toà viết: 'a one-line pro forma statement will do.' Một dòng, có chữ ký."
+    ]
+  },
+  "steps": [
+    "Mở Meta Business Suite, phần Settings: tài khoản quảng cáo có nằm trong portfolio đứng tên doanh nghiệp bạn không?",
+    "Mở Google Ads: Admin, Access and security, Managers. Đọc cột Owner, rồi kiểm phía mình có ít nhất hai người quyền admin.",
+    "Tìm bốn câu trong hợp đồng: tài khoản tạo ở đâu, ai giữ bản quyền, freelancer của agency đã ký chuyển quyền chưa, bàn giao trong mấy ngày.",
+    "Câu nào thiếu thì xin thêm trước khi ký, lúc hai bên còn vui. Đưa luật sư đọc phần bản quyền.",
+    "Trước khi báo nghỉ: xuất báo cáo, tải tệp gốc, kiểm thẻ đo chuyển đổi. Thẻ dùng chung từ manager account của agency sẽ ngừng ghi các click sau khi gỡ."
+  ],
+  "twist": [
+    {
+      "when": "Tài khoản Meta đã lỡ nằm bên agency",
+      "do": "Đừng đợi ngày chia tay. Xin quyền partner và xuất báo cáo ngay, tạo tài khoản mới trong portfolio của mình, rồi chuyển ngân sách dần. Meta có cách xuất mẫu quảng cáo từ tài khoản này và nhập sang tài khoản khác."
+    },
+    {
+      "when": "Agency nói mọi khách dùng chung một tài khoản Google Ads",
+      "do": "Đưa chính sách của Google: mỗi nhà quảng cáo phải có một tài khoản riêng. Bạn không đòi ngoại lệ, bạn đang xin đúng luật."
+    },
+    {
+      "when": "Bạn thuê freelancer qua tin nhắn, không hợp đồng",
+      "do": "Gửi một trang: liệt kê tệp, ghi chuyển nhượng bản quyền, ký, kèm lần trả tiền cuối. Việc này dễ nhất khi người ta vừa giao hàng và đang vui."
+    }
+  ],
+  "line": "Giành được quyền admin rồi đá agency ra khi còn nợ phí là đổi một chuyện tài khoản lấy một vụ kiện. Bài này giúp bạn biết phải hỏi gì, không thay luật sư: hợp đồng thật thì đưa luật sư ở bang của bạn đọc trước khi ký.",
+  "evidence": {
+    "strength": "strong",
+    "finding": "Luật bản quyền Mỹ đòi văn bản có chữ ký của người giữ quyền thì việc chuyển nhượng mới có hiệu lực, trừ trường hợp chuyển theo luật định. Với người không phải nhân viên, work made for hire chỉ áp dụng cho chín loại tác phẩm và phải có văn bản các bên cùng ký. Meta ghi tài khoản quảng cáo đã tạo trong một portfolio thì không chuyển sang portfolio của doanh nghiệp khác được. Google ghi tài khoản khách vẫn sở hữu dữ liệu của mình và gỡ được manager account đang là owner.",
+    "limits": "Đây không phải tư vấn pháp lý. Vụ The Stuff là cảnh quay phim, không phải quảng cáo; phần áp sang mẫu quảng cáo là suy luận của bài. Với tài khoản Meta có sẵn được thêm vào portfolio, một trang khác của Meta chỉ viết 'có thể' không chuyển được, nên hỏi Meta support cho ca của bạn. Luật California nói về người sáng tác được đặt hàng; khi bên ký là một công ty agency thì áp dụng tới đâu, cần luật sư trả lời. Chính sách nền tảng đổi không báo trước.",
+    "sources": [
+      {
+        "title": "U.S. Copyright Office: Circular 30, Works Made for Hire",
+        "url": "https://www.copyright.gov/circs/circ30.pdf",
+        "year": 2024
+      },
+      {
+        "title": "17 U.S. Code § 204: chuyển nhượng bản quyền phải bằng văn bản",
+        "url": "https://www.law.cornell.edu/uscode/text/17/204",
+        "year": 2026
+      },
+      {
+        "title": "Effects Associates v. Cohen, 908 F.2d 555 (9th Cir.), toàn văn",
+        "url": "https://www.bitlaw.com/source/cases/copyright/effects_associates.html",
+        "year": 1990
+      },
+      {
+        "title": "Meta Business Help: Share access to legal entity (tài khoản không chuyển portfolio)",
+        "url": "https://www.facebook.com/business/help/323709732376703",
+        "year": 2026
+      },
+      {
+        "title": "Meta Business Help: Add an ad account to your business portfolio",
+        "url": "https://www.facebook.com/business/help/910137316041095",
+        "year": 2026
+      },
+      {
+        "title": "Meta Business Help: Give a partner access to business assets",
+        "url": "https://www.facebook.com/business/help/1717412048538897",
+        "year": 2026
+      },
+      {
+        "title": "Meta Business Help: Copy an ad from one account to another",
+        "url": "https://www.facebook.com/business/help/1419087678312537",
+        "year": 2026
+      },
+      {
+        "title": "Google Ads Help: About ownership of client accounts",
+        "url": "https://support.google.com/google-ads/answer/7456532?hl=en",
+        "year": 2026
+      },
+      {
+        "title": "Google Ads Help: About unlinking accounts from your manager account",
+        "url": "https://support.google.com/google-ads/answer/7458428?hl=en",
+        "year": 2026
+      },
+      {
+        "title": "Google: Third-party policy (mỗi nhà quảng cáo một tài khoản)",
+        "url": "https://support.google.com/adspolicy/answer/6086450?hl=en",
+        "year": 2026
+      },
+      {
+        "title": "California Labor Code § 3351.5",
+        "url": "https://california.public.law/codes/labor_code_section_3351.5",
+        "year": 2026
+      },
+      {
+        "title": "EDD: Statutory Employees, DE 231SE",
+        "url": "https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231se.pdf",
+        "year": 2017
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "choice",
+      "title": "Bộ ảnh xuất hiện ở nhà khác",
+      "hint": "Tách hai câu hỏi: ai được dùng, và ai được cấm người khác dùng.",
+      "passage": "Văn phòng bạn trả đủ $3,000 cho agency thiết kế 20 ảnh quảng cáo. Hợp đồng ghi phí và ngày giao, không nhắc bản quyền. Ảnh do nhân viên của agency làm. Sáu tháng sau, bạn thấy ba ảnh trong bộ đó, đổi logo, trên quảng cáo của một văn phòng khác cùng thành phố.",
+      "q": "Nhận định nào sát luật nhất?",
+      "options": [
+        {
+          "t": "Đã trả đủ tiền thì bản quyền tự về mình, có thể đòi bên kia gỡ ảnh",
+          "ok": false,
+          "why": "Trả tiền không chuyển bản quyền. Luật đòi văn bản có chữ ký của người giữ quyền, mà hợp đồng này không có câu nào như vậy."
+        },
+        {
+          "t": "Ảnh làm theo đơn đặt hàng nên là work made for hire của văn phòng",
+          "ok": false,
+          "why": "Đặt hàng chưa đủ. Phải có văn bản gọi đúng tên, các bên ký, và tác phẩm thuộc một trong chín loại. Ở đây thiếu ngay điều đầu tiên."
+        },
+        {
+          "t": "Agency nhiều khả năng vẫn giữ bản quyền, còn mình có quyền dùng ảnh",
+          "ok": true,
+          "why": "Giống vụ The Stuff: đặt hàng và nhận hàng có thể tạo ra quyền dùng ngầm, nhưng không độc quyền. Muốn độc quyền thì phải có giấy."
+        },
+        {
+          "t": "Không có văn bản thì mình cũng phải ngừng chạy cả bộ ảnh ngay hôm nay",
+          "ok": false,
+          "why": "Quá tay. Toà đã công nhận quyền dùng ngầm khi bên làm giao hàng đúng để bên đặt sử dụng. Việc gấp là xin văn bản, không phải tắt quảng cáo."
+        }
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "sort",
+      "title": "Ngày dọn nhà",
+      "hint": "Hỏi từng món: nó nằm trong nhà ai, và ai đã ký gì về nó?",
+      "q": "Tháng sau bạn rời agency. Xếp bảy món này theo việc phải làm.",
+      "buckets": [
+        "Theo bạn ra",
+        "Cần thêm chữ ký",
+        "Phải dựng lại"
+      ],
+      "items": [
+        {
+          "t": "Lịch sử chiến dịch trong tài khoản Google Ads của bạn, đang link vào manager account của agency",
+          "b": 0,
+          "why": "Google ghi tài khoản gỡ khỏi manager account không mất lịch sử chiến dịch. Chỉ cần phía bạn có người quyền admin để gỡ."
+        },
+        {
+          "t": "Tài khoản Meta do agency tạo trong portfolio của họ",
+          "b": 2,
+          "why": "Meta không cho chuyển sang portfolio của doanh nghiệp khác. Xin quyền partner để xem số cũ, và dựng tài khoản mới bên mình."
+        },
+        {
+          "t": "Bộ ảnh tĩnh đã trả tiền, hợp đồng không nhắc bản quyền",
+          "b": 1,
+          "why": "Bạn có thể đang được dùng, nhưng chưa sở hữu. Xin một văn bản chuyển nhượng, liệt kê từng tệp."
+        },
+        {
+          "t": "Danh sách remarketing mà manager account của agency chia sẻ xuống",
+          "b": 2,
+          "why": "Gỡ liên kết là mất quyền dùng danh sách chung, và nhóm quảng cáo nhắm vào nó sẽ ngừng chạy. Tạo danh sách trong tài khoản của mình trước."
+        },
+        {
+          "t": "Trang Facebook nằm trong portfolio của bạn, agency vào với tư cách partner",
+          "b": 0,
+          "why": "Bạn là chủ, họ là khách. Người có toàn quyền trên portfolio gỡ partner ra là xong."
+        },
+        {
+          "t": "Video do freelancer của agency quay, giữa họ chưa có giấy tờ gì",
+          "b": 1,
+          "why": "Agency không thể chuyển cho bạn thứ họ chưa có. Cần chữ ký của chính người quay, dù agency đã hứa."
+        },
+        {
+          "t": "Đo chuyển đổi bằng thẻ dùng chung của manager account agency",
+          "b": 2,
+          "why": "Thẻ đó ngừng ghi cho các click sau ngày gỡ. Gắn thẻ của tài khoản mình và cho chạy song song trước khi rời."
+        }
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "spot",
+      "title": "Bốn câu trong một trang hợp đồng",
+      "hint": "Với mỗi câu, hỏi: nếu mai mình nghỉ, câu này để lại cái gì ở nhà họ?",
+      "q": "Trích một hợp đồng agency (tự dựng cho bài). Tìm 4 câu phải xin sửa trước khi ký.",
+      "parts": [
+        {
+          "t": "1. Services. Agency will plan, create and manage advertising for Client on Meta and Google. ",
+          "why": "Phạm vi công việc rõ, nêu đúng nền tảng."
+        },
+        {
+          "t": "2. Accounts. Agency will open the ad accounts in Agency's business portfolio and give Client reporting access. ",
+          "hit": true,
+          "why": "Tài khoản Meta tạo ở đây thì sau này không chuyển sang portfolio của bạn được. 'Reporting access' chỉ cho xem. Sửa: mở trong portfolio của Client, Agency vào với quyền partner."
+        },
+        {
+          "t": "3. Fees. Client pays ad spend directly to each platform, plus a monthly fee of $2,500. ",
+          "why": "Tiền quảng cáo trả thẳng cho nền tảng là dấu hiệu tốt: bạn thấy chi thật, tách khỏi phí dịch vụ."
+        },
+        {
+          "t": "4. Creative. All images and ad copy are works made for hire owned by Client. ",
+          "hit": true,
+          "why": "Nghe chắc nhưng ảnh tĩnh và chữ quảng cáo thường không nằm trong chín loại, và không có câu chuyển nhượng dự phòng. Ở California còn có thể kéo theo nghĩa vụ của chủ lao động. Xin thay bằng điều khoản chuyển nhượng bản quyền và hỏi luật sư."
+        },
+        {
+          "t": "5. Subcontractors. Agency may hire freelance designers. Any rights they keep are between them and Client. ",
+          "hit": true,
+          "why": "Rủi ro bị đẩy sang bạn: người thiết kế bạn chưa từng gặp có thể vẫn giữ bản quyền. Sửa: Agency phải lấy văn bản chuyển quyền từ freelancer trước khi giao hàng."
+        },
+        {
+          "t": "6. Reporting. Agency will send a written report every Monday. ",
+          "why": "Có nhịp, có dạng văn bản. Ổn."
+        },
+        {
+          "t": "7. Term. Either party may end this agreement with 30 days' written notice. ",
+          "why": "Hai bên cùng quyền, thời hạn hợp lý. Đây không phải chỗ khoá chân bạn."
+        },
+        {
+          "t": "8. Handover. After final payment, Agency will return data and access at its discretion.",
+          "hit": true,
+          "why": "'At its discretion' nghĩa là tuỳ họ. Đợi trả hết phí thì công bằng, nhưng phải có số ngày và danh sách: tài khoản, tệp gốc, báo cáo, thẻ đo."
+        }
+      ],
+      "why": "Câu 2 mất tài khoản, câu 4 và 5 mất mẫu quảng cáo, câu 8 mất dữ liệu. Phí và thời hạn, chỗ người ta mặc cả nhiều nhất, lại không có vấn đề."
+    },
+    {
+      "id": "e4",
+      "type": "calc",
+      "title": "Giảm $150 mỗi tháng, đổi lấy gì?",
+      "hint": "Số lead mỗi tuần là ngân sách chia CPL. Tính hai lần, trước và sau khi dựng lại, rồi lấy phần chênh.",
+      "q": "Agency giảm phí $150 mỗi tháng nếu tài khoản Meta nằm trong portfolio của họ. Nếu trong năm bạn đổi agency, giả định phải dựng lại tài khoản và chịu CPL cao hơn trong 6 tuần. Khoản giảm có đáng không?",
+      "data": [
+        [
+          "Giảm phí",
+          "$150 mỗi tháng, 12 tháng"
+        ],
+        [
+          "Ngân sách quảng cáo",
+          "$2,000 mỗi tuần"
+        ],
+        [
+          "CPL bình thường",
+          "$40"
+        ],
+        [
+          "CPL trong 6 tuần dựng lại (giả định)",
+          "$50"
+        ],
+        [
+          "Lãi góp kỳ vọng mỗi lead",
+          "$45"
+        ],
+        [
+          "Công dựng lại (giả định)",
+          "$1,800"
+        ]
+      ],
+      "fields": [
+        {
+          "label": "Số lead hụt trong 6 tuần",
+          "unit": "lead",
+          "answer": 60,
+          "tol": 0.5
+        },
+        {
+          "label": "Tổng thiệt hại nếu phải đổi",
+          "unit": "$",
+          "answer": 4500,
+          "tol": 10
+        },
+        {
+          "label": "Xác suất đổi agency làm khoản giảm vừa hoà vốn",
+          "unit": "%",
+          "answer": 40,
+          "tol": 0.5
+        }
+      ],
+      "solution": [
+        "Lead mỗi tuần: 2,000 / 40 = 50, khi dựng lại 2,000 / 50 = 40. Hụt 10 mỗi tuần, 6 tuần là 60 lead.",
+        "Thiệt hại: 60 × 45 = $2,700, cộng công dựng lại $1,800, là $4,500.",
+        "Khoản giảm cả năm: 150 × 12 = $1,800.",
+        "Hoà vốn: 1,800 / 4,500 = 40%."
+      ],
+      "meaning": "Nếu khả năng bạn đổi agency trong năm trên 40% thì khoản giảm là món lỗ. Dưới 40% vẫn chưa chắc lời: phép tính chưa kể phần đắt nhất, là agency biết bạn khó đi khi hai bên bàn lại giá. Quyết định: xin giảm phí bằng thứ khác, ví dụ ký 6 tháng, và giữ tài khoản bên mình."
+    },
+    {
+      "id": "e5",
+      "type": "dialogue",
+      "title": "Xin sửa mà vẫn được quý",
+      "hint": "Mỗi lần xin một thứ, nói luôn bên kia vẫn giữ được gì.",
+      "scene": "Bạn quản lý marketing cho một văn phòng bảo hiểm 8 người ở San Jose, ngân sách $8,000 mỗi tháng. Bạn thích agency này và muốn ký trong tuần. Còn ba chuyện chưa ổn: tài khoản, bản quyền, bàn giao.",
+      "them": "Chị Thảo, giám đốc agency",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "say": "Bên chị chạy trong tài khoản của chị cho nhanh, có sẵn hết rồi. Em chỉ cần đọc báo cáo mỗi thứ Hai.",
+          "options": [
+            {
+              "t": "Vậy cũng tiện cho em. Miễn tuần nào em cũng xem được số đầy đủ thì mình làm theo cách của chị.",
+              "pts": 0,
+              "react": "Xem được số khác với giữ được số. Bạn vừa đồng ý với điều khoản khó sửa nhất trong cả hợp đồng.",
+              "next": "n2b"
+            },
+            {
+              "t": "Em cũng muốn nhanh. Hôm nay em mở tài khoản bên em, rồi mời chị vào làm partner để chị dựng luôn.",
+              "pts": 3,
+              "react": "Bạn giữ đúng điều chị cần là tốc độ, chỉ đổi chỗ đặt tài khoản. Không ai phải thua để bạn được.",
+              "next": "n2a"
+            },
+            {
+              "t": "Không được đâu chị. Tài khoản phải đứng tên bên em, chỗ nào làm ăn đàng hoàng người ta cũng làm vậy hết.",
+              "pts": 1,
+              "react": "Đúng đích, sai giọng. Chị nghe thành 'chị không đàng hoàng' và bắt đầu thủ thế.",
+              "next": "n2b"
+            }
+          ]
+        },
+        "n2a": {
+          "say": "Được. Nhưng cách dựng chiến dịch là nghề của chị. Chị không muốn người sau vào chép hết.",
+          "options": [
+            {
+              "t": "Hợp lý chị. Quy trình nội bộ là của chị. Em giữ tài khoản, dữ liệu và mẫu đã trả tiền.",
+              "pts": 3,
+              "react": "Bạn vẽ đường ranh mà chị cần: nghề ở lại với chị, tài sản ở lại với bạn.",
+              "next": "n3"
+            },
+            {
+              "t": "Em trả tiền thì em phải được giữ mọi thứ chứ chị, kể cả cách làm. Không thì em trả cho cái gì?",
+              "pts": 1,
+              "react": "Bạn đòi cả thứ mình không cần. Phương pháp chung của agency là vốn sống của họ, họ sẽ tính thêm tiền hoặc rút lui.",
+              "next": "n3"
+            },
+            {
+              "t": "Vậy phần cài đặt chị cứ giữ kín, em không hỏi tới. Em chỉ cần có khách gọi vào mỗi tuần là được.",
+              "pts": 0,
+              "react": "Bạn vừa trả lại thứ mới giành được. Người thay chị sau này sẽ mở tài khoản ra mà không hiểu gì.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n2b": {
+          "say": "Khách nào bên chị cũng vậy. Mai mốt em đổi bên thì chị chuyển tài khoản sang cho em, có gì đâu.",
+          "options": [
+            {
+              "t": "Chị nói vậy là em yên tâm rồi. Mình làm việc bằng chữ tín. Mai mốt cần thì em nhắn chị một tiếng, nha chị?",
+              "pts": 0,
+              "react": "Chị có thể rất thật lòng. Vấn đề là Meta không cho chị giữ lời hứa đó.",
+              "next": "n3"
+            },
+            {
+              "t": "Vậy chị ghi giúp em 1 câu vào hợp đồng: 'sẽ chuyển tài khoản khi kết thúc'. Có chữ ký cho chắc nha chị.",
+              "pts": 1,
+              "react": "Có giấy tốt hơn không. Nhưng chữ ký không bắt được nền tảng làm điều nó không hỗ trợ. Đây đúng là cảnh mở đầu của bài.",
+              "next": "n3"
+            },
+            {
+              "t": "Em tin chị. Kẹt là Meta không cho chuyển qua portfolio khác. Mình mở bên em từ đầu nha chị?",
+              "pts": 3,
+              "react": "Bạn đặt vấn đề ở luật của Meta, không ở lòng tin. Chị đồng ý mà không mất mặt.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "say": "Còn hình với chữ quảng cáo thì khỏi lo. Hợp đồng ghi work made for hire rồi, của em hết.",
+          "options": [
+            {
+              "t": "Thấy chữ đó là em yên tâm. Chị gửi em thêm tệp gốc của từng mẫu nha. Em lưu làm 2 thư mục: hình với chữ, được không chị?",
+              "pts": 1,
+              "react": "Xin tệp gốc là việc tốt. Nhưng cầm tệp không phải là giữ bản quyền, và câu kia vẫn yếu như cũ.",
+              "next": "n4"
+            },
+            {
+              "t": "Câu đó có thể không phủ ảnh tĩnh. Mình đổi sang câu chuyển nhượng bản quyền, để luật sư em xem chữ nha chị?",
+              "pts": 3,
+              "react": "Chị không mất gì, vì ý chị vốn là giao hết cho bạn. Bạn chỉ xin đúng câu làm được việc đó, và nhường câu chữ cho luật sư.",
+              "next": "n4"
+            },
+            {
+              "t": "Em nghe nói câu đó là mạnh nhất về bản quyền. Vậy bên em ký luôn trong tuần này. Thứ Sáu chị ghé được không?",
+              "pts": 0,
+              "react": "Mạnh khi đúng loại tác phẩm. Với ảnh tĩnh và chữ, có thể bạn đang ký một câu không chạy.",
+              "next": "n4"
+            }
+          ]
+        },
+        "n4": {
+          "say": "Em kỹ ghê. Thôi chị sửa. Còn chuyện chia tay thì chừng nào tới hãy tính, chưa cưới mà đã bàn ly dị.",
+          "options": [
+            {
+              "t": "Dạ, chị nói cũng đúng. Bàn chuyện đó bây giờ nghe hơi kỳ, để khi nào có vấn đề thì mình ngồi lại với nhau sau.",
+              "pts": 0,
+              "react": "Khi có vấn đề thì không ai còn muốn ngồi lại. Điều khoản chia tay chỉ dễ viết lúc hai bên còn quý nhau.",
+              "next": "end"
+            },
+            {
+              "t": "Vậy em xin một khoản phạt cho mỗi ngày bàn giao trễ, để sau này hai bên khỏi phải cãi nhau nha chị.",
+              "pts": 1,
+              "react": "Đúng chủ đề nhưng mở bằng hình phạt. Chị sẽ gọi luật sư của chị, và bạn không ký được trong tuần.",
+              "next": "end"
+            },
+            {
+              "t": "Viết lúc này mới dễ chị. Mười ngày làm việc, có danh sách. Đổi lại em trả đủ phí tới ngày cuối.",
+              "pts": 3,
+              "react": "Có số ngày, có danh sách, và có phần cho chị. Agency cũng sợ khách bỏ đi không trả tiền, bạn vừa gỡ nỗi sợ đó.",
+              "next": "end"
+            }
+          ]
+        }
+      },
+      "debrief": "Bạn xin ba thứ và lần nào cũng để chị Thảo giữ được một thứ: tốc độ, bí quyết, tiền phí. Agency tốt thường không chống việc bạn sở hữu tài sản của mình. Họ chống cảm giác bị nghi ngờ."
+    }
+  ],
+  "cards": [
+    {
+      "id": "c1",
+      "q": "Agency hứa: 'Khi nghỉ, chị chuyển tài khoản Meta sang cho em.' Kẹt ở đâu?",
+      "a": "Meta ghi tài khoản tạo trong một portfolio không chuyển sang portfolio của doanh nghiệp khác được. Phải mở trong portfolio của mình từ đầu, mời agency làm partner."
+    },
+    {
+      "id": "c2",
+      "q": "Hợp đồng ghi ảnh quảng cáo là 'work made for hire'. Vì sao chưa yên tâm?",
+      "a": "Với người ngoài, câu đó chỉ có hiệu lực cho chín loại tác phẩm, ảnh tĩnh thường không thuộc. Cần văn bản chuyển nhượng bản quyền có chữ ký."
+    },
+    {
+      "id": "c3",
+      "q": "Trước khi gỡ manager account của agency khỏi Google Ads, kiểm ba thứ gì?",
+      "a": "Phía mình có người quyền admin, thẻ đo chuyển đổi là của tài khoản mình, và danh sách remarketing không mượn từ agency."
+    }
+  ],
+  "mission": {
+    "do": "Mở Google Ads hoặc Meta Business Suite của doanh nghiệp bạn, hoặc của một người quen đang thuê agency. Ghi ra: ai là owner, phía mình có mấy người quyền cao nhất.",
+    "report": "Nếu sáng mai agency biến mất, bạn còn vào được những gì? Món nào phải xin ngay tuần này?"
+  },
+  "changelog": [
+    {
+      "v": 1,
+      "date": "2026-12-31",
+      "note": "Bản đầu."
+    },
+    {
+      "v": 2,
+      "date": "2026-12-31",
+      "note": "Thêm câu hỏi dở làm nhiễu, để không đoán được theo dấu hỏi."
+    },
+    {
+      "v": 3,
+      "date": "2026-12-31",
+      "note": "Câu dở viết như lời người khá nghề, để không đoán được theo hình thức."
+    }
+  ]
+}

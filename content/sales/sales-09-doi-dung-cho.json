@@ -1,0 +1,422 @@
+{
+  "id": "sales-09-doi-dung-cho",
+  "subject": "sales",
+  "order": 9,
+  "module": "Thế trận nâng cao",
+  "title": "Nhượng bộ: đổi, đừng cho",
+  "minutes": 16,
+  "version": 4,
+  "verified": "2026-12-31",
+  "hook": "Bạn báo $500. Họ nhăn mặt. Bạn nói \"thôi $400\". Họ không vui hơn. Họ vừa học được hai điều: một cái nhăn mặt đáng giá $100, và giá đầu của bạn không phải giá thật.",
+  "outcome": "Sau bài này bạn làm được: gắn một điều kiện vào mọi lần nhượng, và đưa ra ba gói đáng giá như nhau với bạn để người kia tự lộ ra họ quý cái gì.",
+  "idea": [
+    "Được bớt $100 mà người ta vẫn có thể thấy mình hớ: bớt lẹ vậy thì giá thật là bao nhiêu? Trong nghiên cứu của Kwon và Weingart, **lúc nào** bạn nhượng ảnh hưởng tới cách họ đánh giá món hàng, còn **vì sao** họ nghĩ bạn nhượng ảnh hưởng tới việc họ hài lòng hay không.",
+    "Ba luật giữ thế. **Có điều kiện**: \"Nếu anh trả trong 7 ngày thì em xuống $470.\" **Nhỏ dần**: 30, 15, 5 báo rằng sắp hết. **Gọi tên**: \"Phần này em nhượng thật\", vì món quà không ai thấy thì không ai đáp lại.",
+    "Nhưng nhượng khéo tới đâu trên một con số thì bạn được vẫn là họ mất. Hãy thêm món lên bàn: ngày trả, khối lượng, giấy tờ, thời hạn. **Hai bên quý khác nhau**, và chỗ khác nhau đó là tiền chưa ai lấy.",
+    "Khó là không ai chịu khai mình quý cái gì. **MESO** làm họ tự khai: đưa cùng lúc hai tới ba gói **bằng nhau với bạn**, rồi xem họ nghiêng về đâu. Trong sáu thí nghiệm, cách này neo mạnh hơn một gói duy nhất, tổng lợi ích hai bên lớn hơn, và bạn còn được tiếng là người dễ làm việc."
+  ],
+  "visual": {
+    "type": "table",
+    "title": "Ba gói, với bạn gói nào cũng đáng $330 mỗi hồ sơ",
+    "head": [
+      "Gói",
+      "Phí",
+      "Trả tiền",
+      "Ai soát giấy tờ"
+    ],
+    "rows": [
+      [
+        "A: tiền nhanh",
+        "$330",
+        "7 ngày",
+        "Họ"
+      ],
+      [
+        "B: phí cao",
+        "$340",
+        "30 ngày",
+        "Họ"
+      ],
+      [
+        "C: trọn gói",
+        "$345",
+        "7 ngày",
+        "Bạn"
+      ]
+    ],
+    "note": "Giả sử chờ 30 ngày tốn bạn $10, tự soát giấy tốn $15 mỗi hồ sơ. Họ chọn C nghĩa là họ thiếu người, không phải thiếu tiền."
+  },
+  "example": {
+    "title": "Khi giá thôi là chuyện duy nhất",
+    "body": [
+      "Giả sử công ty của chị Kim đòi hạ phí giới thiệu từ $330 xuống $300. Nếu chỉ nói về phí, hai bên giằng tới $315 rồi cùng khó chịu. Bạn đổi cuộc chơi bằng ba gói."
+    ],
+    "script": [
+      {
+        "who": "Chị Kim",
+        "say": "$300 thôi em, chị không trả hơn được."
+      },
+      {
+        "who": "Bạn",
+        "say": "Để em đưa chị ba cách, cách nào em cũng làm được. $330 trả trong 7 ngày. $340 trả trong 30 ngày. Hoặc $345, em soát giấy tờ luôn, bên chị khỏi đụng."
+      },
+      {
+        "who": "Chị Kim",
+        "say": "Soát luôn là khỏi thiếu chữ ký, khỏi gọi lại hả?"
+      },
+      {
+        "who": "Bạn",
+        "say": "Dạ. Tuần rồi người của chị mất mấy giờ cho vụ gọi lại?"
+      }
+    ]
+  },
+  "steps": [
+    "Liệt kê mọi thứ đổi được ngoài giá. Ít nhất năm món.",
+    "Ghi cạnh mỗi món: với mình tốn bao nhiêu, với họ đáng bao nhiêu (đoán).",
+    "Tìm món rẻ với mình, quý với họ. Đó là tiền lẻ để đổi.",
+    "Dựng ba gói bằng nhau với mình. Hỏi \"gói nào gần nhất?\", không hỏi \"chịu không?\".",
+    "Mọi lần nhượng bắt đầu bằng chữ \"nếu\". Chưa có phần đáp lại của họ thì chưa nhượng."
+  ],
+  "twist": [
+    {
+      "when": "Người đàm phán giỏi",
+      "do": "Họ sẽ xin nhặt: \"phí của A, soát giấy của C\". Đáp: \"Được, và khi đó giá là $345.\" Mỗi món đều có giá."
+    },
+    {
+      "when": "Người không quen đàm phán",
+      "do": "Ba gói có thể làm họ rối. Đưa hai, và nói luôn gói nào hợp với ai."
+    },
+    {
+      "when": "Người ép \"bớt đi rồi tính\"",
+      "do": "Nhượng bằng thứ rẻ với bạn trước: ngày hẹn, cách giao, thêm một buổi hướng dẫn. Để giá nằm yên."
+    },
+    {
+      "when": "Vợ chồng, anh chị em lo cho ba mẹ",
+      "do": "Chia việc chăm ba mẹ bằng gói thay vì bằng chữ \"công bằng\": \"Anh đưa ba đi khám cả tháng, hoặc trả tiền người phụ, hoặc lo hết giấy tờ bảo hiểm. Em nhận phần nào?\""
+    }
+  ],
+  "line": "Ba gói phải thật sự bằng nhau với bạn, hoặc ít nhất đừng nói là bằng khi chúng không bằng. Dựng một gói dở để đẩy họ vào gói bạn muốn là trò họ sẽ nhận ra ở lần gia hạn.",
+  "evidence": {
+    "strength": "moderate",
+    "finding": "Leonardelli và cộng sự (2019), sáu thí nghiệm: so với một gói duy nhất, MESO cho người đưa ra neo mạnh hơn, tăng lợi ích chung và tiếng tốt về hợp tác. Kwon và Weingart (2004): thời điểm và lý do nhượng bộ ảnh hưởng tới sự hài lòng và cách người nhận đánh giá món hàng.",
+    "limits": "Đều là thí nghiệm và đóng vai. Nghiên cứu thứ hai của Kwon và Weingart chỉ lặp lại được một phần kết quả của nghiên cứu đầu. Mẫu nhượng nhỏ dần 30, 15, 5 là thông lệ nghề. Đồng tác giả của MESO khuyên dừng ở hai tới ba gói vì nhiều quá thì rối.",
+    "sources": [
+      {
+        "title": "Leonardelli và cộng sự: MESOs reduce the negotiator dilemma (tóm tắt)",
+        "url": "https://ideas.repec.org/a/eee/jobhdp/v152y2019icp64-83.html",
+        "year": 2019
+      },
+      {
+        "title": "Kwon & Weingart: Unilateral concessions from the other party",
+        "url": "https://europepmc.org/article/MED/15065974",
+        "year": 2004
+      },
+      {
+        "title": "Monash Business School: Negotiate like a pro (Jun Gu)",
+        "url": "https://impact.monash.edu/management/the-art-of-the-deal-negotiate-like-a-pro/",
+        "year": 2026
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "sort",
+      "title": "Tiền lẻ hay tiền lớn?",
+      "hint": "Hỏi hai câu: mình tốn bao nhiêu, họ quý cỡ nào?",
+      "q": "Bạn làm dịch vụ sổ sách cho các tiệm nhỏ, ngoài giờ làm chính. Xếp từng món theo cách nên dùng.",
+      "buckets": [
+        "Tiền lẻ: đổi thoải mái",
+        "Tiền lớn: chỉ đổi lấy thứ lớn"
+      ],
+      "items": [
+        {
+          "t": "Gửi báo cáo bằng tin nhắn thay vì email",
+          "b": 0,
+          "why": "Bạn tốn gần như không. Chủ tiệm ít mở email thì quý lắm."
+        },
+        {
+          "t": "Giảm 15% phí cho cả năm",
+          "b": 1,
+          "why": "Cắt thẳng vào lời, 12 tháng liền. Chỉ đổi lấy cam kết dài hoặc trả trước."
+        },
+        {
+          "t": "Dời ngày họp sang thứ Hai, ngày tiệm đóng cửa",
+          "b": 0,
+          "why": "Đổi một ô lịch, họ thấy mình được tôn trọng."
+        },
+        {
+          "t": "Bỏ điều khoản phạt trả trễ",
+          "b": 1,
+          "why": "Trông như một dòng chữ, thật ra là thứ giữ dòng tiền của bạn."
+        },
+        {
+          "t": "Một buổi 30 phút chỉ nhân viên họ chụp hoá đơn",
+          "b": 0,
+          "why": "Bạn tốn nửa tiếng một lần, sau đó đỡ nhiều giờ. Lời cả hai bên."
+        },
+        {
+          "t": "Hứa không nhận tiệm nào khác cùng khu",
+          "b": 1,
+          "why": "Độc quyền nghe miễn phí cho tới khi tiệm thứ hai gọi."
+        }
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "calc",
+      "title": "Dựng ba gói cho bằng nhau",
+      "hint": "Quy mọi thứ về số tiền bạn thật sự cầm sau chi phí.",
+      "q": "Bạn muốn gói nào cũng đáng $420 một khách mỗi tháng. Chờ trả tiền 30 ngày thay vì 7 ngày tốn bạn $12. Tự đi lấy hoá đơn tận nơi tốn bạn $35. Khách ký một năm tiết kiệm cho bạn $25 mỗi tháng tiền tìm khách mới.",
+      "data": [
+        [
+          "Giá trị mục tiêu",
+          "$420"
+        ],
+        [
+          "Chờ 30 ngày",
+          "−$12"
+        ],
+        [
+          "Tự đi lấy hoá đơn",
+          "−$35"
+        ],
+        [
+          "Ký một năm",
+          "+$25"
+        ]
+      ],
+      "fields": [
+        {
+          "label": "Phí gói A: trả 30 ngày",
+          "unit": "$",
+          "answer": 432,
+          "tol": 0.5
+        },
+        {
+          "label": "Phí gói B: trả 7 ngày, bạn đi lấy hoá đơn",
+          "unit": "$",
+          "answer": 455,
+          "tol": 0.5
+        },
+        {
+          "label": "Phí gói C: trả 7 ngày, ký một năm",
+          "unit": "$",
+          "answer": 395,
+          "tol": 0.5
+        }
+      ],
+      "solution": [
+        "A: 420 + 12 = $432.",
+        "B: 420 + 35 = $455.",
+        "C: 420 − 25 = $395."
+      ],
+      "meaning": "Khách nhìn thấy ba mức giá cách nhau tới $60. Bạn nhìn thấy ba lần $420. Vì vậy bạn bình thản thật khi họ chọn, và sự bình thản đó là thứ khó diễn nhất trên bàn đàm phán."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "title": "Đọc bước lùi của họ",
+      "hint": "Khoảng cách giữa hai lần nhượng đang giãn hay co?",
+      "passage": "Bạn mua lại máy in cỡ lớn cho công việc tay trái. Người bán mở $5,000. Bạn trả $3,800 và giữ nguyên. Họ lần lượt xuống $4,600, $4,400, rồi $4,340.",
+      "q": "Bạn nên làm gì?",
+      "options": [
+        {
+          "t": "Trả $4,340 liền, vì họ đã xuống ba lần rồi, ép nữa là mất máy",
+          "ok": false,
+          "why": "Đếm số lần nhượng là cảm giác. Bạn có thông tin tốt hơn là nhịp nhượng, đừng ký khi chưa dùng tới nó."
+        },
+        {
+          "t": "Giữ $3,800 thêm vài lượt, vì theo đà này họ còn xuống nữa",
+          "ok": false,
+          "why": "Bước lùi 400, 200, 60 báo gần chạm đáy. Bạn đứng yên bốn lượt thì họ có quyền thấy bị coi thường."
+        },
+        {
+          "t": "Nhích lên $4,000 rồi đợi xem họ có xuống tiếp với mình không",
+          "ok": false,
+          "why": "Hợp lý hơn đứng yên, nhưng bạn vừa cho $200 mà không đòi gì, đúng lỗi của bài này."
+        },
+        {
+          "t": "Trả $4,200 nếu họ giao tận nơi, kèm hai hộp mực",
+          "ok": true,
+          "why": "Bước lùi co lại nghĩa là giá gần hết chỗ. Chuyển sang món khác: giao hàng và mực có thể rẻ với họ mà đáng tiền với bạn."
+        }
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "dialogue",
+      "title": "Chú Bảy và chữ \"bớt\"",
+      "hint": "Chữ \"nếu\" phải ra khỏi miệng trước con số.",
+      "scene": "Bạn chào dịch vụ quản lý trang mạng cho quán phở của chú Bảy: $600/tháng. Điểm bỏ đi: $500 với điều kiện bình thường. Chú nổi tiếng trả tiền chậm.",
+      "them": "Chú Bảy, 63 tuổi, chủ quán phở, trả giá cả đời",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "say": "Sáu trăm! Trời đất. Bốn trăm đi, chú làm lâu dài.",
+          "options": [
+            {
+              "t": "Dạ lần đầu con lấy chú $520. Chú làm lâu dài thì con mừng rồi, vậy được chưa chú?",
+              "pts": 0,
+              "react": "Rơi $80 trong một câu, không đổi gì. Lượt sau chú bắt đầu từ $520.",
+              "next": "n2b"
+            },
+            {
+              "t": "Giá con là $600, không bớt được chú ơi. Tiệm nào con cũng lấy vậy, chú hỏi thử coi?",
+              "pts": 1,
+              "react": "Cứng với người coi trả giá là phép giao tiếp. Chú không bực vì tiền, chú bực vì bị đóng cửa.",
+              "next": "n2b"
+            },
+            {
+              "t": "Dạ chú trả giá có nghề. $600 gồm 12 bài với hình chụp. Trong đó chú cần cái nào nhất?",
+              "pts": 3,
+              "react": "Ghi nhận tài của chú, giữ giá, rồi tách con số thành nhiều món. Chú sắp khai ưu tiên.",
+              "next": "n2a"
+            }
+          ]
+        },
+        "n2a": {
+          "say": "Hình thì chú cần. Bài viết chi nhiều, khách coi tô phở chứ ai đọc.",
+          "options": [
+            {
+              "t": "Dạ có hai cách. 6 bài đủ hình, $520, trả đầu tháng. Hoặc đủ 12 bài, $600, trả cuối tháng. Chú chọn cách nào con làm cách đó.",
+              "pts": 3,
+              "react": "Hai gói, có ngày trả nằm trong giá. Chú trả giá bằng cách chọn, và bạn biết chú quý tiền mặt hay quý số bài.",
+              "next": "n3"
+            },
+            {
+              "t": "Vậy con bớt còn 6 bài, hình giữ nguyên, $500. Chú đỡ được một trăm, chịu không chú?",
+              "pts": 2,
+              "react": "Cắt phạm vi để hạ giá là đúng cách. Nhưng còn chuyện trả tiền chậm, và một gói duy nhất thì chú sẽ trả giá tiếp.",
+              "next": "n3"
+            },
+            {
+              "t": "Vậy mình bỏ bài, con làm hình thôi, $400 như chú nói. Mai con qua chụp luôn nha?",
+              "pts": 0,
+              "react": "Dưới điểm bỏ đi. Hình lại là phần tốn công nhất của bạn.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n2b": {
+          "say": "Con làm cho chú rồi chú giới thiệu cả khu này. Bớt nữa đi.",
+          "options": [
+            {
+              "t": "Vậy con bớt trước cho chú $50 luôn. Chú quen hết khu này, giới thiệu giùm con vài tiệm nha chú.",
+              "pts": 0,
+              "react": "Trả tiền thật để đổi lấy một lời hứa.",
+              "next": "n3"
+            },
+            {
+              "t": "Dạ nếu chú giới thiệu được một tiệm ký với con, tháng đó con trừ cho chú $100.",
+              "pts": 3,
+              "react": "Biến lời hứa thành điều kiện. Chú làm thật thì hai bên cùng lời, chú nói vậy thôi thì bạn không mất gì.",
+              "next": "n3"
+            },
+            {
+              "t": "Ai cũng hứa giới thiệu hết chú ơi. Mười người hứa chưa có một người gọi. Chú có chắc không?",
+              "pts": 0,
+              "react": "Có thể đúng, nhưng bạn vừa gọi chú là người hứa suông.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "say": "Khôn dữ ha. Thôi $500 chẵn, chú bắt tay.",
+          "options": [
+            {
+              "t": "Dạ $500 chẵn, con cảm ơn chú. Tuần này con bắt tay vô liền, được không chú?",
+              "pts": 1,
+              "react": "Vừa chạm đáy mà tay không. Tháng sau chú trả ngày 28 thì $500 đó không còn là $500.",
+              "next": "end"
+            },
+            {
+              "t": "Dạ $500, nếu chú trả ngày mùng 1 và để con chụp hình một lần cho cả tháng.",
+              "pts": 3,
+              "react": "Đúng điểm bỏ đi nhưng đổi được hai thứ đáng tiền: dòng tiền đều và ít chuyến đi hơn. Chú vẫn có con số chẵn của chú.",
+              "next": "end"
+            },
+            {
+              "t": "Dạ $510 nha chú, cho con xin thêm $10 uống cà phê.",
+              "pts": 1,
+              "react": "Mặc cả $10 với người vừa chìa tay ra. Được mười đồng, mất không khí.",
+              "next": "end"
+            }
+          ]
+        }
+      },
+      "debrief": "Chú Bảy cần thắng một con số. Bạn cần ngày trả tiền và ít chuyến đi. Hai bên quý khác nhau nên cả hai cùng ra về mà thấy mình tính đúng."
+    },
+    {
+      "id": "e5",
+      "type": "write",
+      "title": "Ba gói của bạn",
+      "hint": "Gói nào bạn thầm mong họ đừng chọn thì nó chưa bằng.",
+      "q": "Chọn một thứ bạn đang bán, xin, hoặc chia (lịch làm, việc nhà, chăm ba mẹ). Liệt kê bốn món đổi được ngoài giá, ghi món nào rẻ với bạn mà quý với họ. Rồi viết ba gói bằng nhau và câu bạn sẽ hỏi khi đưa ra.",
+      "voice": false,
+      "minWords": 60,
+      "rubric": [
+        {
+          "c": "Có ít nhất bốn món ngoài giá, cụ thể",
+          "pts": 2
+        },
+        {
+          "c": "Chỉ ra được món rẻ với mình, quý với họ và lý do",
+          "pts": 3
+        },
+        {
+          "c": "Ba gói khác nhau rõ, có lý luận vì sao bằng nhau",
+          "pts": 3
+        },
+        {
+          "c": "Câu hỏi là \"gói nào gần nhất?\" hoặc tương tự, không phải câu có/không",
+          "pts": 2
+        }
+      ],
+      "model": "Xin quản lý cho làm ở nhà để tiện đón con. Món đổi: ngày lên văn phòng, giờ trực, báo cáo tuần, nhận hồ sơ khó. Rẻ với tôi, quý với quản lý: trực sớm 7 giờ, vì tôi dậy sớm sẵn còn văn phòng không ai muốn. Gói 1: ở nhà thứ Ba và Năm, tôi trực 7 giờ cả tuần. Gói 2: ở nhà ba ngày, tôi nhận thêm hồ sơ khó. Gói 3: ở nhà chỉ thứ Sáu, giữ nguyên mọi thứ. Hỏi: \"Trong ba cách này, cách nào nhẹ cho anh nhất?\""
+    }
+  ],
+  "cards": [
+    {
+      "id": "c1",
+      "q": "Khách nhăn mặt nghe giá. Bạn định bớt $50. Thiếu chữ gì?",
+      "a": "Chữ \"nếu\". \"Nếu trả trước thì em bớt $50.\" Nhượng không điều kiện dạy họ nhăn mặt tiếp."
+    },
+    {
+      "id": "c2",
+      "q": "Họ xuống 400, rồi 200, rồi 60. Bạn đọc ra gì và làm gì?",
+      "a": "Gần chạm đáy về giá. Ngừng đẩy giá, chuyển sang món khác: giao hàng, bảo hành, ngày trả."
+    },
+    {
+      "id": "c3",
+      "q": "Đưa ba gói bằng nhau thì bạn được gì ngoài lịch sự?",
+      "a": "Họ nghiêng về gói nào là khai ưu tiên của họ. Trong thí nghiệm, nó còn neo mạnh hơn một gói duy nhất."
+    }
+  ],
+  "mission": {
+    "do": "Lần tới có người xin bạn điều gì hôm nay, trả lời \"Được, nếu...\" rồi thêm một điều nhỏ có lợi cho bạn.",
+    "report": "Họ phản ứng thế nào với vế \"nếu\"? Có khó chịu như bạn tưởng không?"
+  },
+  "changelog": [
+    {
+      "v": 1,
+      "date": "2026-12-31",
+      "note": "Bản đầu"
+    },
+    {
+      "v": 2,
+      "date": "2026-12-31",
+      "note": "Viết lại câu nhiễu cho dài và hợp lý ngang câu hay, để không đoán được theo độ dài."
+    },
+    {
+      "v": 3,
+      "date": "2026-12-31",
+      "note": "Thêm câu hỏi dở làm nhiễu, để không đoán được theo dấu hỏi."
+    },
+    {
+      "v": 4,
+      "date": "2026-12-31",
+      "note": "Câu dở viết như lời người khá nghề, để không đoán được theo hình thức."
+    }
+  ]
+}

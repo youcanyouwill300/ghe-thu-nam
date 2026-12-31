@@ -1,0 +1,370 @@
+{
+  "id": "taxes-07-lai-von",
+  "subject": "taxes",
+  "order": 7,
+  "module": "Đòn bẩy hợp pháp",
+  "title": "Lãi vốn: ngày bán và người bán quyết định thuế",
+  "minutes": 18,
+  "version": 2,
+  "verified": "2026-12-31",
+  "expires": "2027-12-31",
+  "hook": "Hình dung mẹ gọi tối Chủ nhật: 'Cổ phiếu mẹ mua $20,000, giờ được $120,000 rồi, để mẹ sang tên cho con luôn cho gọn.' Tấm lòng đó có thể kèm một hoá đơn thuế trên $100,000 tiền lãi. Cũng số cổ phiếu ấy, để lại theo thừa kế, phần lãi đó có thể biến mất khỏi tờ khai.",
+  "outcome": "Trước khi bán, tặng hay chốt lỗ một khoản đầu tư, bạn trả lời được ba câu: đủ một năm chưa, ai nên bán, và 30 ngày quanh đó có gì.",
+  "idea": [
+    "**Hơn một năm** là vạch đáng tiền nhất. Bán đúng một năm hoặc sớm hơn thì lãi chịu bậc thường. Lâu hơn thì liên bang chỉ lấy 0%, 15% hoặc 20%. California không có ưu đãi nào: lãi vốn chịu bậc như lương.",
+    "**Lỗ là tài sản.** Lỗ xoá lãi trước, còn dư thì trừ tối đa $3,000 vào thu nhập thường mỗi năm, phần còn lại mang sang năm sau. Đó là tax-loss harvesting. Bẫy đi kèm là **wash sale**: mua lại chứng khoán gần như y hệt trong 30 ngày trước hoặc sau khi bán lỗ thì khoản lỗ bị treo.",
+    "Lỗ bị treo thường được cộng vào giá vốn mới, nên chỉ là hoãn. Riêng khi bạn mua lại trong **IRA hoặc Roth IRA**, khoản lỗ mất hẳn.",
+    "Tầng trên cùng là **step-up**: tài sản thừa kế lấy giá vốn mới theo giá trị ngày người để lại qua đời. Người nhiều tài sản ghép nó thành buy, borrow, die: giữ tài sản, vay để tiêu vì tiền vay không phải thu nhập, rồi để lại. Với gia đình bình thường, phần dùng được là chữ cuối: đừng vội sang tên."
+  ],
+  "visual": {
+    "type": "table",
+    "title": "Lãi $10,000 trên nền bậc 22% (độc thân, CA, 2026)",
+    "head": [
+      "Cách",
+      "Liên bang",
+      "California"
+    ],
+    "rows": [
+      [
+        "Bán trước hoặc đúng 1 năm",
+        "$2,200",
+        "$930"
+      ],
+      [
+        "Bán sau hơn 1 năm",
+        "$1,500",
+        "$930"
+      ],
+      [
+        "Taxable income dưới $49,450, giữ hơn 1 năm",
+        "$0",
+        "Vẫn tính bậc thường"
+      ]
+    ],
+    "note": "Trần vùng 0% năm 2026: $49,450 độc thân, $98,900 vợ chồng. Năm 2027: $51,050 và $102,100."
+  },
+  "example": {
+    "title": "Một buổi tối tháng 12 của nhà Hân",
+    "body": [
+      "Giả sử Hân đã chốt lãi ngắn hạn $8,000 trong năm 2026. Cô còn một quỹ đang lỗ $13,000, giữ đã hơn một năm. Cô bán quỹ đó ngày 10/12.",
+      "Khoản lỗ xoá hết $8,000 lãi, trừ thêm $3,000 vào lương, và mang $2,000 sang 2027. Ở mức gộp 31.3%, thuế giảm khoảng **$3,443**.",
+      "Để không rời thị trường, cô mua một quỹ theo dõi chỉ số khác. Rồi cô tắt tái đầu tư cổ tức của quỹ cũ ở tài khoản của chồng, vì mua lại ở tài khoản vợ hoặc chồng cũng tính là wash sale."
+    ]
+  },
+  "steps": [
+    "Mở lịch sử lô mua, xem lô nào sắp qua mốc một năm. Đếm từ ngày sau ngày mua.",
+    "Tháng 11: cộng lãi và lỗ đã chốt trong năm. Tìm vị trí lỗ mà bạn không còn muốn giữ, hoặc thay được.",
+    "Trước khi bán lỗ: kiểm 30 ngày trước và sau ở mọi tài khoản, gồm IRA, tài khoản của vợ hoặc chồng, và lệnh mua tự động.",
+    "Năm thu nhập thấp: tính phần trống tới trần 0% và chốt lãi vào đó. Lãi thì mua lại ngay được, wash sale chỉ áp cho lỗ.",
+    "Trước khi nhận tài sản bố mẹ tặng: hỏi giá vốn của họ là bao nhiêu."
+  ],
+  "twist": [
+    {
+      "when": "Bố mẹ đã nghỉ hưu, thu nhập thấp",
+      "do": "Bố mẹ tự bán dần mỗi năm trong vùng 0% có thể tốt hơn sang tên cho con ở bậc 15%. Kiểm trước vì lãi vốn có thể làm một phần Social Security thành chịu thuế."
+    },
+    {
+      "when": "Vợ chồng ở California có tài sản chung",
+      "do": "Với community property, khi một người qua đời, cả hai nửa có thể được step-up, không chỉ một nửa. Cách đứng tên tài sản vì vậy rất đáng hỏi luật sư di sản."
+    },
+    {
+      "when": "Thu nhập trên $200,000 (độc thân) hoặc $250,000 (vợ chồng)",
+      "do": "Cộng thêm 3.8% net investment income tax vào phép tính."
+    },
+    {
+      "when": "Khoản đầu tư đang tệ dần",
+      "do": "Đừng giữ chỉ để chờ qua một năm. Bài tập 1 cho thấy giá chỉ cần rơi hơn 9% phần lãi là lợi thế thuế biến mất."
+    }
+  ],
+  "line": "Đổi sang quỹ khác để giữ thị trường là bình thường. Bán cho người nhà rồi mua lại, hoặc giấu lô mua ở tài khoản khác, là dựng giao dịch để khai lỗ. Tài sản lớn hoặc có nhà đất: hỏi luật sư di sản trước khi sang tên.",
+  "evidence": {
+    "strength": "strong",
+    "finding": "Topic 409 đặt mốc hơn một năm và trần trừ lỗ $3,000. Publication 550 nói wash sale gồm cả mua trong IRA hoặc của vợ/chồng. Publication 551 cho tài sản thừa kế lấy giá trị thị trường ngày mất, còn quà tặng thường mang theo giá vốn của người tặng.",
+    "limits": "IRS không cho danh sách quỹ nào là 'gần như y hệt', phải xét từng trường hợp. Step-up không áp cho tài khoản hưu, và có ngoại lệ khi quà vừa tặng trong vòng một năm lại được để lại cho chính người tặng.",
+    "sources": [
+      {
+        "title": "IRS Topic 409: Capital gains and losses",
+        "url": "https://www.irs.gov/taxtopics/tc409",
+        "year": 2026
+      },
+      {
+        "title": "IRS Publication 550: Investment income (wash sale)",
+        "url": "https://www.irs.gov/pub/irs-pdf/p550.pdf",
+        "year": 2025
+      },
+      {
+        "title": "IRS Publication 551: Basis of assets",
+        "url": "https://www.irs.gov/pub/irs-pdf/p551.pdf",
+        "year": 2025
+      },
+      {
+        "title": "IRS Rev. Proc. 2025-32: các con số năm thuế 2026",
+        "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+        "year": 2025
+      },
+      {
+        "title": "IRS Rev. Proc. 2026-35: các con số năm thuế 2027",
+        "url": "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf",
+        "year": 2026
+      },
+      {
+        "title": "FTB: Capital gains and losses",
+        "url": "https://www.ftb.ca.gov/file/personal/income-types/capital-gains-and-losses.html",
+        "year": 2026
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "calc",
+      "title": "Chờ 15 ngày đáng giá bao nhiêu?",
+      "hint": "Tính phần còn lại sau thuế nếu bán hôm nay, rồi tìm mức lãi dài hạn cho cùng kết quả.",
+      "q": "Bạn mua cổ phiếu ngày 20/1/2026, đang lãi $10,000. Hôm nay 6/1/2027. Bậc của bạn: 22% liên bang (thường), 15% (dài hạn), 9.3% California.",
+      "data": [
+        [
+          "Bán hôm nay",
+          "ngắn hạn: 22% + 9.3%"
+        ],
+        [
+          "Bán từ 21/1/2027",
+          "dài hạn: 15% + 9.3%"
+        ],
+        [
+          "Lãi hiện tại",
+          "$10,000"
+        ]
+      ],
+      "fields": [
+        {
+          "label": "Giữ lại nếu bán hôm nay",
+          "unit": "$",
+          "answer": 6870,
+          "tol": 1
+        },
+        {
+          "label": "Giữ lại nếu giá đứng yên và bán sau 21/1",
+          "unit": "$",
+          "answer": 7570,
+          "tol": 1
+        },
+        {
+          "label": "Mức lãi dài hạn vừa đủ hoà với bán hôm nay",
+          "unit": "$",
+          "answer": 9075,
+          "tol": 3
+        },
+        {
+          "label": "Lãi được phép giảm bao nhiêu mà vẫn hoà",
+          "unit": "$",
+          "answer": 925,
+          "tol": 3
+        }
+      ],
+      "solution": [
+        "10,000 × (1 − 0.313) = $6,870.",
+        "10,000 × (1 − 0.243) = $7,570.",
+        "6,870 / 0.757 ≈ $9,075.",
+        "10,000 − 9,075 = $925."
+      ],
+      "meaning": "Chờ được trả $700, đổi lấy rủi ro giá giảm. Nếu bạn nghĩ khoản lãi có thể mất hơn $925 trong 15 ngày tới, thuế không phải lý do để giữ."
+    },
+    {
+      "id": "e2",
+      "type": "calc",
+      "title": "Chốt lỗ cuối năm của nhà Hân",
+      "hint": "Lỗ xoá lãi trước, rồi tối đa $3,000 vào thu nhập thường.",
+      "q": "Năm 2026: lãi ngắn hạn đã chốt $8,000, bán lỗ dài hạn $13,000. Marginal gộp 31.3% cho cả lãi ngắn hạn và lương.",
+      "data": [
+        [
+          "Lãi ngắn hạn",
+          "$8,000"
+        ],
+        [
+          "Lỗ dài hạn",
+          "$13,000"
+        ],
+        [
+          "Trần trừ vào thu nhập thường",
+          "$3,000"
+        ]
+      ],
+      "fields": [
+        {
+          "label": "Lỗ ròng sau khi xoá lãi",
+          "unit": "$",
+          "answer": 5000,
+          "tol": 1
+        },
+        {
+          "label": "Trừ vào thu nhập 2026",
+          "unit": "$",
+          "answer": 3000,
+          "tol": 1
+        },
+        {
+          "label": "Mang sang 2027",
+          "unit": "$",
+          "answer": 2000,
+          "tol": 1
+        },
+        {
+          "label": "Thuế giảm trong năm 2026",
+          "unit": "$",
+          "answer": 3443,
+          "tol": 2
+        }
+      ],
+      "solution": [
+        "13,000 − 8,000 = $5,000.",
+        "Trừ được $3,000, dư $2,000 mang sang.",
+        "(8,000 + 3,000) × 31.3% = $3,443."
+      ],
+      "meaning": "Khoản này phần lớn là hoãn: quỹ mới có giá vốn thấp hơn, sau này lãi nhiều hơn. Giá trị thật là đổi thuế bậc thường hôm nay lấy thuế dài hạn mai sau."
+    },
+    {
+      "id": "e3",
+      "type": "sort",
+      "title": "Có dính wash sale không?",
+      "hint": "Ba câu hỏi: bán lỗ hay lãi, trong 30 ngày không, có gần như y hệt không.",
+      "q": "Bạn bán lỗ quỹ A ngày 10/12, trừ khi ghi khác. Xếp từng việc.",
+      "buckets": [
+        "Dính",
+        "Không dính",
+        "Vùng xám"
+      ],
+      "items": [
+        {
+          "t": "Ngày 28/12 mua lại quỹ A trong Roth IRA",
+          "b": 0,
+          "why": "Dính, và đây là dạng tệ nhất: khoản lỗ không được cộng vào giá vốn."
+        },
+        {
+          "t": "Ngày 20/12 chồng bạn mua quỹ A ở tài khoản riêng của anh",
+          "b": 0,
+          "why": "Vợ hoặc chồng mua cũng tính."
+        },
+        {
+          "t": "Ngày 15/1 mua lại quỹ A",
+          "b": 1,
+          "why": "Đã quá 30 ngày sau ngày bán."
+        },
+        {
+          "t": "Bán LÃI quỹ B rồi mua lại quỹ B ngay chiều đó",
+          "b": 1,
+          "why": "Luật chỉ chặn lỗ. Chốt lãi rồi mua lại là hợp lệ."
+        },
+        {
+          "t": "Cổ tức quỹ A tự động mua thêm 2 phần ngày 18/12",
+          "b": 0,
+          "why": "Dính cho đúng số phần đã mua lại, phần lỗ còn lại vẫn dùng được."
+        },
+        {
+          "t": "Mua ngay quỹ khác công ty nhưng theo đúng cùng một chỉ số",
+          "b": 2,
+          "why": "IRS bảo xét mọi dữ kiện và không nêu đáp án cho trường hợp này. Chọn chỉ số khác thì an toàn hơn."
+        },
+        {
+          "t": "Bán lỗ cổ phiếu hãng xe này, mua hãng xe khác",
+          "b": 1,
+          "why": "Cổ phiếu của hai công ty khác nhau thường không bị coi là gần như y hệt."
+        }
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "choice",
+      "title": "Bố mẹ muốn cho cổ phiếu",
+      "hint": "Giá vốn đi theo quà tặng, nhưng được làm mới khi thừa kế.",
+      "passage": "Bố mẹ bạn 74 tuổi, giá vốn cổ phiếu $20,000, giá hiện tại $120,000. Ông bà sống ổn, taxable income 2026 chỉ khoảng $40,000 (khai chung). Bạn ở mức 15% lãi vốn. Bạn không cần tiền gấp.",
+      "q": "Hướng nào thường tệ nhất về thuế liên bang?",
+      "options": [
+        {
+          "t": "Bố mẹ giữ nguyên và để lại theo di chúc",
+          "ok": false,
+          "why": "Thường là tốt nhất: giá vốn lên $120,000 nếu giá không đổi."
+        },
+        {
+          "t": "Bố mẹ tự bán dần trong vùng 0% của ông bà",
+          "ok": false,
+          "why": "Tốt. Còn khoảng $58,900 chỗ trống năm 2026 trước khi chạm 15%."
+        },
+        {
+          "t": "Bố mẹ bán một nửa năm nay, giữ một nửa lại",
+          "ok": false,
+          "why": "Hợp lý: $50,000 lãi vẫn nằm trong vùng 0%, phần còn lại chờ."
+        },
+        {
+          "t": "Bố mẹ sang tên cho bạn, rồi bạn bán ngay",
+          "ok": true,
+          "why": "Bạn nhận giá vốn $20,000 và đóng 15% trên $100,000 lãi: khoảng $15,000 mà ba cách kia tránh được phần lớn."
+        }
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "write",
+      "title": "Tin nhắn cho bố mẹ",
+      "hint": "Bắt đầu bằng lời cảm ơn, rồi một câu hỏi về giá vốn.",
+      "q": "Bố mẹ vừa nhắn: 'Cuối tuần này ra ngân hàng sang tên cổ phiếu cho con nhé.' Viết tin trả lời ấm áp, giải thích vì sao nên khoan lại, và đề nghị một bước tiếp theo.",
+      "voice": true,
+      "minWords": 45,
+      "rubric": [
+        {
+          "c": "Ghi nhận tấm lòng trước khi nói chuyện thuế",
+          "pts": 2
+        },
+        {
+          "c": "Giải thích đúng: quà tặng mang theo giá vốn cũ, thừa kế thì được làm mới",
+          "pts": 3
+        },
+        {
+          "c": "Có một con số ước lượng",
+          "pts": 2
+        },
+        {
+          "c": "Đề nghị bước cụ thể: tìm giá vốn, hẹn luật sư di sản hoặc CPA",
+          "pts": 3
+        }
+      ],
+      "model": "Con cảm ơn bố mẹ. Mình khoan sang tên cuối tuần này nhé, vì con vừa tính thử. Nếu sang tên, con nhận luôn giá mua cũ của bố mẹ, sau này bán phải đóng thuế trên phần lãi khoảng $100,000, chừng $15,000 cho liên bang. Nếu bố mẹ giữ, hoặc bán dần mỗi năm một ít vì thu nhập của mình đang thấp, khoản đó nhỏ hơn nhiều. Tối Chủ nhật con ghé, mình tìm lại giấy mua cổ phiếu, rồi con hẹn một buổi với luật sư di sản để làm cho đúng ý bố mẹ."
+    }
+  ],
+  "cards": [
+    {
+      "id": "c1",
+      "q": "Mua ngày 20/1/2026. Ngày sớm nhất bán được tính dài hạn?",
+      "a": "21/1/2027. Phải giữ hơn một năm, đếm từ ngày sau ngày mua."
+    },
+    {
+      "id": "c2",
+      "q": "Bán lỗ rồi mua lại cùng quỹ trong Roth IRA sau 10 ngày thì sao?",
+      "a": "Wash sale, và khoản lỗ mất hẳn vì không được cộng vào giá vốn trong IRA."
+    },
+    {
+      "id": "c3",
+      "q": "Quà tặng và thừa kế khác nhau thế nào về giá vốn?",
+      "a": "Quà tặng thường mang theo giá vốn của người tặng. Thừa kế lấy giá trị thị trường ngày qua đời."
+    },
+    {
+      "id": "c4",
+      "q": "California ưu đãi lãi vốn dài hạn ra sao?",
+      "a": "Không ưu đãi. Lãi vốn chịu bậc như lương."
+    }
+  ],
+  "mission": {
+    "do": "Mở tài khoản đầu tư, bật chế độ xem theo lô (tax lots). Tìm một lô sắp qua mốc một năm và một lô đang lỗ.",
+    "report": "Ngày nào lô đó thành dài hạn? Lô lỗ có đáng chốt không, và 30 ngày quanh đó có lệnh mua tự động nào?"
+  },
+  "changelog": [
+    {
+      "v": 1,
+      "date": "2026-12-31",
+      "note": "Bản đầu."
+    },
+    {
+      "date": "2026-12-31",
+      "note": "Viết lại phần mở bài."
+    }
+  ]
+}

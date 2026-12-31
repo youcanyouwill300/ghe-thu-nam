@@ -1,0 +1,342 @@
+{
+  "id": "social-04-noi-sau",
+  "subject": "social",
+  "order": 4,
+  "module": "Đi sâu, rời đẹp",
+  "title": "Sâu thêm một nấc, đừng nhảy ba nấc",
+  "minutes": 14,
+  "version": 5,
+  "verified": "2026-12-31",
+  "hook": "Hai người chưa từng gặp nhau được đưa một câu hỏi: 'Kể về một lần bạn khóc trước mặt người khác.' Trước khi nói, họ đoán sẽ ngượng lắm. Nói xong, họ báo bớt ngượng hơn hẳn mức đã đoán, và thấy gần người kia hơn cả khi tán chuyện TV.",
+  "outcome": "Sau bài này bạn làm được: đưa một cuộc nói chuyện từ sự việc tới chuyện thật bằng đúng một nấc mỗi lần, và biết dừng ở nấc nào.",
+  "idea": [
+    "Ta né chuyện sâu vì đoán người kia **không quan tâm**. Đó chính là chỗ đoán sai: qua nhiều thí nghiệm, người lạ quan tâm hơn ta nghĩ. Với bạn thân thì ta đoán khá đúng, vì ta đã biết họ quan tâm.",
+    "Sâu không phải là kể bi kịch. Hình dung cái thang bốn nấc: **Sự việc**, **Ý kiến**, **Lý do**, **Chuyện thật**. Mỗi lần chỉ lên một nấc, và **bạn lên trước**. Bạn đưa một mẩu nhỏ, họ đưa lại một mẩu cỡ đó, thì nấc này chịu được sức nặng.",
+    "Niềm tin lớn lên đúng kiểu này: tiết lộ nhỏ, được giữ kỹ, rồi mới tới tiết lộ lớn hơn. Nhảy ba nấc thì người kia không thấy gần, họ thấy bị giao việc.",
+    "Trong thí nghiệm nổi tiếng về 45 phút làm hai người lạ thấy gần nhau, ghép cặp cho hợp quan điểm không làm tăng độ gần một cách đáng kể. Việc cùng mở ra **từ từ và qua lại** thì có. Bạn không cần tìm người giống mình. Bạn cần một cái thang."
+  ],
+  "visual": {
+    "type": "flow",
+    "title": "Bốn nấc, cùng một đề tài: công việc",
+    "steps": [
+      {
+        "t": "1. Sự việc",
+        "d": "'Mình làm bên cho vay được bốn năm.'"
+      },
+      {
+        "t": "2. Ý kiến",
+        "d": "'Mình thấy nghề này khen người bán nhiều quá, ít ai khen người dám khuyên khách đừng vay.'"
+      },
+      {
+        "t": "3. Lý do",
+        "d": "'Tại hồi nhỏ mình thấy ba ký giấy mà không ai giải thích.'"
+      },
+      {
+        "t": "4. Chuyện thật",
+        "d": "'Có lúc mình sợ mình đang thành đúng cái người ngồi bên kia bàn.'"
+      }
+    ],
+    "note": "Muốn mời người kia lên nấc: nói nấc của mình trước, rồi hỏi 'còn bạn?' và im."
+  },
+  "example": {
+    "title": "Phép thử: mẩu này lộ ra thì sao?",
+    "body": [
+      "Trước khi đưa một mẩu, tự hỏi: nếu ngày mai người thứ ba biết chuyện này, mình có mất ngủ không? Có thì chưa phải lúc.",
+      "Giả sử bạn đứng chờ ở lớp bơi cạnh anh Hoà, một phụ huynh gặp mỗi tuần mà chưa nói quá hai câu. 'Nói thật là tôi không biết bơi' là mẩu vừa tay: thật, hơi ngượng, không ai bị hại. 'Tôi đang tính ly thân' là ba nấc một lúc."
+    ],
+    "script": [
+      {
+        "who": "Bạn",
+        "say": "Nói thật là tôi không biết bơi. Đưa cháu đi học mà tôi đứng cách hồ ba thước."
+      },
+      {
+        "who": "Anh Hoà",
+        "say": "Vậy hả? Tôi cũng mới học năm ngoái. Bốn mươi tuổi, mặc áo phao màu cam."
+      },
+      {
+        "who": "Bạn",
+        "say": "Bốn mươi năm không biết bơi, rồi điều gì làm anh đăng ký?"
+      }
+    ]
+  },
+  "steps": [
+    "Xác định đang ở nấc nào. Đa số cuộc trò chuyện kẹt ở nấc 1.",
+    "Tự bước lên một nấc bằng một mẩu thật và nhỏ, dưới 20 giây.",
+    "Mời: 'Còn bạn thì sao?' Im khoảng ba giây cho họ chọn.",
+    "Họ đưa mẩu cùng cỡ: ở lại nấc đó thêm một lúc. Họ đùa hoặc lảng: lùi một nấc, không hỏi vặn.",
+    "Điều họ kể thì giữ. Giữ được mẩu nhỏ, người ta mới đưa mẩu lớn."
+  ],
+  "twist": [
+    {
+      "when": "Cô chú người Việt lớn tuổi",
+      "do": "Hỏi thẳng cảm xúc thường bị gạt: 'có gì đâu con'. Đi đường vòng qua chuyện xưa: 'Hồi cô mới qua, tháng đầu ở đâu cô?' Nấc 3, nấc 4 sẽ tự tới."
+    },
+    {
+      "when": "Người chỉ quen nói chuyện khi đang làm gì đó",
+      "do": "Đi bộ, lái xe, rửa chén cạnh nhau. Không phải nhìn vào mắt nhau thì câu khó dễ ra hơn."
+    },
+    {
+      "when": "Đồng nghiệp, nhất là sếp",
+      "do": "Dừng ở nấc 3. Nói lý do và bài học thì được, nói về người thứ ba trong công ty thì không."
+    },
+    {
+      "when": "Bạn đang có cảm tình với họ",
+      "do": "Đừng dùng độ sâu làm đường tắt. Gần nhanh trong một tối là cảm giác thật nhưng chưa phải hiểu nhau. Hẹn buổi thứ hai, thứ ba, rồi hãy tin nó."
+    }
+  ],
+  "line": "Mở ra là quà, không phải mồi câu. Bịa chuyện buồn để người ta khai chuyện thật là lấy trộm niềm tin, và chuyện bịa có thói quen gặp lại người biết sự thật.",
+  "evidence": {
+    "strength": "strong",
+    "finding": "Kardas, Kumar và Epley thấy người lạ nói chuyện sâu bớt ngượng và gắn kết hơn họ dự đoán, vì ta đoán thấp mức người kia quan tâm. Aron (1997) thấy 45 phút tự bộc lộ tăng dần tạo cảm giác gần hơn tán gẫu. Một phân tích gộp (1994) thấy người tự bộc lộ thường được thích hơn, và ta cũng thích người mà mình đã kể cho nghe.",
+    "limits": "Phần lớn là người lạ trong phòng thí nghiệm, ít khi phải gặp lại nhau ở văn phòng sáng thứ Hai. Cảm giác gần ngay sau đó không chứng minh tình bạn bền. Tác dụng của tự bộc lộ còn đổi theo loại chuyện và theo người kể. Cái thang bốn nấc là cách tôi dạy, không phải thang đo khoa học.",
+    "sources": [
+      {
+        "title": "Kardas, Kumar & Epley: Overly shallow?",
+        "url": "https://europepmc.org/article/MED/34591541",
+        "year": 2022
+      },
+      {
+        "title": "APA (EurekAlert): Deep conversations with strangers, ví dụ câu hỏi",
+        "url": "https://www.eurekalert.org/news-releases/929731",
+        "year": 2021
+      },
+      {
+        "title": "Aron và cộng sự: The Experimental Generation of Interpersonal Closeness (trang tóm tắt)",
+        "url": "https://stafforini.com/works/aron-1997-experimental-generation-interpersonal/",
+        "year": 1997
+      },
+      {
+        "title": "Collins & Miller: Self-disclosure and liking, a meta-analytic review",
+        "url": "https://europepmc.org/article/MED/7809308",
+        "year": 1994
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "order",
+      "title": "Leo thang cho đúng",
+      "hint": "Tìm câu ai cũng nói được với người lạ trong thang máy. Đó là nấc dưới cùng.",
+      "q": "Năm câu này cùng nói về việc dọn tới California, của cùng một người. Xếp từ nông tới sâu.",
+      "items": [
+        "Mình dọn từ Texas qua đây hồi tháng Ba.",
+        "Mình thấy ở đây người ta thân thiện mà khó thân.",
+        "Mình nghĩ vậy vì gần một năm rồi, chưa ai rủ mình tới nhà.",
+        "Có mấy cuối tuần mình không nói chuyện với ai ngoài cô thu ngân.",
+        "Mình sợ mẹ biết, vì mình là người đã đòi đi cho bằng được."
+      ],
+      "why": "Sự việc, ý kiến, lý do, chuyện thật, rồi tới nỗi sợ nằm dưới chuyện thật. Chú ý câu 3: chữ 'vì' là bản lề, nó biến một nhận xét về California thành một chuyện về bạn. Hai câu cuối chỉ nói khi người kia đã đưa lại mẩu cùng cỡ."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "title": "Bạn mới vừa đưa một mẩu",
+      "hint": "Mẩu đáp lại nên cùng cỡ, và không được cướp sân.",
+      "passage": "Bữa trưa thứ ba với Daniel, làm cùng toà nhà. Anh ấy nói: 'Honestly, I took this job because I was scared, not because I wanted it.' Rồi cười, nhìn xuống đĩa.",
+      "q": "Đáp thế nào để nấc này đứng vững?",
+      "options": [
+        {
+          "t": "I think everyone feels that way. The market was crazy that year, you made a smart call.",
+          "ok": false,
+          "why": "Muốn đỡ anh ấy, nhưng 'everyone' làm chuyện riêng thành chuyện thường, còn 'smart' thì cãi lại điều anh ấy vừa thú nhận."
+        },
+        {
+          "t": "I stayed two extra years somewhere for the same reason. What were you most scared of?",
+          "ok": true,
+          "why": "Một mẩu cùng cỡ, đúng một câu, rồi trả sân lại cho anh ấy bằng câu hỏi bám vào chữ 'scared'."
+        },
+        {
+          "t": "Wow, that's really deep. Have you thought about talking to a career coach?",
+          "ok": false,
+          "why": "Dán nhãn 'deep' làm người ta thấy mình vừa lỡ lời. Rồi chuyển anh ấy qua phòng khác."
+        },
+        {
+          "t": "Man, same. My last boss was awful, let me tell you what he did the week my dad got sick.",
+          "ok": false,
+          "why": "Có đáp lại, nhưng mẩu của bạn to gấp ba. Từ giờ bữa trưa là về sếp cũ của bạn."
+        }
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "dialogue",
+      "title": "Thảo và cái bãi xe B",
+      "hint": "Mỗi lượt chỉ lên một nấc. Họ lảng thì lùi, đừng gõ cửa lần hai.",
+      "scene": "Ăn trưa với Thảo, đồng nghiệp vào làm hai tháng. Hai người mới nói chuyện công việc. Bạn muốn quen thật chứ không chỉ quen mặt.",
+      "them": "Thảo, 36 tuổi, vừa dọn từ San Jose vì đổi việc",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "say": "Dưới này ổn mà. Cũng quen dần rồi.",
+          "options": [
+            {
+              "t": "Tốt quá. Có gì khó cứ hỏi, đừng ngại nha. Hồi mới vô ai cũng vậy hết, tháng thứ ba là quen thôi.",
+              "pts": 1,
+              "react": "Tử tế, và là câu Thảo đã nghe từ năm người. Vẫn đứng ở nấc 1.",
+              "next": "n2b"
+            },
+            {
+              "t": "'Quen dần' hả. Hồi mới vô, tháng đầu mình ăn trưa trong xe vì không biết ngồi với ai.",
+              "pts": 3,
+              "react": "Bạn bước lên trước, một mẩu nhỏ và hơi ngượng. Thảo được phép thôi nói 'ổn'.",
+              "next": "n2a"
+            },
+            {
+              "t": "Dọn nhà một mình khó lắm đó. Mấy buổi tối về nhà không có ai, Thảo có thấy cô đơn không?",
+              "pts": 0,
+              "react": "Lo thật, nhưng bạn đòi cô ấy lên nấc 4 trong khi bạn còn đứng dưới đất. Người ta sẽ nói 'không' theo phản xạ.",
+              "next": "n2b"
+            }
+          ]
+        },
+        "n2a": {
+          "say": "Thiệt hả? Em cũng ăn trong xe suốt tuần đầu. Bãi B, chỗ có cây.",
+          "options": [
+            {
+              "t": "Chỗ cây đó là phòng ăn VIP mà. Tuần này sao, còn thấy muốn ra xe không?",
+              "pts": 3,
+              "react": "Giữ tiếng cười của Thảo và để ngỏ cửa. Cô ấy chọn được: đùa tiếp hay nói thật.",
+              "next": "n3"
+            },
+            {
+              "t": "Tội ghê. Để mai mình tạo group luôn. Mình rủ 5, 6 người ăn trưa chung với Thảo, chịu không?",
+              "pts": 1,
+              "react": "Có lòng, nhưng biến một mẩu tâm sự thành một dự án giải cứu. Thảo sẽ ngại lần sau có nên kể không.",
+              "next": "n3"
+            },
+            {
+              "t": "Vậy hả. Thôi ăn lẹ nha, 1 giờ họp rồi. Mà file báo cáo hôm qua Thảo xem chưa?",
+              "pts": 0,
+              "react": "Bạn thấy hơi gần quá nên chạy về công việc. Thảo sẽ nhớ là mình vừa kể hơi nhiều.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n2b": {
+          "say": "Dạ, em cảm ơn. Cũng... bình thường à.",
+          "options": [
+            {
+              "t": "Nhìn là mình biết có chuyện rồi. Mình không kể ai đâu, Thảo cứ nói thật cho mình nghe được không?",
+              "pts": 0,
+              "react": "Cửa khép mà bạn đẩy. 'Không kể ai đâu' làm câu chuyện nghe nguy hiểm hơn nó vốn có.",
+              "next": "n3"
+            },
+            {
+              "t": "Bình thường của mình hồi đó là ăn trưa trong xe suốt một tháng. Giờ kể ra thấy buồn cười.",
+              "pts": 3,
+              "react": "Bạn không gõ cửa nữa, bạn mở cửa nhà mình. Cô ấy thấy bên trong thì mới muốn vào.",
+              "next": "n3"
+            },
+            {
+              "t": "Vậy tốt rồi. Cuối tuần dưới này cũng có nhiều chỗ đi. Thảo hay đi đâu chơi?",
+              "pts": 2,
+              "react": "Lùi một nấc rất đúng phép. Chỉ thiếu một mẩu của bạn để cô ấy có cái mà vịn.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "say": "Nói thiệt là... tối em hay gọi về nhà mà nói là đang đi ăn với bạn, cho mẹ khỏi lo. Thật ra em ngồi nhà.",
+          "options": [
+            {
+              "t": "Mẹ biết đó, giấu hoài mẹ còn lo hơn. Sao tối nay Thảo không gọi về nói thật cho mẹ yên tâm?",
+              "pts": 0,
+              "react": "Cô ấy vừa đưa bạn chuyện thật đầu tiên và nhận lại một bài công dân. Sẽ không có chuyện thứ hai.",
+              "next": "end"
+            },
+            {
+              "t": "Mình nghe rồi. Mình không biết nói gì cho đúng nữa. Cảm ơn Thảo đã kể.",
+              "pts": 2,
+              "react": "Thật và ấm. Không cần khéo. Có điều cuộc trò chuyện dừng ở đây, Thảo không biết bạn muốn nghe thêm hay đang ngại.",
+              "next": "end"
+            },
+            {
+              "t": "Nói vậy cho mẹ ngủ ngon. Hay tối nay biến câu đó thành thật luôn, mấy anh em trong nhóm đi ăn phở, Thảo đi cùng không?",
+              "pts": 3,
+              "react": "Bạn gọi đúng ý tốt bên trong lời nói dối, rồi đáp bằng một việc làm được, từ chối cũng dễ.",
+              "next": "end"
+            }
+          ]
+        }
+      },
+      "debrief": "Không câu nào ở đây là câu hỏi 'sâu'. Bạn chỉ tự đưa một mẩu đúng cỡ rồi chờ. Độ sâu là thứ người kia tự bước vào khi thấy bạn đã đứng ở đó."
+    },
+    {
+      "id": "e4",
+      "type": "write",
+      "title": "Mẩu 20 giây của bạn",
+      "hint": "Chọn một lần bạn đoán sai, đi lạc, hoặc sợ hụt. Nhỏ thôi, nhưng thật.",
+      "q": "Viết rồi nói to một mẩu tự kể dưới 20 giây (khoảng 40–70 từ), ở nấc 3, về lý do bạn làm nghề hiện nay hoặc dọn tới nơi bạn đang sống. Kết bằng một câu mời người kia lên nấc.",
+      "voice": true,
+      "minWords": 35,
+      "rubric": [
+        {
+          "c": "Có một cảnh cụ thể: nơi chốn, người, hoặc đồ vật",
+          "pts": 3
+        },
+        {
+          "c": "Có chữ 'vì' thật: người nghe hiểu thêm về bạn chứ không về sự việc",
+          "pts": 3
+        },
+        {
+          "c": "Vừa cỡ: người lạ biết cũng không sao, và không ai bị nói xấu",
+          "pts": 2
+        },
+        {
+          "c": "Câu mời để người kia tự chọn độ sâu",
+          "pts": 2
+        }
+      ],
+      "model": "Hồi mười hai tuổi mình đi thông dịch cho ba ở ngân hàng. Có một chữ mình không hiểu, mình gật đại, và ba ký. Không có gì xảy ra hết, mà mình nhớ tới giờ. Chắc mình làm nghề này vì cái gật đó. Còn bạn, chọn nghề này hay là nó chọn bạn?"
+    }
+  ],
+  "cards": [
+    {
+      "id": "c1",
+      "q": "Muốn người kia nói thật hơn, nhưng hỏi thẳng thì họ bảo 'bình thường'. Làm gì?",
+      "a": "Tự bước lên một nấc trước bằng một mẩu nhỏ của mình, rồi im ba giây. Đừng gõ cửa, mở cửa nhà mình."
+    },
+    {
+      "id": "c2",
+      "q": "Làm sao biết một chuyện đã 'vừa cỡ' để kể với người mới quen?",
+      "a": "Nếu mai có người thứ ba biết mà mình vẫn ngủ ngon, và không ai bị hại, thì vừa cỡ."
+    },
+    {
+      "id": "c3",
+      "q": "'Tụi mình khác quan điểm quá, chắc không thân được.' Thí nghiệm 45 phút gợi ý gì?",
+      "a": "Ghép cho hợp quan điểm không làm tăng độ gần đáng kể. Cùng mở ra từ từ và qua lại thì có."
+    }
+  ],
+  "mission": {
+    "do": "Hôm nay, trong một cuộc nói chuyện đang ở nấc sự việc, tự lên một nấc bằng một mẩu 'vì...' của bạn rồi hỏi 'còn bạn?'.",
+    "report": "Bạn đưa mẩu gì? Người kia đáp ở nấc mấy: lên theo, đứng yên, hay lùi?"
+  },
+  "changelog": [
+    {
+      "v": 1,
+      "date": "2026-12-31",
+      "note": "Bản đầu"
+    },
+    {
+      "v": 2,
+      "date": "2026-12-31",
+      "note": "Viết lại câu nhiễu cho dài và hợp lý ngang câu hay, để không đoán được theo độ dài."
+    },
+    {
+      "v": 3,
+      "date": "2026-12-31",
+      "note": "Thêm câu hỏi dở làm nhiễu, để không đoán được theo dấu hỏi."
+    },
+    {
+      "v": 4,
+      "date": "2026-12-31",
+      "note": "Câu dở viết như lời người khéo, để không đoán được theo hình thức."
+    },
+    {
+      "v": 5,
+      "date": "2026-12-31",
+      "note": "Câu dở viết như lời người khéo, để không đoán được theo hình thức."
+    }
+  ]
+}

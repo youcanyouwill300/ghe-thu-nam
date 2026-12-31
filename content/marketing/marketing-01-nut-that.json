@@ -1,0 +1,366 @@
+{
+  "id": "marketing-01-nut-that",
+  "subject": "marketing",
+  "order": 1,
+  "module": "Đọc tiền",
+  "title": "Phễu chỉ kẹt ở một chỗ, và hiếm khi là quảng cáo",
+  "minutes": 15,
+  "version": 5,
+  "verified": "2026-12-31",
+  "hook": "Giả sử một văn phòng chi $6,000 quảng cáo một tháng, thu 480 lead, chốt 21 khách. Cả phòng họp cãi nhau suốt một tiếng về màu nút và ảnh quảng cáo. Không ai nhắc tới con số nằm giữa bảng: 65% lead chưa từng nghe máy.",
+  "outcome": "Sau bài này bạn làm được: nhìn một phễu bất kỳ, chỉ ra khâu đáng sửa trước nhất và nói được sửa nó thì mỗi khách rẻ đi bao nhiêu đô.",
+  "idea": [
+    "Phễu là một **phép nhân**: hiển thị × CTR × CVR × tỷ lệ liên lạc được × tỷ lệ hẹn × tỷ lệ chốt. Hệ quả ít ai để ý: tăng 10% tương đối ở khâu nào thì số khách cũng tăng đúng 10%. Không khâu nào 'quan trọng hơn' trên giấy.",
+    "Vậy nên khâu có **tỷ lệ thấp nhất không phải là nút thắt**. CTR 1.5% trông thảm hại cạnh tỷ lệ chốt 25%, nhưng 1.5% có thể đã gần trần, còn 35% nghe máy thì còn cả một khoảng trời.",
+    "Nút thắt thật là khâu có **dư địa lớn nhất trên mỗi đồng và mỗi tuần bỏ ra**. Hỏi ba câu: khâu này lên được tới đâu là thực tế? Tốn bao nhiêu? Bao lâu thấy kết quả?",
+    "Còn một loại kẹt nữa: **kẹt công suất**. Hai người gọi điện chỉ gọi nổi 200 lead một tháng thì lead thứ 201 là tiền vứt đi, quảng cáo hay cỡ nào cũng vậy."
+  ],
+  "visual": {
+    "type": "funnel",
+    "title": "Một tháng, $6,000: tiền rơi ở đâu?",
+    "rows": [
+      {
+        "label": "Click",
+        "value": 6000
+      },
+      {
+        "label": "Lead",
+        "value": 480
+      },
+      {
+        "label": "Nghe máy",
+        "value": 168
+      },
+      {
+        "label": "Có hẹn",
+        "value": 84
+      },
+      {
+        "label": "Chốt",
+        "value": 21
+      }
+    ],
+    "note": "312 lead đã trả tiền mà chưa ai nói chuyện được. Mỗi lead giá $12.50, tức $3,900 nằm im trong bảng tính."
+  },
+  "example": {
+    "title": "Cùng $6,000, đổi một khâu",
+    "body": [
+      "Giả sử văn phòng trên giữ nguyên quảng cáo, giữ nguyên người chốt, chỉ đổi cách gọi: gọi trong vài phút đầu, thử lại vào giờ khác nhau. Tỷ lệ nghe máy từ 35% lên 60%.",
+      "480 × 60% = 288 người nói chuyện được, 144 hẹn, 36 khách. Mỗi khách từ $286 xuống $167. Không thêm một đồng ads nào.",
+      "Muốn quảng cáo tự làm được điều đó, CTR phải nhảy từ 1.5% lên khoảng 2.6% mà chất lượng lead không giảm. Bạn thấy việc nào dễ hơn?"
+    ]
+  },
+  "steps": [
+    "Viết phễu ra 5–6 dòng, mỗi dòng một con số thật của 30 ngày qua. Thiếu số ở khâu nào thì đó là việc đầu tiên phải làm.",
+    "Tính tỷ lệ chuyển từng khâu và chi phí cho mỗi đơn vị ở khâu đó.",
+    "Cạnh mỗi tỷ lệ, ghi mức thực tế đạt được: tháng tốt nhất của chính bạn, đừng lấy benchmark trên mạng.",
+    "Tính: nếu khâu này lên mức đó thì thêm bao nhiêu khách, tốn bao nhiêu tiền và mấy tuần.",
+    "Chọn MỘT khâu. Sửa, chờ đủ số liệu, rồi vẽ lại phễu. Nút thắt sẽ dời đi chỗ khác, đó là dấu hiệu bạn sửa đúng."
+  ],
+  "twist": [
+    {
+      "when": "Sếp chỉ nhìn CPL",
+      "do": "Đừng cãi về CPL. Đưa thêm một cột ngay cạnh: chi phí mỗi khách chốt. Người thích số sẽ tự thấy lead rẻ mà không nghe máy thì đắt."
+    },
+    {
+      "when": "Sales nói 'lead dở'",
+      "do": "Lấy 20 lead 'dở' gần nhất, xem giờ điền form và giờ gọi đầu tiên. Nếu cách nhau nửa ngày thì chưa kết luận được là lead dở."
+    },
+    {
+      "when": "Phễu nhỏ, mỗi tháng vài khách",
+      "do": "Tỷ lệ chốt 2/9 hay 3/9 chỉ là may rủi. Chẩn đoán ở khâu còn nhiều số (click, lead, nghe máy), đừng ở khâu cuối."
+    },
+    {
+      "when": "Khách Việt lớn tuổi tại Mỹ",
+      "do": "Số lạ gọi tới là không bắt máy. Nhắn một tin tiếng Việt báo tên và lý do gọi trước (với người đã đồng ý nhận tin) có thể mở khâu này nhanh hơn đổi quảng cáo."
+    }
+  ],
+  "line": "Đẹp số bằng cách định nghĩa lại khâu là tự lừa mình: đổi 'lead' thành ai cũng tính, đổi 'liên lạc được' thành đã để lại voicemail. Khách hàng hoặc sếp phát hiện một lần là mọi báo cáo sau đều bị nghi.",
+  "evidence": {
+    "strength": "moderate",
+    "finding": "Nghiên cứu InsideSales/MIT 2007 trên hơn 15,000 lead của 6 công ty thấy odds liên lạc được giảm hơn 10 lần ngay trong giờ đầu. Tài liệu của Meta về chẩn đoán quảng cáo cũng khuyên kéo hạng thấp lên trung bình thay vì đẩy trung bình lên trên trung bình.",
+    "limits": "Nghiên cứu 2007 do một công ty bán phần mềm gọi lead đồng thực hiện, là dữ liệu quan sát chứ không phải thí nghiệm, và 'odds' không phải là tỷ lệ phần trăm. Cách tính nút thắt trong bài là suy luận toán học của phễu nhân, không phải kết quả của hai nguồn này.",
+    "sources": [
+      {
+        "title": "InsideSales.com/MIT Lead Response Management Study (bản tóm tắt)",
+        "url": "https://www.mortech.com/hs-fs/hub/25649/file-13535879-pdf/docs/mit_study.pdf",
+        "year": 2007
+      },
+      {
+        "title": "Meta Business Help: How to use ad relevance diagnostics",
+        "url": "https://www.facebook.com/business/help/436113280262012",
+        "year": 2026
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "e4",
+      "type": "dialogue",
+      "title": "'Cho anh thêm lead là xong'",
+      "hint": "Đừng nói 'không'. Hãy để con số nằm giữa bảng nói thay bạn.",
+      "scene": "Giả sử bạn chạy ads cho một văn phòng bảo hiểm. Phễu tháng này: 480 lead, 168 nghe máy, 21 khách. Chủ văn phòng muốn tăng ngân sách từ $6,000 lên $9,000.",
+      "them": "Anh Khang, chủ văn phòng bảo hiểm",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "say": "Tháng này 21 khách, ít quá. Em tăng lên $9,000 cho anh, cần nhiều lead hơn.",
+          "options": [
+            {
+              "t": "Dạ được. $6,000 lên $9,000 thì 480 lead thành khoảng 720. Em tăng ngay hôm nay, anh duyệt cho em nha?",
+              "pts": 0,
+              "react": "Bạn vừa nhận trách nhiệm cho một kết quả không nằm trong tay mình. Cuối tháng, 300 lead không ai gọi sẽ là lỗi của bạn.",
+              "next": "n2b"
+            },
+            {
+              "t": "Anh ơi, 480 lead tháng này, bên mình nói chuyện được với bao nhiêu người?",
+              "pts": 3,
+              "react": "Một câu hỏi, và người trả lời sẽ tự chỉ vào chỗ kẹt. Không ai cãi với con số do chính mình nói ra.",
+              "next": "n2a"
+            },
+            {
+              "t": "480 lead đâu có thiếu anh. Sales bên anh mới nói chuyện được với 168 người. Sao họ gọi chậm dữ vậy anh?",
+              "pts": 1,
+              "react": "Có thể đúng, nhưng giờ cuộc họp thành chuyện ai có lỗi. Anh sẽ bênh người của anh.",
+              "next": "n2b"
+            }
+          ]
+        },
+        "n2a": {
+          "say": "Chắc cũng... hơn trăm rưỡi. Mấy người kia có bắt máy đâu, lead dỏm mà.",
+          "options": [
+            {
+              "t": "Dạ, vậy là hơn 300 người mình trả tiền mà chưa nói chuyện. Anh với em mở thử 20 người, xem giờ điền với giờ gọi nha.",
+              "pts": 3,
+              "react": "Bạn biến 'lead dỏm' thành một phép kiểm tra 10 phút. Kết quả nào cũng có ích cho cả hai.",
+              "next": "n3"
+            },
+            {
+              "t": "Lead không dỏm đâu anh. Em lọc kỹ lắm, tuần nào em cũng ngồi rà lại từng nhóm đối tượng. Anh cứ tin em, chất lượng lead để em lo.",
+              "pts": 0,
+              "react": "Bạn cãi bằng lời hứa. Anh không có lý do gì để tin.",
+              "next": "n3"
+            },
+            {
+              "t": "35% là thấp so với ngành đó anh. Mấy văn phòng khác họ liên lạc được nhiều hơn mình hẳn.",
+              "pts": 1,
+              "react": "Ý đúng, nhưng 'so với ngành' là con số anh không kiểm được và bạn cũng khó dẫn nguồn. Dùng số của chính anh mạnh hơn.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n2b": {
+          "say": "Nói chung anh cần thêm khách. Em làm marketing thì em lo phần đó.",
+          "options": [
+            {
+              "t": "Dạ em lo. Thêm 15 khách có hai đường: hơn $4,000 ads, hoặc gọi được thêm 120 người trong số lead đang có. Anh muốn thử đường nào trước?",
+              "pts": 3,
+              "react": "Cứu thế tốt. Bạn nói bằng thứ anh quan tâm (khách), và đặt hai cái giá cạnh nhau.",
+              "next": "n3"
+            },
+            {
+              "t": "Vậy anh giao luôn đội sales cho em. Em nắm cả hai đầu, từ lead tới lúc ký. Sau 3 tháng anh chấm em bằng số khách, được không anh?",
+              "pts": 1,
+              "react": "Gan, nhưng bạn đòi quyền trước khi chứng minh. Xin một tuần thử nhỏ sẽ dễ được hơn.",
+              "next": "n3"
+            },
+            {
+              "t": "Dạ, em tối ưu thêm ạ. Em rà lại 3 thứ: nội dung, đối tượng, ngân sách. Tháng sau kết quả sẽ tốt hơn.",
+              "pts": 0,
+              "react": "Câu này không có nghĩa gì. Tháng sau bạn sẽ ngồi lại đúng chỗ này.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "say": "Rồi giờ em muốn anh làm gì?",
+          "options": [
+            {
+              "t": "Anh cho em thêm 2 tuần nghiên cứu. Em gửi anh bản phân tích đủ ba phần: lead, cuộc gọi, khách. Rồi mình ngồi lại sau.",
+              "pts": 0,
+              "react": "Anh vừa mở cửa mà bạn xin về. Đà mất rồi.",
+              "next": "end"
+            },
+            {
+              "t": "Mình đổi cả quy trình sales trước: kịch bản, ca trực, cách chia lead. Chừng 2 tháng là xong. Rồi mình hẵng tính tới ngân sách.",
+              "pts": 1,
+              "react": "Quá to để gật đầu. Người ta từ chối việc lớn, không từ chối việc hai tuần.",
+              "next": "end"
+            },
+            {
+              "t": "Hai tuần: mọi lead mới được gọi trong 5 phút, giữ nguyên $6,000. Nếu nghe máy lên trên 50%, mình tăng ngân sách như anh muốn.",
+              "pts": 3,
+              "react": "Có thời hạn, có ngưỡng, và cuối đường là đúng thứ anh xin lúc đầu.",
+              "next": "end"
+            }
+          ]
+        }
+      },
+      "debrief": "Bạn không thắng bằng cách chứng minh ai sai. Bạn thắng bằng cách để người kia tự đọc con số, rồi đưa ra một thử nghiệm nhỏ có ngưỡng rõ ràng."
+    },
+    {
+      "id": "e1",
+      "type": "calc",
+      "title": "Đọc phễu của một văn phòng vay mua nhà",
+      "hint": "Chia khâu sau cho khâu trước. Với câu cuối, giữ nguyên mọi tỷ lệ khác và chi phí ads.",
+      "q": "Giả sử đây là số 30 ngày của một văn phòng tư vấn vay mua nhà. Tính tỷ lệ nghe máy, chi phí mỗi khách, và chi phí mỗi khách nếu tỷ lệ nghe máy lên 60%.",
+      "data": [
+        [
+          "Chi phí ads",
+          "$4,500"
+        ],
+        [
+          "Click",
+          "3,600"
+        ],
+        [
+          "Lead",
+          "270"
+        ],
+        [
+          "Nghe máy",
+          "108"
+        ],
+        [
+          "Có hẹn",
+          "54"
+        ],
+        [
+          "Chốt",
+          "9"
+        ]
+      ],
+      "fields": [
+        {
+          "label": "Tỷ lệ nghe máy hiện tại",
+          "unit": "%",
+          "answer": 40,
+          "tol": 0.5
+        },
+        {
+          "label": "Chi phí mỗi khách hiện tại",
+          "unit": "$",
+          "answer": 500,
+          "tol": 1
+        },
+        {
+          "label": "Chi phí mỗi khách nếu nghe máy 60%",
+          "unit": "$",
+          "answer": 333.33,
+          "tol": 2
+        }
+      ],
+      "solution": [
+        "Nghe máy: 108 / 270 = 40%.",
+        "Mỗi khách: 4,500 / 9 = $500.",
+        "Nghe máy 60% là gấp 1.5 lần hiện tại, nên khách cũng gấp 1.5: 9 × 1.5 = 13.5.",
+        "4,500 / 13.5 ≈ $333."
+      ],
+      "meaning": "Đường tắt cần nhớ: phễu nhân thì chỉ cần lấy tỷ lệ mới chia tỷ lệ cũ. 60/40 = 1.5, khách tăng 50%, chi phí mỗi khách chia 1.5. Bạn tính được trong đầu ngay giữa cuộc họp."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "title": "Có $800, sửa khâu nào?",
+      "hint": "Với mỗi phương án, tính mức tăng tương đối rồi nhân 9 khách.",
+      "passage": "Vẫn văn phòng vay mua nhà bạn vừa tính. Tháng này có tối đa $800 để cải thiện, ngoài $4,500 tiền ads. Hai nhân viên đã gọi hết giờ làm. Các ước lượng dưới đây lấy từ tháng tốt nhất của chính văn phòng.",
+      "q": "Phương án nào đáng làm trước?",
+      "options": [
+        {
+          "t": "Làm bộ quảng cáo mới, $800, CTR từ 1.2% lên 1.5%",
+          "ok": false,
+          "why": "Tăng 25%, được khoảng 11 khách. Không tệ, nhưng còn đổ thêm lead vào đúng khâu gọi đang quá tải, nên thực tế có thể thấp hơn."
+        },
+        {
+          "t": "Dồn thêm $800 vào ngân sách ads đang chạy, vì kênh này đang có lời",
+          "ok": false,
+          "why": "Thêm khoảng 18% ngân sách, nhiều nhất thêm 18% lead, mà người gọi đã kín giờ. Thêm lead vào một khâu đã quá tải chỉ làm lead nguội nhanh hơn."
+        },
+        {
+          "t": "Khoá luyện chốt $800, tỷ lệ chốt từ 16.7% lên 20%",
+          "ok": false,
+          "why": "Tăng 20%, được khoảng 10.8 khách. Khâu này lại ít số liệu nhất (9 trên 54), nên rất khó biết khoá học có tác dụng hay không."
+        },
+        {
+          "t": "Thuê người gọi part-time $600, nghe máy từ 40% lên 60%",
+          "ok": true,
+          "why": "Tăng 50%, khoảng 13.5 khách, lại mở luôn chỗ kẹt công suất. Tính cả $600 thì mỗi khách khoảng $378, vẫn rẻ hơn $500."
+        }
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "write",
+      "title": "Phễu thật của bạn",
+      "hint": "Không có số thì ghi 'chưa đo'. Đó cũng là một câu trả lời có giá trị.",
+      "q": "Chọn một thứ bạn đang bán hoặc đang chạy (dịch vụ, kênh nội dung, xin việc cũng được). Viết phễu 4–6 khâu với số thật hoặc 'chưa đo', chỉ ra nút thắt, và việc bạn sẽ sửa trong 7 ngày tới kèm con số kỳ vọng.",
+      "minWords": 50,
+      "rubric": [
+        {
+          "c": "Phễu có ít nhất 4 khâu, mỗi khâu có số hoặc ghi rõ chưa đo",
+          "pts": 3
+        },
+        {
+          "c": "Chọn nút thắt dựa trên dư địa, không phải vì tỷ lệ thấp nhất",
+          "pts": 3
+        },
+        {
+          "c": "Việc sửa cụ thể, làm được trong 7 ngày",
+          "pts": 2
+        },
+        {
+          "c": "Có con số kỳ vọng để sau này kiểm",
+          "pts": 2
+        }
+      ],
+      "model": "Kênh tư vấn bảo hiểm của tôi, 30 ngày: 9,000 lượt xem video, 140 người vào trang cá nhân nhắn tin, 60 người được tôi trả lời trong ngày, 18 cuộc gọi, 4 khách. Khâu nhắn tin tới trả lời là 43%, vì tôi chỉ xem tin buổi tối. Dư địa lớn nhất nằm ở đây: trả lời hết thì có thể tới 90%, gần gấp đôi khách mà không cần thêm video. 7 ngày tới: đặt tin trả lời tự động hẹn giờ gọi, và hai khung 15 phút lúc 12 giờ, 5 giờ để trả lời. Kỳ vọng: trên 80% được trả lời trong 4 tiếng."
+    }
+  ],
+  "cards": [
+    {
+      "id": "c1",
+      "q": "CTR 1.2%, chốt 25%. Đồng nghiệp nói phải sửa CTR vì nó thấp nhất. Sai ở đâu?",
+      "a": "Phễu là phép nhân, thấp nhất không có nghĩa là kẹt. Hỏi khâu nào còn dư địa tương đối lớn nhất trên mỗi đồng và mỗi tuần."
+    },
+    {
+      "id": "c2",
+      "q": "Tỷ lệ nghe máy từ 30% lên 45%, mọi thứ khác giữ nguyên. Chi phí mỗi khách đổi thế nào?",
+      "a": "45/30 = 1.5. Khách tăng 50%, chi phí mỗi khách chia 1.5, tức giảm khoảng một phần ba."
+    },
+    {
+      "id": "c3",
+      "q": "Khi nào tăng ngân sách ads chắc chắn là phí tiền?",
+      "a": "Khi khâu sau đã kín công suất, ví dụ người gọi không gọi kịp lead đang có."
+    }
+  ],
+  "mission": {
+    "do": "Hôm nay lấy 10 lead (hoặc tin nhắn hỏi mua) gần nhất, ghi giờ họ liên hệ và giờ được trả lời đầu tiên. Tính trung vị.",
+    "report": "Trung vị là bao nhiêu phút? Có người nào im lặng sau khi bạn trả lời muộn không?"
+  },
+  "changelog": [
+    {
+      "v": 1,
+      "date": "2026-12-31",
+      "note": "Bản đầu."
+    },
+    {
+      "date": "2026-12-31",
+      "note": "Đổi nhịp luyện: mở bằng dạng bài khác, bớt bài trùng ý."
+    },
+    {
+      "v": 3,
+      "date": "2026-12-31",
+      "note": "Viết lại câu nhiễu cho dài và hợp lý ngang câu hay, để không đoán được theo độ dài."
+    },
+    {
+      "v": 4,
+      "date": "2026-12-31",
+      "note": "Thêm câu hỏi dở làm nhiễu, để không đoán được theo dấu hỏi."
+    },
+    {
+      "v": 5,
+      "date": "2026-12-31",
+      "note": "Câu dở viết như lời người khá nghề, để không đoán được theo hình thức."
+    }
+  ]
+}

@@ -1,0 +1,376 @@
+{
+ "id": "taxes-02-doc-to-khai",
+ "subject": "taxes",
+ "order": 2,
+ "module": "Bản đồ tiền thuế",
+ "title": "Đọc 1040 và 540 như đọc bản đồ",
+ "minutes": 18,
+ "version": 1,
+ "verified": "2026-12-31",
+ "expires": "2027-12-31",
+ "hook": "Hai đồng nghiệp cùng khoe được refund $1,200. Một người đóng thuế cả năm $6,000, người kia $19,000. Refund không nói gì về việc ai khôn hơn. Con số đáng khoe nằm ở dòng 24a, và gần như không ai nhìn tới nó.",
+ "outcome": "Cầm một tờ Form 1040 năm 2026, bạn đi được từ W-2 tới dòng 37 bằng tay, và chỉ ra chỗ California tính khác.",
+ "idea": [
+  "Tờ 1040 chỉ có một mạch: **tổng thu nhập → AGI → taxable income → tổng thuế → đã đóng bao nhiêu**. Các schedule là những căn phòng phụ, làm xong thì mang một con số về trang chính.",
+  "Năm dòng cần thuộc trên mẫu 2026: **9** (total income), **11a** (AGI), **15** (taxable income), **24a** (total tax), **33** (total payments). Dòng 33 lớn hơn thì có refund ở 34, nhỏ hơn thì nợ ở 37.",
+  "**AGI** là con số quyền lực. Nó quyết định bạn có đủ điều kiện cho nhiều khoản credit và khoản trừ hay không. Vì vậy một đồng trừ **trước** AGI thường đáng giá hơn một đồng trừ sau.",
+  "**California** bắt đầu từ federal AGI rồi cộng trừ những chỗ bang không theo liên bang. HSA phải cộng lại, và QBI deduction không tồn tại ở đây. Khai liên bang đúng mà chép nguyên qua 540 thì vẫn sai."
+ ],
+ "visual": {
+  "type": "flow",
+  "title": "Năm trạm của Form 1040 (mẫu 2026)",
+  "steps": [
+   {
+    "t": "Dòng 9: Total income",
+    "d": "W-2 box 1, lãi, cổ tức, lãi vốn, lợi nhuận Schedule C"
+   },
+   {
+    "t": "Dòng 11a: AGI",
+    "d": "Trừ một nửa SE tax, HSA, traditional IRA, SEP"
+   },
+   {
+    "t": "Dòng 15: Taxable income",
+    "d": "Trừ standard hoặc itemized, Schedule 1-A, QBI"
+   },
+   {
+    "t": "Dòng 24a: Total tax",
+    "d": "Thuế thu nhập trừ credit, cộng SE tax"
+   },
+   {
+    "t": "Dòng 33 so với 24a",
+    "d": "Dư thì 34 (refund), thiếu thì 37 (nợ)"
+   }
+  ],
+  "note": "W-2 box 1 đã trừ sẵn traditional 401(k). Box 5 thì chưa. Lấy nhầm box là khai thừa thu nhập."
+ },
+ "example": {
+  "title": "Tờ khai 2026 của Vy, từ đầu tới cuối",
+  "body": [
+   "Giả sử Vy độc thân. W-2 box 1 $84,000, lãi ngân hàng $600, lãi vốn dài hạn $2,000, làm thêm 1099 lời ròng $10,000. Dòng 9 là $96,600.",
+   "SE tax của $10,000 là $1,413, được trừ một nửa ($706) nên AGI là $95,894. Trừ tiếp standard $16,100 và QBI $1,859, còn taxable $77,935.",
+   "Phần $2,000 lãi vốn dài hạn chịu 15%, phần còn lại theo bậc. Thuế thu nhập $11,718 cộng SE tax $1,413, tổng $13,131. Công ty đã giữ $11,900. Vy nợ **$1,231**, gần đúng bằng phần SE tax mà cô quên để dành."
+  ]
+ },
+ "steps": [
+  "Gom giấy: W-2, 1099-INT, 1099-DIV, 1099-B, 1099-NEC, 1098. Đợi đủ mới bắt đầu.",
+  "Điền thu nhập vào đúng cửa: lương ở 1a, lãi ở 2b, 1099-NEC đi qua Schedule C chứ không vào dòng lương.",
+  "Dừng ở dòng 11a, ghi AGI ra giấy. Năm sau cần nó cho nhiều việc.",
+  "So standard với itemized, lấy số lớn hơn. Làm riêng một lần nữa cho California vì hai bên có thể khác nhau.",
+  "Ghi lại dòng 24a. Mỗi năm so dòng này với năm trước, đừng so refund.",
+  "Trên 540: bắt đầu từ federal AGI, cộng lại HSA, bỏ QBI, dùng standard của California."
+ ],
+ "twist": [
+  {
+   "when": "Chỉ có W-2 và lãi ngân hàng",
+   "do": "Bạn đi thẳng 1a, 2b, 9, 11a, 12e, 15, 16, 25a. Mười lăm phút là xong, không cần trả tiền cho gói phần mềm cao cấp."
+  },
+  {
+   "when": "Có cổ phiếu công ty (RSU)",
+   "do": "Lương từ RSU đã nằm trong W-2 box 1. Kiểm cost basis trên 1099-B, nếu ghi $0 hoặc quá thấp mà không sửa ở Form 8949 thì bị đánh thuế hai lần trên cùng số tiền."
+  },
+  {
+   "when": "Vợ chồng khai chung",
+   "do": "Standard 2026 là $32,200 liên bang và $11,800 California. Mọi con số khác vẫn chạy cùng một mạch."
+  }
+ ],
+ "line": "Tự khai ổn khi bạn hiểu từng con số mình ký tên. Nên thuê CPA hoặc EA khi có công ty riêng, nhà cho thuê, chuyển bang giữa năm, tài sản nước ngoài, hoặc nhiều năm chưa khai.",
+ "evidence": {
+  "strength": "strong",
+  "finding": "Số dòng lấy từ Form 1040 năm 2026 của IRS. FTB ghi California không công nhận HSA và không theo khoản trừ QBI của liên bang.",
+  "limits": "Tới 31/12/2026 FTB chưa đăng Form 540 cho năm 2026, nên số dòng 540 trong bài theo mẫu 2025. Thuế tính bằng công thức nên có thể lệch vài đô so với Tax Table.",
+  "sources": [
+   {
+    "title": "IRS: 2026 Form 1040",
+    "url": "https://www.irs.gov/pub/irs-pdf/f1040.pdf",
+    "year": 2026
+   },
+   {
+    "title": "IRS Topic 554: Self-employment tax",
+    "url": "https://www.irs.gov/taxtopics/tc554",
+    "year": 2026
+   },
+   {
+    "title": "IRS Rev. Proc. 2025-32: các con số năm thuế 2026",
+    "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+    "year": 2025
+   },
+   {
+    "title": "FTB: 2025 Form 540 (mẫu 2026 chưa đăng)",
+    "url": "https://www.ftb.ca.gov/forms/2025/2025-540.pdf",
+    "year": 2025
+   },
+   {
+    "title": "FTB: 2025 Instructions for Schedule CA (540)",
+    "url": "https://www.ftb.ca.gov/forms/2025/2025-540-ca-instructions.html",
+    "year": 2025
+   },
+   {
+    "title": "FTB: Summary of Federal Income Tax Changes (chỗ CA không theo liên bang)",
+    "url": "https://www.ftb.ca.gov/about-ftb/data-reports-plans/summary-of-federal-income-tax-changes/index.html",
+    "year": 2026
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "id": "e1",
+   "type": "order",
+   "title": "Xếp lại mạch 1040",
+   "hint": "Trừ trước AGI, rồi mới trừ sau AGI, credit tới sau thuế.",
+   "q": "Kéo các bước vào đúng thứ tự chảy của tờ 1040 năm 2026.",
+   "items": [
+    "Cộng mọi thu nhập ra dòng 9",
+    "Trừ adjustments (HSA, nửa SE tax) để ra AGI dòng 11a",
+    "Trừ standard deduction và QBI để ra dòng 15",
+    "Tra bậc thuế để ra thuế ở dòng 16",
+    "Trừ credit, cộng SE tax để ra total tax dòng 24a",
+    "So với tiền đã đóng ở dòng 33"
+   ],
+   "why": "Vị trí quyết định giá trị. Khoản trừ trước AGI kéo cả AGI xuống, nên mở được những khoản có trần thu nhập. Credit đến sau khi tính thuế nên trừ thẳng từng đô."
+  },
+  {
+   "id": "e2",
+   "type": "calc",
+   "title": "Tự khai tờ 1040 của Vy",
+   "hint": "Làm SE tax trước, vì một nửa của nó phải trừ để ra AGI.",
+   "q": "Dùng dữ kiện của Vy, năm thuế 2026, độc thân. Làm tròn tới đô.",
+   "data": [
+    [
+     "W-2 box 1",
+     "$84,000"
+    ],
+    [
+     "Lãi ngân hàng",
+     "$600"
+    ],
+    [
+     "Lãi vốn dài hạn (chịu 15%)",
+     "$2,000"
+    ],
+    [
+     "Lời ròng Schedule C",
+     "$10,000"
+    ],
+    [
+     "SE tax",
+     "lời ròng × 92.35% × 15.3%"
+    ],
+    [
+     "QBI deduction",
+     "20% × (lời ròng − nửa SE tax)"
+    ],
+    [
+     "Standard deduction",
+     "$16,100"
+    ],
+    [
+     "Thuế trên $50,400",
+     "$5,800 + 22% phần vượt"
+    ],
+    [
+     "Federal withholding",
+     "$11,900"
+    ]
+   ],
+   "fields": [
+    {
+     "label": "Dòng 9: Total income",
+     "unit": "$",
+     "answer": 96600,
+     "tol": 1
+    },
+    {
+     "label": "SE tax",
+     "unit": "$",
+     "answer": 1413,
+     "tol": 2
+    },
+    {
+     "label": "Dòng 11a: AGI",
+     "unit": "$",
+     "answer": 95894,
+     "tol": 3
+    },
+    {
+     "label": "Dòng 15: Taxable income",
+     "unit": "$",
+     "answer": 77935,
+     "tol": 6
+    },
+    {
+     "label": "Dòng 24a: Total tax",
+     "unit": "$",
+     "answer": 13131,
+     "tol": 15
+    },
+    {
+     "label": "Dòng 37: Còn nợ",
+     "unit": "$",
+     "answer": 1231,
+     "tol": 15
+    }
+   ],
+   "solution": [
+    "84,000 + 600 + 2,000 + 10,000 = $96,600.",
+    "SE tax: 10,000 × 0.9235 × 0.153 ≈ $1,413, một nửa là $706.",
+    "AGI: 96,600 − 706 = $95,894.",
+    "QBI: 20% × (10,000 − 706) ≈ $1,859. Taxable: 95,894 − 16,100 − 1,859 = $77,935.",
+    "Phần thường: 77,935 − 2,000 = 75,935, thuế 5,800 + 22% × 25,535 = $11,418. Lãi vốn: 2,000 × 15% = $300. Cộng SE tax 1,413 ra $13,131.",
+    "13,131 − 11,900 = $1,231."
+   ],
+   "meaning": "Khoản nợ không phải vì Vy khai sai. 1099 không có ai giữ thuế giùm. Bài 3 chỉ cách chỉnh W-4 để chỗ này về gần 0."
+  },
+  {
+   "id": "e3",
+   "type": "calc",
+   "title": "Đưa tờ khai của Vy sang California",
+   "hint": "California không có QBI. Federal AGI là điểm xuất phát.",
+   "q": "Cùng dữ kiện: federal AGI $95,894. Thêm một chi tiết: công ty của Vy đã góp $1,000 vào HSA cho cô, khoản này liên bang không tính vào lương nhưng California có tính. Năm thuế 2026.",
+   "data": [
+    [
+     "Federal AGI",
+     "$95,894"
+    ],
+    [
+     "HSA công ty góp (cộng lại)",
+     "$1,000"
+    ],
+    [
+     "CA standard deduction",
+     "$5,900"
+    ],
+    [
+     "CA: trên $75,197",
+     "$3,310.88 + 9.3% phần vượt"
+    ],
+    [
+     "Exemption credit",
+     "$158"
+    ]
+   ],
+   "fields": [
+    {
+     "label": "California AGI",
+     "unit": "$",
+     "answer": 96894,
+     "tol": 2
+    },
+    {
+     "label": "CA taxable income",
+     "unit": "$",
+     "answer": 90994,
+     "tol": 3
+    },
+    {
+     "label": "Thuế CA sau exemption credit",
+     "unit": "$",
+     "answer": 4622,
+     "tol": 15
+    }
+   ],
+   "solution": [
+    "95,894 + 1,000 = $96,894.",
+    "96,894 − 5,900 = $90,994. Không trừ QBI.",
+    "3,310.88 + 9.3% × (90,994 − 75,197) = 3,310.88 + 1,469.12 = $4,780. Trừ 158 còn $4,622."
+   ],
+   "meaning": "HSA làm Vy tốn thêm $93 ở California. Phần mềm chỉ cộng đúng nếu W-2 của bạn có code W ở box 12 và bạn nhập nó."
+  },
+  {
+   "id": "e4",
+   "type": "spot",
+   "title": "Tìm 3 lỗi trong tờ khai của Lan",
+   "hint": "So từng dòng với giấy tờ ngay phía trên nó.",
+   "q": "Đây là ghi chú khai thuế 2026 của Lan, độc thân. Bấm vào 3 chỗ sai.",
+   "parts": [
+    {
+     "t": "Giấy tờ: W-2 box 1 $71,000, box 5 $77,000. Lan góp $6,000 vào traditional 401(k). Ngân hàng trả lãi $240. Làm 1099 lời ròng $8,000. Góp $3,000 tiền túi vào HSA. "
+    },
+    {
+     "t": "Dòng 1a ghi $77,000. ",
+     "hit": true,
+     "why": "Box 1 mới là lương chịu thuế thu nhập: $71,000. Box 5 là lương tính Medicare, chưa trừ 401(k). Ghi $77,000 là tự đóng thuế thêm cho $6,000."
+    },
+    {
+     "t": "Dòng 2b ghi lãi $240. "
+    },
+    {
+     "t": "Lời ròng $8,000 đi qua Schedule C rồi vào Schedule 1. "
+    },
+    {
+     "t": "Schedule SE để trống vì công ty đã trừ FICA rồi. ",
+     "hit": true,
+     "why": "FICA ở công ty chỉ phủ phần lương. Lợi nhuận 1099 từ $400 trở lên phải tính SE tax riêng."
+    },
+    {
+     "t": "HSA $3,000 trừ ở Schedule 1 liên bang. "
+    },
+    {
+     "t": "Qua Form 540, giữ nguyên khoản trừ HSA $3,000. ",
+     "hit": true,
+     "why": "California không công nhận HSA. Phải cộng $3,000 trở lại ở Schedule CA."
+    },
+    {
+     "t": "540 dùng standard deduction $5,900."
+    }
+   ],
+   "why": "Hai lỗi làm Lan đóng thiếu, một lỗi làm cô đóng thừa. IRS và FTB sẽ gửi thư cho loại đầu. Loại thứ hai thì thường phải tự bạn phát hiện."
+  },
+  {
+   "id": "e5",
+   "type": "choice",
+   "title": "Ai đang làm tốt hơn?",
+   "hint": "Refund = đã đóng trừ đi phải đóng.",
+   "q": "Hai người cùng lương $90,000, cùng độc thân. Ai có tình hình thuế tốt hơn trong năm 2026?",
+   "options": [
+    {
+     "t": "Bảo: refund $4,000, dòng 24a là $10,970",
+     "ok": false,
+     "why": "Refund lớn vì công ty giữ dư. Thuế thật của Bảo cao nhất trong bốn người."
+    },
+    {
+     "t": "Hà: nợ $300, dòng 24a là $8,200",
+     "ok": true,
+     "why": "Hà đóng ít thuế thật nhất, và giữ tiền của mình suốt năm. Nợ $300 khi khai là gần như hoàn hảo."
+    },
+    {
+     "t": "Khoa: refund $900, dòng 24a là $9,400",
+     "ok": false,
+     "why": "Tốt hơn Bảo, nhưng vẫn đóng nhiều hơn Hà $1,200."
+    },
+    {
+     "t": "Tú: refund $0, dòng 24a là $10,100",
+     "ok": false,
+     "why": "Canh withholding rất chuẩn, nhưng đó là thời điểm trả tiền. Tổng thuế vẫn cao hơn Hà $1,900."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "c1",
+   "q": "W-2 có box 1 là $71,000, box 5 là $77,000. Dòng 1a ghi số nào, vì sao lệch?",
+   "a": "$71,000. Box 5 chưa trừ khoản traditional 401(k), nên cao hơn."
+  },
+  {
+   "id": "c2",
+   "q": "Muốn biết năm nay mình tối ưu thuế tốt hơn năm ngoái không thì nhìn dòng nào?",
+   "a": "Dòng 24a (total tax), so với thu nhập. Refund chỉ cho biết đã đóng dư bao nhiêu."
+  },
+  {
+   "id": "c3",
+   "q": "Chép nguyên tờ liên bang qua Form 540 thì hai chỗ nào dễ sai?",
+   "a": "HSA phải cộng lại, và QBI deduction không có ở California."
+  }
+ ],
+ "mission": {
+  "do": "Lấy tờ khai gần nhất. Tìm total income, AGI, taxable income, total tax, total payments. Viết năm số ra một mảnh giấy.",
+  "report": "Total tax chia total income ra bao nhiêu phần trăm? Có dòng nào bạn không giải thích được không?"
+ },
+ "changelog": [
+  {
+   "v": 1,
+   "date": "2026-12-31",
+   "note": "Bản đầu"
+  }
+ ]
+}

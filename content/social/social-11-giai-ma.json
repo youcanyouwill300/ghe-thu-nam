@@ -1,0 +1,447 @@
+{
+  "id": "social-11-giai-ma",
+  "subject": "social",
+  "order": 11,
+  "module": "Giáp và giọng",
+  "title": "Giải mã thao túng: nút nào đang bị bấm?",
+  "minutes": 16,
+  "version": 6,
+  "verified": "2026-12-31",
+  "hook": "Chiêu 'xin nhỏ trước, xin lớn sau' có trong hầu hết sách tâm lý thuyết phục. Năm 2013, người ta làm lại đúng thí nghiệm gốc ở Ba Lan và Ukraine: không còn hiệu ứng đáng kể. Trong khi đó, lời khen lấy lòng vẫn để lại thiện cảm, kể cả khi người nghe biết rõ nó có mục đích.",
+  "outcome": "Sau bài này bạn làm được: nhận ra nút tâm lý nào đang bị bấm trong một lời đề nghị, và mua cho mình 24 giờ bằng một câu không làm ai mất mặt.",
+  "idea": [
+    "Mọi chiêu ảnh hưởng đều bấm vào một phản xạ tốt của bạn: biết ơn, giữ lời, thương người, muốn được quý. Người bị thao túng không ngốc. Họ thường là người **tử tế có phản xạ nhanh**.",
+    "Năm nút hay gặp. **Nợ ơn**: cho trước rồi đòi. **Leo thang**: xin nhỏ rồi lớn, hoặc xin thật lớn rồi 'nhường' xuống. **Khen**: rót cho bạn vui rồi mới hỏi. **Dồn dập**: thân thật nhanh, hứa thật lớn, kéo bạn khỏi người thân. **Tội lỗi và gấp**: 'chỉ có em giúp được, tối nay thôi'.",
+    "Ranh giới giữa ảnh hưởng và thao túng là một câu hỏi: **nếu người kia biết hết điều mình đang làm, họ còn vui vẻ đồng ý không?** Bạn tặng khách một bản phân tích và nói rõ là miễn phí để họ thử: ảnh hưởng. Bạn tặng rồi tuần sau nhắc 'em đã giúp anh rồi mà': thao túng.",
+    "Cách đỡ không cần thông minh hơn họ. Cần **chậm hơn** họ. Chiêu nào cũng yếu đi khi có ba thứ: thời gian, giấy trắng mực đen, và một người thứ ba biết chuyện."
+  ],
+  "visual": {
+    "type": "table",
+    "title": "Bảng tra nhanh",
+    "head": [
+      "Chiêu",
+      "Nút bị bấm",
+      "Độ chắc",
+      "Câu đỡ"
+    ],
+    "rows": [
+      [
+        "Xin nhỏ rồi lớn",
+        "Muốn nhất quán",
+        "Yếu, lặp lại không đều",
+        "'Chuyện này là chuyện mới, để mình tính riêng.'"
+      ],
+      [
+        "Xin lớn rồi 'nhường'",
+        "Có qua có lại",
+        "Đã lặp lại được (2021)",
+        "'Nếu anh hỏi thẳng mức này từ đầu, em trả lời sao?'"
+      ],
+      [
+        "Khen lấy lòng",
+        "Muốn được quý",
+        "Vài nghiên cứu",
+        "'Cảm ơn. Rồi mình bàn con số.'"
+      ],
+      [
+        "Dồn dập",
+        "Muốn được chọn",
+        "Ít nghiên cứu, nhiều cảnh báo",
+        "'Mình thích đi chậm. Tháng sau nói tiếp.'"
+      ]
+    ],
+    "note": "Biết tên chiêu không miễn nhiễm. Biết tên chiêu giúp bạn nhớ dừng lại."
+  },
+  "example": {
+    "title": "Bữa ăn 'không có gì đâu'",
+    "body": [
+      "Giả sử Lâm, bạn học cũ mười năm không gặp, mời bạn ăn tối nhà hàng sang, giành trả tiền, khen bạn 'hồi đó đã khác người ta'. Tráng miệng ra thì có thêm một tờ giấy: cơ hội góp vốn, chỉ còn hai suất, tối nay chốt.",
+      "Đếm nút: nợ ơn (bữa ăn), khen, khan hiếm, gấp. Bốn nút trong chín mươi phút. Lâm có thể vẫn là người tốt đang bị áp chỉ tiêu. Cách đỡ thì giống nhau."
+    ],
+    "script": [
+      {
+        "who": "Lâm",
+        "say": "Tôi nghĩ tới bạn đầu tiên đó. Hai suất thôi, sáng mai là người khác lấy."
+      },
+      {
+        "who": "Bạn",
+        "say": "Cảm ơn Lâm nghĩ tới tôi. Tiền bạc thì tôi có lệ: không quyết trong ngày, và người nhà tôi phải đọc giấy trước."
+      },
+      {
+        "who": "Lâm",
+        "say": "Bạn không tin tôi hả?"
+      },
+      {
+        "who": "Bạn",
+        "say": "Tin Lâm nên tôi mới nói thật cái lệ của tôi. Gửi tôi bản đầy đủ đi. Nếu mai hết suất thì coi như tôi không có duyên."
+      }
+    ]
+  },
+  "steps": [
+    "Thấy người mình nóng lên, vui quá hoặc áy náy quá: đó là chuông. Dừng tay.",
+    "Hỏi thầm: nút nào? Nợ ơn, leo thang, khen, dồn dập, hay tội lỗi và gấp?",
+    "Tách quà ra khỏi lời xin: 'Nếu không có bữa ăn này, mình có đồng ý không?'",
+    "Dùng lệ thay cho lý do: 'Mình có lệ không quyết chuyện tiền trong ngày.' Lý do thì cãi được, lệ thì không.",
+    "Kể cho một người thứ ba nghe bằng giọng bình thường. Nghe chính mình kể thường đủ tỉnh."
+  ],
+  "twist": [
+    {
+      "when": "Người bấm nút là cha mẹ, họ hàng",
+      "do": "Tội lỗi là nút của tình thương, đừng gọi nó là thao túng trước mặt họ. Giữ tình, giữ giới hạn: 'Con thương mẹ, và con không cho cậu mượn thêm. Hai chuyện đó đều thật.'"
+    },
+    {
+      "when": "Người mới quen thân quá nhanh",
+      "do": "Có người chỉ đơn giản là hào hứng. Thử bằng một chữ 'chậm': người thật lòng hơi tiếc rồi chờ, người có mục đích sẽ giận, dỗi hoặc tăng ga."
+    },
+    {
+      "when": "Quen trên mạng, chưa gặp, nói tới đầu tư",
+      "do": "FTC khuyên: không gửi tiền hay quà cho người yêu trên mạng mà bạn chưa gặp. Giữ lệ đó cả khi mọi câu họ nói đều nghe hợp lý. Dấu hiệu thì bạn tự tìm ở bài luyện cuối."
+    },
+    {
+      "when": "Bạn là người đang bán hoặc đang xin",
+      "do": "Dùng những nút này một cách công khai: cho trước mà không đòi, nói thật hạn chót thật, khen điều có thật. Rồi thêm câu 'anh từ chối cũng không sao', và để họ từ chối thật."
+    }
+  ],
+  "line": "Tạo hạn chót giả, bịa người mua khác, dùng bí mật của người ta để ép: đó là lúc bạn đổi một chữ ký lấy tên tuổi mình. Với khách tài chính, lừa dối kiểu này còn có thể thành vi phạm pháp luật.",
+  "evidence": {
+    "strength": "moderate",
+    "finding": "Làm lại trực tiếp thí nghiệm 'chân trong cửa' ở Ba Lan và Ukraine: năm 2003 chỉ có tác dụng ở Ukraine, năm 2013 không đáng kể ở cả hai nước. Chiêu xin lớn rồi hạ xuống thì được lặp lại thành công (2021). Chan và Sengupta (2010) thấy lời khen lộ rõ mục đích vẫn để lại thiện cảm ngầm.",
+    "limits": "'Chân trong cửa' không phải giả: nhiều tổng quan vẫn thấy hiệu ứng, nhưng nhỏ và thất thường. Nghiên cứu khen lấy lòng làm trong bối cảnh quảng cáo cửa hàng. 'Love bombing' mới có ít dữ liệu, chủ yếu một khảo sát 484 sinh viên, và khảo sát thì không chứng minh nhân quả. Năm nút là cách tôi gom cho dễ nhớ.",
+    "sources": [
+      {
+        "title": "Foot-in-the-Door 40 and 50 Years Later: replication in Poland and Ukraine",
+        "url": "https://europepmc.org/article/MED/31475878",
+        "year": 2020
+      },
+      {
+        "title": "A direct replication of the door-in-the-face technique",
+        "url": "https://europepmc.org/article/MED/33030935",
+        "year": 2021
+      },
+      {
+        "title": "AMA: Even Phony Flattery Helps Close Deals (Chan & Sengupta 2010)",
+        "url": "https://www.ama.org/research-insights/research-insight-even-phony-flattery-helps-close-deals/",
+        "year": 2010
+      },
+      {
+        "title": "Love-Bombing: A Narcissistic Approach to Relationship Formation",
+        "url": "https://scholarworks.uark.edu/discoverymag/vol18/iss1/14/",
+        "year": 2017
+      },
+      {
+        "title": "FTC: What To Know About Romance Scams",
+        "url": "https://consumer.ftc.gov/articles/what-know-about-romance-scams",
+        "year": 2026
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "e4",
+      "type": "dialogue",
+      "title": "Sáng hôm sau, Lâm gọi",
+      "hint": "Lâm sẽ đổi nút mỗi khi một nút không ăn. Bạn thì giữ nguyên một câu.",
+      "scene": "Bạn đã xin thời gian ở bữa ăn. 9 giờ sáng Lâm gọi. Bạn chưa đọc xong giấy và đã thấy ba chỗ mơ hồ. Bạn vẫn muốn giữ tình bạn, nếu nó có thật.",
+      "them": "Lâm, bạn học cũ",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "say": "Tôi giữ cho bạn một suất rồi đó. Tôi phải năn nỉ sếp muốn khô cổ luôn.",
+          "options": [
+            {
+              "t": "Trời, làm phiền Lâm quá. Thôi để tôi ráng coi cho kịp trưa nay, chứ để Lâm mang tiếng với sếp thì tôi ngại lắm.",
+              "pts": 0,
+              "react": "Nợ ơn vừa đổi thành hạn chót. Bạn chưa hề xin Lâm giữ suất.",
+              "next": "n2b"
+            },
+            {
+              "t": "Cảm ơn Lâm, mà tôi chưa nhờ giữ. Lâm thả suất đó ra đi, tôi còn đọc giấy.",
+              "pts": 3,
+              "react": "Nhẹ và rõ: trả lại món nợ bạn không vay. Hạn chót của Lâm vừa hết là của bạn.",
+              "next": "n2a"
+            },
+            {
+              "t": "Lâm làm vậy là đang ép tôi đó, tôi không thích kiểu này.",
+              "pts": 1,
+              "react": "Đúng cảm giác, nhưng mở đầu bằng buộc tội thì cuộc gọi sẽ thành chuyện Lâm có phải người xấu không, thay vì chuyện tờ giấy.",
+              "next": "n2b"
+            }
+          ]
+        },
+        "n2a": {
+          "say": "Bạn kỹ quá. Hồi đó bạn gan lắm mà, sao giờ sợ vậy?",
+          "options": [
+            {
+              "t": "Tôi đâu có sợ. Hồi đó sao thì giờ vậy thôi. Rồi, chuyển tiền qua đâu Lâm?",
+              "pts": 0,
+              "react": "Bạn vừa trả một khoản tiền để chứng minh mình không sợ. Đó là giá đắt nhất cho một câu khích.",
+              "next": "n3"
+            },
+            {
+              "t": "Hồi đó tôi một mình. Giờ có gia đình, phải lo nhiều thứ. Lâm thông cảm cho tôi được không?",
+              "pts": 1,
+              "react": "Có lý, nhưng đang xin phép được cẩn thận. Lý do nào cũng mời Lâm tìm cách gỡ lý do đó.",
+              "next": "n3"
+            },
+            {
+              "t": "Ừ, giờ tôi kỹ. Trang 4 không ghi khi nào rút vốn được. Lâm biết không?",
+              "pts": 3,
+              "react": "Nhận luôn chữ 'kỹ', không cãi, rồi đưa về tờ giấy. Câu khích rơi xuống đất.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n2b": {
+          "say": "Trưa nay thôi nha, chứ tôi hết cách. Tôi làm vì bạn chứ tôi được gì đâu.",
+          "options": [
+            {
+              "t": "Tôi biết Lâm lo cho tôi. Mà lệ tôi nói hôm qua vẫn vậy, với ai cũng thế. Đọc xong giấy tôi trả lời.",
+              "pts": 3,
+              "react": "Bạn nhắc lại lệ chứ không đẻ thêm lý do, nên Lâm không có gì mới để gỡ. 'Với ai cũng thế' giúp Lâm không mất mặt.",
+              "next": "n3"
+            },
+            {
+              "t": "Lâm nói thật đi. Tôi vô thì Lâm được bao nhiêu hoa hồng? 5% hay 10%?",
+              "pts": 1,
+              "react": "Câu hỏi hoàn toàn chính đáng, nhưng tung ra lúc này nghe như phản đòn. Hỏi bằng giọng bình thường thì nó thành ba điểm.",
+              "next": "n3"
+            },
+            {
+              "t": "Thôi được. Tôi góp ít thôi, $500 cho Lâm vui, coi như ủng hộ bạn bè. Đọc xong giấy thấy ổn thì tôi góp thêm, chịu không?",
+              "pts": 0,
+              "react": "Góp ít cho vui là bậc đầu của cầu thang. Tháng sau câu mở đầu sẽ là 'bạn vào rồi thì...'.",
+              "next": "n3"
+            }
+          ]
+        },
+        "n3": {
+          "say": "Vậy là bạn không tin tôi. Bao nhiêu năm bạn bè.",
+          "options": [
+            {
+              "t": "Tin chứ. Để tôi hỏi người nhà lại lần nữa. Cuối tuần tôi trả lời Lâm, được không?",
+              "pts": 1,
+              "react": "Đẩy qua người nhà thì Lâm sẽ xin nói chuyện với người nhà. Bạn hoãn được, chưa từ chối được.",
+              "next": "end"
+            },
+            {
+              "t": "Bạn bè gì Lâm. Mười năm có gọi nhau lần nào đâu. Giờ gọi là có chuyện tiền, phải không?",
+              "pts": 0,
+              "react": "Có thể đúng từng chữ, và là cánh cửa đóng sập. Nếu Lâm đang kẹt thật, anh ấy sẽ không bao giờ kể.",
+              "next": "end"
+            },
+            {
+              "t": "Bạn bè với tờ giấy là hai chuyện. Tờ giấy này tôi không vào. Còn Lâm, tuần sau cà phê, tôi mời, không giấy tờ gì hết.",
+              "pts": 3,
+              "react": "Từ chối trọn vẹn, giữ tình trọn vẹn, và lần này không ai nợ ai. Lâm có tới không sẽ trả lời câu hỏi về tình bạn.",
+              "next": "end"
+            }
+          ]
+        }
+      },
+      "debrief": "Lâm bấm bốn nút: nợ ơn, khích tướng, gấp, tội lỗi. Bạn không cần bốn câu hay, bạn cần một lệ và một tờ giấy. Lời mời cà phê cuối cùng là phép thử rẻ nhất: người bạn thật sẽ tới."
+    },
+    {
+      "id": "e1",
+      "type": "sort",
+      "title": "Nút nào đang bị bấm?",
+      "hint": "Hỏi: nếu mình từ chối, cảm giác khó chịu sẽ là gì? Mắc nợ, xấu hổ, hay sợ lỡ?",
+      "q": "Bảy câu bạn có thể nghe tuần này. Xếp theo nút chính.",
+      "buckets": [
+        "Nợ ơn",
+        "Leo thang",
+        "Khen",
+        "Tội lỗi và gấp"
+      ],
+      "items": [
+        {
+          "t": "Hôm bữa em chạy ra sân bay đón anh nửa đêm, em có tính gì đâu...",
+          "b": 0,
+          "why": "'Có tính gì đâu' là câu người ta nói khi đang tính. Món quà vừa đổi thành hoá đơn."
+        },
+        {
+          "t": "Chị cho em vay mười ngàn được không? Không hả... thôi hai ngàn cũng được.",
+          "b": 1,
+          "why": "Xin lớn rồi 'nhường' xuống. Tám ngàn kia chưa bao giờ là của chị để mà nhường."
+        },
+        {
+          "t": "Người có gu như anh nhìn là hiểu liền, em khỏi giải thích nhiều.",
+          "b": 2,
+          "why": "Khen để bạn ngại hỏi. Người có gu thật thì hỏi kỹ hơn, không ít hơn."
+        },
+        {
+          "t": "Cả nhà chỉ còn trông vào con thôi. Tối nay phải có câu trả lời.",
+          "b": 3,
+          "why": "Hai nút cùng lúc: nếu từ chối bạn là người xấu, và bạn không có giờ để nghĩ."
+        },
+        {
+          "t": "Anh ký giùm cái này trước nha, có một chữ ký à. Còn mấy cái kia mai tính.",
+          "b": 1,
+          "why": "Một chữ ký nhỏ mở đường cho 'anh đã ký cái đầu rồi mà'. Xin xem hết bộ giấy trước."
+        },
+        {
+          "t": "Your instincts are so good, honestly you're wasted at that company.",
+          "b": 2,
+          "why": "Dễ chịu, và gieo luôn chút bất mãn. Đợi xem câu tiếp theo có phải là lời mời không."
+        },
+        {
+          "t": "Nếu chị không giúp thì em không biết sống sao nữa, sáng mai là hạn chót.",
+          "b": 3,
+          "why": "Có thể là thật. Vì có thể thật nên càng cần một người thứ ba và một đêm ngủ."
+        }
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "title": "Cú 'nhường' ở buổi gây quỹ",
+      "hint": "So với việc bạn định làm trước khi bước vào, chứ đừng so với con số đầu tiên.",
+      "passage": "Hội phụ huynh xin bạn làm trưởng ban gala, sáu tháng, mỗi tuần mười giờ. Bạn từ chối. Chị trưởng hội cười: 'Vậy thôi, chị chỉ xin em một chuyện nhỏ: lo phần đấu giá, chừng 40 giờ.' Bạn thấy nhẹ người và suýt gật.",
+      "q": "Câu nào xử lý đúng nhất?",
+      "options": [
+        {
+          "t": "Dạ được, phần đấu giá thì em kham nổi. Em từ chối cái kia rồi nên phần này để em lo, chị khỏi tìm thêm ai.",
+          "ok": false,
+          "why": "'Nên' là chữ của cái nút. 40 giờ chỉ trông nhỏ vì đứng cạnh 240 giờ."
+        },
+        {
+          "t": "Em biết chị đang dùng door-in-the-face đó nha. Em không nhận đâu chị.",
+          "ok": false,
+          "why": "Có thể chị chỉ đang thật lòng hạ yêu cầu. Gọi tên chiêu làm chị mất mặt và bạn mất một đồng minh suốt năm học."
+        },
+        {
+          "t": "Dạ thôi chị, dạo này em bận quá. Để năm sau em phụ chị nha.",
+          "ok": false,
+          "why": "Thoát được, nhưng 'bận' thì chị sẽ xin 20 giờ, và 'năm sau' là một lời hứa bạn không định giữ."
+        },
+        {
+          "t": "40 giờ thì em không nhận được. Em lo được một tối thứ Bảy, bốn tiếng, chị xếp em đâu cũng được.",
+          "ok": true,
+          "why": "Bạn quay về con số của mình thay vì trả lời con số của chị. Rõ, có ích, và không để ngỏ cho vòng ba."
+        }
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "write",
+      "title": "Cái lệ của bạn",
+      "hint": "Lệ tốt áp dụng cho mọi người, nên không ai thấy bị nhắm vào.",
+      "q": "Viết rồi nói to hai câu lệ của riêng bạn: một về tiền, một về thời gian. Sau đó viết một câu từ chối một người thân đang dùng nút tội lỗi, giữ cả tình lẫn giới hạn.",
+      "voice": true,
+      "minWords": 40,
+      "rubric": [
+        {
+          "c": "Hai lệ có điều kiện rõ (con số, thời gian, ai phải biết), áp dụng cho mọi người",
+          "pts": 3
+        },
+        {
+          "c": "Không kèm lý do để người ta cãi",
+          "pts": 2
+        },
+        {
+          "c": "Câu từ chối nói cả tình cảm lẫn giới hạn, nối bằng 'và' thay vì 'nhưng'",
+          "pts": 3
+        },
+        {
+          "c": "Đọc lên bình thản, không xin lỗi quá một lần",
+          "pts": 2
+        }
+      ],
+      "model": "Lệ tiền: 'Từ năm trăm đô trở lên thì tôi để qua hai đêm và người nhà tôi phải biết, với ai cũng vậy.' Lệ thời gian: 'Tôi không nhận việc mới ngay trong cuộc gọi, sáng mai tôi trả lời.' Với anh Hai: 'Em thương cháu, và em không đứng tên vay giùm nữa. Thứ Bảy em qua ngồi với anh tính lại sổ, ba tiếng, em mang cà phê.'"
+    },
+    {
+      "id": "e2",
+      "type": "spot",
+      "title": "Tin nhắn của người 'hợp quá'",
+      "hint": "Đừng tìm lời nói dối. Tìm chỗ mà một người bình thường sẽ chờ thêm.",
+      "q": "Bạn trò chuyện chín ngày với Elena, gặp trên một ứng dụng. Tìm 4 chỗ nên làm bạn chậm lại.",
+      "parts": [
+        {
+          "t": "Good morning. How did the client dinner go last night? "
+        },
+        {
+          "t": "I've never felt this understood by anyone, I already told my sister about our future. ",
+          "hit": true,
+          "why": "Chín ngày, chưa gặp, đã có 'our future'. Có thể là hào hứng, có thể là đẩy ga. Cách phân biệt: xin đi chậm rồi xem phản ứng."
+        },
+        {
+          "t": "You mentioned your dad's knee, I hope the scan was fine. "
+        },
+        {
+          "t": "Let's move to WhatsApp, this app is so slow. ",
+          "hit": true,
+          "why": "FTC nêu rời ứng dụng sớm là một dấu hiệu quen thuộc. Người thật cũng có khi muốn vậy, nên nó chỉ là một điểm, chưa phải bản án."
+        },
+        {
+          "t": "I'm reading that book you recommended, chapter two is slow. "
+        },
+        {
+          "t": "I really wanted to video call but my camera broke again on this project overseas. ",
+          "hit": true,
+          "why": "Chữ 'again' đáng giá nhất câu. Luôn có lý do không thấy mặt được là mẫu hình, không phải xui."
+        },
+        {
+          "t": "My uncle taught me a crypto strategy, start with just $500 and I'll walk you through it, I want us both to be secure. ",
+          "hit": true,
+          "why": "Mọi thứ trước đó dẫn về đây. Tình cảm cộng hướng dẫn đầu tư từ người chưa gặp: dừng, đừng gửi, kể cho một người thân, và báo cho ứng dụng."
+        },
+        {
+          "t": "Anyway, eat something real for lunch today."
+        }
+      ],
+      "why": "Để ý những câu bình thường xen giữa: hỏi thăm ba bạn, nhắc cuốn sách. Lừa đảo giỏi không gồm toàn câu lạ. Nó gồm phần lớn câu dễ thương và một câu về tiền. Cái lệ về tiền bạn vừa viết chặn được đúng câu đó, mà không cần chứng minh Elena nói dối."
+    }
+  ],
+  "cards": [
+    {
+      "id": "c1",
+      "q": "Một câu hỏi để biết mình đang ảnh hưởng hay đang thao túng?",
+      "a": "Nếu người kia biết hết điều mình đang làm, họ còn vui vẻ đồng ý không? Không thì là thao túng."
+    },
+    {
+      "id": "c2",
+      "q": "Họ hạ từ $10,000 xuống $2,000 và bạn thấy nhẹ người. Nghĩ gì trước khi gật?",
+      "a": "Nếu $2,000 là con số đầu tiên, mình trả lời sao? Cảm giác nhẹ là do so với con số kia, không phải do $2,000 nhỏ."
+    },
+    {
+      "id": "c3",
+      "q": "Vì sao nói 'mình có lệ' tốt hơn đưa lý do?",
+      "a": "Lý do thì cãi hoặc gỡ được. Lệ áp dụng cho mọi người, nên khó cãi mà cũng không ai thấy bị nghi."
+    }
+  ],
+  "mission": {
+    "do": "Hôm nay để ý một lần có người (quảng cáo cũng tính) bấm nút lên bạn. Gọi thầm tên nút, chờ mười phút rồi mới trả lời.",
+    "report": "Nút nào? Sau mười phút câu trả lời của bạn có khác không?"
+  },
+  "changelog": [
+    {
+      "v": 1,
+      "date": "2026-12-31",
+      "note": "Bản đầu"
+    },
+    {
+      "v": 2,
+      "date": "2026-12-31",
+      "note": "Đổi nhịp luyện: cuộc gọi của Lâm nối ngay sau bữa ăn, và bài kết bằng đoạn chat với Elena. Các dấu hiệu lừa tình cảm chuyển từ phần đọc vào lời giải, để bạn tự tìm trước."
+    },
+    {
+      "v": 3,
+      "date": "2026-12-31",
+      "note": "Lệ mẫu ghi \"từ năm trăm đô trở lên\", để món $500 trong bài bắt lỗi cũng bị chặn."
+    },
+    {
+      "v": 4,
+      "date": "2026-12-31",
+      "note": "Viết lại câu nhiễu cho dài và hợp lý ngang câu hay, để không đoán được theo độ dài."
+    },
+    {
+      "v": 5,
+      "date": "2026-12-31",
+      "note": "Thêm câu hỏi dở làm nhiễu, để không đoán được theo dấu hỏi."
+    },
+    {
+      "v": 6,
+      "date": "2026-12-31",
+      "note": "Câu dở viết như lời người khéo, để không đoán được theo hình thức."
+    }
+  ]
+}

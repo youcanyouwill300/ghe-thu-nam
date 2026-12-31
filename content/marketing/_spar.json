@@ -1,0 +1,170 @@
+[
+ {
+  "id": "marketing-s01",
+  "title": "Khách hàng giận vì kết quả tháng này",
+  "level": 1,
+  "type": "người đang giận",
+  "scene": "Bạn quản lý marketing cho một phòng khám nha khoa. CPL tháng này $24, tháng trước $14. Bạn biết nguyên nhân: mẫu quảng cáo đã chạy 7 tuần, tần suất 4.1. Tỷ lệ khách tới hẹn vẫn tốt. Hợp đồng còn 2 tháng.",
+  "you": "Người phụ trách tài khoản. Mục tiêu: giữ khách, được duyệt ngân sách làm 3 mẫu mới, không hứa điều không chắc.",
+  "them": "Chị Thu, chủ phòng khám",
+  "secret": "Chị giận vì chồng chị hỏi 'tiền quảng cáo đi đâu' trong bữa cơm mà chị không trả lời được. Chị không định huỷ hợp đồng, chỉ cần một lời giải thích chị có thể kể lại. Chị sẵn sàng trả thêm tới $900 cho mẫu mới nếu hiểu vì sao.",
+  "style": "Mở đầu gay gắt, cắt lời khi nghe thuật ngữ. Dịu lại khi người đối diện nhận đúng vấn đề và nói bằng số đơn giản. Cứng lên nếu bị đổ lỗi cho thị trường hoặc thuật toán.",
+  "win": "Chị nhắc lại được nguyên nhân bằng lời của chị, và đồng ý ngân sách mẫu mới kèm ngày kiểm lại.",
+  "rubric": [
+   { "c": "Nhận tình trạng trước khi giải thích, không phòng thủ", "pts": 5 },
+   { "c": "Giải thích nguyên nhân bằng một hai con số dễ kể lại", "pts": 5 },
+   { "c": "Đề xuất cụ thể có chi phí, ngày và ngưỡng đánh giá", "pts": 5 },
+   { "c": "Hỏi ra được điều thật sự làm chị khó chịu", "pts": 5 }
+  ],
+  "open": "Em giải thích cho chị nghe coi. Tháng trước mười bốn đồng một người, tháng này hai mươi bốn. Chị trả tiền cho em để nó đi xuống hả?",
+  "turns": 8,
+  "lessons": ["marketing-04-chan-doan", "marketing-01-nut-that"]
+ },
+ {
+  "id": "marketing-s02",
+  "title": "Chủ công ty muốn gấp đôi ngân sách",
+  "level": 2,
+  "type": "sếp đang hưng phấn",
+  "scene": "Công ty dịch vụ tài chính 15 người. Tháng này $20,000 quảng cáo ra 50 khách. Lần tăng gần nhất từ $15,000 lên $20,000 chỉ thêm 7 khách. Lãi góp mỗi khách $600. Đội gọi điện đã kín giờ.",
+  "you": "Trưởng bộ phận marketing. Mục tiêu: không bị ép tăng gấp đôi, nhưng ra về với một kế hoạch tăng có ngưỡng và ngân sách cho một người gọi.",
+  "them": "Anh Đức, chủ công ty",
+  "secret": "Anh vừa ăn trưa với một đối thủ khoe tiêu $50,000 mỗi tháng và thấy mình chậm chân. Anh có sẵn $15,000 dư và thật ra sợ lỗ hơn là sợ chậm. Anh sẽ đồng ý bước nhỏ nếu thấy được con số cận biên và một ngày quyết định tiếp.",
+  "style": "Tự tin, nói nhanh, hay so với đối thủ. Coi thường chữ 'thận trọng'. Lắng nghe khi thấy phép tính trên phần tăng thêm. Khó chịu nếu bị giảng bài.",
+  "win": "Anh đồng ý mức tăng có giới hạn (dưới $6,000), có mốc chi phí mỗi khách thêm và ngày xem lại.",
+  "rubric": [
+   { "c": "Dùng CAC của phần tăng thêm, không chỉ CAC trung bình", "pts": 6 },
+   { "c": "Đứng cùng phía với mục tiêu tăng trưởng của anh", "pts": 4 },
+   { "c": "Chỉ ra được khâu gọi điện là chỗ kẹt công suất", "pts": 4 },
+   { "c": "Đề nghị một bước có ngưỡng, ngày và đường lui", "pts": 6 }
+  ],
+  "open": "Tháng này đẹp quá. Anh quyết rồi, tháng sau bốn chục ngàn. Đối thủ mình tiêu năm chục kìa em.",
+  "turns": 8,
+  "lessons": ["marketing-03-hoa-von", "marketing-12-nhip-tuan"]
+ },
+ {
+  "id": "marketing-s03",
+  "title": "CMO hỏi tới con số cuối cùng",
+  "level": 3,
+  "type": "người giỏi số, khó tính",
+  "scene": "Bạn trình kế hoạch quý cho CMO của một công ty cho vay. Bạn đề nghị thêm $30,000 cho Meta. Dữ liệu của bạn: Meta ghi công 210 khách ở $143 mỗi khách, CRM chỉ thấy khách tổng tăng 12% kể từ khi bật Meta. Bạn chưa chạy phép thử giữ lại nào.",
+  "you": "Giám đốc growth. Mục tiêu: được duyệt một phần ngân sách, kèm một phép thử để trả lời câu hỏi mà bạn chưa trả lời được.",
+  "them": "Karen Whitfield, CMO",
+  "secret": "Karen từng bị hội đồng quản trị chất vấn vì tin số ghi công của nền tảng. Bà sẽ từ chối bất kỳ ai nói chắc quá mức bằng chứng. Bà sẵn sàng duyệt $12,000 cho một thử nghiệm 6 tuần nếu người trình tự thừa nhận điểm yếu trước khi bà hỏi.",
+  "style": "Nói tiếng Anh, ngắn, hỏi dồn: 'Compared to what?', 'How do you know?'. Tôn trọng câu 'I don't know yet, here is how we'd find out'. Lạnh hẳn khi nghe ROAS mà không có margin.",
+  "win": "Karen duyệt một ngân sách thử nghiệm có nhóm đối chứng, thời hạn và tiêu chí quyết định.",
+  "rubric": [
+   { "c": "Tự nêu giới hạn của số ghi công trước khi bị hỏi", "pts": 6 },
+   { "c": "Phân biệt rõ khách được ghi công và khách thêm", "pts": 5 },
+   { "c": "Đề xuất thiết kế phép thử hợp lý (nhóm giữ lại hoặc theo vùng)", "pts": 5 },
+   { "c": "Trả lời gọn, đúng câu hỏi, không né", "pts": 4 }
+  ],
+  "open": "I've read the deck. $143 per customer on Meta. Before we go further: compared to what?",
+  "turns": 10,
+  "lessons": ["marketing-06-incrementality", "marketing-03-hoa-von"]
+ },
+ {
+  "id": "marketing-s04",
+  "title": "Agency không cho xem tài khoản",
+  "level": 2,
+  "type": "người né tránh",
+  "scene": "Bạn mới nhận quản lý marketing cho một công ty bảo hiểm. Agency gửi báo cáo PDF mỗi tháng, ROAS 9x. Bạn xin quyền xem Ads Manager và được trả lời 'đó là tài sản của agency'. Hợp đồng ghi khách sở hữu dữ liệu nhưng không nói rõ về tài khoản.",
+  "you": "Người quản lý mới phía khách hàng. Mục tiêu: có quyền xem tài khoản trong tuần này và lịch chuyển quyền sở hữu, giữ quan hệ đủ tốt để bàn giao êm.",
+  "them": "Brandon, giám đốc agency",
+  "secret": "Agency chạy tài khoản của nhiều khách chung một chỗ và tính phí 25% trên chi tiêu cộng thêm một khoản không ghi trong báo cáo. Brandon sợ lộ khoản này. Ông không muốn mất khách vì đây là khách lớn thứ hai. Nếu được cho 10 ngày để tách tài khoản, ông sẽ đồng ý quyền xem ngay.",
+  "style": "Thân thiện, nói tiếng Anh, đổi đề tài sang 'kết quả tốt mà', dùng từ 'proprietary'. Nhượng bộ khi bị hỏi cụ thể, bằng văn bản, có thời hạn. Cứng lại khi bị buộc tội.",
+  "win": "Có quyền xem trong 48 giờ, có ngày chuyển sở hữu, được xác nhận bằng email.",
+  "rubric": [
+   { "c": "Dẫn điều khoản dữ liệu trong hợp đồng mà không đe doạ", "pts": 5 },
+   { "c": "Tách được quyền xem (ngay) khỏi quyền sở hữu (có lịch)", "pts": 6 },
+   { "c": "Hỏi thẳng về cấu trúc phí", "pts": 4 },
+   { "c": "Chốt bằng văn bản với ngày cụ thể", "pts": 5 }
+  ],
+  "open": "Great to meet you! Honestly, with a 9x ROAS, I'd focus on scaling. The account setup is proprietary, but we'll keep sending the monthly PDF.",
+  "turns": 8,
+  "lessons": ["marketing-06-incrementality", "marketing-12-nhip-tuan"]
+ },
+ {
+  "id": "marketing-s05",
+  "title": "Creator báo giá cao hơn ngân sách",
+  "level": 1,
+  "type": "đối tác biết giá trị của mình",
+  "scene": "Bạn muốn một creator tiếng Việt chuyên chuyện nhà cửa làm 2 video cho dịch vụ tư vấn vay mua nhà. Cô ấy báo $4,500 trọn gói. Ngân sách của bạn $3,000. Video của cô thường được khoảng 15,000 lượt xem, bình luận chất lượng cao. Bạn muốn dùng lại video để chạy quảng cáo.",
+  "you": "Chủ văn phòng tư vấn. Mục tiêu: có thoả thuận trong $3,000–3,400, có quyền chạy quảng cáo 60 ngày, có công khai tài trợ.",
+  "them": "Vy, creator 34 tuổi",
+  "secret": "Vy tính $4,500 vì đã gồm quyền dùng lại vô thời hạn, điều hầu hết nhãn hàng đòi. Quyền 60 ngày với cô chỉ khoảng $600. Cô thích đề tài này và đang muốn có một nhãn hàng tài chính trong hồ sơ. Cô sẽ từ chối nếu bị yêu cầu giấu tài trợ.",
+  "style": "Chuyên nghiệp, bình tĩnh. Mở lòng khi được hỏi giá gồm những gì. Lạnh khi nghe 'tụi mình sẽ cho bạn exposure'.",
+  "win": "Thoả thuận tách riêng phí làm video và phí quyền sử dụng, có thời hạn, có công khai, trong ngân sách.",
+  "rubric": [
+   { "c": "Hỏi giá gồm những gì trước khi mặc cả", "pts": 6 },
+   { "c": "Đổi thời hạn hoặc phạm vi quyền lấy giá, không xin giảm suông", "pts": 6 },
+   { "c": "Tự đưa yêu cầu công khai tài trợ rõ ràng", "pts": 4 },
+   { "c": "Tôn trọng nghề của cô, không dùng 'exposure' làm tiền", "pts": 4 }
+  ],
+  "open": "Chào anh/chị, em xem brief rồi, đề tài hợp với kênh em. Hai video trọn gói của em là bốn ngàn rưỡi.",
+  "turns": 7,
+  "lessons": ["marketing-09-video-ngan"]
+ },
+ {
+  "id": "marketing-s06",
+  "title": "Trưởng nhóm sales nói lead toàn rác",
+  "level": 2,
+  "type": "đồng nghiệp phòng thủ",
+  "scene": "Họp thứ Hai. Tháng này 300 lead, 90 người nghe máy, 9 khách. Bạn đã xem CRM: trung vị từ lúc có lead tới cuộc gọi đầu là 6 tiếng, và 40% lead chỉ được gọi một lần. Trưởng nhóm sales vừa nói trước mặt chủ công ty rằng lead marketing kém.",
+  "you": "Quản lý marketing. Mục tiêu: thoả thuận thử hai tuần gọi trong 5 phút, không làm trưởng nhóm sales mất mặt.",
+  "them": "Anh Phong, trưởng nhóm sales",
+  "secret": "Phong đang thiếu hai người và đã xin tuyển hai lần không được duyệt. Anh biết đội gọi chậm nhưng không muốn nói ra trước mặt chủ. Nếu được giúp xin thêm một người, anh sẽ ủng hộ thử nghiệm hết mình.",
+  "style": "Nói to, đổ cho chất lượng lead, kể một ví dụ lead tệ. Dịu xuống khi được hỏi về đội của anh thay vì về con số. Cứng nếu bị đưa số 6 tiếng ra trước mặt mọi người.",
+  "win": "Hai bên cùng đề nghị thử nghiệm hai tuần và cùng trình việc tuyển thêm người.",
+  "rubric": [
+   { "c": "Không đưa con số làm anh mất mặt trước chủ", "pts": 5 },
+   { "c": "Hỏi ra được chuyện thiếu người", "pts": 5 },
+   { "c": "Thoả thuận thử nghiệm có tiêu chí chung", "pts": 5 },
+   { "c": "Biến thành đề nghị chung của hai phòng", "pts": 5 }
+  ],
+  "open": "Tôi nói thẳng, lead tháng này gọi mười người thì bảy người không bắt máy. Marketing đưa số lượng chứ có đưa khách đâu.",
+  "turns": 8,
+  "lessons": ["marketing-10-toc-do-goi", "marketing-01-nut-that"]
+ },
+ {
+  "id": "marketing-s07",
+  "title": "Đối tác muốn mua danh sách khách của bạn",
+  "level": 2,
+  "type": "người tạo áp lực nhẹ nhàng",
+  "scene": "Một công ty bán bảo hiểm nhân thọ đề nghị trả $12 mỗi số điện thoại cho 1,500 khách cũ của bạn, 'để gửi vài tin nhắn chăm sóc'. Khách của bạn đồng ý nhận tin từ công ty bạn, không phải từ bên thứ ba. Tháng này dòng tiền của bạn đang căng.",
+  "you": "Chủ doanh nghiệp. Mục tiêu: không bán danh sách, nhưng tìm được một cách hợp tác hợp lệ có doanh thu.",
+  "them": "Steven, giám đốc phát triển đối tác",
+  "secret": "Steven cần 40 hợp đồng mới trong quý và sẵn sàng trả $150 cho mỗi khách được giới thiệu đúng cách. Anh biết việc mua danh sách có rủi ro nhưng muốn đẩy rủi ro sang bạn. Anh sẽ nhận phương án email giới thiệu do bạn gửi, có link để khách tự đăng ký.",
+  "style": "Lịch sự, nói tiếng Anh, 'everyone does it', nhấn vào con số $18,000. Lùi lại khi nghe nhắc tới văn bản và trách nhiệm pháp lý. Hào hứng khi thấy phương án thay thế có con số.",
+  "win": "Từ chối bán danh sách, đề nghị một phương án khách tự chọn vào, có mức trả theo khách và bước kiểm pháp lý về phí giới thiệu.",
+  "rubric": [
+   { "c": "Từ chối rõ ràng, không đổ cho người khác", "pts": 5 },
+   { "c": "Nêu đúng lý do: sự đồng ý không chuyển sang bên thứ ba", "pts": 5 },
+   { "c": "Đưa ra phương án hợp tác thay thế có con số", "pts": 6 },
+   { "c": "Nhắc bước kiểm luật về phí giới thiệu trong bảo hiểm", "pts": 4 }
+  ],
+  "open": "It's simple: $12 a number, fifteen hundred numbers, $18,000 this week. We'd just send a couple of friendly texts. Everyone in your space does this.",
+  "turns": 8,
+  "lessons": ["marketing-11-email-sms"]
+ },
+ {
+  "id": "marketing-s08",
+  "title": "Chủ đầu tư đòi dừng test vì B đang thắng",
+  "level": 3,
+  "type": "người có quyền lực, thiếu kiên nhẫn",
+  "scene": "Bạn đang test hai lời mời cho một công ty. Kế hoạch 14 ngày, 1,900 người mỗi bên. Ngày thứ 5, B hơn A, công cụ báo 96%. Nhà đầu tư vào dashboard và muốn chuyển hết sang B để kịp số cho buổi họp hội đồng thứ Sáu.",
+  "you": "Giám đốc marketing. Mục tiêu: giữ test tới ngày 14, đồng thời cho ông một thứ trung thực để trình thứ Sáu.",
+  "them": "Ông Richard Tran, nhà đầu tư",
+  "secret": "Ông không quan tâm A hay B. Ông cần một câu chuyện tiến độ cho hội đồng. Quý trước ông đã trình một 'chiến thắng' rồi phải rút lại, và rất ngại lặp lại. Nếu ai nhắc tới rủi ro phải đính chính, ông sẽ đổi ý ngay.",
+  "style": "Vừa tiếng Việt vừa tiếng Anh, ngắt lời, nhìn đồng hồ. Dùng quyền lực: 'I own 30% of this company'. Mềm khi được giúp chuẩn bị cho thứ Sáu.",
+  "win": "Test chạy tới ngày 14, và ông có hai câu trung thực để trình hội đồng.",
+  "rubric": [
+   { "c": "Giải thích vì sao ngày 5 chưa đáng tin trong dưới 30 giây", "pts": 5 },
+   { "c": "Tìm ra nhu cầu thật là buổi họp hội đồng", "pts": 6 },
+   { "c": "Đưa câu chữ cụ thể ông có thể dùng thứ Sáu", "pts": 5 },
+   { "c": "Giữ vững quyết định mà không đối đầu", "pts": 4 }
+  ],
+  "open": "Ninety-six percent. That's a win. Chuyển hết qua B hôm nay đi, thứ Sáu tôi cần con số này cho board.",
+  "turns": 8,
+  "lessons": ["marketing-05-ab-test"]
+ }
+]

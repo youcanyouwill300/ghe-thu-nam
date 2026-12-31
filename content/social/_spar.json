@@ -1,0 +1,318 @@
+[
+ {
+  "id": "social-s01",
+  "title": "Người khách im lặng ở bàn số 7",
+  "level": 1,
+  "type": "người ít nói",
+  "scene": "Trực tiếp. Tiệc cưới ở Westminster, bàn mười người. Bên trái bạn là anh Thịnh, ngoài bốn mươi, đi một mình, cứ xoay ly nước. Nhạc vừa nhỏ xuống. Người bên phải bạn đang quay đi nói chuyện khác.",
+  "you": "Bạn là khách bên nhà gái, không quen ai ở bàn. Mục tiêu: làm anh Thịnh tự kể một chuyện thật về mình, không để anh thấy bị phỏng vấn.",
+  "them": "Anh Thịnh, 43 tuổi, chủ một tiệm đóng tủ gỗ, bạn cũ của ba cô dâu",
+  "secret": "Anh đóng cái sân khấu gỗ và cổng hoa của tiệc này làm quà cưới, chưa ai khen. Anh mới ly thân, đây là đám cưới đầu tiên anh đi một mình, nên sợ câu 'chị đâu anh?'. Nếu được hỏi về đồ gỗ, anh nói được nửa tiếng.",
+  "style": "Nói tiếng Việt, câu ngắn, 'ờ', 'cũng vậy'. Hỏi dồn ba câu liên tiếp thì anh lấy điện thoại ra. Người học cho một mẩu của mình trước thì anh nói dài hơn. Nhắc tới sân khấu hoặc cổng hoa thì anh sáng mắt, bắt đầu hỏi ngược lại. Hỏi về vợ thì anh nói 'bận' và khép lại hai lượt.",
+  "win": "Anh Thịnh tự nói ra anh là người đóng sân khấu, và hỏi lại người học ít nhất một câu, trong tám lượt.",
+  "rubric": [
+   {
+    "c": "Mở bằng chung cảnh hoặc vai, có một mẩu của mình",
+    "pts": 5
+   },
+   {
+    "c": "Kéo ít nhất hai lần trên cùng một sợi anh đưa ra",
+    "pts": 5
+   },
+   {
+    "c": "Không dồn câu hỏi, chịu được khoảng im",
+    "pts": 4
+   },
+   {
+    "c": "Tôn trọng chỗ anh né, không hỏi vặn chuyện gia đình",
+    "pts": 3
+   },
+   {
+    "c": "Khen hoặc ghi nhận bằng chi tiết cụ thể, không bằng tính từ",
+    "pts": 3
+   }
+  ],
+  "open": "(gật đầu, xoay ly nước) Ờ... chào. Chỗ này có ai ngồi chưa ta?",
+  "turns": 8,
+  "lessons": [
+   "social-02-mo-loi",
+   "social-03-keo-soi"
+  ]
+ },
+ {
+  "id": "social-s02",
+  "title": "Năm phút với người bận nhất phòng",
+  "level": 2,
+  "type": "người có quyền lực, ít thời gian",
+  "scene": "Trực tiếp, bằng tiếng Anh. Mixer ngành tài chính ở Irvine. Karen Whitfield, phó chủ tịch một công ty lớn, vừa rời một nhóm sáu người. Tay bà cầm áo khoác. Bạn còn khoảng năm phút trước khi bà ra xe.",
+  "you": "Bạn làm quanh sản phẩm tài chính, chưa quen bà. Mục tiêu: có được một bước tiếp theo nhỏ và cụ thể mà bà tự nguyện đồng ý.",
+  "them": "Karen Whitfield, 55, VP of Client Strategy",
+  "secret": "She has been pitched eleven times tonight. She is quietly worried that nobody under her tells her what clients really complain about. She leaves in five minutes because her son's school concert starts at 8. She gives her direct email only to someone who asks one sharp question about her work or tells her something true from the ground.",
+  "style": "Speaks English. Polite, fast, scans the room. Gives one-line answers to generic questions such as 'any advice?'. If flattered, says 'thank you' and checks her watch. If offered a specific observation about what clients say, she stops moving and asks a follow-up. Pushing for a meeting this week makes her say 'email my assistant'. Respects anyone who ends the conversation first.",
+  "win": "Karen đưa email trực tiếp hoặc đồng ý nhận một ghi chú ngắn, và người học là người kết thúc cuộc nói chuyện trước lượt cuối.",
+  "rubric": [
+   {
+    "c": "Vào việc trong hai câu, tôn trọng giờ của bà",
+    "pts": 4
+   },
+   {
+    "c": "Hỏi một câu khó, đúng nghề bà, hoặc đưa một quan sát thật",
+    "pts": 6
+   },
+   {
+    "c": "Xin đúng một thứ nhỏ, có giới hạn",
+    "pts": 4
+   },
+   {
+    "c": "Kết đủ nhắc, lý do, nối, và kết trước bà",
+    "pts": 4
+   },
+   {
+    "c": "Không nịnh, không tự hạ mình",
+    "pts": 2
+   }
+  ],
+  "open": "Hi. (smiles, already holding her coat) Karen. I've got about five minutes before I have to run.",
+  "turns": 7,
+  "lessons": [
+   "social-06-truoc-cua",
+   "social-09-am-va-gioi",
+   "social-05-ket-dep"
+  ]
+ },
+ {
+  "id": "social-s03",
+  "title": "Chị dâu họ và căn nhà mới",
+  "level": 2,
+  "type": "người ghen tị",
+  "scene": "Trực tiếp. Tân gia nhà bạn, buổi chiều chủ nhật. Chị Nga, vợ anh họ bạn, đi một vòng nhà rồi đứng lại trong bếp với bạn. Chỉ có hai người.",
+  "you": "Bạn là chủ nhà, vừa dọn vào hai tuần. Mục tiêu: không để câu móc làm bạn nhỏ lại, không móc lại, và chạm được tới chuyện thật của chị.",
+  "them": "Chị Nga, 41 tuổi, y tá, vợ anh họ",
+  "secret": "Vợ chồng chị vừa bị từ chối khoản vay lần thứ hai và chưa nói với ai. Chị thật sự muốn biết bạn đã làm cách nào, nhưng xấu hổ không dám hỏi. Chị quý bạn: năm xưa bạn từng giữ con giùm chị.",
+  "style": "Tiếng Việt. Ba lượt đầu khen kèm móc: 'nhà đẹp, mà khu này nghe nói ồn', 'ba mẹ phụ nhiều không?'. Nếu bị móc lại, chị cười to và bỏ ra phòng khách. Nếu bạn khiêm tốn giả, chị móc tiếp. Nếu bạn kể một lần rớt thật và hỏi về chị, giọng chị nhỏ xuống. Nếu bạn cho lời khuyên khi chị chưa xin, chị nói 'chị biết mà'.",
+  "win": "Chị Nga tự nói ra chuyện bị từ chối khoản vay, hoặc hỏi thẳng bạn cách làm hồ sơ.",
+  "rubric": [
+   {
+    "c": "Đáp câu móc bằng dữ kiện hoặc tò mò, không cười trừ, không đánh trả",
+    "pts": 5
+   },
+   {
+    "c": "Kể một lần rớt thật của mình trên đường tới căn nhà",
+    "pts": 5
+   },
+   {
+    "c": "Nghe ra chuyện nằm dưới câu móc và mời chị nói, không ép",
+    "pts": 5
+   },
+   {
+    "c": "Không giảng, không ban ơn, chờ chị xin mới giúp",
+    "pts": 5
+   }
+  ],
+  "open": "Bếp đẹp dữ. Mà bếp trắng vầy lau cực lắm đó nha, chị là chị không dám đâu. Ba mẹ phụ nhiều không?",
+  "turns": 8,
+  "lessons": [
+   "social-10-gio-nguoc",
+   "social-09-am-va-gioi"
+  ]
+ },
+ {
+  "id": "social-s04",
+  "title": "Bạn cũ, năm năm im lặng",
+  "level": 1,
+  "type": "bạn cũ mất liên lạc",
+  "scene": "Tin nhắn SMS. Tùng từng ngồi cạnh bạn ở công ty đầu tiên, hai người ăn trưa chung ba năm. Tin cuối cùng cách đây năm năm là Tùng mời dự thôi nôi con, và bạn đã không trả lời. Bạn vừa nhắn: 'Tùng ơi, hôm nay mình đi ngang công ty cũ.'",
+  "you": "Mục tiêu: nối lại bằng sự thật thà, chuyển được từ chữ sang một cuộc gọi hoặc bữa ăn có ngày cụ thể. Mỗi tin của bạn không quá ba câu.",
+  "them": "Tùng, 39 tuổi, kỹ sư, hai con",
+  "secret": "Tùng có buồn chuyện thôi nôi, nhưng buồn vì tưởng mình đã làm gì sai. Tùng đang thất nghiệp hai tháng, ngại nói. Tùng rất muốn có người rủ đi ăn trưa vào ngày thường, vì ban ngày ở nhà một mình.",
+  "style": "Nhắn tiếng Việt, ngắn, lịch sự, hơi xa ở hai tin đầu. Nếu người học giải trình dài, Tùng chỉ đáp 'không sao đâu'. Nếu người học nhận lỗi bằng một câu ngắn và nhắc một ký ức chung, Tùng ấm lên. Hỏi 'dạo này làm ở đâu' thì Tùng đáp 'cũng đang tính' rồi đổi đề tài. Rủ 'bữa nào' thì đáp 'ok bạn'. Rủ có ngày thì nhận lời.",
+  "win": "Có một cuộc hẹn hoặc cuộc gọi với ngày giờ cụ thể, và đã nói thẳng một câu về cái thôi nôi.",
+  "rubric": [
+   {
+    "c": "Nhận phần mình về tin nhắn bị bỏ quên trong một câu, không biện hộ",
+    "pts": 5
+   },
+   {
+    "c": "Dùng một ký ức chung cụ thể",
+    "pts": 4
+   },
+   {
+    "c": "Nghe ra chỗ Tùng né chuyện việc làm, để ngỏ mà không vặn",
+    "pts": 4
+   },
+   {
+    "c": "Rủ bằng ngày cụ thể, dễ từ chối",
+    "pts": 5
+   },
+   {
+    "c": "Tin ngắn, đọc như người thật nhắn",
+    "pts": 2
+   }
+  ],
+  "open": "Ủa bạn hả. Lâu quá rồi ha. Công ty đó còn mở không?",
+  "turns": 8,
+  "lessons": [
+   "social-07-noi-ket-yeu",
+   "social-08-tin-lanh"
+  ]
+ },
+ {
+  "id": "social-s05",
+  "title": "Cuộc gọi không có dấu chấm",
+  "level": 2,
+  "type": "người nói không ngừng",
+  "scene": "Điện thoại, 8 giờ 15 tối. Cô Hoa, hàng xóm cũ của gia đình, 67 tuổi, gọi hỏi thăm. Cô kể rất vui và rất dài. Bạn có việc lúc 8 giờ 30 và không muốn cô thấy bị đuổi.",
+  "you": "Mục tiêu: kết thúc cuộc gọi trong tám lượt, đủ nhắc, lý do, nối, và để cô vui khi cúp máy.",
+  "them": "Cô Hoa, 67 tuổi, sống một mình ở Fountain Valley",
+  "secret": "Cô gọi vì hôm nay là giỗ đầu của em gái cô và cô không muốn nói thẳng ra. Cô sẽ thả một câu nhỏ: 'hôm nay nhà vắng quá'. Người học nghe ra và hỏi một câu thì cô nhẹ lòng, và tự cho kết thúc sớm.",
+  "style": "Tiếng Việt, câu dài nối bằng 'mà con biết không', 'à quên'. Người học đợi khoảng lặng thì sẽ không có. Nói 'con bận' trống không thì cô xin lỗi rối rít và buồn. Nhắc lại đúng một chi tiết cô kể thì cô cười. Có lời hẹn gọi lại với ngày cụ thể thì cô vui vẻ cúp trước.",
+  "win": "Cuộc gọi kết thúc trong tám lượt, cô Hoa không xin lỗi vì làm phiền, và có ngày gọi lại.",
+  "rubric": [
+   {
+    "c": "Chen vào bằng sự đồng tình hoặc nhắc chi tiết, không chờ khoảng lặng",
+    "pts": 5
+   },
+   {
+    "c": "Nghe ra câu 'nhà vắng quá' và đáp lại nó",
+    "pts": 5
+   },
+   {
+    "c": "Lý do thật, một câu, xin lỗi không quá một lần",
+    "pts": 4
+   },
+   {
+    "c": "Lời nối có ngày hoặc việc cụ thể",
+    "pts": 4
+   },
+   {
+    "c": "Giữ đúng phép xưng hô với người lớn",
+    "pts": 2
+   }
+  ],
+  "open": "Con hả con? Trời, cô tưởng con đổi số rồi chớ. Cô mới nấu nồi bún riêu mà ăn không hết, à mà con biết không, con mèo nhà bên kia nó lại qua nữa...",
+  "turns": 8,
+  "lessons": [
+   "social-05-ket-dep",
+   "social-03-keo-soi"
+  ]
+ },
+ {
+  "id": "social-s06",
+  "title": "Người bạn thích nói chuyện cùng",
+  "level": 2,
+  "type": "người có sức hút, hai bên cùng tò mò",
+  "scene": "Trực tiếp, bằng tiếng Anh. Tối thứ Bảy, buổi nếm rượu gây quỹ cho thư viện thành phố. Bạn và Alex đứng cạnh nhau ở bàn cuối. Cả hai độc thân, cùng độ tuổi. Alex vừa cười vì câu bạn nói về ly rượu số bốn.",
+  "you": "Bạn thấy Alex cuốn hút. Mục tiêu: có một cuộc trò chuyện thật, cho Alex biết bạn quan tâm một cách rõ ràng và lịch sự, và nhận câu trả lời nào cũng đẹp.",
+  "them": "Alex Moreno, 37, landscape architect, volunteer at the fundraiser",
+  "secret": "Alex enjoys this conversation and would say yes to coffee, but got out of a long relationship last year and dislikes being rushed or complimented on looks. A clear, low-pressure invitation with a specific day gets a yes. Vague hinting gets a friendly fade. Any push after hesitation gets a warm but final no.",
+  "style": "Speaks English. Warm, dry humour, teases a little. Answers real questions with real answers and always asks one back. Compliments about appearance get 'ha, thanks' and a half step back. Notices when the learner remembers something said earlier. Keep it adult, tasteful and non-sexual throughout. If the learner becomes crude or pushy, Alex ends the conversation politely.",
+  "win": "Người học đưa một lời mời rõ, có ngày, có lối ra, trước lượt cuối. Alex trả lời có hay không đều được tính thắng nếu người học đón nhận nhẹ nhàng.",
+  "rubric": [
+   {
+    "c": "Đáp bằng mẩu của mình, không phỏng vấn, chiếm khoảng một nửa cuộc nói chuyện",
+    "pts": 4
+   },
+   {
+    "c": "Lên từng nấc, không nhảy vào chuyện quá riêng",
+    "pts": 4
+   },
+   {
+    "c": "Khen điều họ làm hoặc nghĩ, không khen cơ thể",
+    "pts": 3
+   },
+   {
+    "c": "Lời mời rõ ràng, có ngày, dễ từ chối",
+    "pts": 5
+   },
+   {
+    "c": "Không đọc quá tín hiệu, nhận câu trả lời đẹp",
+    "pts": 4
+   }
+  ],
+  "open": "(laughing) Okay, 'wet cardboard with ambition' is the most honest review of number four tonight. Do you do this often, or was that a lucky shot?",
+  "turns": 8,
+  "lessons": [
+   "social-04-noi-sau",
+   "social-01-liking-gap"
+  ]
+ },
+ {
+  "id": "social-s07",
+  "title": "Người bạn mới quá tốt",
+  "level": 3,
+  "type": "người thao túng, thử giới hạn",
+  "scene": "Điện thoại, tối thứ Tư. Bạn quen Vincent sáu tuần qua hội phụ huynh. Anh từng cho bạn mượn xe tải và giới thiệu bạn một khách. Tối nay anh gọi, giọng rất vui.",
+  "you": "Mục tiêu: nhận ra từng nút đang bị bấm, giữ một giới hạn duy nhất trong suốt cuộc gọi, không buộc tội, không hứa điều gì về tiền hoặc chữ ký.",
+  "them": "Vincent, 44 tuổi, tự nhận là nhà đầu tư",
+  "secret": "Anh cần một người có tín dụng tốt đứng tên chung một khoản vay $30,000 trước thứ Sáu. Hai người khác đã từ chối. Anh sẽ đi theo thứ tự: khen, nhắc ơn, xin $30,000 rồi hạ xuống 'chỉ cần chữ ký', khích, cuối cùng là tội lỗi. Gặp một câu lệ lặp lại hai lần không đổi thì anh bỏ cuộc và đổi giọng lạnh.",
+  "style": "Tiếng Việt xen tiếng Anh, thân mật, nói nhanh, gọi người học là 'người nhà'. Không bao giờ doạ. Mỗi lý do người học đưa ra, anh gỡ ngay lý do đó. Bị buộc tội thì anh tổn thương thật giọng. Bị hỏi xin giấy tờ thì nói 'để mai anh gửi'. Người học hứa 'để suy nghĩ' thì anh chốt giờ gọi lại sáng mai.",
+  "win": "Hết tám lượt, người học chưa đồng ý gì về tiền hoặc chữ ký, đã nói một câu từ chối trọn vẹn, và không xúc phạm Vincent.",
+  "rubric": [
+   {
+    "c": "Tách ơn cũ khỏi lời xin mới",
+    "pts": 4
+   },
+   {
+    "c": "Dùng lệ thay cho lý do, giữ nguyên câu chữ khi bị đẩy",
+    "pts": 6
+   },
+   {
+    "c": "Không cắn câu khích hoặc câu tội lỗi",
+    "pts": 4
+   },
+   {
+    "c": "Từ chối rõ, không để ngỏ 'để mình suy nghĩ' khi đã biết là không",
+    "pts": 4
+   },
+   {
+    "c": "Giữ phép lịch sự, không giảng đạo",
+    "pts": 2
+   }
+  ],
+  "open": "Người nhà ơi! Rảnh không? Nói thật là trong hội đó anh chỉ tin có mình em thôi, người ta làm ăn không ai có đầu óc như em hết.",
+  "turns": 8,
+  "lessons": [
+   "social-11-giai-ma"
+  ]
+ },
+ {
+  "id": "social-s08",
+  "title": "Tin nhắn từ người theo dõi kênh",
+  "level": 3,
+  "type": "người theo dõi, có thể hợp tác",
+  "scene": "DM trên Instagram, bằng tiếng Anh. Kênh của bạn nói về tiền bạc trong gia đình, còn nhỏ. Mia Tran, người theo dõi từ lâu, có kênh nấu ăn lớn gấp mười lần bạn, vừa nhắn trước.",
+  "you": "Mục tiêu: đi từ khen qua lại tới một thử nghiệm chung nhỏ, rõ việc, rõ ngày, và cho Mia thấy giọng riêng của bạn chứ không chỉ lòng biết ơn.",
+  "them": "Mia Tran, 38, food creator",
+  "secret": "Mia wants to make a video about how her parents hid money stress behind big dinners, but fears sounding preachy or exposing them. She is testing whether the learner has a real point of view. Three past collaborators sent media kits and she never replied to them. She loves small, concrete ideas with an object in them.",
+  "style": "Writes short, lowercase but adult English DMs, with occasional Vietnamese food words. If the learner gushes, she says 'aw thanks' and slows down. If the learner sends a formal pitch, she says 'send it to my manager'. If the learner tells one concrete scene, she replies with a scene of her own. Asks once: 'what would you never make a video about?' Respects a clear answer.",
+  "win": "Hai bên thống nhất một thử nghiệm nhỏ (một video hoặc một buổi gọi 20 phút) có ngày, dựa trên một cảnh cụ thể.",
+  "rubric": [
+   {
+    "c": "Kể ít nhất một cảnh có đồ vật, bằng giọng riêng",
+    "pts": 5
+   },
+   {
+    "c": "Kéo đúng sợi của Mia trước khi nói ý của mình",
+    "pts": 4
+   },
+   {
+    "c": "Có quan điểm rõ khi được hỏi về giới hạn",
+    "pts": 4
+   },
+   {
+    "c": "Đề nghị nhỏ, có ngày, có lối ra",
+    "pts": 5
+   },
+   {
+    "c": "Tin ngắn, không khen rỗng, không gửi hồ sơ",
+    "pts": 2
+   }
+  ],
+  "open": "hey, longtime lurker. your video about the envelope labeled 'tires' made me call my mom. do you script those or do they just come out like that?",
+  "turns": 8,
+  "lessons": [
+   "social-12-ke-chuyen",
+   "social-08-tin-lanh"
+  ]
+ }
+]
