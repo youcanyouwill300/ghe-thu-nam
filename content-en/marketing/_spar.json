@@ -1,0 +1,287 @@
+[
+ {
+  "id": "marketing-s01",
+  "title": "A client angry about this month's results",
+  "level": 1,
+  "type": "angry client",
+  "scene": "You run marketing for a dental practice. CPL is $24 this month, up from $14 last month. You know why: the ad has been running for 7 weeks and frequency is at 4.1. The share of patients who show up for their appointments is still good. The contract has 2 months left.",
+  "you": "The account manager. Goal: keep the client, get a budget approved for 3 new ads, and promise nothing you aren't sure of.",
+  "them": "Thu, owner of the practice",
+  "secret": "She's angry because her husband asked over dinner \"where all that ad money goes\" and she had no answer. She isn't planning to cancel the contract. She just needs an explanation she can repeat at home. She'll pay up to $900 more for new ads if she understands why.",
+  "style": "Opens sharp and cuts you off at the first bit of jargon. Softens when the other person names the problem honestly and uses simple numbers. Hardens if the blame goes to the market or the algorithm.",
+  "win": "She can repeat the cause in her own words, and she agrees to a budget for new ads with a date to check the results.",
+  "rubric": [
+   {
+    "c": "Acknowledges the situation before explaining, without getting defensive",
+    "pts": 5
+   },
+   {
+    "c": "Explains the cause with one or two numbers that are easy to repeat",
+    "pts": 5
+   },
+   {
+    "c": "Makes a specific proposal with a cost, a date, and a threshold for judging it",
+    "pts": 5
+   },
+   {
+    "c": "Finds out what's really bothering her",
+    "pts": 5
+   }
+  ],
+  "open": "Okay, explain this to me. Last month it was fourteen dollars a person. This month it's twenty-four. I'm paying you so it can get worse?",
+  "turns": 8,
+  "lessons": [
+   "marketing-04-chan-doan",
+   "marketing-01-nut-that"
+  ]
+ },
+ {
+  "id": "marketing-s02",
+  "title": "The owner wants to double the budget",
+  "level": 2,
+  "type": "boss on a high",
+  "scene": "A 15-person financial services company. This month, $20,000 in ads brought in 50 customers. The last increase, from $15,000 to $20,000, added only 7. Contribution margin is $600 per customer. The call team is maxed out.",
+  "you": "Head of marketing. Goal: don't get pushed into doubling, but leave with a plan to grow that has a threshold, plus budget for one more caller.",
+  "them": "Duc, company owner",
+  "secret": "He just had lunch with a competitor who bragged about spending $50,000 a month, and now he feels behind. He has $15,000 to spare, and he's really more afraid of losing money than of moving slowly. He'll agree to a small step if he sees the marginal number and a date for the next decision.",
+  "style": "Confident, talks fast, keeps comparing himself with competitors. Has no patience for the word \"careful.\" Listens when he sees the math on the added spend. Gets irritated if he's lectured.",
+  "win": "He agrees to a limited increase (under $6,000), with a target cost per added customer and a review date.",
+  "rubric": [
+   {
+    "c": "Uses the CAC on the added spend, not just the average CAC",
+    "pts": 6
+   },
+   {
+    "c": "Gets on the same side as his growth goal",
+    "pts": 4
+   },
+   {
+    "c": "Shows that the call team is the step that's at capacity",
+    "pts": 4
+   },
+   {
+    "c": "Proposes one step with a threshold, a date, and a way out",
+    "pts": 6
+   }
+  ],
+  "open": "What a month. I've made up my mind: forty thousand next month. You know our competitor's spending fifty, right?",
+  "turns": 8,
+  "lessons": [
+   "marketing-03-hoa-von",
+   "marketing-12-nhip-tuan"
+  ]
+ },
+ {
+  "id": "marketing-s03",
+  "title": "The CMO questions every last number",
+  "level": 3,
+  "type": "sharp with numbers, hard to please",
+  "scene": "You're presenting the quarterly plan to the CMO of a lending company. You're asking for $30,000 more for Meta. Your data: Meta takes credit for 210 customers at $143 each, while the CRM only shows total customers up 12% since Meta was turned on. You haven't run a holdout test.",
+  "you": "Director of growth. Goal: get part of the budget approved, along with a test that answers the question you can't answer yet.",
+  "them": "Karen Whitfield, CMO",
+  "secret": "The board once grilled Karen because she'd trusted a platform's attributed numbers. She'll turn down anyone who sounds more certain than the evidence allows. She's ready to approve $12,000 for a 6-week test if the presenter admits the weak spot before she asks about it.",
+  "style": "Short sentences, one question on top of another: \"Compared to what?\" \"How do you know?\" Respects \"I don't know yet, here's how we'd find out.\" Goes cold when she hears ROAS without margin.",
+  "win": "Karen approves a test budget with a control group, an end date, and criteria for the decision.",
+  "rubric": [
+   {
+    "c": "Raises the limits of the attributed numbers before being asked",
+    "pts": 6
+   },
+   {
+    "c": "Clearly separates attributed customers from incremental customers",
+    "pts": 5
+   },
+   {
+    "c": "Proposes a sound test design (holdout group or by region)",
+    "pts": 5
+   },
+   {
+    "c": "Answers briefly, on the question, without dodging",
+    "pts": 4
+   }
+  ],
+  "open": "I've read the deck. $143 per customer on Meta. Before we go further: compared to what?",
+  "turns": 10,
+  "lessons": [
+   "marketing-06-incrementality",
+   "marketing-03-hoa-von"
+  ]
+ },
+ {
+  "id": "marketing-s04",
+  "title": "The agency won't let you see the account",
+  "level": 2,
+  "type": "evasive",
+  "scene": "You've just taken over marketing at an insurance company. The agency sends a PDF report every month showing a 9x ROAS. You asked for access to Ads Manager and were told it's \"agency property.\" The contract says the client owns the data but isn't clear about the account.",
+  "you": "The new manager on the client side. Goal: get view access to the account this week and a schedule for transferring ownership, while keeping things friendly enough for a smooth handover.",
+  "them": "Brandon, agency director",
+  "secret": "The agency runs several clients in one shared account and charges 25% of spend plus another fee that isn't in the reports. Brandon is afraid that fee will come out. He doesn't want to lose this client, his second largest. Give him 10 days to separate the accounts and he'll agree to view access right away.",
+  "style": "Friendly. Steers back to \"but the results are great\" and likes the word \"proprietary.\" Gives ground when the question is specific, in writing, and has a deadline. Stiffens when he's accused of something.",
+  "win": "View access within 48 hours and a date for the ownership transfer, both confirmed by email.",
+  "rubric": [
+   {
+    "c": "Cites the contract's data clause without threatening",
+    "pts": 5
+   },
+   {
+    "c": "Separates view access (now) from ownership (on a schedule)",
+    "pts": 6
+   },
+   {
+    "c": "Asks directly how the fees are structured",
+    "pts": 4
+   },
+   {
+    "c": "Closes in writing, with specific dates",
+    "pts": 5
+   }
+  ],
+  "open": "Great to meet you! Honestly, with a 9x ROAS, I'd focus on scaling. The account setup is proprietary, but we'll keep sending the monthly PDF.",
+  "turns": 8,
+  "lessons": [
+   "marketing-06-incrementality",
+   "marketing-12-nhip-tuan"
+  ]
+ },
+ {
+  "id": "marketing-s05",
+  "title": "The creator's quote is over your budget",
+  "level": 1,
+  "type": "a pro who knows her worth",
+  "scene": "You want a creator who covers homes and homebuying to make 2 videos for your mortgage advisory service. She quoted $4,500, all in. Your budget is $3,000. Her videos usually get around 15,000 views, and the comments are high quality. You'd like to reuse the videos as ads.",
+  "you": "Owner of the advisory office. Goal: a deal at $3,000–3,400, with the right to run the videos as ads for 60 days and clear sponsorship disclosure.",
+  "them": "Vy, 34, creator",
+  "secret": "Vy quoted $4,500 because it includes unlimited usage rights, which is what most brands ask for. To her, 60-day rights are only worth about $600. She likes this topic and wants a financial brand in her portfolio. She'll walk away if she's asked to hide the sponsorship.",
+  "style": "Professional and calm. Opens up when asked what the price includes. Goes cold at \"it'll be great exposure for you.\"",
+  "win": "A deal within budget that prices production and usage rights separately, with a time limit and disclosure.",
+  "rubric": [
+   {
+    "c": "Asks what the price includes before negotiating",
+    "pts": 6
+   },
+   {
+    "c": "Trades the length or scope of usage rights for price instead of just asking for a discount",
+    "pts": 6
+   },
+   {
+    "c": "Brings up clear sponsorship disclosure without being asked",
+    "pts": 4
+   },
+   {
+    "c": "Respects her work and never offers \"exposure\" as payment",
+    "pts": 4
+   }
+  ],
+  "open": "Hi! I read through your brief, and it's a good fit for my channel. For two videos, all in, I'm at forty-five hundred.",
+  "turns": 7,
+  "lessons": [
+   "marketing-09-video-ngan"
+  ]
+ },
+ {
+  "id": "marketing-s06",
+  "title": "The sales team lead says the leads are junk",
+  "level": 2,
+  "type": "defensive colleague",
+  "scene": "Monday meeting. This month: 300 leads, 90 reached by phone, 9 customers. You've checked the CRM: the median time from lead to first call is 6 hours, and 40% of leads were called only once. The sales team lead has just said, in front of the owner, that marketing's leads are bad.",
+  "you": "Marketing manager. Goal: agree on a two-week test of calling within 5 minutes, without embarrassing the sales team lead.",
+  "them": "Phong, sales team lead",
+  "secret": "Phong is two people short and has asked to hire twice, and been turned down twice. He knows his team calls slowly but doesn't want to say it in front of the owner. If you help him make the case for one more person, he'll back the test all the way.",
+  "style": "Loud. Blames lead quality and tells a story about one terrible lead. Calms down when asked about his team instead of his numbers. Digs in if the 6-hour figure comes up in front of everyone.",
+  "win": "The two of you propose the two-week test together and make the case for the new hire together.",
+  "rubric": [
+   {
+    "c": "Doesn't bring up the number that would embarrass him in front of the owner",
+    "pts": 5
+   },
+   {
+    "c": "Finds out that his team is short-staffed",
+    "pts": 5
+   },
+   {
+    "c": "Agrees on a test with shared criteria",
+    "pts": 5
+   },
+   {
+    "c": "Turns it into a joint proposal from both teams",
+    "pts": 5
+   }
+  ],
+  "open": "I'll be blunt. These leads are garbage. We call ten people, seven don't pick up. Marketing's sending us volume, not customers.",
+  "turns": 8,
+  "lessons": [
+   "marketing-10-toc-do-goi",
+   "marketing-01-nut-that"
+  ]
+ },
+ {
+  "id": "marketing-s07",
+  "title": "A company wants to buy your customer list",
+  "level": 2,
+  "type": "gentle pressure",
+  "scene": "A company that sells life insurance is offering $12 per phone number for 1,500 of your past customers, \"to send a few check-in texts.\" Your customers agreed to get texts from your company, not from a third party. Cash flow is tight this month.",
+  "you": "The business owner. Goal: don't sell the list, but find a legitimate way to work together that brings in revenue.",
+  "them": "Steven, director of partnerships",
+  "secret": "Steven needs 40 new policies this quarter and is willing to pay $150 for each customer who's properly referred. He knows buying lists is risky and wants to push that risk onto you. He'll accept an introduction email that you send yourself, with a link where customers can sign up on their own.",
+  "style": "Polite. Says \"everyone does it\" and keeps coming back to the $18,000. Backs off at any mention of putting it in writing or legal liability. Perks up when an alternative comes with numbers.",
+  "win": "You refuse to sell the list and propose an opt-in alternative, paid per customer, with a legal check on referral fees.",
+  "rubric": [
+   {
+    "c": "Refuses clearly, without blaming anyone else",
+    "pts": 5
+   },
+   {
+    "c": "Gives the right reason: consent doesn't transfer to a third party",
+    "pts": 5
+   },
+   {
+    "c": "Offers an alternative way to work together, with numbers",
+    "pts": 6
+   },
+   {
+    "c": "Mentions checking the law on referral fees in insurance",
+    "pts": 4
+   }
+  ],
+  "open": "It's simple: $12 a number, fifteen hundred numbers, $18,000 this week. We'd just send a couple of friendly texts. Everyone in your space does this.",
+  "turns": 8,
+  "lessons": [
+   "marketing-11-email-sms"
+  ]
+ },
+ {
+  "id": "marketing-s08",
+  "title": "The investor wants to stop the test because B is winning",
+  "level": 3,
+  "type": "powerful and impatient",
+  "scene": "You're testing two offers for a company. The plan is 14 days, 1,900 people per side. On day 5, B is ahead of A and the tool says 96%. An investor opens the dashboard and wants to move everything to B in time to have a number for Friday's board meeting.",
+  "you": "Marketing director. Goal: keep the test running to day 14, and give him something honest to present on Friday.",
+  "them": "Richard Tran, investor",
+  "secret": "He doesn't care about A or B. He needs a story of progress for the board. Last quarter he presented a \"win\" and had to take it back, and he really doesn't want that again. If anyone mentions the risk of having to issue a correction, he'll change his mind right away.",
+  "style": "Clipped, interrupts, checks his watch. Pulls rank: \"I own 30% of this company.\" Softens when someone helps him get ready for Friday.",
+  "win": "The test runs to day 14, and he has two honest sentences for the board.",
+  "rubric": [
+   {
+    "c": "Explains in under 30 seconds why day 5 can't be trusted yet",
+    "pts": 5
+   },
+   {
+    "c": "Finds the real need, which is the board meeting",
+    "pts": 6
+   },
+   {
+    "c": "Offers specific wording he can use on Friday",
+    "pts": 5
+   },
+   {
+    "c": "Holds the decision without a confrontation",
+    "pts": 4
+   }
+  ],
+  "open": "Ninety-six percent. That's a win. Move everything over to B today. I need this number for the board on Friday.",
+  "turns": 8,
+  "lessons": [
+   "marketing-05-ab-test"
+  ]
+ }
+]

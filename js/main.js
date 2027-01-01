@@ -1,5 +1,5 @@
 // Khung app: điều hướng, trang chính, bài học, ôn, đấu tập, thành phố, nhật ký.
-import { $, $$, esc, md, paras, dayKey, addDays, viDate, fmt, clamp, uid, words, getJSON, toast, dialog, daysBetween, web } from './util.js';
+import { $, $$, esc, md, paras, dayKey, addDays, viDate, ngayGiua, fmt, clamp, uid, words, getJSON, toast, dialog, daysBetween, web } from './util.js';
 import * as store from './store.js';
 import * as mem from './memory.js';
 import * as live from './live.js';
@@ -89,7 +89,7 @@ function data() {
     nu: nw ? { ...nw, src: 'Nguồn tin', live: true } : nu && { ...nu, url: nu.source?.url, src: nu.source?.title || 'Nguồn' },
     quick: !loading && !fresh && mins > 8 && n < LIMIT, low: loading ? [] : next.filter(x => x.all - x.count < 3).map(x => ({ s: x.s, subject: P[x.s].subject, left: x.all - x.count })),
     fixed: Object.entries(done).filter(([id, r]) => (meta(id)?.fix || 0) > Math.max(r[0].v || 1, seenVer(id))).map(([id]) => ({ id, title: title(id) })),
-    ms: ms.map(m => ({ ...m, title: title(m.lesson), when: viDate(m.day).toLowerCase() })), fc: mem.forecast(14), keep: keep(ac), cards: ac.length, avgAll: mean(Object.values(done).map(r => r[0].score)), total: Object.keys(done).length, lessons: INDEX.length,
+    ms: ms.map(m => ({ ...m, title: title(m.lesson), when: ngayGiua(m.day) })), fc: mem.forecast(14), keep: keep(ac), cards: ac.length, avgAll: mean(Object.values(done).map(r => r[0].score)), total: Object.keys(done).length, lessons: INDEX.length,
     days: Array.from({ length: 14 }, (_, i) => { const d = store.days().find(x => x.day === addDays(dayKey(), i - 13)); return d ? Object.keys(d.lessons || {}).length + ((d.review?.n || 0) > 0) + Object.keys(d.spar || {}).length : 0; }), index: INDEX, done, terms: metTerms().size,
   };
 }
@@ -167,7 +167,7 @@ const scene = L => canh(meta(L.id)?.canh, L.id, 'Tranh minh họa cho bài ' + e
 const allKeys = L => `<div class="keys">${L.exercises.map(e => keyBox(e)).join('')}</div>`;
 function doneScreen(L, r) {
   const p = P[L.subject], ch = (L.changelog || []).slice(r[0].v || 1).filter(c => c.fix);
-  app.innerHTML = `<section class="shead ${L.subject}"><div><p>Bạn đã học bài này ${r.length} lần, gần nhất ${viDate(r[0].day).toLowerCase()}</p><h1>${esc(L.title)}</h1><p class="line">${r[0].score} điểm</p></div>${fig(L.subject)}</section>
+  app.innerHTML = `<section class="shead ${L.subject}"><div><p>Bạn đã học bài này ${r.length} lần, gần nhất ${ngayGiua(r[0].day)}</p><h1>${esc(L.title)}</h1><p class="line">${r[0].score} điểm</p></div>${fig(L.subject)}</section>
     <section class="wrap ${L.subject}">${ch.length ? `<div class="lim"><b>Số liệu trong bài đã sửa từ lần bạn học.</b> ${esc(ch.map(c => c.note).join(' '))}</div>` : ''}<p class="row"><button class="main" id="again">${icon('xoay')}Luyện lại từ đầu</button>${live.co() ? `<button class="ghost" id="mix">${icon('sao')}Ra đề mới, cảnh khác</button>` : ''}</p>${hoi.nut(L.subject, 'bài này')}<div id="mixbox"></div>
     ${(L.media || []).map((m, i) => `<div class="trai" data-tn="${i}"></div>`).join('')}<details open><summary>Ý chính</summary>${scene(L)}${paras(L.idea)}${visual(L.visual)}</details><details><summary>Các bước và biến thể</summary><ol>${L.steps.map(s => `<li>${md(s)}</li>`).join('')}</ol>${twist(L)}</details><details open><summary>Mọi bài luyện, mọi đáp án và lý do</summary>${allKeys(L)}</details><details><summary>Căn cứ</summary>${evidence(L)}</details>
     ${L.changelog?.length > 1 ? `<details><summary>Bài này đã được sửa ${L.changelog.length - 1} lần</summary><ul>${L.changelog.slice().reverse().map(c => `<li>${esc(c.date)}: ${esc(c.note)}</li>`).join('')}</ul></details>` : ''}</section>`;
@@ -316,7 +316,7 @@ async function review(max = 99, warm = false) {
   if (!total && nu) return gate(`<h1>Một điều cho hôm nay.</h1>${five}${ve}`);
   if (!total) {
     const all = mem.allCards(), nx = all.map(c => c.due).sort()[0], over = mem.overdueTotal();
-    return gate(`<h1>${over ? W().on.full : W().on.none}</h1><p>${over ? `Còn ${over} thẻ, để dành cho mai. Mỗi ngày tối đa ${mem.DAILY_CARDS} thẻ.` : all.length ? `Thẻ gần nhất tới hạn ${viDate(nx).toLowerCase()}. Ôn đúng lúc sắp quên mới nhớ lâu.` : 'Học bài đầu tiên, vài ngày sau thẻ nhớ sẽ hỏi lại đúng lúc bạn sắp quên.'}</p>${ve}`);
+    return gate(`<h1>${over ? W().on.full : W().on.none}</h1><p>${over ? `Còn ${over} thẻ, để dành cho mai. Mỗi ngày tối đa ${mem.DAILY_CARDS} thẻ.` : all.length ? `Thẻ gần nhất tới hạn ${ngayGiua(nx)}. Ôn đúng lúc sắp quên mới nhớ lâu.` : 'Học bài đầu tiên, vài ngày sau thẻ nhớ sẽ hỏi lại đúng lúc bạn sắp quên.'}</p>${ve}`);
   }
   const next = async () => {
     const c = q[0];
@@ -424,7 +424,7 @@ function diary(tab) {
       if (!c.length) return '<p>Học xong bài đầu tiên, thẻ nhớ của nó sẽ nằm ở đây.</p>';
       const by = SUBJ.map(s => { const cs = c.filter(x => x.subject === s), ls = Object.entries(r).filter(([id]) => id.startsWith(s)); return { s, hieu: ls.length ? ls.reduce((a, [, x]) => a + x[0].score, 0) / ls.length : null, nho: cs.length ? 100 * cs.reduce((a, x) => a + (x.p ?? 0), 0) / cs.length : null, n: cs.length }; }).filter(x => x.n);
       return `<p>Hiểu và nhớ là hai chuyện. Thanh trên là điểm lúc học, thanh dưới là khả năng bạn còn nhớ hôm nay (ước tính của lịch ôn).</p>${by.map(x => `<div class="two-b ${x.s}"><h3>${esc(P[x.s].subject)}, ${x.n} thẻ</h3><div class="v-bars"><div><span>Hiểu</span><i><b style="width:${x.hieu}%"></b></i><em>${fmt(x.hieu)}</em></div><div class="hot"><span>Còn nhớ</span><i><b style="width:${x.nho}%"></b></i><em>${fmt(x.nho)}%</em></div></div></div>`).join('')}
-        <h2>14 ngày tới có bao nhiêu thẻ</h2><div class="fc">${f.map((n, i) => `<div><em>${n || ''}</em><i style="height:${Math.round(90 * n / mx)}px"></i><small>${i ? '+' + i : 'nay'}</small></div>`).join('')}</div><h2>Thẻ yếu nhất</h2><ul class="parts">${c.sort((a, b) => a.p - b.p).slice(0, 8).map(x => `<li><b>${fmt(100 * (x.p ?? 0))}%</b><span>${esc(title(x.lesson))}<small>hỏi lại ${viDate(x.due).toLowerCase()}</small></span></li>`).join('')}</ul>`;
+        <h2>14 ngày tới có bao nhiêu thẻ</h2><div class="fc">${f.map((n, i) => `<div><em>${n || ''}</em><i style="height:${Math.round(90 * n / mx)}px"></i><small>${i ? '+' + i : 'nay'}</small></div>`).join('')}</div><h2>Thẻ yếu nhất</h2><ul class="parts">${c.sort((a, b) => a.p - b.p).slice(0, 8).map(x => `<li><b>${fmt(100 * (x.p ?? 0))}%</b><span>${esc(title(x.lesson))}<small>hỏi lại ${ngayGiua(x.due)}</small></span></li>`).join('')}</ul>`;
     },
     'gop-y': () => {
       const fb = ds.flatMap(d => Object.values(d.fb || {}).map(f => ({ ...f, day: d.day })));
@@ -475,6 +475,7 @@ async function refresh() {
   if (may.co() && !may.phien() && view !== 'vao') return route();   // phiên hết hạn
   if (view === 'vao') { if (may.phien()?.doi === false) route(); return; }
   if (may.phien() && (may.phien().doi || !!$('[data-nav=quan-tri]') !== may.laAdmin())) { if (may.phien().doi) return route(); ui.khung(); }
+  if (!['hoc', 'van', 'on'].includes(document.body.dataset.v) && ui.nguKhac()) return location.reload();
   const khac = ui.stale(); if (khac && !['hoc', 'van', 'on'].includes(document.body.dataset.v)) { await ui.apply(khac); marks(); if (view === 'giao-dien') route(); }
   marks();
   const bar = $('#bar'), m = store.state, bad = store.rejected();
@@ -494,6 +495,7 @@ const start = async () => {
   addEventListener('hashchange', route);
   const mm = may.co() && location.hash.match(/^#nhan-admin=([0-9a-f]{32})$/);   // link nhận quyền quản trị, dùng một lần
   if (mm) { try { sessionStorage.setItem('ghe5:ma-qt', mm[1]); } catch { /* bỏ qua */ } history.replaceState(null, '', location.pathname + '#ban'); }
+  document.addEventListener('click', e => { const b = e.target.closest?.('[data-ngu]'); if (b) { b.disabled = true; pushDrafts(); ui.doiNgu(b.dataset.ngu); } });
   document.addEventListener('click', e => $$('.mth[open]').forEach(d => { if (!d.contains(e.target) || e.target.closest('nav a')) d.open = false; }));
   store.open(() => new Promise(xong => dialog(`<h2>Tài khoản Claude này là của ai?</h2><p>Bạn được mời vào app với quyền Editor. Nếu đây là tài khoản khác của chính bạn thì dùng chung tiến độ: điểm, thẻ ôn, thành phố và nhật ký giống hệt nhau ở mọi tài khoản.</p><p class="row"><button class="main" data-c="1">Của tôi, dùng chung</button><button class="ghost" data-c="">Người khác, học riêng</button></p>`, (d, close) => { d.dataset.hard = 1; $$('[data-c]', d).forEach(b => (b.onclick = () => { close(); xong(!!b.dataset.c); })); }))); route();   // không chờ route: trang bài học tự đợi store.ready
   live.open(later);

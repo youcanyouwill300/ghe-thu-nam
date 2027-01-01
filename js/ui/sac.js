@@ -1,5 +1,5 @@
 // SẮC: mỗi màn một màu, một ý, chữ lớn. Vuốt để đổi môn, một nút tròn mở cả thực đơn. Học như lật từng tấm lớn.
-import { icon, esc, five, plan, cta, news, miss, notes, event, link, pct, han } from '../ui.js';
+import { icon, esc, five, plan, cta, news, miss, notes, event, link, pct, han, ngu } from '../ui.js';
 import { fmt } from '../util.js';
 
 // Mỗi môn một khối hình trừu tượng, chuyển động chậm
@@ -13,7 +13,7 @@ const H = {
 const hinh = (k, c = '') => `<svg class="hh ${k} ${c}" viewBox="0 0 300 300" aria-hidden="true">${H[k]}</svg>`;
 const DAI = ['Đàm phán', 'Marketing', 'Thuế', 'Giao tiếp'];
 export default {
-  shell: N => `<a class="brand s-b" href="#ban">Ghế Thứ Năm</a><button type="button" class="s-n" aria-expanded="false" aria-label="Mở danh mục">${icon('menu')}${icon('dong')}<b data-due hidden></b></button><nav class="s-m" aria-label="Chính" hidden>${N.map(n => link(n)).join('')}</nav>`,
+  shell: N => `<a class="brand s-b" href="#ban">Ghế Thứ Năm</a><button type="button" class="s-n" aria-expanded="false" aria-label="Mở danh mục">${icon('menu')}${icon('dong')}<b data-due hidden></b></button><nav class="s-m" aria-label="Chính" hidden>${N.map(n => link(n)).join('')}${ngu()}</nav>`,
   bind: s => { const b = s.querySelector('.s-n'), m = s.querySelector('.s-m'), dat = v => { m.hidden = !v; b.setAttribute('aria-expanded', v); b.setAttribute('aria-label', v ? 'Đóng danh mục' : 'Mở danh mục'); document.body.classList.toggle('khoa', v); if (v) m.querySelector('a').focus(); }; b.onclick = () => dat(m.hidden); m.onclick = e => e.target.closest('a') && dat(false); s.onkeydown = e => { if (e.key === 'Escape' && !m.hidden) { dat(false); b.focus(); } }; },
   leave: () => document.body.classList.remove('khoa'),
   avatar: (k, c) => hinh(k, 'mask ' + c), hero: k => hinh(k, 'lon'),

@@ -1,5 +1,5 @@
 // Trang quản trị: ai đang vào, lần cuối vào, đã làm gì, thành phố tới đâu, đặt lại mật khẩu.
-import { $, $$, esc, fmt, toast, dialog, viDate, dayKey, addDays, pad } from './util.js';
+import { $, $$, esc, fmt, toast, dialog, viDate, ngayGiua, giua, dayKey, addDays, pad } from './util.js';
 import { icon } from './icons.js';
 import * as may from './dongbo.js';
 import * as kingdom from './kingdom.js';
@@ -65,7 +65,7 @@ export async function hoSo(app, id, INDEX, con) {
     <h2>Thành phố: ${esc(K.bac.ten)}</h2><ol class="qt-g">${B.map((b, i) => `<li class="${i < K.bac.i ? 'qua1' : i === K.bac.i ? 'nay' : ''}"><b>${b[1]}</b><small>${b[0]} bài</small></li>`).join('')}</ol>
     <div class="qt-c" data-city="nho" data-xa="${Math.round(Math.max(84, 64 + K.so * 1.9))}"></div>
     <p>${fmt(K.dan)} cư dân, ${K.so} công trình, ${K.nha.filter(b => kingdom.cap(b.best) === 3).length} mái vàng, ${K.the} cây từ thẻ ôn, ${K.tuong} tượng.${K.bac.sau ? ` Còn ${K.bac.sau.con} bài nữa lên ${K.bac.sau.ten}.` : ''}${K.cho.length ? ` Đang có ${K.cho.length} sự cố chờ xử lý vì vắng ${K.nghi} ngày.` : ''}</p>
-    ${K.so ? `<details><summary>Các công trình đã dựng</summary>${Object.keys(kingdom.QUAN).map(s => { const l = K.nha.filter(b => b.s === s); return l.length ? `<h3 class="${s}">${kingdom.QUAN[s]}, ${l.length}/${INDEX.filter(x => x.subject === s).length} bài</h3><ul>${l.map(b => `<li>${esc(b.ten)}: ${city.CAP[kingdom.cap(b.best)].toLowerCase()}, ${b.best} điểm, dựng ${viDate(b.day).toLowerCase()}</li>`).join('')}</ul>` : ''; }).join('')}</details>` : ''}
+    ${K.so ? `<details><summary>Các công trình đã dựng</summary>${Object.keys(kingdom.QUAN).map(s => { const l = K.nha.filter(b => b.s === s); return l.length ? `<h3 class="${s}">${kingdom.QUAN[s]}, ${l.length}/${INDEX.filter(x => x.subject === s).length} bài</h3><ul>${l.map(b => `<li>${esc(b.ten)}: ${giua(city.CAP[kingdom.cap(b.best)])}, ${b.best} điểm, dựng ${ngayGiua(b.day)}</li>`).join('')}</ul>` : ''; }).join('')}</details>` : ''}
     <h2>Đã làm gì</h2><div class="heat" role="img" aria-label="Mức học 12 tuần gần nhất">${nhiet}</div>
     ${ds.length ? `<div class="qt-n">${ds.map(([d, l], i) => `<details ${i < 3 ? 'open' : ''}><summary>${viDate(d.day)}<small>${l.length} việc</small></summary><ul>${l.map(([g, ic, h, p, phan]) => `<li>${icon(ic)}<div>${h}${phan?.length ? `<details><summary>Điểm từng phần</summary><ul>${phan.map(q => `<li>${esc(q.t)}: ${q.d == null ? 'làm thử, không chấm' : +q.d + ' điểm'}</li>`).join('')}</ul></details>` : ''}</div><span>${p}</span><time>${g ? gio(g) : ''}</time></li>`).join('')}</ul></details>`).join('')}</div>` : '<p>Chưa học bài nào.</p>'}
     <h2>Lượt đăng nhập</h2><div class="scroll"><table><thead><tr><th>Lúc</th><th>Việc</th><th>Máy</th></tr></thead><tbody>${r.log.map(l => `<tr><td>${luc(l.luc)}</td><td>${esc(ten(l.viec))}</td><td>${esc(l.may) || '–'}</td></tr>`).join('')}</tbody></table></div>

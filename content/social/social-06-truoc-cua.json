@@ -5,7 +5,7 @@
   "module": "Đi sâu, rời đẹp",
   "title": "Mười lăm phút trước cửa: đọc người, giữ pin",
   "minutes": 15,
-  "version": 5,
+  "version": 6,
   "verified": "2026-12-31",
   "hook": "25 thí nghiệm hỏi cùng một chuyện: cố đặt mình vào vị trí người khác thì có đoán đúng lòng họ hơn không? Không. Có lúc còn đoán tệ đi mà lại tự tin hơn. Cách làm đoán đúng hơn thì rẻ tới mức buồn cười: hỏi họ.",
   "outcome": "Sau bài này bạn làm được: trước một buổi gặp, viết trong 5 phút một tờ ba cột về người sắp gặp, và chia pin cho cả buổi để về nhà vẫn còn là mình.",
@@ -372,7 +372,7 @@
           "pts": 2
         }
       ],
-      "model": "Anh rể tương lai của em gái tôi, bữa cơm thứ Bảy. Dữ kiện: lái xe từ Sacramento xuống, làm điều dưỡng ca đêm. Giả thuyết: có thể anh ít nói vì thiếu ngủ, cũng có thể vì ngại nhà đông người; có thể anh lo ba tôi hỏi chuyện tiền. Câu kiểm: 'Ca đêm xong anh ngủ được liền không?', 'Ba em lúc đầu ai cũng sợ, anh muốn em kể trước vài đề tài ba mê không?' Pin: hai cuộc dài, sau món chính tôi đi rửa chén 15 phút, 9 giờ về."
+      "model": "Chồng sắp cưới của em gái tôi, bữa cơm thứ Bảy. Dữ kiện: lái xe từ Sacramento xuống, làm điều dưỡng ca đêm. Giả thuyết: có thể anh ít nói vì thiếu ngủ, cũng có thể vì ngại nhà đông người; có thể anh lo ba tôi hỏi chuyện tiền. Câu kiểm: 'Ca đêm xong anh ngủ được liền không?', 'Ba em lúc đầu ai cũng sợ, anh muốn em kể trước vài đề tài ba mê không?' Pin: hai cuộc dài, sau món chính tôi đi rửa chén 15 phút, 9 giờ về."
     }
   ],
   "cards": [
@@ -421,6 +421,11 @@
       "v": 5,
       "date": "2026-12-31",
       "note": "Câu dở viết như lời người khéo, để không đoán được theo hình thức."
+    },
+    {
+      "v": 6,
+      "date": "2026-12-31",
+      "note": "Sửa cách gọi quan hệ trong bài mẫu."
     }
   ]
 }

@@ -1,0 +1,375 @@
+{
+ "ten": "Two people, one request for a raise",
+ "gio": 15.2,
+ "nguoi": {
+  "khai": {
+   "ten": "Khai",
+   "ao": "#4d7290",
+   "quan": "#2b2f38",
+   "co": 1,
+   "da": "#efc3a0"
+  },
+  "thao": {
+   "ten": "Thao",
+   "nu": 1,
+   "ao": "#e6ddcd",
+   "quan": "#33323c",
+   "kieu": "bui",
+   "da": "#efc3a0"
+  },
+  "dung": {
+   "ten": "Dzung, their boss",
+   "ao": "#2c3440",
+   "vest": 1,
+   "kieu": "hoi",
+   "kinh": 1,
+   "toc": "#4a4644",
+   "da": "#dca67c"
+  }
+ },
+ "doan": [
+  {
+   "canh": "vanphong",
+   "ai": {
+    "dung": {
+     "o": "ban",
+     "nhin": "khai"
+    },
+    "khai": {
+     "o": "cua"
+    }
+   },
+   "may": {
+    "tu": [
+     2.7,
+     1.75,
+     2.2
+    ],
+    "den": [
+     2.3,
+     1.65,
+     1.9
+    ],
+    "nhin": [
+     -0.7,
+     0.95,
+     -0.5
+    ]
+   },
+   "ke": "Say it's the same company, the same week. Khai goes in first to ask for a raise.",
+   "lau": 2.6
+  },
+  {
+   "ai": {
+    "khai": {
+     "o": "khach",
+     "nhin": "dung"
+    }
+   },
+   "may": {
+    "tu": [
+     2.3,
+     1.65,
+     1.9
+    ],
+    "den": [
+     2,
+     1.55,
+     1.6
+    ],
+    "nhin": [
+     -0.7,
+     0.95,
+     -0.5
+    ]
+   },
+   "ke": "He makes $85,000 now. He's prepared for this.",
+   "lau": 3.6
+  },
+  {
+   "ai": {
+    "khai": {
+     "mat": "thuong"
+    }
+   },
+   "may": {
+    "k": "vai",
+    "v": "khai",
+    "qua": "dung"
+   },
+   "noi": "khai",
+   "loi": "I'd like to be at $95,000. I kept the team's two biggest clients this year."
+  },
+  {
+   "ai": {
+    "dung": {
+     "mat": "nghi",
+     "dang": "nga"
+    }
+   },
+   "may": {
+    "k": "vai",
+    "v": "dung",
+    "qua": "khai",
+    "ben": 1
+   },
+   "noi": "dung",
+   "loi": "Budget's really tight this year. $88,000 is the most I can do."
+  },
+  {
+   "ai": {
+    "khai": {
+     "mat": "lo"
+    }
+   },
+   "may": {
+    "k": "can",
+    "v": "khai",
+    "lech": -0.35
+   },
+   "noi": "khai",
+   "nghi": "If I say no, where would I even go?"
+  },
+  {
+   "ai": {
+    "khai": {
+     "mat": "buon",
+     "cui": 1
+    }
+   },
+   "may": {
+    "k": "trung",
+    "v": "khai"
+   },
+   "noi": "khai",
+   "loi": "Okay... yeah, that works."
+  },
+  {
+   "ai": {
+    "khai": null,
+    "thao": {
+     "o": "khach",
+     "nhin": "dung",
+     "mat": "thuong"
+    },
+    "dung": {
+     "nhin": "thao",
+     "dang": "ngoi",
+     "mat": "thuong"
+    }
+   },
+   "may": {
+    "tu": [
+     -2.5,
+     1.6,
+     1.7
+    ],
+    "den": [
+     -2.1,
+     1.5,
+     1.4
+    ],
+    "nhin": [
+     0.1,
+     0.95,
+     -0.6
+    ]
+   },
+   "ke": "The next day, it's Thao. Same track record, same salary, same opening line."
+  },
+  {
+   "may": {
+    "k": "vai",
+    "v": "thao",
+    "qua": "dung"
+   },
+   "noi": "thao",
+   "loi": "I'd like to be at $95,000. I kept the team's two biggest clients this year."
+  },
+  {
+   "ai": {
+    "dung": {
+     "mat": "nghi",
+     "dang": "nga"
+    }
+   },
+   "may": {
+    "k": "vai",
+    "v": "dung",
+    "qua": "thao",
+    "ben": 1
+   },
+   "noi": "dung",
+   "loi": "Budget's really tight this year. $88,000 is the most I can do."
+  },
+  {
+   "may": {
+    "k": "can",
+    "v": "thao",
+    "lech": -0.35
+   },
+   "noi": "thao",
+   "nghi": "The other company sent me an offer letter for $94,000. I have until Friday to answer."
+  },
+  {
+   "may": {
+    "k": "can",
+    "v": "thao",
+    "lech": -0.35
+   },
+   "hoi": {
+    "q": "What should Thao say next?",
+    "chon": [
+     {
+      "t": "Another company's already offering me $94,000, so it's up to you.",
+      "why": "The offer is real, but thrown down now it sounds like an ultimatum. The talk shifts from what she's worth to who's threatening whom."
+     },
+     {
+      "t": "I can't accept that number yet. What would it take to get to $95,000?",
+      "ok": 1,
+      "why": "She says no without closing the door. Now her boss is the one who has to find a way."
+     },
+     {
+      "t": "I understand. Could you do $90,000, then? I'd be okay with that.",
+      "why": "She just dropped herself below the offer she already has. Her boss hasn't had to do a thing."
+     }
+    ]
+   }
+  },
+  {
+   "ai": {
+    "thao": {
+     "mat": "thuong"
+    }
+   },
+   "may": {
+    "k": "trung",
+    "v": "thao",
+    "lech": -0.3
+   },
+   "noi": "thao",
+   "loi": "I can't accept that number yet. What would it take to get to $95,000?"
+  },
+  {
+   "ai": {
+    "dung": {
+     "mat": "lo",
+     "dang": "chom"
+    },
+    "thao": {
+     "mat": "vui"
+    }
+   },
+   "may": {
+    "tu": [
+     -2.5,
+     1.45,
+     0.1
+    ],
+    "den": [
+     -2.25,
+     1.4,
+     0.05
+    ],
+    "nhin": [
+     0.1,
+     0.98,
+     -0.55
+    ]
+   },
+   "ke": "She stops talking. Five seconds. She can sit through that silence, because tomorrow morning she has somewhere to go."
+  },
+  {
+   "ai": {
+    "dung": {
+     "mat": "thuong"
+    }
+   },
+   "may": {
+    "k": "vai",
+    "v": "dung",
+    "qua": "thao",
+    "ben": 1
+   },
+   "noi": "dung",
+   "loi": "Let me talk to finance. $95,000, starting in March. Would that work?"
+  },
+  {
+   "may": {
+    "k": "trung",
+    "v": "thao",
+    "lech": -0.5
+   },
+   "so": {
+    "t": "$7,000 a year",
+    "n": "Same opening line, same boss. The difference was something nobody in the room mentioned."
+   },
+   "lau": 5
+  },
+  {
+   "may": {
+    "k": "toan",
+    "v": "thao"
+   },
+   "hinh": {
+    "type": "range",
+    "title": "Why there was room to go up",
+    "unit": "$",
+    "min": 84000,
+    "max": 100000,
+    "spans": [
+     {
+      "label": "Company will pay (say, up to $96,000)",
+      "from": 84000,
+      "to": 96000,
+      "tone": "b"
+     },
+     {
+      "label": "Thao will stay (from $94,000)",
+      "from": 94000,
+      "to": 100000,
+      "tone": "a"
+     }
+    ],
+    "marks": [
+     {
+      "label": "Deal",
+      "at": 95000
+     }
+    ],
+    "note": "Khai had no line to hold, so he'd have said yes to $88,000 or $86,000."
+   },
+   "lau": 9
+  },
+  {
+   "ai": {
+    "dung": null,
+    "thao": {
+     "o": "cuaso",
+     "huong": 0.7,
+     "mat": "vui",
+     "nhin": [
+      1.2,
+      1.5,
+      2
+     ]
+    }
+   },
+   "may": {
+    "k": "trung",
+    "v": "thao",
+    "lech": 0.35
+   },
+   "ke": "A letter like that is a **BATNA**: the best thing you can do tomorrow morning if this deal falls through."
+  },
+  {
+   "may": {
+    "k": "can",
+    "v": "thao",
+    "lech": 0.35
+   },
+   "ke": "Think of your next big conversation. If it falls through, what do you do tomorrow morning?",
+   "lau": 5
+  }
+ ]
+}

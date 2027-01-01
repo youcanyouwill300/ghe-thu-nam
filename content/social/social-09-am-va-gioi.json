@@ -5,7 +5,7 @@
   "module": "Mạng lưới và vị thế",
   "title": "Được nể mà không phải khoe",
   "minutes": 14,
-  "version": 5,
+  "version": 6,
   "verified": "2026-12-31",
   "hook": "Đi picnic làm quen bạn mới, bạn mặc áo thun nào: áo in chữ Walmart hay áo in chữ Saks Fifth Avenue? 76% chọn Saks. Phía bên kia, trong số những người đi tìm bạn, 64% muốn làm quen với người mặc Walmart.",
   "outcome": "Sau bài này bạn làm được: trả lời câu 'dạo này làm gì?' trong 30 giây sao cho người nghe vừa thấy bạn giỏi vừa thấy dễ gần.",
@@ -222,7 +222,7 @@
               "next": "n2b"
             },
             {
-              "t": "Lớn gì anh. Em ngồi với người nợ ngập đầu. Tuần rồi có cô mang nguyên hộp bánh đựng 11 cái thẻ tín dụng.",
+              "t": "Lớn gì anh. Em ngồi với người nợ ngập đầu. Có cô mang nguyên hộp bánh đựng 11 cái thẻ tín dụng.",
               "pts": 3,
               "react": "Một câu đùa, một cảnh. Anh Bảo đặt đũa xuống.",
               "next": "n2a"
@@ -382,6 +382,11 @@
       "v": 5,
       "date": "2026-12-31",
       "note": "Câu dở viết như lời người khéo, để không đoán được theo hình thức."
+    },
+    {
+      "v": 6,
+      "date": "2026-12-31",
+      "note": "Sửa mốc thời gian tự mâu thuẫn trong hội thoại."
     }
   ]
 }

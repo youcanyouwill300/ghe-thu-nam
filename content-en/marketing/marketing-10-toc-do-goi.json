@@ -1,0 +1,382 @@
+{
+ "id": "marketing-10-toc-do-goi",
+ "subject": "marketing",
+ "order": 10,
+ "module": "Follow-up and operations",
+ "title": "The landing page keeps the promise, the call keeps the customer",
+ "minutes": 15,
+ "version": 5,
+ "verified": "2026-12-31",
+ "expires": "2027-06-30",
+ "hook": "At 7:42 p.m., someone taps \"Free consultation.\" They're at home, they're worried, and the phone is in their hand. At 9 the next morning, your office calls back. Now they're driving, the screen shows a number they don't know, and they don't remember filling anything out. You paid for the first moment and called into the second.",
+ "outcome": "Check in 5 minutes whether a landing page keeps the ad's promise, and set up a process for calling back within 5 minutes, with the break-even number for hiring a caller.",
+ "idea": [
+  "**Message match** means the landing page picks up exactly where the ad left off: same promise, same language, same look. When an ad in Vietnamese leads to a page in English, people have to make the decision all over again.",
+  "A landing page for a financial product has to answer three questions on one phone screen: **is this what I just tapped on, who's behind it, and what happens if I leave my number?** The third gets forgotten the most.",
+  "Next comes speed to lead. In the 2007 InsideSales/MIT study, the odds of making contact dropped about 100 times when the first call came at 30 minutes instead of 5. The number is old and comes from a company that sells software, but the direction makes sense: at 5 minutes, the phone is still in their hand.",
+  "Fast doesn't mean pushy. The first 30 seconds of the call have one job: remind them what they just asked about, and get permission to keep talking."
+ ],
+ "visual": {
+  "type": "flow",
+  "title": "The first five minutes",
+  "steps": [
+   {
+    "t": "0:00",
+    "d": "Form submitted. The thank-you page says who will call and from what number"
+   },
+   {
+    "t": "0:30",
+    "d": "Automatic text (if they consented): the caller's name, in their language"
+   },
+   {
+    "t": "2:00",
+    "d": "First call. Open with exactly what they wrote on the form"
+   },
+   {
+    "t": "4:00",
+    "d": "No answer: call back once, leave a 15-second voicemail"
+   },
+   {
+    "t": "Days 1–5",
+    "d": "Try again at different times of day, and stop as soon as they say no"
+   }
+  ],
+  "note": "Sales calls only between 8 a.m. and 9 p.m. in the recipient's time zone."
+ },
+ "example": {
+  "title": "Is a caller worth $1,500?",
+  "body": [
+   "Say your office gets 200 leads a month from $5,000 in ads. You call the same day: 35% pick up, half of those book an appointment, and 25% of appointments close. That's 8.75 customers at $571 each.",
+   "Hire someone part-time for $1,500 just to call within 5 minutes, and the contact rate goes up to 55%: 13.75 customers. Total spend is $6,500, or $473 per customer. Cheaper, even with the added pay.",
+   "On cost per customer, you break even when the contact rate hits 45.5%. That's the number to give your team, instead of \"try to call faster.\""
+  ]
+ },
+ "steps": [
+  "Open the ad and the landing page side by side on your phone. Underline the promise in the ad, then look for it on the page's first screen.",
+  "Remove every form field you won't use on the first call.",
+  "Right above the submit button, say who will call, when, and from what number, with clear consent language for calls and texts and a box that isn't pre-checked.",
+  "Assign new leads to one specific person, by name, with a backup for days off.",
+  "Track the median number of minutes from form submission to first call. Put it next to CPL in the report.",
+  "For leads that come in outside calling hours, text back right away with a time you'll call, then make them your first call in the morning."
+ ],
+ "twist": [
+  {
+   "when": "The person who picks up is suspicious (\"How did you get my number?\")",
+   "do": "Don't launch into a long company introduction. Repeat what they filled out: \"You sent us a question at 7:42 about renewing the insurance on your home in Milpitas.\" The detail is the proof."
+  },
+  {
+   "when": "Your team is too small to call right away",
+   "do": "Send an automatic text with two time slots to choose from. An appointment you keep beats a rushed call squeezed between two other things."
+  },
+  {
+   "when": "An adult child filled out the form for a parent",
+   "do": "Ask: \"Am I speaking with the homeowner, or with the person who filled this out for them?\" Plenty of calls fail because you're having the right conversation with the wrong person."
+  }
+ ],
+ "line": "Calling fast on a vaguely worded consent box, or buying a lead and talking as if they'd filled out your form, brings TCPA risk into your business. Speed is only worth something when the consent is real.",
+ "evidence": {
+  "strength": "moderate",
+  "finding": "The summary of the InsideSales.com/MIT study (3 years of data, 6 companies, more than 15,000 leads) reports that the odds of making contact dropped 100 times and the odds of qualifying a lead dropped 21 times when the call came at 30 minutes instead of 5. Google also rates landing pages on how relevant and useful they are to people who click the ad.",
+  "limits": "The data is from 2007, and the study was co-run by a company that sells lead-calling software. It was observational, not randomized: leads who got a fast call may have been better to begin with, and close rate wasn't measured. The 100 is about odds, so don't quote it as \"100 times more customers.\" We couldn't open the 2011 HBR article by the same group of authors, so no numbers from it appear here.",
+  "sources": [
+   {
+    "title": "InsideSales.com/MIT Lead Response Management Study (summary)",
+    "url": "https://www.mortech.com/hs-fs/hub/25649/file-13535879-pdf/docs/mit_study.pdf",
+    "year": 2007
+   },
+   {
+    "title": "Google Ads Help: About Quality Score (landing page experience)",
+    "url": "https://support.google.com/google-ads/answer/6167118?hl=en",
+    "year": 2026
+   },
+   {
+    "title": "47 CFR 64.1200: calling hours and consent requirements",
+    "url": "https://www.law.cornell.edu/cfr/text/47/64.1200",
+    "year": 2026
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "id": "e3",
+   "type": "dialogue",
+   "title": "The first thirty seconds with Lan",
+   "hint": "She doesn't mind that you're selling. She minds being scammed.",
+   "scene": "It's 7:45 p.m. Three minutes ago, someone named Lan filled out a form to compare home insurance quotes, with the note \"my rate just went way up.\" You own the agency, and you're making this call yourself to show your staff how it's done.",
+   "them": "Lan, 58, Milpitas",
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": "Hello? Who's this?",
+     "options": [
+      {
+       "t": "Good evening, ma'am. This is Minh, senior advisor with Golden Lotus Financial Group. We specialize in insurance for families like yours.",
+       "pts": 0,
+       "react": "Sounds like every scam call she's had this week. The title doesn't make her feel any safer.",
+       "next": "n2b"
+      },
+      {
+       "t": "Hi, is this Lan? You just sent us a form about home insurance and wrote that your rate went way up. I'm Minh, calling you back.",
+       "pts": 3,
+       "react": "Her name, what she just did, the words she just wrote. Only the person who got the form would know all three.",
+       "next": "n2a"
+      },
+      {
+       "t": "Hi there, I'm calling about insurance. I was wondering if you might be interested in looking at home coverage at all this evening?",
+       "pts": 1,
+       "react": "The easiest question in the business to say \"no\" to. She just asked, and you're acting like you don't know.",
+       "next": "n2b"
+      }
+     ]
+    },
+    "n2a": {
+     "say": "Oh, right, that was me. That was quick, though. Are you with the insurance company?",
+     "options": [
+      {
+       "t": "No, we're a brokerage. We compare several companies. If you'd like to check, call the number on our website. I'll wait.",
+       "pts": 3,
+       "react": "You said exactly what you are and invited her to verify it. Scammers avoid that, and she knows it.",
+       "next": "n3"
+      },
+      {
+       "t": "We partner with all the major companies, so you're in good hands. We get great prices from every one of them, which saves you calling around.",
+       "pts": 0,
+       "react": "Vague, and close to being untrue. She asked who you are and you answered like an ad.",
+       "next": "n3"
+      },
+      {
+       "t": "I called fast so you wouldn't have to wait. Let me just grab your date of birth and your current policy number.",
+       "pts": 1,
+       "react": "Fast is good. But asking for private information while she's still working out who you are will make her pull back.",
+       "next": "n3"
+      }
+     ]
+    },
+    "n2b": {
+     "say": "I'm not buying anything. How did you get my number?",
+     "options": [
+      {
+       "t": "Your number is in our system, and it shows you're in Milpitas. Would you like me to read back the last 4 digits so you can confirm it?",
+       "pts": 0,
+       "react": "\"Our system\" is the most worrying answer you could give. She hangs up.",
+       "next": "n3"
+      },
+      {
+       "t": "Sorry, I wasn't clear. At 7:42 you filled out a form about insurance for your home in Milpitas and wrote \"my rate just went way up.\" That's why I'm calling.",
+       "pts": 3,
+       "react": "You owned the mistake, then gave a detail only she would know. She remembers.",
+       "next": "n3"
+      },
+      {
+       "t": "No need to worry, ma'am, we're a very reputable company. I'm only asking for 2 minutes of your time, and there's absolutely no pressure to buy anything today.",
+       "pts": 0,
+       "react": "People who really are reputable don't need to say so. She's even more on guard.",
+       "next": "n3"
+      }
+     ]
+    },
+    "n3": {
+     "say": "Okay... but I'm in the middle of making dinner. Is this going to take long?",
+     "options": [
+      {
+       "t": "Not at all, 5 minutes. Keep cooking, put me on speaker, and just answer a few questions as we go. That way we get it all done in one shot.",
+       "pts": 1,
+       "react": "You get 5 minutes of someone who's busy with something else. She'll give you quick answers and forget the call.",
+       "next": "end"
+      },
+      {
+       "t": "Then go ahead and finish dinner. Call me back at this number whenever you get a minute. I'm at the office until 9.",
+       "pts": 0,
+       "react": "Polite, but you just handed the hardest part to the customer. She won't call back.",
+       "next": "end"
+      },
+      {
+       "t": "Two minutes: what are you paying now, and with which company? I'll call at 8:30 with three quotes you can compare.",
+       "pts": 3,
+       "react": "You respected her time, got the two facts you need most, and set a specific time with a reason to pick up.",
+       "next": "end"
+      }
+     ]
+    }
+   },
+   "debrief": "Calling fast only opens the door. What keeps it open is the detail the customer just wrote, the truth about who you are, and a follow-up worth waiting for. A recording of one call like this (when you're allowed to record) is the best training material your team can have."
+  },
+  {
+   "id": "e2",
+   "type": "spot",
+   "title": "The landing page that broke its promise",
+   "hint": "The ad promised: \"Compare 3 home insurance quotes in 10 minutes.\"",
+   "q": "The ad promises \"Compare 3 home insurance quotes in 10 minutes.\" Here's the text on the landing page. Find 4 places that make people leave or create risk.",
+   "parts": [
+    {
+     "t": "Welcome to Golden Lotus Financial Group. ",
+     "hit": true,
+     "why": "The first line should repeat the ad's promise. This is the company saying hello, not an answer to what the customer came for."
+    },
+    {
+     "t": "Office in San Jose, licensed in California. "
+    },
+    {
+     "t": "We offer insurance, taxes, mortgages, immigration, and retirement planning. ",
+     "hit": true,
+     "why": "Five services make people wonder if they're in the wrong place. This page should be about one thing."
+    },
+    {
+     "t": "Enter your name, phone number, and the address of the home you want to insure. "
+    },
+    {
+     "t": "Household income, occupation, marital status (required). ",
+     "hit": true,
+     "why": "You don't need any of this for a first quote. Every field is a reason to close the page, and one more piece of data you have to protect."
+    },
+    {
+     "t": "Ngan will call you from a 408 number within 10 minutes, 8 a.m. to 8 p.m. "
+    },
+    {
+     "t": "By clicking submit, you agree to be contacted by us and our partners.",
+     "hit": true,
+     "why": "Who are \"our partners\"? Vague consent is weak legally, and it makes careful people leave. Name who will contact them and how."
+    }
+   ],
+   "why": "\"Ngan will call you from a 408 number\" is the strongest line on the page, and it's near the bottom. Move it up, right under the headline."
+  },
+  {
+   "id": "e1",
+   "type": "calc",
+   "title": "Will this position pay for itself?",
+   "hint": "Work out customers before and after, multiply by contribution margin, then subtract both the ads and the pay.",
+   "q": "Your office gets 300 leads a month from $6,000 in ads. Hiring a caller at $2,000 a month would raise the contact rate from 30% to 50%. Half of those who pick up book an appointment, and 20% of appointments close. Contribution margin per customer (before ads and the caller) is $900.",
+   "data": [
+    [
+     "Leads",
+     "300"
+    ],
+    [
+     "Ad spend",
+     "$6,000"
+    ],
+    [
+     "Caller's pay",
+     "$2,000"
+    ],
+    [
+     "Contact → appointment, appointment → close",
+     "50%, 20%"
+    ],
+    [
+     "Contribution margin per customer",
+     "$900"
+    ]
+   ],
+   "fields": [
+    {
+     "label": "Customers per month now",
+     "unit": "customers",
+     "answer": 9,
+     "tol": 0.1
+    },
+    {
+     "label": "Customers per month with a caller",
+     "unit": "customers",
+     "answer": 15,
+     "tol": 0.1
+    },
+    {
+     "label": "Monthly profit now",
+     "unit": "$",
+     "answer": 2100,
+     "tol": 10
+    },
+    {
+     "label": "Monthly profit with a caller",
+     "unit": "$",
+     "answer": 5500,
+     "tol": 10
+    }
+   ],
+   "solution": [
+    "Now: 300 × 30% × 50% × 20% = 9 customers. Profit: 9 × 900 − 6,000 = $2,100.",
+    "With a caller: 300 × 50% × 50% × 20% = 15 customers.",
+    "Profit: 15 × 900 − 6,000 − 2,000 = $5,500."
+   ],
+   "meaning": "$2,000 more in cost, $3,400 more in profit. Spend that $2,000 on more ads at the old contact rate and you'd get 3 customers, $2,700 in contribution margin, $700 more in profit. Same money, and the caller brings in almost five times as much. This is how you pitch a new position to the owner."
+  },
+  {
+   "id": "e4",
+   "type": "choice",
+   "title": "Good ad, no customers from the page",
+   "hint": "What promise are people carrying with them when they reach the page?",
+   "passage": "The ad: \"Compare 5 credit cards with no annual fee, free download,\" with a 2.8% CTR, the highest in the account. The landing page: the headline is \"Book a personal finance consultation,\" and the form asks for name, phone, and appointment time. CVR is 1.1%.",
+   "q": "What do you fix first to get more customers, not just more emails?",
+   "options": [
+    {
+     "t": "Change the ad to \"Book a consultation\" so that it matches the page",
+     "ok": false,
+     "why": "It does match, but CTR will fall hard, because few people want to book time with a company they don't know yet."
+    },
+    {
+     "t": "Put the comparison right on the page, with a 10-minute call offered below it",
+     "ok": true,
+     "why": "Keep the promise first, then offer the next step to someone you've already helped. A person who reads the whole chart and still has questions is the one most worth calling."
+    },
+    {
+     "t": "Trim the form to a phone number only, so there are fewer fields to fill out",
+     "ok": false,
+     "why": "A shorter form doesn't fix the fact that they came for a chart and found a booking page. You'd just get more annoyed leads."
+    },
+    {
+     "t": "Turn off the ad, since a high CTR with no customers means the wrong audience",
+     "ok": false,
+     "why": "The audience is truly interested: 2.8% of impressions turned into clicks. The page is what let them down."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "c1",
+   "q": "They pick up and ask, \"How did you get my number?\" What goes into the strongest answer?",
+   "a": "The time they filled out the form, what they asked about, and one detail they wrote. Don't say \"our system,\" and don't tell them how reputable you are."
+  },
+  {
+   "id": "c2",
+   "q": "Should you put \"calling within 5 minutes gets 100 times more customers\" in a presentation?",
+   "a": "No. The 100 is about the odds of making contact. It comes from a software vendor's 2007 data, which was observational, not an experiment. Measure it on your own leads."
+  },
+  {
+   "id": "c3",
+   "q": "High CTR, very low CVR on the page. What do you check in 1 minute?",
+   "a": "Whether the page's first screen repeats the ad's exact promise, in the same language."
+  }
+ ],
+ "mission": {
+  "do": "Open your business's ad and landing page (or a competitor's) on your phone. Compare the promise with the page's first screen.",
+  "report": "Is the promise still there? If you could fix only one line, which would it be?"
+ },
+ "changelog": [
+  {
+   "v": 1,
+   "date": "2026-12-31",
+   "note": "First version."
+  },
+  {
+   "date": "2026-12-31",
+   "note": "Changed the pace of the practice: opens with a different exercise type, fewer exercises on the same point."
+  },
+  {
+   "v": 3,
+   "date": "2026-12-31",
+   "note": "Rewrote the wrong choices to be as long and as reasonable as the best one, so length doesn't give it away."
+  },
+  {
+   "v": 4,
+   "date": "2026-12-31",
+   "note": "Added weak questions as wrong choices, so a question mark doesn't give the answer away."
+  },
+  {
+   "v": 5,
+   "date": "2026-12-31",
+   "note": "Weak choices now sound like someone who knows the job, so their form doesn't give the answer away."
+  }
+ ]
+}

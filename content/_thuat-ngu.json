@@ -23,29 +23,19 @@
 "t": "điểm dừng",
 "s": "sales",
 "n": "Mức tệ nhất bạn còn chịu ký. Qua mức đó thì đứng dậy.",
-"a": [
-"giá dừng",
-"reservation price"
-]
+"a": ["giá dừng","reservation price"]
 },
 {
 "t": "neo giá",
 "s": "sales",
 "n": "Con số đầu tiên nói ra kéo mọi con số sau về phía nó.",
-"a": [
-"anchor",
-"anchoring",
-"mỏ neo"
-]
+"a": ["anchor","anchoring","mỏ neo"]
 },
 {
 "t": "ác cảm mất mát",
 "s": "sales",
 "n": "Mất 100 đô đau hơn niềm vui được 100 đô, nên người ta làm nhiều hơn để khỏi mất.",
-"a": [
-"loss aversion",
-"sợ mất"
-]
+"a": ["loss aversion","sợ mất"]
 },
 {
 "t": "FOMO",
@@ -58,17 +48,17 @@
 "n": "Thương lượng với chủ nợ để trả ít hơn số đang nợ. Có rủi ro cho điểm tín dụng và có thể phát sinh thuế."
 },
 {
-"t": "debt relief",
+"t": "giảm nợ (debt relief)",
+"k": "debt relief",
 "s": "sales",
-"n": "Tên chung cho các dịch vụ giúp giảm hoặc sắp xếp lại nợ."
+"n": "Tên chung cho các dịch vụ giúp giảm hoặc sắp xếp lại nợ.",
+"a": ["debt relief","giảm nợ"]
 },
 {
 "t": "TSR",
 "s": "sales",
-"n": "Quy định bán hàng qua điện thoại của Mỹ. Cấm thu phí trước khi thật sự giải quyết được khoản nợ, cấm nói sai điều quan trọng.",
-"a": [
-"Telemarketing Sales Rule"
-]
+"n": "Quy định của FTC về bán hàng qua điện thoại. Dịch vụ giảm nợ chỉ được thu phí khi đã dàn xếp được món nợ, khách đã đồng ý và đã trả ít nhất một kỳ. Cấm nói sai điều quan trọng.",
+"a": ["Telemarketing Sales Rule"]
 },
 {
 "t": "FTC",
@@ -89,37 +79,30 @@
 "t": "follow-up",
 "s": "sales",
 "n": "Liên lạc lại sau lần nói đầu tiên.",
-"a": [
-"follow up"
-]
+"a": ["follow up"]
 },
 {
-"t": "pay scale",
+"t": "khung lương (pay scale)",
+"k": "pay scale",
 "s": "sales",
 "n": "Khung lương của một vị trí: mức thấp nhất tới cao nhất mà chủ thật lòng dự tính trả lúc nhận người.",
-"a": [
-"khung lương"
-],
+"a": ["khung lương","pay scale"],
 "o": 1
 },
 {
-"t": "lương gốc",
+"t": "lương cơ bản",
+"k": "lương gốc",
 "s": "sales",
 "n": "Phần lương cố định, chưa tính thưởng, quỹ hưu hay bảo hiểm.",
-"a": [
-"base",
-"base salary"
-],
+"a": ["base","base salary","lương gốc"],
 "o": 1
 },
 {
-"t": "thưởng ký",
+"t": "sign-on bonus",
+"k": "thưởng ký",
 "s": "sales",
 "n": "Khoản tiền một lần chủ trả khi bạn nhận việc. Hay kèm điều khoản phải trả lại nếu bạn nghỉ sớm.",
-"a": [
-"sign-on",
-"sign-on bonus"
-],
+"a": ["sign-on","thưởng ký"],
 "o": 1
 },
 {
@@ -129,12 +112,11 @@
 "o": 1
 },
 {
-"t": "thư mời",
+"t": "thư mời nhận việc",
+"k": "thư mời",
 "s": "sales",
 "n": "Giấy ghi các điều kiện nhận việc: lương, ngày bắt đầu, phúc lợi. Lời hứa miệng chưa nằm trong đó thì chưa chắc.",
-"a": [
-"offer letter"
-],
+"a": ["offer letter","thư mời"],
 "o": 1
 },
 {
@@ -152,10 +134,7 @@
 "t": "CTR",
 "s": "marketing",
 "n": "Tỷ lệ người bấm trên số lượt nhìn thấy. 1,000 lượt thấy, 15 lượt bấm là 1.5%.",
-"a": [
-"clickthrough rate",
-"click-through rate"
-]
+"a": ["clickthrough rate","click-through rate"]
 },
 {
 "t": "CPC",
@@ -166,9 +145,7 @@
 "t": "CVR",
 "s": "marketing",
 "n": "Tỷ lệ chuyển đổi: trong số người bấm vào, bao nhiêu phần trăm làm điều bạn muốn, ví dụ để lại số.",
-"a": [
-"conversion rate"
-]
+"a": ["conversion rate"]
 },
 {
 "t": "CPL",
@@ -179,11 +156,7 @@
 "t": "CPA (quảng cáo)",
 "s": "marketing",
 "n": "Cost Per Acquisition: chi phí để có một khách mua hoặc một chuyển đổi.",
-"a": [
-"CPA hòa vốn",
-"CPA mục tiêu",
-"CPA quảng cáo"
-]
+"a": ["CPA hòa vốn","CPA mục tiêu","CPA quảng cáo"]
 },
 {
 "t": "CAC",
@@ -193,7 +166,7 @@
 {
 "t": "LTV",
 "s": "marketing",
-"n": "Lifetime Value: tổng lãi gộp một khách mang lại trong suốt thời gian họ còn ở với bạn."
+"n": "Lifetime Value: tổng lãi góp một khách mang lại trong suốt thời gian họ còn ở với bạn."
 },
 {
 "t": "ROAS",
@@ -209,47 +182,42 @@
 "t": "lead",
 "s": "marketing",
 "n": "Người đã để lại thông tin và có thể trở thành khách.",
-"o": [
-"marketing",
-"sales"
-]
+"o": ["marketing","sales"]
 },
 {
-"t": "payback",
+"t": "thời gian hoàn vốn (payback)",
+"k": "payback",
 "s": "marketing",
 "n": "Thời gian để lãi từ một khách trả lại chi phí tìm ra khách đó.",
+"a": ["payback","thời gian hoàn vốn"],
 "o": 1
 },
 {
-"t": "biên lãi",
+"t": "lãi góp (contribution margin)",
+"k": "biên lãi",
 "s": "marketing",
-"n": "Phần còn lại của mỗi đồng doanh thu sau khi trừ chi phí đi kèm món hàng.",
-"a": [
-"contribution margin",
-"lãi gộp",
-"gross margin"
-]
+"n": "Phần còn lại của doanh thu sau khi trừ mọi chi phí chỉ phát sinh khi có thêm một đơn: hàng, hoa hồng, phí xử lý, hoàn tiền. Tính bằng đô hoặc phần trăm.",
+"a": ["contribution margin","biên lãi","lãi góp"]
 },
 {
-"t": "attribution",
+"t": "attribution (ghi nhận chuyển đổi)",
+"k": "attribution",
 "s": "marketing",
-"n": "Cách chia công cho từng kênh quảng cáo khi có một đơn hàng. Chia công không chứng minh kênh đó tạo ra đơn hàng."
+"n": "Cách chia công cho từng kênh quảng cáo khi có một đơn hàng. Chia công không chứng minh kênh đó tạo ra đơn hàng.",
+"a": ["attribution","ghi nhận chuyển đổi"]
 },
 {
-"t": "incrementality",
+"t": "incrementality (phần tăng thêm)",
+"k": "incrementality",
 "s": "marketing",
 "n": "Phần kết quả chỉ xảy ra nhờ quảng cáo, không có quảng cáo thì không có.",
-"a": [
-"incremental"
-]
+"a": ["incremental","incrementality","phần tăng thêm"]
 },
 {
 "t": "A/B test",
 "s": "marketing",
 "n": "So hai phiên bản trên hai nhóm chia ngẫu nhiên để biết cái nào tốt hơn.",
-"a": [
-"A/B"
-]
+"a": ["A/B"]
 },
 {
 "t": "retargeting",
@@ -257,12 +225,11 @@
 "n": "Quảng cáo lại cho người đã từng ghé trang hoặc xem nội dung của bạn."
 },
 {
-"t": "broad",
+"t": "broad match (khớp mở rộng)",
+"k": "broad",
 "s": "marketing",
-"n": "Để hệ thống tự tìm người hoặc từ khoá rộng, thay vì bạn khoanh hẹp.",
-"a": [
-"broad match"
-],
+"n": "Kiểu khớp từ khoá rộng nhất của Google: quảng cáo có thể hiện với bất kỳ câu tìm nào liên quan tới từ khoá.",
+"a": ["broad match","broad","khớp mở rộng"],
 "o": 1
 },
 {
@@ -271,32 +238,34 @@
 "n": "Phần mềm lưu khách hàng, lịch sử liên lạc và trạng thái từng người."
 },
 {
-"t": "Pixel",
+"t": "Meta Pixel",
+"k": "Pixel",
 "s": "marketing",
 "n": "Đoạn mã gắn trên trang để nền tảng biết ai đã làm gì sau khi bấm quảng cáo.",
-"a": [
-"tracking"
-],
+"a": ["Pixel"],
 "o": 1
 },
 {
-"t": "landing page",
+"t": "trang đích (landing page)",
+"k": "landing page",
 "s": "marketing",
 "n": "Trang đầu tiên người ta tới sau khi bấm quảng cáo.",
-"a": [
-"trang đích"
-]
+"a": ["trang đích","landing page"]
 },
 {
-"t": "hook",
+"t": "câu mở (hook)",
+"k": "hook",
 "s": "marketing",
 "n": "Câu hoặc hình mở đầu, quyết định người ta ở lại hay lướt đi.",
+"a": ["hook","câu mở"],
 "o": 1
 },
 {
-"t": "creative",
+"t": "mẫu quảng cáo (creative)",
+"k": "creative",
 "s": "marketing",
 "n": "Phần nhìn và chữ của một quảng cáo.",
+"a": ["creative","mẫu quảng cáo"],
 "o": 1
 },
 {
@@ -311,9 +280,11 @@
 "o": 1
 },
 {
-"t": "clawback",
+"t": "clawback (đòi lại hoa hồng)",
+"k": "clawback",
 "s": "marketing",
-"n": "Tiền hoa hồng hoặc phí đã nhận nhưng bị đòi lại, thường vì khách huỷ sớm."
+"n": "Tiền hoa hồng hoặc phí đã nhận nhưng bị đòi lại, thường vì khách huỷ sớm.",
+"a": ["clawback","đòi lại hoa hồng"]
 },
 {
 "t": "dashboard",
@@ -349,14 +320,14 @@
 "t": "từ khoá phủ định",
 "s": "marketing",
 "n": "Từ bạn chặn trên Google Search để không trả tiền cho lượt tìm sai ý.",
-"a": [
-"negative keyword"
-]
+"a": ["negative keyword"]
 },
 {
-"t": "Quality Score",
+"t": "Điểm chất lượng (Quality Score)",
+"k": "Quality Score",
 "s": "marketing",
-"n": "Điểm Google chấm từ khoá: quảng cáo và trang đích có khớp ý người tìm không."
+"n": "Điểm Google chấm từ khoá: quảng cáo và trang đích có khớp ý người tìm không.",
+"a": ["Quality Score","Điểm chất lượng"]
 },
 {
 "t": "CMO",
@@ -367,17 +338,14 @@
 "t": "phễu",
 "s": "marketing",
 "n": "Các bước từ lúc người ta thấy bạn tới lúc trả tiền, bước sau luôn ít người hơn bước trước.",
-"a": [
-"funnel"
-]
+"a": ["funnel"]
 },
 {
-"t": "Special Ad Category",
+"t": "Special Ad Category (hạng mục quảng cáo đặc biệt)",
+"k": "Special Ad Category",
 "s": "marketing",
 "n": "Nhóm quảng cáo như tín dụng, nhà ở, việc làm. Meta giới hạn cách nhắm người để tránh phân biệt đối xử.",
-"a": [
-"danh mục đặc biệt"
-]
+"a": ["danh mục đặc biệt","Special Ad Category","hạng mục quảng cáo đặc biệt"]
 },
 {
 "t": "IRS",
@@ -388,9 +356,7 @@
 "t": "FTB",
 "s": "taxes",
 "n": "Franchise Tax Board: cơ quan thuế thu nhập của bang California.",
-"a": [
-"Franchise Tax Board"
-]
+"a": ["Franchise Tax Board"]
 },
 {
 "t": "EDD",
@@ -401,9 +367,7 @@
 "t": "AGI",
 "s": "taxes",
 "n": "Adjusted Gross Income: tổng thu nhập sau khi trừ vài khoản được phép, trước khấu trừ tiêu chuẩn. Nhiều quyền lợi tính theo số này.",
-"a": [
-"adjusted gross income"
-]
+"a": ["adjusted gross income"]
 },
 {
 "t": "MAGI",
@@ -413,84 +377,64 @@
 {
 "t": "khấu trừ tiêu chuẩn",
 "s": "taxes",
-"n": "Khoản cố định ai cũng được trừ khỏi thu nhập mà không cần hoá đơn.",
-"a": [
-"standard deduction"
-]
+"n": "Khoản cố định, tuỳ tư cách khai thuế, được trừ khỏi thu nhập mà không cần hoá đơn. Chọn khoản này hoặc itemize, không dùng cả hai.",
+"a": ["standard deduction"]
 },
 {
 "t": "itemize",
 "s": "taxes",
 "n": "Tự cộng từng khoản được trừ (lãi nhà, SALT, từ thiện) thay cho khoản cố định, khi cộng lại lớn hơn.",
-"a": [
-"khấu trừ chi tiết",
-"itemized deductions",
-"Schedule A"
-],
+"a": ["khấu trừ chi tiết","itemized deductions","Schedule A"],
 "o": 1
 },
 {
-"t": "deduction",
+"t": "khoản khấu trừ",
+"k": "deduction",
 "s": "taxes",
 "n": "Khoản trừ vào thu nhập. Trừ 1,000 ở bậc 22% tiết kiệm 220.",
-"a": [
-"khoản trừ"
-],
+"a": ["khoản trừ","deduction"],
 "o": 1
 },
 {
-"t": "credit",
+"t": "tín thuế",
+"k": "credit",
 "s": "taxes",
-"n": "Khoản trừ thẳng vào tiền thuế. Credit 1,000 bớt đúng 1,000 tiền thuế.",
-"a": [
-"tín thuế",
-"tax credit"
-],
+"n": "Khoản trừ thẳng vào tiền thuế. Dùng hết được một credit 1,000 thì bớt đúng 1,000 tiền thuế.",
+"a": ["tax credit","credit"],
 "o": 1
 },
 {
 "t": "bậc thuế",
 "s": "taxes",
 "n": "Từng khúc thu nhập chịu một tỷ lệ riêng. Lên bậc chỉ làm khúc trên chịu tỷ lệ cao hơn.",
-"a": [
-"tax bracket",
-"bracket"
-],
+"a": ["tax bracket","bracket"],
 "o": 1
 },
 {
 "t": "thuế suất biên",
 "s": "taxes",
 "n": "Tỷ lệ thuế trên đồng cuối cùng bạn kiếm được.",
-"a": [
-"marginal rate",
-"marginal",
-"thuế biên"
-],
+"a": ["marginal rate","marginal","thuế biên"],
 "o": 1
 },
 {
-"t": "thuế suất thực",
+"t": "thuế suất thực tế",
+"k": "thuế suất thực",
 "s": "taxes",
-"n": "Tổng thuế chia tổng thu nhập. Luôn thấp hơn thuế suất biên.",
-"a": [
-"effective rate",
-"effective"
-],
+"n": "Tổng thuế chia tổng thu nhập, tức tỷ lệ trung bình bạn thật sự trả. Thường thấp hơn thuế suất biên.",
+"a": ["effective rate","effective","thuế suất thực"],
 "o": 1
 },
 {
 "t": "withholding",
 "s": "taxes",
 "n": "Tiền thuế chủ giữ lại từ mỗi kỳ lương để nộp thay bạn.",
-"a": [
-"khấu lưu"
-]
+"a": ["khấu lưu"]
 },
 {
 "t": "W-4",
 "s": "taxes",
-"n": "Mẫu bạn nộp cho chủ để họ biết giữ lại bao nhiêu thuế mỗi kỳ lương."
+"n": "Mẫu bạn nộp cho chủ để họ biết giữ lại bao nhiêu thuế thu nhập liên bang mỗi kỳ lương. Phần California dùng DE 4."
 },
 {
 "t": "W-2",
@@ -506,9 +450,7 @@
 "t": "1099-NEC",
 "s": "taxes",
 "n": "Mẫu báo tiền công trả cho người làm tự do.",
-"a": [
-"NEC"
-]
+"a": ["NEC"]
 },
 {
 "t": "1040",
@@ -519,10 +461,8 @@
 {
 "t": "540",
 "s": "taxes",
-"n": "Tờ khai thuế thu nhập California của cư dân.",
-"a": [
-"Form 540"
-],
+"n": "Tờ khai thuế thu nhập của bang California, dành cho người cư trú ở bang.",
+"a": ["Form 540"],
 "o": 1
 },
 {
@@ -533,127 +473,103 @@
 {
 "t": "FICA",
 "s": "taxes",
-"n": "Tiền Social Security và Medicare trừ trên lương. Bạn trả 7.65%, chủ trả thêm 7.65%."
+"n": "Thuế Social Security và Medicare trừ trên lương. Bạn trả 7.65%, chủ trả thêm 7.65%. Phần Social Security dừng khi lương vượt mức trần của năm."
 },
 {
 "t": "SE tax",
 "s": "taxes",
-"n": "Thuế Social Security và Medicare của người tự làm chủ, gồm cả phần của chủ lẫn phần của thợ.",
-"a": [
-"self-employment tax",
-"self-employment",
-"thuế SE"
-],
+"n": "Thuế Social Security và Medicare của người tự làm chủ: bạn trả cả phần của nhân viên lẫn phần của chủ.",
+"a": ["self-employment tax","self-employment","thuế SE"],
 "o": 1
 },
 {
 "t": "SDI",
 "s": "taxes",
-"n": "Bảo hiểm khuyết tật của California, trừ trên lương.",
-"a": [
-"CA SDI"
-]
+"n": "Bảo hiểm khuyết tật tiểu bang của California, trừ trên lương. Trả một phần lương khi bạn nghỉ vì bệnh, sinh con, hoặc chăm người nhà.",
+"a": ["CA SDI"]
 },
 {
 "t": "401(k)",
 "s": "taxes",
-"n": "Quỹ hưu do chủ mở. Tiền góp kiểu truyền thống chưa chịu thuế thu nhập năm nay.",
-"a": [
-"401k"
-]
+"n": "Quỹ hưu do chủ mở. Tiền góp kiểu truyền thống chưa chịu thuế thu nhập năm nay, lúc rút mới chịu.",
+"a": ["401k"]
 },
 {
 "t": "IRA",
 "s": "taxes",
 "n": "Quỹ hưu cá nhân tự mở, không cần qua chủ.",
-"a": [
-"traditional IRA"
-]
+"a": ["traditional IRA"]
 },
 {
 "t": "Roth",
 "s": "taxes",
 "n": "Quỹ hưu góp bằng tiền đã đóng thuế, đủ điều kiện thì lúc rút không đóng thuế nữa.",
-"a": [
-"Roth IRA"
-]
+"a": ["Roth IRA"]
 },
 {
 "t": "HSA",
 "s": "taxes",
-"n": "Health Savings Account: quỹ y tế đi kèm bảo hiểm khấu trừ cao. Liên bang miễn thuế ba lớp, California thì không công nhận."
+"n": "Tài khoản để dành cho y tế, đi kèm bảo hiểm đủ chuẩn (thường là HDHP, mức tự trả cao). Liên bang ưu đãi thuế ba lớp, California thì không công nhận."
 },
 {
-"t": "SEP",
+"t": "SEP IRA",
+"k": "SEP",
 "s": "taxes",
 "n": "Quỹ hưu cho người tự làm chủ, chủ góp theo phần trăm thu nhập.",
-"a": [
-"SEP IRA",
-"SEP-IRA"
-],
+"a": ["SEP-IRA","SEP"],
 "o": 1
 },
 {
 "t": "solo 401(k)",
 "s": "taxes",
-"n": "401(k) cho người tự làm chủ không có nhân viên, góp được cả vai thợ lẫn vai chủ.",
-"a": [
-"solo 401k"
-]
+"n": "401(k) cho người tự làm chủ không có nhân viên nào ngoài vợ hoặc chồng. Góp được cả vai nhân viên lẫn vai chủ.",
+"a": ["solo 401k"]
 },
 {
 "t": "backdoor Roth",
 "s": "taxes",
 "n": "Góp vào IRA thường rồi chuyển sang Roth, dùng khi thu nhập quá cao để góp Roth thẳng.",
-"a": [
-"backdoor"
-],
+"a": ["backdoor"],
 "o": 1
 },
 {
 "t": "rollover",
 "s": "taxes",
-"n": "Chuyển tiền từ quỹ hưu này sang quỹ hưu khác mà không bị tính là rút."
+"n": "Chuyển tiền từ quỹ hưu này sang quỹ hưu khác mà không bị tính thuế như tiền rút. Chuyển từ quỹ trước thuế sang Roth thì vẫn chịu thuế."
 },
 {
 "t": "QBI",
 "s": "taxes",
-"n": "Qualified Business Income: khoản trừ tới 20% thu nhập kinh doanh cho nhiều người tự làm chủ. Có giới hạn theo ngành và thu nhập."
+"n": "Qualified Business Income: phần lời kinh doanh đủ điều kiện. Nhiều người tự làm chủ được trừ tới 20% phần lời này ở tờ khai liên bang, có giới hạn theo ngành và thu nhập."
 },
 {
 "t": "SALT",
 "s": "taxes",
-"n": "State And Local Taxes: thuế bang và địa phương, được trừ trên tờ khai liên bang tới một mức trần."
+"n": "State And Local Taxes: thuế bang và địa phương, gồm cả property tax. Itemize thì được trừ ở liên bang tới một mức trần."
 },
 {
 "t": "PTE",
 "s": "taxes",
-"n": "Pass-Through Entity: công ty mà lãi chảy thẳng về tờ khai cá nhân. Đóng thuế bang ở cấp công ty có thể né trần SALT.",
-"a": [
-"pass-through entity"
-]
+"n": "Pass-Through Entity: công ty như partnership hay S corp, lãi chảy thẳng về tờ khai cá nhân của chủ và chịu thuế ở đó.",
+"a": ["pass-through entity"]
 },
 {
 "t": "LLC",
 "s": "taxes",
-"n": "Công ty trách nhiệm hữu hạn. Tự nó không giảm thuế; California thu tối thiểu 800 đô mỗi năm."
+"n": "Công ty trách nhiệm hữu hạn. Tự nó không giảm thuế. California thu 800 đô mỗi năm; năm đầu còn 400 nếu bắt đầu trong 2027 tới 2029."
 },
 {
 "t": "S corp",
 "s": "taxes",
-"n": "Cách đóng thuế của một công ty: chủ tự trả lương hợp lý, phần lãi còn lại không chịu FICA.",
-"a": [
-"S-corp"
-]
+"n": "Cách đóng thuế mà một công ty chọn: chủ tự trả lương hợp lý, phần lãi còn lại về tờ khai cá nhân và không chịu FICA. Vẫn chịu thuế thu nhập.",
+"a": ["S-corp"]
 },
 {
-"t": "reasonable salary",
+"t": "lương hợp lý",
+"k": "reasonable salary",
 "s": "taxes",
 "n": "Mức lương chủ S corp phải tự trả đúng với việc mình làm, không được hạ thấp để né thuế.",
-"a": [
-"reasonable compensation",
-"lương hợp lý"
-]
+"a": ["reasonable compensation","reasonable salary"]
 },
 {
 "t": "distribution",
@@ -664,7 +580,7 @@
 {
 "t": "home office",
 "s": "taxes",
-"n": "Khoản trừ cho phần nhà dùng đều đặn và chỉ dùng cho việc kinh doanh.",
+"n": "Khoản trừ của người tự làm chủ cho phần nhà dùng đều đặn và chỉ dùng cho việc kinh doanh.",
 "o": 1
 },
 {
@@ -675,10 +591,8 @@
 {
 "t": "khấu hao",
 "s": "taxes",
-"n": "Trừ dần giá trị một tài sản qua nhiều năm.",
-"a": [
-"depreciation"
-]
+"n": "Trừ dần giá mua của tài sản dùng để kinh doanh hay cho thuê, qua nhiều năm.",
+"a": ["depreciation"]
 },
 {
 "t": "safe harbor",
@@ -686,29 +600,24 @@
 "n": "Mức nộp trước đủ để không bị phạt, dù cuối năm vẫn còn thiếu thuế."
 },
 {
-"t": "estimated tax",
+"t": "thuế ước tính",
+"k": "estimated tax",
 "s": "taxes",
-"n": "Thuế tự nộp bốn lần trong năm khi không có ai khấu lưu thay bạn.",
-"a": [
-"tạm nộp"
-]
+"n": "Thuế bạn tự nộp theo kỳ trong năm khi tiền giữ từ lương không đủ hoặc không có. Liên bang chia bốn kỳ, California chia 30%, 40%, 0%, 30%.",
+"a": ["tạm nộp","estimated tax"]
 },
 {
 "t": "lãi vốn",
 "s": "taxes",
-"n": "Lãi khi bán tài sản cao hơn giá mua. Giữ trên một năm thường chịu thuế thấp hơn.",
-"a": [
-"capital gain",
-"capital gains"
-]
+"n": "Phần lãi khi bán tài sản cao hơn giá gốc. Giữ trên một năm thì liên bang thường tính thuế thấp hơn; California không giảm.",
+"a": ["capital gain","capital gains"]
 },
 {
-"t": "basis",
+"t": "giá gốc",
+"k": "basis",
 "s": "taxes",
-"n": "Số tiền tính là bạn đã bỏ vào tài sản, dùng để tính lãi khi bán.",
-"a": [
-"giá gốc"
-],
+"n": "Số tiền luật thuế coi là bạn đã bỏ vào tài sản, thường là giá mua cộng phí. Lấy giá bán trừ số này ra lãi.",
+"a": ["basis","giá vốn"],
 "o": 1
 },
 {
@@ -724,7 +633,7 @@
 {
 "t": "1031",
 "s": "taxes",
-"n": "Đổi bất động sản đầu tư lấy bất động sản khác để hoãn thuế lãi vốn.",
+"n": "Đổi bất động sản kinh doanh hoặc đầu tư lấy bất động sản cùng loại để hoãn thuế lãi vốn. Không áp cho nhà đang ở.",
 "o": 1
 },
 {
@@ -742,9 +651,7 @@
 "t": "CP3219A",
 "s": "taxes",
 "n": "Thư chính thức xác định thiếu thuế, mở ra thời hạn 90 ngày để kiện ra Tax Court.",
-"a": [
-"Notice of Deficiency"
-]
+"a": ["Notice of Deficiency"]
 },
 {
 "t": "1040-X",
@@ -754,16 +661,13 @@
 {
 "t": "first-time abatement",
 "s": "taxes",
-"n": "Xin IRS bỏ phạt lần đầu khi ba năm trước đó sạch sẽ.",
-"a": [
-"FTA",
-"xin bỏ phạt"
-]
+"n": "Xin IRS bỏ phạt nộp trễ hoặc trả trễ khi ba năm trước đó sạch. Phải tự gọi hoặc viết thư xin; từ tờ khai năm 2025, IRS chuyển dần sang AEP tự động.",
+"a": ["FTA","xin bỏ phạt"]
 },
 {
 "t": "lookback",
 "s": "taxes",
-"n": "Khoảng thời gian nhìn lại để xem số tiền nào còn được hoàn.",
+"n": "Khoảng thời gian tính ngược từ ngày nộp đơn; chỉ tiền thuế trả trong khoảng đó mới còn được hoàn.",
 "o": 1
 },
 {
@@ -775,33 +679,27 @@
 "t": "EA",
 "s": "taxes",
 "n": "Enrolled Agent: người được IRS cấp phép đại diện cho bạn về thuế.",
-"a": [
-"Enrolled Agent"
-],
+"a": ["Enrolled Agent"],
 "o": 1
 },
 {
 "t": "CPA",
 "s": "taxes",
-"n": "Certified Public Accountant: kế toán có giấy phép của bang.",
-"a": []
+"n": "Certified Public Accountant: kế toán có giấy phép của bang."
 },
 {
-"t": "preparer",
+"t": "người khai thuế",
+"k": "preparer",
 "s": "taxes",
-"n": "Người khai thuế thuê.",
-"a": [
-"tax preparer"
-],
+"n": "Người bạn trả tiền để khai thuế giúp mình. Tay nghề rất khác nhau, nên hỏi PTIN và bằng cấp trước.",
+"a": ["tax preparer","preparer"],
 "o": 1
 },
 {
 "t": "Augusta",
 "s": "taxes",
 "n": "Quy tắc cho thuê nhà mình tới 14 ngày mỗi năm mà không tính vào thu nhập liên bang.",
-"a": [
-"Augusta rule"
-],
+"a": ["Augusta rule"],
 "o": 1
 },
 {
@@ -812,15 +710,14 @@
 {
 "t": "mortgage",
 "s": "taxes",
-"n": "Khoản vay mua nhà."
+"n": "Khoản vay lấy căn nhà làm bảo đảm, thường để mua nhà."
 },
 {
-"t": "refund",
+"t": "tiền hoàn thuế",
+"k": "refund",
 "s": "taxes",
-"n": "Tiền bạn nộp thừa được trả lại. Không phải quà.",
-"a": [
-"hoàn thuế"
-],
+"n": "Tiền bạn được trả lại sau khi khai thuế, thường là phần đã đóng dư trong năm. Không phải quà.",
+"a": ["hoàn thuế","refund"],
 "o": 1
 },
 {
@@ -839,32 +736,25 @@
 "n": "Khoảng cách giữa điều bạn đoán và sự thật: người mới quen thường thích bạn hơn bạn tưởng."
 },
 {
-"t": "follow-up question",
+"t": "câu hỏi nối tiếp",
+"k": "follow-up question",
 "s": "social",
 "n": "Câu hỏi bám vào điều họ vừa nói, thay vì nhảy sang chủ đề khác.",
-"a": [
-"câu hỏi nối tiếp",
-"follow-up questions"
-]
+"a": ["follow-up questions","follow-up question","câu hỏi nối"]
 },
 {
-"t": "self-disclosure",
+"t": "tự bộc lộ",
+"k": "self-disclosure",
 "s": "social",
-"n": "Kể điều riêng về mình. Đi từng nấc, hai bên cùng mở.",
-"a": [
-"tự bộc lộ",
-"self disclosure"
-]
+"n": "Kể cho người khác nghe điều riêng về mình. Hai người thường thấy gần hơn khi cả hai cùng kể, từng chút một.",
+"a": ["self disclosure","self-disclosure"]
 },
 {
-"t": "mối quan hệ yếu",
+"t": "mối liên hệ yếu",
+"k": "mối quan hệ yếu",
 "s": "social",
-"n": "Người quen vừa vừa: đồng nghiệp cũ, bạn của bạn. Hay mang tới tin và cơ hội mới.",
-"a": [
-"weak ties",
-"weak tie",
-"nối kết yếu"
-]
+"n": "Người quen vừa vừa, không thân: đồng nghiệp cũ, bạn của bạn. Họ hay mang tới tin và cơ hội mà bạn thân không có.",
+"a": ["weak ties","weak tie","nối kết yếu","mối quan hệ yếu","mối yếu"]
 },
 {
 "t": "networking",
@@ -880,17 +770,14 @@
 "t": "cold message",
 "s": "social",
 "n": "Tin gửi cho người chưa biết mình.",
-"a": [
-"tin nhắn lạnh"
-]
+"a": ["tin nhắn lạnh"]
 },
 {
-"t": "warm intro",
+"t": "giới thiệu qua người quen",
+"k": "warm intro",
 "s": "social",
-"n": "Được một người cả hai cùng tin giới thiệu.",
-"a": [
-"giới thiệu ấm"
-]
+"n": "Lời giới thiệu từ một người mà cả hai bên đều quen và tin.",
+"a": ["giới thiệu ấm","warm intro"]
 },
 {
 "t": "DM",
@@ -898,20 +785,17 @@
 "n": "Direct Message: tin nhắn riêng trên mạng xã hội."
 },
 {
-"t": "peak-end",
+"t": "quy tắc đỉnh–kết",
+"k": "peak-end",
 "s": "social",
 "n": "Người ta nhớ một trải nghiệm chủ yếu qua lúc cao trào và lúc kết thúc.",
-"a": [
-"peak-end rule"
-]
+"a": ["peak-end rule","peak-end"]
 },
 {
 "t": "humblebrag",
 "s": "social",
 "n": "Khoe mà giả vờ than hoặc khiêm tốn. Thường bị ghét hơn khoe thẳng.",
-"a": [
-"khoe khéo"
-]
+"a": ["khoe khéo"]
 },
 {
 "t": "gaslighting",
@@ -931,40 +815,34 @@
 {
 "t": "DARVO",
 "s": "social",
-"n": "Chối, tấn công lại, rồi đổi vai nạn nhân và người gây chuyện."
+"n": "Cách một số người đáp lại khi bị nói thẳng điều sai: chối, tấn công lại, rồi đảo vai để mình thành nạn nhân."
 },
 {
-"t": "foot-in-the-door",
+"t": "chân trong cửa",
+"k": "foot-in-the-door",
 "s": "social",
 "n": "Xin một việc nhỏ trước để việc lớn sau khó từ chối hơn.",
-"a": [
-"foot in the door"
-]
+"a": ["foot in the door","foot-in-the-door"]
 },
 {
 "t": "door-in-the-face",
 "s": "social",
 "n": "Xin một việc quá lớn trước để việc sau nghe có vẻ hợp lý.",
-"a": [
-"door in the face"
-]
+"a": ["door in the face"]
 },
 {
-"t": "ranh giới",
+"t": "ranh giới cá nhân",
+"k": "ranh giới",
 "s": "social",
-"n": "Điều bạn nhận và không nhận, nói rõ bằng hành động của mình.",
-"a": [
-"boundary"
-],
+"n": "Giới hạn bạn đặt cho mình: điều gì nhận, điều gì không, và bạn sẽ làm gì nếu có người bước qua.",
+"a": ["boundary","ranh giới"],
 "o": 1
 },
 {
 "t": "CV",
 "s": "social",
 "n": "Bản tóm tắt kinh nghiệm làm việc.",
-"a": [
-"resume"
-]
+"a": ["resume"]
 },
 {
 "t": "HR",
@@ -974,26 +852,21 @@
 {
 "t": "tương quan",
 "s": "sales",
-"n": "Hai thứ cùng tăng giảm. Chưa nói được cái nào gây ra cái nào.",
-"a": [
-"correlation"
-]
+"n": "Hai thứ thay đổi có liên hệ với nhau: cùng tăng, hoặc cái này tăng thì cái kia giảm. Chưa nói được cái nào gây ra cái nào.",
+"a": ["correlation"]
 },
 {
 "t": "phân tích gộp",
 "s": "sales",
 "n": "Nghiên cứu gộp kết quả nhiều nghiên cứu cũ để ra ước lượng chắc hơn.",
-"a": [
-"meta-analysis"
-]
+"a": ["meta-analysis"]
 },
 {
-"t": "cỡ tác động",
+"t": "cỡ hiệu ứng",
+"k": "cỡ tác động",
 "s": "sales",
 "n": "Độ lớn của khác biệt, không chỉ là có hay không.",
-"a": [
-"effect size"
-]
+"a": ["effect size","cỡ tác động"]
 },
 {
 "t": "FSRS",
@@ -1003,7 +876,7 @@
 {
 "t": "protest",
 "s": "taxes",
-"n": "Đơn chính thức phản đối quyết định của cơ quan thuế.",
+"n": "Đơn chính thức phản đối số thuế mà cơ quan thuế đề xuất, nộp trước hạn, khi số đó chưa thành nợ.",
 "o": 1
 },
 {
@@ -1014,7 +887,7 @@
 {
 "t": "UCS-2",
 "s": "marketing",
-"n": "Bảng mã tin nhắn dùng cho chữ có dấu. Một đoạn chỉ chứa 70 ký tự thay vì 160."
+"n": "Bảng mã tin nhắn dùng khi có ký tự ngoài bảng cơ bản, như hầu hết chữ tiếng Việt có dấu. Một tin đơn chỉ chứa 70 ký tự thay vì 160."
 },
 {
 "t": "DE 4",
@@ -1022,9 +895,11 @@
 "n": "Bản California của W-4: báo cho chủ giữ lại bao nhiêu thuế bang."
 },
 {
-"t": "SSN",
+"t": "số an sinh xã hội (SSN)",
+"k": "SSN",
 "s": "marketing",
-"n": "Social Security Number: số an sinh xã hội, thông tin phải giữ kín."
+"n": "Social Security Number: số an sinh xã hội, thông tin phải giữ kín.",
+"a": ["SSN","số an sinh xã hội"]
 },
 {
 "t": "DMV",
@@ -1032,9 +907,11 @@
 "n": "Department of Motor Vehicles: nơi làm bằng lái và giấy tờ xe, nổi tiếng xếp hàng lâu."
 },
 {
-"t": "Conversions API",
+"t": "Conversions API (API Chuyển đổi)",
+"k": "Conversions API",
 "s": "marketing",
-"n": "Cách gửi kết quả từ máy chủ hoặc CRM thẳng cho Meta, bổ sung cho Pixel."
+"n": "Cách gửi kết quả từ máy chủ hoặc CRM thẳng cho Meta, bổ sung cho Pixel.",
+"a": ["Conversions API","API Chuyển đổi"]
 },
 {
 "t": "APR",
@@ -1049,11 +926,8 @@
 {
 "t": "A2P 10DLC",
 "s": "marketing",
-"n": "Thủ tục đăng ký để doanh nghiệp nhắn tin hàng loạt từ số điện thoại thường 10 chữ số.",
-"a": [
-"10DLC",
-"A2P"
-]
+"n": "Chuẩn của nhà mạng Mỹ cho tin nhắn gửi bằng phần mềm từ số điện thoại thường 10 chữ số. Doanh nghiệp phải đăng ký trước khi gửi.",
+"a": ["10DLC","A2P"]
 },
 {
 "t": "agency",
@@ -1062,55 +936,53 @@
 "o": 1
 },
 {
-"t": "admin",
+"t": "admin (quyền quản trị)",
+"k": "admin",
 "s": "marketing",
 "n": "Người có quyền cao nhất trong một tài khoản: thêm bớt người, gỡ liên kết, sửa cài đặt.",
+"a": ["admin","quyền quản trị"],
 "o": 1
 },
 {
 "t": "business portfolio",
 "s": "marketing",
 "n": "Tủ tài sản của một doanh nghiệp trên Meta, chứa Trang, tài khoản quảng cáo và Pixel. Tên cũ là Business Manager.",
-"a": [
-"portfolio"
-],
+"a": ["portfolio"],
 "o": 1
 },
 {
-"t": "partner",
+"t": "đối tác (partner)",
+"k": "partner",
 "s": "marketing",
 "n": "Trên Meta: doanh nghiệp khác được cho quyền làm việc trên tài sản của bạn mà không sở hữu chúng.",
+"a": ["partner","đối tác"],
 "o": 1
 },
 {
-"t": "manager account",
+"t": "tài khoản người quản lý (MCC)",
+"k": "manager account",
 "s": "marketing",
 "n": "Tài khoản Google Ads dùng để quản lý nhiều tài khoản khách cùng lúc, còn gọi là MCC.",
-"a": [
-"MCC"
-],
+"a": ["MCC","manager account","tài khoản người quản lý"],
 "o": 1
 },
 {
 "t": "remarketing",
 "s": "marketing",
-"n": "Cách Google gọi retargeting: quảng cáo lại cho người đã từng ghé trang."
+"n": "Tên Google từng dùng cho retargeting: quảng cáo lại cho người đã từng ghé trang. Trong Google Ads nay hiện dưới tên \"dữ liệu của bạn\"."
 },
 {
 "t": "work made for hire",
 "s": "marketing",
 "n": "Tác phẩm mà luật Mỹ coi bên thuê là tác giả ngay từ đầu. Người ngoài làm thì chỉ áp dụng cho chín loại và phải có văn bản các bên ký.",
-"a": [
-"works made for hire"
-]
+"a": ["works made for hire"]
 },
 {
-"t": "copyright assignment",
+"t": "chuyển nhượng bản quyền",
+"k": "copyright assignment",
 "s": "marketing",
 "n": "Văn bản có chữ ký của người giữ bản quyền, chuyển quyền đó sang cho người khác.",
-"a": [
-"chuyển nhượng bản quyền"
-]
+"a": ["copyright assignment"]
 },
 {
 "t": "freelancer",
@@ -1137,5 +1009,924 @@
 "t": "VIN",
 "s": "taxes",
 "n": "Số khung xe, 17 ký tự, cho biết xe được lắp ở đâu."
+},
+{
+"t": "nhượng bộ",
+"s": "sales",
+"n": "Phần bạn chịu bỏ bớt để cuộc đàm phán đi tới, tốt nhất là đổi lấy một thứ khác.",
+"o": 1
+},
+{
+"t": "lời từ chối",
+"s": "sales",
+"n": "Lý do khách nói ra để chưa mua: giá, niềm tin, thời điểm.",
+"o": 1
+},
+{
+"t": "mặc định",
+"s": "sales",
+"n": "Lựa chọn đã đặt sẵn, có hiệu lực nếu bạn không đổi. Người ta hay giữ nguyên nó.",
+"o": 1
+},
+{
+"t": "thông điệp hai mặt",
+"s": "sales",
+"n": "Lời giới thiệu nói cả mặt tốt lẫn mặt xấu của món hàng.",
+"o": 1
+},
+{
+"t": "phỏng vấn tạo động lực",
+"s": "sales",
+"n": "Cách tư vấn giúp người ta tự nói ra lý do muốn thay đổi, thay vì bị khuyên bảo.",
+"o": 1
+},
+{
+"t": "chích ngừa",
+"s": "sales",
+"n": "Cho khách nghe trước và tự trả lời lời phản đối nhẹ, để khi gặp thật thì ít bị lung lay.",
+"o": 1
+},
+{
+"t": "hối hận sau khi mua",
+"s": "sales",
+"n": "Cảm giác tiếc, muốn rút lại sau khi đã đồng ý mua.",
+"o": 1
+},
+{
+"t": "Cooling-Off Rule",
+"s": "sales",
+"n": "Quy định của FTC cho ba ngày làm việc để huỷ một số cuộc bán tại nhà, chỗ làm hoặc địa điểm tạm. Không áp dụng cho mua hoàn toàn qua mạng, thư hay điện thoại.",
+"o": 1
+},
+{
+"t": "thu phí trước",
+"s": "sales",
+"n": "Lấy tiền khi chưa làm xong việc đã hứa. TSR cấm điều này với dịch vụ giảm nợ bán qua điện thoại.",
+"o": 1
+},
+{
+"t": "gom nợ",
+"s": "sales",
+"n": "Vay một khoản mới để trả hết nhiều khoản cũ, còn lại một lần trả mỗi tháng. Số nợ không giảm."
+},
+{
+"t": "chủ nợ",
+"s": "sales",
+"n": "Người hoặc công ty mà bạn đang nợ tiền."
+},
+{
+"t": "hoa hồng",
+"s": "sales",
+"n": "Tiền công tính theo số hàng bạn bán được.",
+"o": 1
+},
+{
+"t": "thiên lệch xuất bản",
+"s": "sales",
+"n": "Nghiên cứu ra kết quả đẹp dễ được đăng hơn, nên nhìn các bài đã đăng thì hiệu ứng có vẻ lớn hơn thật."
+},
+{
+"t": "dark patterns",
+"s": "sales",
+"n": "Cách thiết kế gài người dùng mua hàng hoặc lộ thông tin ngoài ý muốn.",
+"o": 1
+},
+{
+"t": "Labor Commissioner",
+"s": "sales",
+"n": "Cơ quan California thi hành luật về tiền lương, còn gọi là DLSE.",
+"o": 1
+},
+{
+"t": "boomerasking",
+"s": "social",
+"n": "Hỏi người ta một câu rồi quay lại tự trả lời, vì thật ra mình đang muốn kể.",
+"o": 1
+},
+{
+"t": "mối liên hệ mạnh",
+"k": "mối mạnh",
+"s": "social",
+"n": "Người thân và bạn thân, gặp nhiều, tin nhiều.",
+"a": ["mối mạnh"],
+"o": 1
+},
+{
+"t": "bạn chung",
+"s": "social",
+"n": "Người mà cả bạn và người kia cùng quen.",
+"o": 1
+},
+{
+"t": "ấm và giỏi",
+"s": "social",
+"n": "Hai điều người ta chấm trước tiên ở người lạ: có ý tốt không, và làm được việc không.",
+"o": 1
+},
+{
+"t": "pratfall effect",
+"s": "social",
+"n": "Người vốn đã giỏi mà lỡ vụng một chút thì dễ mến hơn. Người chưa cho thấy mình giỏi thì không được lợi này.",
+"o": 1
+},
+{
+"t": "hướng nội",
+"s": "social",
+"n": "Người hay hướng vào suy nghĩ của mình, thường ít nói và thoải mái khi ở một mình. Khác với nhút nhát."
+},
+{
+"t": "hướng ngoại",
+"s": "social",
+"n": "Người hướng sự chú ý và năng lượng ra ngoài, về phía người khác và hoạt động."
+},
+{
+"t": "pin xã hội",
+"s": "social",
+"n": "Cách ví sức còn lại của bạn để gặp gỡ, nói chuyện. Là cách nói đời thường, không phải khái niệm khoa học.",
+"o": 1
+},
+{
+"t": "đặt mình vào vị trí người khác",
+"s": "social",
+"n": "Cố hình dung mọi chuyện từ phía người kia. Khác với hỏi thẳng họ.",
+"o": 1
+},
+{
+"t": "bị cho ra rìa",
+"s": "social",
+"n": "Bị người chung quanh bỏ qua hoặc không rủ. Nghiên cứu gọi là ostracism.",
+"o": 1
+},
+{
+"t": "ghen tị ác ý",
+"s": "social",
+"n": "Kiểu ghen muốn kéo người kia xuống.",
+"o": 1
+},
+{
+"t": "ghen tị lành tính",
+"s": "social",
+"n": "Kiểu ghen làm bạn muốn cố lên cho bằng người ta.",
+"o": 1
+},
+{
+"t": "câu móc",
+"s": "social",
+"n": "Câu nói nghe như bình thường hoặc như đùa mà có ý chê, chọc vào chỗ đau.",
+"o": 1
+},
+{
+"t": "im lặng để phạt",
+"s": "social",
+"n": "Cố tình không nói chuyện để phạt người kia, cho tới khi họ chịu thua.",
+"o": 1
+},
+{
+"t": "thao túng",
+"s": "social",
+"n": "Khiến người khác làm theo ý mình bằng cách mà nếu họ biết hết thì họ không đồng ý.",
+"o": 1
+},
+{
+"t": "có qua có lại",
+"s": "social",
+"n": "Được người ta cho thì thấy mình phải đáp lại.",
+"o": 1
+},
+{
+"t": "khen lấy lòng",
+"s": "social",
+"n": "Khen vì đang cần gì đó ở bạn.",
+"o": 1
+},
+{
+"t": "khan hiếm",
+"s": "social",
+"n": "Thấy ít hoặc sắp hết thì tự nhiên thấy quý hơn.",
+"o": 1
+},
+{
+"t": "lừa đảo tình cảm",
+"s": "social",
+"n": "Giả yêu đương qua mạng để lấy tiền, hoặc dụ \"đầu tư\".",
+"o": 1
+},
+{
+"t": "hẹn hò tốc độ",
+"k": "hẹn hò tốc hành",
+"s": "social",
+"n": "Buổi gặp mà mỗi người nói chuyện vài phút với từng người một để xem có hợp không.",
+"a": ["hẹn hò tốc hành"],
+"o": 1
+},
+{
+"t": "tin nhắn thoại",
+"k": "tin thoại",
+"s": "social",
+"n": "Đoạn ghi âm ngắn gửi đi thay cho gõ chữ.",
+"a": ["tin thoại"],
+"o": 1
+},
+{
+"t": "hỏi xin kinh nghiệm",
+"k": "pick your brain",
+"s": "social",
+"n": "Xin nói chuyện để hỏi kinh nghiệm của người rành. Trong tin gửi người lạ, câu này bị coi là mơ hồ.",
+"a": ["pick your brain"],
+"o": 1
+},
+{
+"t": "tư thế quyền lực",
+"k": "power posing",
+"s": "social",
+"n": "Đứng dang tay hoặc chống nạnh để thấy tự tin hơn. Nghiên cứu sau trên mẫu lớn không thấy hormone đổi như bản đầu báo cáo.",
+"a": ["power posing"],
+"o": 1
+},
+{
+"t": "bài toán nhiều cái đầu",
+"s": "social",
+"n": "Càng đông người thì nói lẫn nghe đều khó hơn, và người ta kể về mình khác đi.",
+"o": 1
+},
+{
+"t": "chiến dịch (campaign)",
+"k": "campaign",
+"s": "marketing",
+"n": "Cấp cao nhất trong tài khoản quảng cáo, nơi chọn mục tiêu và thường cả ngân sách.",
+"a": ["campaign","chiến dịch"],
+"o": 1
+},
+{
+"t": "nhóm quảng cáo (ad set)",
+"k": "ad set",
+"s": "marketing",
+"n": "Trên Meta, cấp nằm trong chiến dịch, nơi đặt đối tượng, ngân sách và lịch cho một nhóm quảng cáo.",
+"a": ["ad set","nhóm quảng cáo"],
+"o": 1
+},
+{
+"t": "learning phase (giai đoạn máy học)",
+"k": "learning phase",
+"s": "marketing",
+"n": "Quãng thời gian sau khi mở hoặc sửa lớn, Meta còn dò cách phân phối nên kết quả dao động nhiều.",
+"a": ["learning phase","giai đoạn máy học"],
+"o": 1
+},
+{
+"t": "Learning limited",
+"s": "marketing",
+"n": "Trạng thái Meta báo khi nhóm quảng cáo không đủ kết quả để ra khỏi learning phase.",
+"o": 1
+},
+{
+"t": "mòn quảng cáo (creative fatigue)",
+"k": "Creative fatigue",
+"s": "marketing",
+"n": "Khi cùng một nhóm người đã thấy một mẫu quá nhiều lần và mỗi kết quả bắt đầu đắt lên.",
+"a": ["Creative fatigue","mòn quảng cáo","creative fatigue"],
+"o": 1
+},
+{
+"t": "tần suất",
+"s": "marketing",
+"n": "Trung bình mỗi người đã thấy quảng cáo của bạn bao nhiêu lần.",
+"o": 1
+},
+{
+"t": "lookalike (đối tượng tương tự)",
+"k": "lookalike",
+"s": "marketing",
+"n": "Nhóm người Meta tìm ra vì giống khách hoặc lead bạn đang có.",
+"a": ["lookalike","đối tượng tương tự"],
+"o": 1
+},
+{
+"t": "Smart Bidding (đặt giá thầu thông minh)",
+"k": "Smart Bidding",
+"s": "marketing",
+"n": "Cách Google tự đặt giá cho từng phiên đấu giá để lấy nhiều chuyển đổi hoặc giá trị hơn.",
+"a": ["Smart Bidding","đặt giá thầu thông minh"],
+"o": 1
+},
+{
+"t": "báo cáo cụm từ tìm kiếm (search terms report)",
+"k": "search terms report",
+"s": "marketing",
+"n": "Báo cáo của Google Ads cho thấy người ta thật sự gõ gì trước khi thấy quảng cáo.",
+"a": ["search terms report","báo cáo cụm từ tìm kiếm"],
+"o": 1
+},
+{
+"t": "khớp chính xác (exact match)",
+"k": "exact",
+"s": "marketing",
+"n": "Kiểu khớp chỉ hiện quảng cáo khi câu tìm cùng nghĩa hoặc cùng ý định với từ khoá.",
+"a": ["exact","khớp chính xác","exact match"],
+"o": 1
+},
+{
+"t": "khớp cụm từ (phrase match)",
+"k": "phrase",
+"s": "marketing",
+"n": "Kiểu khớp hiện quảng cáo khi câu tìm có chứa ý nghĩa của từ khoá.",
+"a": ["phrase","khớp cụm từ","phrase match"],
+"o": 1
+},
+{
+"t": "giá thầu",
+"s": "marketing",
+"n": "Mức cao nhất bạn chịu trả cho một lượt bấm hoặc một kết quả.",
+"o": 1
+},
+{
+"t": "phiên đấu giá",
+"s": "marketing",
+"n": "Quá trình chạy ngay ở mỗi lượt tìm để quyết định quảng cáo nào hiện và theo thứ tự nào.",
+"o": 1
+},
+{
+"t": "chuyển đổi ngoại tuyến (offline conversion)",
+"k": "offline conversion",
+"s": "marketing",
+"n": "Kết quả xảy ra ngoài trang web, như một hợp đồng đã ký, được gửi ngược về nền tảng quảng cáo.",
+"a": ["offline conversion","chuyển đổi ngoại tuyến"],
+"o": 1
+},
+{
+"t": "enhanced conversions for leads",
+"s": "marketing",
+"n": "Cách mới của Google để nối khách đã chốt trong CRM với cú bấm quảng cáo ban đầu.",
+"o": 1
+},
+{
+"t": "lượt hiển thị",
+"k": "hiển thị",
+"s": "marketing",
+"n": "Số lần quảng cáo được đưa ra màn hình, một người thấy hai lần là hai lượt.",
+"o": 1
+},
+{
+"t": "chuyển đổi",
+"s": "marketing",
+"n": "Việc bạn coi là thành công: điền form, gọi điện, mua hàng.",
+"o": 1
+},
+{
+"t": "tracking (đo chuyển đổi)",
+"k": "tracking",
+"s": "marketing",
+"n": "Phần cài đặt ghi lại người ta làm gì sau khi bấm quảng cáo.",
+"a": ["tracking","đo chuyển đổi"],
+"o": 1
+},
+{
+"t": "nhóm giữ lại (holdout)",
+"k": "nhóm giữ lại",
+"s": "marketing",
+"n": "Nhóm người bạn cố ý không cho thấy quảng cáo để đem so với phần còn lại.",
+"a": ["nhóm giữ lại","holdout"],
+"o": 1
+},
+{
+"t": "vùng đối chứng",
+"s": "marketing",
+"n": "Vùng bạn không đổi gì, dùng để biết đằng nào chuyện gì cũng xảy ra.",
+"o": 1
+},
+{
+"t": "lift test (đo mức tăng)",
+"k": "lift",
+"s": "marketing",
+"n": "Thí nghiệm có nhóm đối chứng do nền tảng chạy, đo quảng cáo tạo thêm bao nhiêu chuyển đổi.",
+"a": ["lift","lift test","đo mức tăng"],
+"o": 1
+},
+{
+"t": "khách thêm nhờ quảng cáo",
+"k": "khách thêm",
+"s": "marketing",
+"n": "Số khách bạn không có được nếu không chạy quảng cáo.",
+"o": 1
+},
+{
+"t": "quảng cáo tên thương hiệu",
+"s": "marketing",
+"n": "Quảng cáo hiện khi người ta gõ đúng tên doanh nghiệp của bạn.",
+"o": 1
+},
+{
+"t": "xây thương hiệu",
+"s": "marketing",
+"n": "Quảng cáo để người ta nhớ tới bạn sau này, không nhằm bán ngay hôm nay.",
+"o": 1
+},
+{
+"t": "quảng cáo bán ngay",
+"k": "bán ngay",
+"s": "marketing",
+"n": "Quảng cáo nhắm vào người đang sẵn sàng mua.",
+"o": 1
+},
+{
+"t": "lời mời (offer)",
+"k": "lời mời",
+"s": "marketing",
+"n": "Điều bạn đề nghị: họ được gì, tốn gì, vì sao nên làm bây giờ.",
+"a": ["offer"],
+"o": 1
+},
+{
+"t": "lời mời (CTA)",
+"s": "marketing",
+"n": "Câu nói người xem nên làm gì tiếp: nhắn tin, đặt lịch, bấm link.",
+"a": ["CTA","call to action"],
+"o": 1
+},
+{
+"t": "message match",
+"s": "marketing",
+"n": "Trang đích nói tiếp đúng điều quảng cáo vừa hứa: cùng lời, cùng ngôn ngữ, cùng hình.",
+"o": 1
+},
+{
+"t": "tốc độ gọi lại (speed to lead)",
+"k": "tốc độ gọi",
+"s": "marketing",
+"n": "Từ lúc khách gửi thông tin tới lúc bạn liên lạc lần đầu mất bao lâu.",
+"a": ["tốc độ gọi","tốc độ gọi lại","speed to lead"],
+"o": 1
+},
+{
+"t": "tỷ lệ nghe máy",
+"s": "marketing",
+"n": "Trong số lead, bao nhiêu phần trăm bạn thật sự nói chuyện được qua điện thoại.",
+"o": 1
+},
+{
+"t": "tỷ lệ hẹn",
+"s": "marketing",
+"n": "Trong số lead đã nói chuyện được, bao nhiêu phần trăm đặt hẹn.",
+"o": 1
+},
+{
+"t": "tỷ lệ chốt",
+"s": "marketing",
+"n": "Trong số buổi hẹn, bao nhiêu phần trăm thành khách trả tiền.",
+"o": 1
+},
+{
+"t": "nút thắt",
+"s": "marketing",
+"n": "Khâu mà sửa nó thì được thêm nhiều khách nhất trên mỗi đồng và mỗi tuần bỏ ra.",
+"o": 1
+},
+{
+"t": "kẹt công suất",
+"s": "marketing",
+"n": "Khi người làm không xử lý thêm được lead nào nữa, đổ thêm tiền quảng cáo là phí.",
+"o": 1
+},
+{
+"t": "dư địa",
+"s": "marketing",
+"n": "Khâu này còn lên được bao nhiêu nữa một cách thực tế.",
+"o": 1
+},
+{
+"t": "hoà vốn",
+"s": "marketing",
+"n": "Mức mà tiền kiếm được vừa đủ bù tiền bỏ ra.",
+"o": 1
+},
+{
+"t": "cận biên (phần tăng thêm)",
+"k": "cận biên",
+"s": "marketing",
+"n": "Tính riêng trên phần tiền vừa thêm, không tính trung bình.",
+"a": ["cận biên","phần tăng thêm"],
+"o": 1
+},
+{
+"t": "churn (tỷ lệ khách rời đi)",
+"k": "churn",
+"s": "marketing",
+"n": "Mỗi tháng bao nhiêu phần trăm khách rời đi.",
+"a": ["churn","tỷ lệ khách rời đi"],
+"o": 1
+},
+{
+"t": "đường giữ chân người xem",
+"k": "đường giữ chân",
+"s": "marketing",
+"n": "Biểu đồ cho thấy tới từng giây còn bao nhiêu phần trăm người xem.",
+"a": ["đường giữ chân"],
+"o": 1
+},
+{
+"t": "đồng ý bằng văn bản",
+"s": "marketing",
+"n": "Sự cho phép có chữ ký, form điện tử cũng được, nói rõ bạn được nhắn tin quảng cáo tới số đó.",
+"o": 1
+},
+{
+"t": "người huỷ nhận tin",
+"k": "người huỷ",
+"s": "marketing",
+"n": "Người bảo bạn ngừng nhắn tin hoặc gửi email.",
+"a": ["người huỷ"],
+"o": 1
+},
+{
+"t": "đoạn tin",
+"k": "đoạn tin (SMS)",
+"s": "marketing",
+"n": "Đơn vị tính tiền của SMS: tin dài bị cắt thành nhiều đoạn, trả tiền từng đoạn.",
+"a": ["đoạn tin (SMS)"],
+"o": 1
+},
+{
+"t": "ngó sớm",
+"s": "marketing",
+"n": "Mở kết quả khi test chưa xong rồi dừng ngay lúc thấy có vẻ thắng.",
+"o": 1
+},
+{
+"t": "cỡ mẫu",
+"s": "marketing",
+"n": "Mỗi bên của phép thử cần bao nhiêu người thì kết quả mới đáng tin."
+},
+{
+"t": "ý nghĩa thống kê",
+"s": "marketing",
+"n": "Khó giải thích chỉ bằng may rủi. Không nói gì về việc khác biệt có đủ lớn để đáng làm hay không."
+},
+{
+"t": "khoảng tin cậy",
+"s": "marketing",
+"n": "Dải giá trị khớp với dữ liệu. Dải càng rộng, bạn càng chưa biết chắc."
+},
+{
+"t": "trung vị",
+"s": "marketing",
+"n": "Giá trị đứng giữa: một nửa cao hơn, một nửa thấp hơn, nên vài ca cực đoan không kéo lệch."
+},
+{
+"t": "odds (tỷ số khả năng)",
+"k": "odds",
+"s": "marketing",
+"n": "Khả năng xảy ra chia cho khả năng không xảy ra. Không phải tỷ lệ phần trăm.",
+"a": ["odds","tỷ số khả năng"]
+},
+{
+"t": "quyền dùng ngầm",
+"s": "marketing",
+"n": "Quyền được dùng tác phẩm suy ra từ cách hai bên làm việc, dù không ký gì.",
+"o": 1
+},
+{
+"t": "refinance (vay lại)",
+"k": "refinance",
+"s": "marketing",
+"n": "Thay khoản vay cũ bằng khoản mới, thường để giảm lãi, giảm tiền trả hằng tháng hoặc rút tiền mặt.",
+"a": ["refinance","vay lại"],
+"o": 1
+},
+{
+"t": "thu nhập chịu thuế",
+"k": "taxable income",
+"s": "taxes",
+"n": "Phần thu nhập còn lại sau các khoản khấu trừ. Bậc thuế áp vào số này, không áp vào cả lương.",
+"a": ["taxable income"],
+"o": 1
+},
+{
+"t": "vợ chồng khai chung",
+"k": "khai chung",
+"s": "taxes",
+"n": "Tư cách khai thuế khi vợ chồng gộp thu nhập và khoản trừ vào một tờ khai.",
+"a": ["khai chung"],
+"o": 1
+},
+{
+"t": "vợ chồng khai riêng",
+"k": "khai riêng",
+"s": "taxes",
+"n": "Tư cách khai thuế khi mỗi người nộp một tờ khai riêng. Nhiều ưu đãi bị giảm hoặc mất.",
+"a": ["khai riêng"],
+"o": 1
+},
+{
+"t": "Social Security",
+"s": "taxes",
+"n": "Chương trình liên bang trả tiền hưu, tàn tật và cho thân nhân, lấy từ thuế trên lương và lời tự làm.",
+"o": 1
+},
+{
+"t": "Medicare",
+"s": "taxes",
+"n": "Bảo hiểm y tế liên bang, chủ yếu cho người từ 65 tuổi. Lương nào cũng bị trừ 1.45% cho quỹ này, không có trần.",
+"o": 1
+},
+{
+"t": "employer match",
+"s": "taxes",
+"n": "Tiền công ty góp thêm vào quỹ hưu của bạn, tính theo số bạn tự góp.",
+"o": 1
+},
+{
+"t": "giảm dần theo thu nhập",
+"k": "tan dần",
+"s": "taxes",
+"n": "Ưu đãi giảm từng nấc khi thu nhập tăng, tới một mức thì hết.",
+"a": ["phase out"],
+"o": 1
+},
+{
+"t": "vách thuế",
+"k": "vách",
+"s": "taxes",
+"n": "Mốc thu nhập mà lố một đồng là mất trọn một ưu đãi.",
+"a": ["vách"],
+"o": 1
+},
+{
+"t": "premium tax credit",
+"s": "taxes",
+"n": "Khoản credit giúp trả tiền bảo hiểm sức khoẻ mua qua Marketplace (ở đây là Covered California).",
+"o": 1
+},
+{
+"t": "renter's credit",
+"s": "taxes",
+"n": "Credit nhỏ của California cho người thuê nhà ít nhất nửa năm và thu nhập dưới mức quy định. Không hoàn tiền mặt.",
+"o": 1
+},
+{
+"t": "exemption credit",
+"s": "taxes",
+"n": "Khoản credit cố định của California cho bản thân, vợ/chồng và mỗi người phụ thuộc, trừ thẳng vào thuế bang.",
+"o": 1
+},
+{
+"t": "NIIT",
+"s": "taxes",
+"n": "Thuế liên bang thêm 3.8% trên thu nhập đầu tư khi MAGI vượt $200,000 (độc thân) hoặc $250,000 (vợ chồng khai chung).",
+"o": 1
+},
+{
+"t": "step-up",
+"s": "taxes",
+"n": "Tài sản thừa kế được tính lại giá gốc theo giá thị trường ngày người để lại qua đời, nên phần lãi trước đó thường không chịu thuế.",
+"o": 1
+},
+{
+"t": "tax-loss harvesting",
+"s": "taxes",
+"n": "Chủ động bán khoản đang lỗ để lấy lỗ bù lãi, còn dư thì trừ tối đa $3,000 thu nhập thường mỗi năm.",
+"o": 1
+},
+{
+"t": "tài sản chung vợ chồng",
+"k": "community property",
+"s": "taxes",
+"n": "Theo luật California, tài sản có được trong hôn nhân nói chung thuộc về mỗi người một nửa.",
+"a": ["community property"],
+"o": 1
+},
+{
+"t": "1099-B",
+"s": "taxes",
+"n": "Mẫu công ty chứng khoán gửi bạn và IRS, ghi tiền bán và thường có giá gốc.",
+"o": 1
+},
+{
+"t": "Form 8949",
+"s": "taxes",
+"n": "Mẫu kê từng lần bán khoản đầu tư, cũng là chỗ sửa giá gốc mà công ty chứng khoán ghi sai.",
+"o": 1
+},
+{
+"t": "Form 8606",
+"s": "taxes",
+"n": "Mẫu ghi phần tiền IRA đã đóng thuế rồi, để lúc rút hay chuyển sang Roth không bị thuế lần nữa.",
+"o": 1
+},
+{
+"t": "Schedule A",
+"s": "taxes",
+"n": "Tờ kê các khoản itemize của tờ khai liên bang.",
+"o": 1
+},
+{
+"t": "Schedule 1-A",
+"s": "taxes",
+"n": "Tờ của liên bang cho bốn khoản trừ 2025 tới 2028: tips, overtime, lãi vay xe mới và người từ 65 tuổi.",
+"o": 1
+},
+{
+"t": "Schedule CA",
+"s": "taxes",
+"n": "Tờ của California để cộng trừ những chỗ luật bang khác luật liên bang.",
+"o": 1
+},
+{
+"t": "phần phụ trội overtime",
+"k": "overtime premium",
+"s": "taxes",
+"n": "Phần \"nửa\" của lương giờ rưỡi. Chỉ phần này, khi luật liên bang bắt buộc, mới được trừ.",
+"a": ["overtime premium"],
+"o": 1
+},
+{
+"t": "tiền tip",
+"k": "tips",
+"s": "taxes",
+"n": "Tiền khách tự nguyện cho. Phí phục vụ cộng sẵn vào bill không phải tip.",
+"a": ["tips"],
+"o": 1
+},
+{
+"t": "thuế nhà",
+"k": "property tax",
+"s": "taxes",
+"n": "Thuế hằng năm trên nhà đất bạn đứng tên.",
+"a": ["property tax"],
+"o": 1
+},
+{
+"t": "partnership",
+"s": "taxes",
+"n": "Công việc làm ăn có từ hai chủ trở lên, chia lời lỗ và mỗi người khai phần mình.",
+"o": 1
+},
+{
+"t": "PTE election",
+"s": "taxes",
+"n": "Lựa chọn từng năm để S corp hoặc partnership đóng thuế California thay cho chủ. Công ty trừ khoản đó ở liên bang, chủ nhận credit ở bang.",
+"o": 1
+},
+{
+"t": "annual tax",
+"s": "taxes",
+"n": "Khoản $800 California thu LLC mỗi năm dù không có lời. Năm đầu còn $400 cho năm thuế bắt đầu trong 2027 tới 2029.",
+"o": 1
+},
+{
+"t": "lời ròng",
+"s": "taxes",
+"n": "Phần còn lại của doanh thu sau khi trừ chi phí.",
+"o": 1
+},
+{
+"t": "commute",
+"s": "taxes",
+"n": "Đi từ nhà tới chỗ làm thường xuyên và về. Tính là việc riêng nên thường không được trừ.",
+"o": 1
+},
+{
+"t": "trừ vào thuế",
+"k": "write off",
+"s": "taxes",
+"n": "Tính một chi phí làm ăn vào khoản trừ. Chỉ tiết kiệm phần thuế trên chi phí đó, không phải được hoàn cả món tiền.",
+"o": 1
+},
+{
+"t": "cafeteria plan",
+"s": "taxes",
+"n": "Chương trình ở công ty cho bạn trả bảo hiểm, góp HSA bằng tiền lương trước thuế.",
+"o": 1
+},
+{
+"t": "wage and income transcript",
+"s": "taxes",
+"n": "Bản IRS liệt kê các W-2, 1099, 1098 mà người khác đã nộp dưới tên bạn.",
+"o": 1
+},
+{
+"t": "account transcript",
+"s": "taxes",
+"n": "Bản IRS ghi ngày nộp, tiền đã trả, phạt và mọi thay đổi sau khi khai của từng năm.",
+"o": 1
+},
+{
+"t": "Individual Online Account",
+"s": "taxes",
+"n": "Tài khoản trên IRS.gov để xem transcript, số nợ, tiền đã trả và thư điện tử.",
+"o": 1
+},
+{
+"t": "MyFTB",
+"s": "taxes",
+"n": "Tài khoản trên trang FTB để xem hồ sơ thuế California và nhắn tin với FTB.",
+"o": 1
+},
+{
+"t": "Tax Court",
+"s": "taxes",
+"n": "Toà liên bang xử tranh chấp giữa người đóng thuế và IRS. Kiện ở đây chưa cần đóng thuế trước.",
+"o": 1
+},
+{
+"t": "lý do chính đáng",
+"k": "reasonable cause",
+"s": "taxes",
+"n": "Lý do ngoài tầm kiểm soát, như bệnh nặng hay thiên tai, đủ để được bỏ phạt.",
+"a": ["reasonable cause"],
+"o": 1
+},
+{
+"t": "one-time abatement",
+"s": "taxes",
+"n": "California cho bỏ phạt nộp trễ hoặc trả trễ một lần trong đời, cho năm thuế từ 2022.",
+"o": 1
+},
+{
+"t": "Tax Deposit",
+"s": "taxes",
+"n": "Tiền gửi trước cho FTB để chặn lãi trong lúc phản đối, mà không mất quyền phản đối.",
+"o": 1
+},
+{
+"t": "protective claim",
+"s": "taxes",
+"n": "Đơn đòi hoàn thuế nộp trước hạn để giữ quyền, trong khi chờ một việc chưa ngã ngũ.",
+"o": 1
+},
+{
+"t": "gia hạn khai thuế",
+"k": "gia hạn",
+"s": "taxes",
+"n": "Thêm thời gian để nộp tờ khai, thường sáu tháng. Tiền thuế vẫn phải trả đúng hạn.",
+"a": ["gia hạn"],
+"o": 1
+},
+{
+"t": "audit",
+"s": "taxes",
+"n": "Cơ quan thuế xem lại sổ sách và giấy tờ để kiểm tờ khai của bạn có đúng không.",
+"o": 1
+},
+{
+"t": "phạt khai thiếu 20%",
+"k": "accuracy-related penalty",
+"s": "taxes",
+"n": "Phạt, thường 20% phần thuế thiếu, khi khai bất cẩn hoặc thiếu nhiều.",
+"a": ["accuracy-related penalty"],
+"o": 1
+},
+{
+"t": "trốn thuế",
+"s": "taxes",
+"n": "Cố ý khai sai hoặc giấu để không đóng thuế mình nợ. Là tội hình sự liên bang.",
+"o": 1
+},
+{
+"t": "giảm thuế hợp pháp",
+"k": "tránh thuế",
+"s": "taxes",
+"n": "Sắp xếp việc có thật, trong khuôn luật, để chịu ít thuế hơn.",
+"a": ["tax avoidance"],
+"o": 1
+},
+{
+"t": "economic substance",
+"s": "taxes",
+"n": "Luật đòi giao dịch phải làm thay đổi tiền bạc thật của bạn và có mục đích đáng kể ngoài thuế. Thiếu một thì mất ưu đãi.",
+"o": 1
+},
+{
+"t": "ghost preparer",
+"s": "taxes",
+"n": "Người lấy tiền khai thuế nhưng không ký tên hoặc không ghi PTIN. Dấu hiệu nên tránh.",
+"o": 1
+},
+{
+"t": "Dirty Dozen",
+"s": "taxes",
+"n": "Danh sách 12 trò lừa thuế IRS công bố mỗi năm.",
+"o": 1
+},
+{
+"t": "Offer in Compromise",
+"s": "taxes",
+"n": "Chương trình IRS cho trả ít hơn số nợ thuế khi bạn thật sự không trả nổi. Điều kiện chặt.",
+"o": 1
+},
+{
+"t": "kế hoạch trả góp",
+"k": "payment plan",
+"s": "taxes",
+"n": "Thoả thuận trả dần tiền thuế nợ cho IRS hoặc FTB. Lãi vẫn chạy.",
+"a": ["payment plan"],
+"o": 1
+},
+{
+"t": "trộm danh tính",
+"k": "identity theft",
+"s": "taxes",
+"n": "Có người dùng số Social Security của bạn để khai thuế và lấy refund.",
+"a": ["identity theft"],
+"o": 1
 }
 ]

@@ -3,16 +3,16 @@
   "subject": "social",
   "order": 8,
   "module": "Mạng lưới và vị thế",
-  "title": "Tin nhắn lạnh, cú gọi ấm, và cách nhờ vả",
+  "title": "Cold message, cú gọi ấm, và cách nhờ vả",
   "minutes": 15,
-  "version": 5,
+  "version": 6,
   "verified": "2026-12-31",
   "hook": "45 người được giao đi nhờ người lạ điền một bản khảo sát, người hỏi tận mặt, người gửi email. Cả hai nhóm đoán khoảng một nửa sẽ đồng ý. Hỏi tận mặt: hơn 70%. Email: khoảng 2%. Cùng một lời nhờ, khác cánh cửa.",
-  "outcome": "Sau bài này bạn làm được: chọn đúng kênh cho từng lời nhờ, và viết một tin nhắn lạnh dưới 60 từ mà người bận muốn trả lời.",
+  "outcome": "Sau bài này bạn làm được: chọn đúng kênh cho từng lời nhờ, và viết một cold message dưới 60 từ mà người bận muốn trả lời.",
   "idea": [
     "Người viết email biết mình tử tế. Người nhận thì chỉ thấy một cái tên lạ. Vậy nên **lời nhờ càng nặng, kênh càng phải ấm**: chữ, rồi giọng nói, rồi gặp mặt.",
     "Ta né gọi điện vì sợ ngượng. Trong một thí nghiệm nối lại với bạn cũ, gọi điện tạo gắn bó mạnh hơn email mà **không ngượng hơn**. Chỉ có dự đoán của ta là ngượng.",
-    "Tin nhắn lạnh chỉ có một việc: mở một cánh cửa nhỏ. Ba dòng: **Vì sao là bạn** (chi tiết chỉ người này có), **Xin nhỏ** (làm xong trong hai phút), **Lối ra** (từ chối không mất gì).",
+    "Cold message (tin gửi người chưa biết mình) chỉ có một việc: mở một cánh cửa nhỏ. Ba dòng: **Vì sao là bạn** (chi tiết chỉ người này có), **Xin nhỏ** (làm xong trong hai phút), **Lối ra** (từ chối không mất gì).",
     "Và hãy nhờ. Người cần giúp thường đoán thấp mức người khác sẵn lòng, đoán cao mức họ thấy phiền. Một thí nghiệm với người Nhật và người Mỹ còn thấy: được **nhờ trực tiếp** thì người ta thích người nhờ hơn, còn giúp mà không ai nhờ thì không. Nhờ đúng cách là một lời khen: bạn có thứ tôi không có."
   ],
   "visual": {
@@ -84,7 +84,7 @@
       "do": "Nhờ thứ nhỏ, đúng sở trường, xong là xong: 'Anh rành làm vườn, cây chanh này của em bị gì vậy?' Nhờ trông con ở tuần thứ hai thì khoan."
     }
   ],
-  "line": "Nhắn lạnh để kết nối là một chuyện. Nhắn hoặc gọi hàng loạt để bán hàng là chuyện khác, có luật riêng về sự đồng ý của người nhận. Đừng mặc áo 'làm quen' cho một chiến dịch bán hàng.",
+  "line": "Gửi cold message để kết nối là một chuyện. Nhắn hoặc gọi hàng loạt để bán hàng là chuyện khác, có luật riêng về sự đồng ý của người nhận. Đừng mặc áo 'làm quen' cho một chiến dịch bán hàng.",
   "evidence": {
     "strength": "moderate",
     "finding": "Roghanizad và Bohns thấy nhờ tận mặt hiệu quả hơn email rất nhiều, trong khi người nhờ không ngờ. Kumar và Epley (2021) thấy kênh có giọng nói tạo gắn bó hơn chữ mà không ngượng hơn. Flynn và Lake (2008) thấy người ta đoán hụt khả năng được giúp, có khi tới 50%. Zhao và Epley (2022, hơn 2.100 người) thấy người cần giúp đoán sai cả mức sẵn lòng lẫn niềm vui của người giúp.",
@@ -121,7 +121,7 @@
     {
       "id": "e1",
       "type": "spot",
-      "title": "Mổ một tin nhắn lạnh",
+      "title": "Mổ một cold message",
       "hint": "Chỗ nào người bận phải làm thêm việc, hoặc câu nào gửi cho ai cũng được?",
       "q": "Tìm 4 chỗ khiến Renata muốn lướt qua tin này.",
       "parts": [
@@ -334,7 +334,7 @@
     },
     {
       "id": "c2",
-      "q": "Ba dòng của một tin nhắn lạnh?",
+      "q": "Ba dòng của một cold message?",
       "a": "Vì sao là bạn (chi tiết riêng), xin nhỏ (đúng một thứ, hai phút), lối ra. Dưới 60 từ."
     },
     {
@@ -372,6 +372,11 @@
       "v": 5,
       "date": "2026-12-31",
       "note": "Câu dở viết như lời người khéo, để không đoán được theo hình thức."
+    },
+    {
+      "v": 6,
+      "date": "2026-12-31",
+      "note": "Thống nhất tên gọi theo bảng thuật ngữ."
     }
   ]
 }

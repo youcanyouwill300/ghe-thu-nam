@@ -1,0 +1,436 @@
+{
+ "id": "taxes-12-khong-roi-vao-tron-thue",
+ "subject": "taxes",
+ "order": 14,
+ "module": "Protecting yourself",
+ "title": "Legal tax tips and dangerous ones: where's the line?",
+ "minutes": 18,
+ "version": 4,
+ "verified": "2026-12-31",
+ "expires": "2027-12-31",
+ "hook": "Two tax tips scroll past on the same evening, and each promises to save you $3,300. One is something the law invites you to use. The other can come back as a bill for $5,775 plus interest, and a question about what you intended. On your phone, they look exactly alike.",
+ "outcome": "Run any tax tip through three questions in 2 minutes, and know how to interview a tax preparer before you sign.",
+ "idea": [
+  "**Tax avoidance** means arranging real things so you owe less. **Tax evasion** means lying about what happened. Every strategy in this course is the first kind: you really contribute, you really hold for more than one year, you really hold the meeting.",
+  "Between the two is a gray zone: the paperwork is all there, but **nothing changes except the tax**. The legal test is called economic substance. The transaction has to change your economic position in a meaningful way, **and** you need a substantial purpose other than tax. Miss either one and the tax benefit is wiped out.",
+  "Getting it wrong comes at three prices. Negligence or a substantial understatement: a penalty of **20%** of the underpaid tax. An empty transaction you didn't properly disclose: **40%**. Fraud: **75%**, and willful tax evasion is a crime. Interest is charged on top.",
+  "The IRS's 2026 Dirty Dozen list includes bad tax advice on social media, a made-up \"self-employment tax credit,\" inflated withholding, and the **ghost preparer**: someone who's paid to prepare your return but won't sign it. You're still the one responsible for that return."
+ ],
+ "visual": {
+  "type": "matrix",
+  "title": "Which box does the tip go in?",
+  "x": [
+   "No",
+   "Yes"
+  ],
+  "y": [
+   "No",
+   "Yes"
+  ],
+  "xLabel": "It really happened",
+  "yLabel": "There's a reason besides tax",
+  "cells": [
+   [
+    "A false claim: don't touch it",
+    "Empty transaction: easily thrown out"
+   ],
+   [
+    "Facts aren't true: still a false claim",
+    "Safe zone: keep your records"
+   ]
+  ],
+  "note": "Some tax breaks exist precisely because of tax, like the 401(k), the HSA, or realizing a loss. If you meet the conditions, you don't need another reason."
+ },
+ "example": {
+  "title": "Three questions for a 40-second video",
+  "body": [
+   "Say the video goes: \"Set up an LLC, pay your kid $16,000 in wages, your kid pays no tax, and you write it all off.\" Sounds like a good one. Run it through the three questions.",
+   "**Is it real?** Does your kid do real work, for real hours, at an age that makes sense? **Is it a market price?** Would you pay a stranger that much for the same job? **Were there records when it happened?** Time sheets, bank transfers, a W-2.",
+   "For a 15-year-old who spends 6 hours a week managing product photos, it may be a real expense. For a 3-year-old who \"modeled\" all year, it's a story you'll have to tell an auditor."
+  ]
+ },
+ "steps": [
+  "Ask: did this **really happen**? If not, stop.",
+  "Ask: take the tax away, and would any sensible person still do it? If not, does the law specifically allow it?",
+  "Ask: were the records made **at the time** it happened?",
+  "Search the name of the tip plus \"site:irs.gov.\" If no IRS page mentions it, or only a warning page does, that's a sign.",
+  "Hiring a preparer: look up their PTIN and credentials in the IRS directory, ask how they set their fee, and never sign a blank return."
+ ],
+ "twist": [
+  {
+   "when": "The person selling the tip is someone you know",
+   "do": "Don't argue the law. Ask, \"Will you sign my return?\" A real preparer will. Someone selling a course won't."
+  },
+  {
+   "when": "You already used a bad tip",
+   "do": "File Form 1040-X to fix it before the IRS contacts you, and pay the tax you still owe. If any of it was deliberate, talk to a tax attorney before you file anything else."
+  },
+  {
+   "when": "A company advertises that it can \"settle your tax debt for pennies on the dollar\"",
+   "do": "An offer in compromise is a real program, but the requirements are strict. The IRS warns about companies that promise results up front. Setting up your own payment plan with the IRS is usually a cheaper first step."
+  },
+  {
+   "when": "Your parents trust a tax preparer they've used for years",
+   "do": "Look at their old return: does the Paid Preparer section have a name, a signature, and a PTIN? If it's blank, that's reason enough to switch. No argument needed."
+  }
+ ],
+ "line": "A good tip holds up when someone says \"show me.\" A bad one needs you to keep quiet. If a letter asks about your intent, or someone says they're from IRS Criminal Investigation, speak only through a tax attorney.",
+ "evidence": {
+  "strength": "strong",
+  "finding": "26 U.S.C. § 7701(o) requires both a meaningful change in economic position and a substantial purpose other than tax. § 6662 sets the 20% and 40% penalties, Publication 17 describes the 75% fraud penalty, and § 7201 makes willful tax evasion a crime.",
+  "limits": "The actual penalty depends on the case, and there are exceptions for reasonable cause. The IRS doesn't publish a list of \"safe tips.\"",
+  "sources": [
+   {
+    "title": "26 U.S.C. § 7701(o): economic substance",
+    "url": "https://www.law.cornell.edu/uscode/text/26/7701",
+    "year": 2026
+   },
+   {
+    "title": "26 U.S.C. § 6662: Accuracy-related penalty",
+    "url": "https://www.law.cornell.edu/uscode/text/26/6662",
+    "year": 2026
+   },
+   {
+    "title": "26 U.S.C. § 7201: Attempt to evade or defeat tax",
+    "url": "https://www.law.cornell.edu/uscode/text/26/7201",
+    "year": 2026
+   },
+   {
+    "title": "IRS Publication 17",
+    "url": "https://www.irs.gov/pub/irs-pdf/p17.pdf",
+    "year": 2025
+   },
+   {
+    "title": "IRS: Dirty Dozen tax scams for 2026",
+    "url": "https://www.irs.gov/newsroom/dirty-dozen-tax-scams-for-2026-irs-reminds-taxpayers-to-watch-out-for-dangerous-threats",
+    "year": 2026
+   },
+   {
+    "title": "IRS: Choosing a tax professional",
+    "url": "https://www.irs.gov/tax-professionals/choosing-a-tax-professional",
+    "year": 2026
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "id": "e1",
+   "type": "calc",
+   "title": "What a made-up deduction really costs",
+   "hint": "The penalty is figured on the underpaid tax, not on the deduction.",
+   "q": "Someone claims $15,000 in expenses that never happened. It cuts their federal tax at a 22% rate. Two years later the IRS catches it. Ignore interest and state tax.",
+   "data": [
+    [
+     "Made-up deduction",
+     "$15,000"
+    ],
+    [
+     "Tax rate",
+     "22%"
+    ],
+    [
+     "Negligence penalty",
+     "20%"
+    ],
+    [
+     "Fraud penalty",
+     "75%"
+    ]
+   ],
+   "fields": [
+    {
+     "label": "Tax underpaid",
+     "unit": "$",
+     "answer": 3300,
+     "tol": 1
+    },
+    {
+     "label": "Total owed if treated as negligence",
+     "unit": "$",
+     "answer": 3960,
+     "tol": 1
+    },
+    {
+     "label": "Total owed if treated as fraud",
+     "unit": "$",
+     "answer": 5775,
+     "tol": 1
+    }
+   ],
+   "solution": [
+    "15,000 × 22% = $3,300.",
+    "3,300 + 20% × 3,300 = $3,960.",
+    "3,300 + 75% × 3,300 = $5,775."
+   ],
+   "meaning": "Even figuring in the odds of getting caught doesn't cover it. On a fraudulent return the IRS has no time limit, so the risk doesn't expire after three years."
+  },
+  {
+   "id": "e2",
+   "type": "sort",
+   "title": "Three baskets",
+   "hint": "Is it real, does the law allow it, and were there records at the time?",
+   "q": "Put each item in the basket that fits best.",
+   "buckets": [
+    "Legal, go ahead",
+    "OK with the right facts and records",
+    "Wrong: don't do it"
+   ],
+   "items": [
+    {
+     "t": "Making your 2026 IRA contribution in March 2027",
+     "b": 0,
+     "why": "The law gives you until the filing deadline."
+    },
+    {
+     "t": "Your company rents your home for meetings 10 days a year",
+     "b": 1,
+     "why": "280A(g) is real. You need real meetings, a local market rate, and minutes."
+    },
+    {
+     "t": "Claiming a \"self-employment tax credit\" for 2026 because you got a 1099",
+     "b": 2,
+     "why": "It's on the 2026 Dirty Dozen list. There's no general credit like that."
+    },
+    {
+     "t": "Paying your 16-year-old to work weekends at your shop",
+     "b": 1,
+     "why": "Fine when the work, the hours, the pay, and the records are all real."
+    },
+    {
+     "t": "Adding withholding that isn't on your W-2 to get a bigger refund",
+     "b": 2,
+     "why": "That's inflated withholding, and it's on the Dirty Dozen list too."
+    },
+    {
+     "t": "Selling one fund at a loss and buying a fund that tracks a different index",
+     "b": 0,
+     "why": "The law allows you to realize a loss this way, as long as it isn't a wash sale."
+    },
+    {
+     "t": "A W-2 employee claiming a home office on the federal return",
+     "b": 2,
+     "why": "Employees can't take this deduction on a federal return."
+    }
+   ]
+  },
+  {
+   "id": "e3",
+   "type": "spot",
+   "title": "A tax video script: find the 4 bad lines",
+   "hint": "Which lines turn a condition into a promise?",
+   "q": "Read what the person in the video says. Tap the 4 dangerous lines.",
+   "parts": [
+    {
+     "t": "If you have 1099 income, you can deduct your business expenses. "
+    },
+    {
+     "t": "Just set up an LLC and everything you buy is a write-off. ",
+     "hit": true,
+     "why": "An LLC doesn't change what an expense is. It has to be ordinary and necessary for the business."
+    },
+    {
+     "t": "Keep your receipts and a mileage log. "
+    },
+    {
+     "t": "Buy a G-Wagon at the end of December and write off 100%, no client visits needed. ",
+     "hit": true,
+     "why": "A vehicle deduction follows your actual share of business use. No business use, no deduction."
+    },
+    {
+     "t": "Contributing to a SEP IRA before the filing deadline may lower last year's tax. "
+    },
+    {
+     "t": "Showing a loss a few years in a row is no big deal, the IRS doesn't look at that. ",
+     "hit": true,
+     "why": "The IRS has factors for telling a business from a hobby, and years of losses are something they ask about."
+    },
+    {
+     "t": "My team will prepare your return, but you just sign the preparer section yourself, okay? ",
+     "hit": true,
+     "why": "That's a ghost preparer. Anyone paid to prepare a return has to sign it and include a PTIN."
+    }
+   ],
+   "why": "A good video mixes true lines in with the false ones. Judge each line on its own, because a true one makes you more likely to believe the next."
+  },
+  {
+   "id": "e4",
+   "type": "dialogue",
+   "title": "The \"expert's\" free consultation",
+   "hint": "Ask about three things: the legal basis, the signature, and how the fee is set.",
+   "scene": "Someone you know introduced you to Brandon, who sells a \"zero tax\" package for $6,500. You and your spouse have W-2 jobs and a small LLC.",
+   "them": "Brandon, tax strategist",
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": "With our trust structure, clients like you typically pay zero. I just need a yes today to lock in the price.",
+     "options": [
+      {
+       "t": "Zero sounds great, and our friend speaks highly of you. If the price is only good today, what do we need to sign?",
+       "pts": 0,
+       "react": "You just bought a result before asking what law it rests on.",
+       "next": "n2b"
+      },
+      {
+       "t": "Which code section does it rely on, and could you send me a written summary our CPA can review?",
+       "pts": 3,
+       "react": "You moved from promises to paperwork. A real strategy can handle that step.",
+       "next": "n2a"
+      },
+      {
+       "t": "That sounds illegal, honestly. If paying zero were that easy, everyone would be doing it.",
+       "pts": 1,
+       "react": "You may be right, but you convicted him before you had any evidence, and he has an answer ready for this one.",
+       "next": "n2b"
+      }
+     ]
+    },
+    "n2a": {
+     "say": "Most CPAs don't understand it. They're trained to be conservative. We don't share documents before enrollment.",
+     "options": [
+      {
+       "t": "Then I'll pass for now. If the strategy holds up, a written explanation shouldn't be a problem.",
+       "pts": 3,
+       "react": "A clean no that names the exact condition. You don't have to win the argument.",
+       "next": "n3"
+      },
+      {
+       "t": "Okay, I understand you need to protect your material. Can you at least give me a rough idea of how it works?",
+       "pts": 1,
+       "react": "You're lowering your own standard.",
+       "next": "n3"
+      },
+      {
+       "t": "I guess that's fair. Our CPA is pretty conservative, and she has never brought up anything like this with us.",
+       "pts": 0,
+       "react": "He just separated you from the one person who could stop this, and you agreed.",
+       "next": "n3"
+      }
+     ]
+    },
+    "n2b": {
+     "say": "It's 100% legal. Thousands of business owners use it. The IRS just doesn't advertise it.",
+     "options": [
+      {
+       "t": "Would you sign our return as the paid preparer, with your PTIN?",
+       "pts": 3,
+       "react": "One question separates someone who takes responsibility from someone selling a course.",
+       "next": "n3"
+      },
+      {
+       "t": "You said thousands. How many of them were audited, and how did those audits turn out?",
+       "pts": 1,
+       "react": "A good question, but you have no way to check the answer.",
+       "next": "n3"
+      },
+      {
+       "t": "Thousands of owners, and it's still around after all these years. I suppose it's fine for us too.",
+       "pts": 0,
+       "react": "A crowd isn't a legal basis. The Dirty Dozen exists because thousands of people use these things.",
+       "next": "n3"
+      }
+     ]
+    },
+    "n3": {
+     "say": "Look, the price goes up tomorrow. Your friend already joined. What's holding you back?",
+     "options": [
+      {
+       "t": "Nothing, really. If our friend is already in, let's do the deposit today and figure out the rest with you next week.",
+       "pts": 0,
+       "react": "Time pressure plus a friend's name did exactly what they were meant to do.",
+       "next": "end"
+      },
+      {
+       "t": "Our rule is no tax decision without something in writing and a second opinion. If the price changes, that's fine.",
+       "pts": 3,
+       "react": "You answered with a family rule, not an opinion of him. That's very hard to push against.",
+       "next": "end"
+      },
+      {
+       "t": "I need to think about it and talk it over at home. Maybe call me next week and we can pick it up from there.",
+       "pts": 1,
+       "react": "You got away today but left the door open for the next round of pressure.",
+       "next": "end"
+      }
+     ]
+    }
+   },
+   "debrief": "Three questions cover any consultation: what law is it based on, who signs, and can I have it in writing? Zero tax, a price that's only good today, and \"don't ask your CPA\" are three warning signs. When you see two, get up and leave."
+  },
+  {
+   "id": "e5",
+   "type": "choice",
+   "title": "Who should do your family's taxes?",
+   "hint": "Credentials, signature, how they charge, and what they ask you.",
+   "q": "You and your spouse have W-2 jobs, one child, and a small shop you report on Schedule C. Four people give you a quote. Who's the most trustworthy?",
+   "options": [
+    {
+     "t": "Tony: charges 10% of the refund and promises the biggest refund in the area",
+     "ok": false,
+     "why": "A fee tied to the refund is a reason to inflate it. He made the promise before he looked at your paperwork."
+    },
+    {
+     "t": "Lam: 20 years of doing taxes in the neighborhood, takes cash, doesn't sign returns",
+     "ok": false,
+     "why": "Experience doesn't replace a signature and a PTIN. This is a ghost preparer."
+    },
+    {
+     "t": "A free app: you enter everything yourself, and it asks nothing about the shop",
+     "ok": false,
+     "why": "Fine for a simple return. Here, the shop needs someone who asks the right questions."
+    },
+    {
+     "t": "Mai: an EA with a flat fee who asks to see your mileage log and receipts",
+     "ok": true,
+     "why": "She has a credential you can look up, her fee has nothing to do with your refund, and she wants proof before she runs the numbers."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "c1",
+   "q": "What are the two parts of the economic substance test?",
+   "a": "The transaction changes your economic position in a meaningful way, and it has a substantial purpose other than tax. You need both."
+  },
+  {
+   "id": "c2",
+   "q": "What are the three questions for any tax tip?",
+   "a": "Did it really happen? Is the price what you'd pay a stranger? Were the records made at the time?"
+  },
+  {
+   "id": "c3",
+   "q": "Your tax preparer finishes and tells you to sign the preparer section yourself. What does that mean?",
+   "a": "It's a ghost preparer. Anyone paid to prepare a return has to sign it and include a PTIN. If the return is wrong, you're still responsible."
+  },
+  {
+   "id": "c4",
+   "q": "A made-up deduction cuts your tax by $3,300. If it's treated as fraud, what do you pay, before interest?",
+   "a": "$5,775: the $3,300 in tax plus a 75% penalty of $2,475."
+  }
+ ],
+ "mission": {
+  "do": "Pick a tax tip you've heard or saved. Run it through the three questions, then search for it by name on IRS.gov.",
+  "report": "Which basket does it go in: go ahead, needs the right records, or wrong? Which IRS page talks about it?"
+ },
+ "changelog": [
+  {
+   "v": 1,
+   "date": "2026-12-31",
+   "note": "First version."
+  },
+  {
+   "date": "2026-12-31",
+   "note": "Rewrote the opening."
+  },
+  {
+   "v": 3,
+   "date": "2026-12-31",
+   "note": "Rewrote the weaker answers so they're as long and as reasonable as the best one, and length no longer gives it away."
+  },
+  {
+   "v": 4,
+   "date": "2026-12-31",
+   "note": "Rewrote the weak answers to sound like someone fairly knowledgeable, so form no longer gives the answer away."
+  }
+ ]
+}

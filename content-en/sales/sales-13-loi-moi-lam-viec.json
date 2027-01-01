@@ -1,0 +1,551 @@
+{
+ "id": "sales-13-loi-moi-lam-viec",
+ "subject": "sales",
+ "order": 13,
+ "module": "Advanced moves",
+ "title": "Your new salary: they can't ask, so don't volunteer",
+ "minutes": 16,
+ "version": 5,
+ "verified": "2026-12-31",
+ "added": "2026-12-31",
+ "expires": "2027-12-31",
+ "hook": "Say Thao, 38, hears a recruiter ask, \"What are you hoping to make?\" She answers, \"I'm at 92 now, so anything around 100 would be great.\" The offer comes in at $104,000. She's thrilled, because it's more than she asked for. The job posting said $104,000 to $138,000. California bars them from asking about past pay. They didn't ask. Thao told them.",
+ "outcome": "Answer the salary question without revealing what you make now, compare two jobs by a full year's money, and ask for more once, for the whole package, with a reason.",
+ "idea": [
+  "In California, employers and recruiters generally can't ask about your past pay or benefits. But they **can ask what you want**. And if you volunteer your past pay without being asked, the law lets them use it to set your salary. The shield is real. The person who puts it down is usually you.",
+  "So what do you measure against? **The pay scale for this job**. Companies with 15 or more employees have to put it in the posting. If you don't see one, ask, and they have to give it to you. That range is what they honestly expect to pay **at hiring**, not where you'd land after ten years. You can ask for the upper half if you show you've already done the hardest part of the job.",
+  "Afraid that asking for more will cost you the job? In one survey, the people doing the hiring recalled making 26.9 offers on average over their careers, with 1.73 withdrawn after the candidate negotiated. It happens, and less often than candidates think.",
+  "From 35 on, salary is only one line. Family health insurance, a bonus you're about to collect, and the employer's retirement contribution can swallow the whole raise. So **add up the full package first, then ask once for all of it**. Ask in four small drips and every one feels like another demand."
+ ],
+ "visual": {
+  "type": "range",
+  "title": "Same job posting, two places to stand",
+  "unit": "$",
+  "min": 90000,
+  "max": 145000,
+  "spans": [
+   {
+    "label": "Range in the posting",
+    "from": 104000,
+    "to": 138000,
+    "tone": "a"
+   },
+   {
+    "label": "Upper half: yours to ask for, with proof",
+    "from": 121000,
+    "to": 138000,
+    "tone": "b"
+   }
+  ],
+  "marks": [
+   {
+    "label": "Offer",
+    "at": 104000
+   },
+   {
+    "label": "Number with a reason",
+    "at": 129000
+   }
+  ],
+  "note": "Say $92,000 out loud and the whole conversation revolves around $92,000. Don't say it, and it revolves around the range."
+ },
+ "example": {
+  "title": "Thao gets a second take",
+  "body": [
+   "Same question. This time Thao pulls the conversation to the range. When she's asked outright what she makes, she doesn't scold anyone. She just steps past it."
+  ],
+  "script": [
+   {
+    "who": "Recruiter",
+    "say": "What are you hoping to make?"
+   },
+   {
+    "who": "Thao",
+    "say": "The posting says 104 to 138. I've opened two branches from scratch, so I'm looking at the upper half."
+   },
+   {
+    "who": "Recruiter",
+    "say": "Okay. And what are you making now?"
+   },
+   {
+    "who": "Thao",
+    "say": "I'd rather stick to this role. Is 129 workable for someone who's done the opening twice?"
+   }
+  ]
+ },
+ "steps": [
+  "Find the pay scale in the posting. If it isn't there, write: \"Could you share the pay scale for this role?\"",
+  "Add up your current package for one year: salary, bonus, employer retirement contribution, minus what you pay for health insurance. Do the same for the new one. Write down your reservation point (your walk-away point) and keep it to yourself.",
+  "Pick one number in the upper half and back it with something you've done that the posting asks for.",
+  "Wait until you have an offer. Say you want the job, then ask once: salary, one or two extras, and the date you can sign.",
+  "When salary runs out of room, ask, \"What else can move?\" A sign-on bonus, start date, remote days, a pay review after six months.",
+  "Get everything into the offer letter, have both sides sign, and only then give notice at your current job."
+ ],
+ "twist": [
+  {
+   "when": "You already earn more than the middle of the range",
+   "do": "Sharing it now can work in your favor: it says a low number won't move you. If you share it, share it accurately, and do it because you chose to, not because it slipped out."
+  },
+  {
+   "when": "You're staying put and just want a raise",
+   "do": "You have the right to ask for the pay scale for the position you already hold. Ask, \"Could you share the pay scale for my position?\" Then set up the meeting with your boss."
+  },
+  {
+   "when": "They ask what year you graduated",
+   "do": "In California, asking a job applicant's age, date of birth, or graduation year is usually against the law. Answer what they really need: \"I have the degree. The recent work is what fits this role.\""
+  },
+  {
+   "when": "A small company where the owner interviews you",
+   "do": "With fewer than 15 employees, they don't have to post the range, but they still have to give it to you if you ask. If the payroll budget is thin, ask for flexible hours and a pay review date written into the letter."
+  }
+ ],
+ "line": "Keeping quiet about past pay is your right. If you lie about it or invent another offer, one phone call is enough to lose the job. This lesson covers general law. It doesn't replace an employment lawyer when you're in a dispute.",
+ "evidence": {
+  "strength": "moderate",
+  "finding": "The legal points come from the California Labor Commissioner's FAQ, dated August 24, 2026. Hart, Bear, and Ren (2024), seven studies, 3,338 people: candidates put the risk of losing an offer by negotiating higher than the hiring side did. Marks and Harold (2011), 149 newly hired employees: those who negotiated raised their starting salary by $5,000 on average. Pew (2023): among people who had asked for more, 28% got the amount they asked for, 38% got part of it, and 35% got no increase.",
+  "limits": "For the three academic papers, only the abstracts were available to read. The 26.9 and 1.73 figures come from hiring managers' own memory and cover all offers, not just negotiated ones. People who choose to negotiate may already differ from people who don't, so the $5,000 may not come from negotiating. On past pay, the evidence is mixed: a 2026 conference paper found that people who refused to disclose earned about 1.5% more, but it also cites research finding that disclosing raises pay on average. I haven't seen a study specifically on people over 35.",
+  "sources": [
+   {
+    "title": "California Labor Commissioner: Equal Pay Act and pay transparency FAQ",
+    "url": "https://www.dir.ca.gov/dlse/california_equal_pay_act.htm",
+    "year": 2026
+   },
+   {
+    "title": "2 CCR 11079: pre-employment questions and age (Cornell LII)",
+    "url": "https://www.law.cornell.edu/regulations/california/2-CCR-11079",
+    "year": 2026
+   },
+   {
+    "title": "Hart, Bear & Ren: But what if I lose the offer? (abstract)",
+    "url": "https://ideas.repec.org/a/eee/jobhdp/v181y2024ics0749597824000116.html",
+    "year": 2024
+   },
+   {
+    "title": "George Mason University: Scared to negotiate job offers? (the 26.9 and 1.73 figures)",
+    "url": "https://business.gmu.edu/news/2024-07/scared-negotiate-job-offers-do-it-anyway-heres-why",
+    "year": 2024
+   },
+   {
+    "title": "Marks & Harold: Who asks and who receives in salary negotiation (abstract)",
+    "url": "https://doi.org/10.1002/job.671",
+    "year": 2011
+   },
+   {
+    "title": "Pew Research Center: When negotiating starting salaries",
+    "url": "https://www.pewresearch.org/short-reads/2023/04/05/when-negotiating-starting-salaries-most-us-women-and-men-dont-ask-for-higher-pay/",
+    "year": 2023
+   },
+   {
+    "title": "It Pays to Refuse: declining to disclose past salary (conference paper, abstract)",
+    "url": "https://doi.org/10.5465/amproc.2026.256bp",
+    "year": 2026
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "id": "e1",
+   "type": "spot",
+   "title": "Phuoc gives up $14,000 in one email",
+   "hint": "One spot never mentions his current pay, but anyone can work it out from there.",
+   "q": "Phuoc, 41, a warehouse manager, is replying to an offer. The email is polite, and in four places Phuoc gives away his own leverage. Find all four.",
+   "parts": [
+    {
+     "t": "Hi Dana, thank you for the offer. I'd like to take this job. "
+    },
+    {
+     "t": "The posting lists $96,000 to $124,000, and the offer is $101,000. "
+    },
+    {
+     "t": "That's only 6% above what I make now, ",
+     "hit": true,
+     "why": "He reveals his current pay without noticing. $101,000 divided by 1.06 is about $95,300. Dana didn't ask, and the law lets her use a number Phuoc volunteered."
+    },
+    {
+     "t": "and with two kids in daycare I really need more. ",
+     "hit": true,
+     "why": "That's Phuoc's reason, not the company's. Dana may sympathize, but she can't take that line to her boss to get this approved."
+    },
+    {
+     "t": "At my last site I cut late shipments from 9% to 3% in one year. "
+    },
+    {
+     "t": "Could you do $115,000, or even $108,000? ",
+     "hit": true,
+     "why": "He bargains against himself in a single sentence. $115,000 lasted a few words, and Dana will start from $108,000."
+    },
+    {
+     "t": "I'd also like to start on March 22. "
+    },
+    {
+     "t": "If that works, I can sign by Friday. "
+    },
+    {
+     "t": "If not, I'll take the original offer.",
+     "hit": true,
+     "why": "Phuoc announces that a \"no\" costs nothing. Dana only has to pick the cheapest way out: $101,000."
+    }
+   ],
+   "why": "Cut those four spots and the email that's left is strong: he wants the job, he has the range, he has proof (9% down to 3%), one number ($115,000), and a signing date. Phuoc wasn't short on arguments. He said too much."
+  },
+  {
+   "id": "e2",
+   "type": "sort",
+   "title": "Who can ask, who has to answer",
+   "hint": "Your past and what you want are two different things.",
+   "q": "A private company in California. Sort each question into the right place under the law.",
+   "buckets": [
+    "They can't ask you",
+    "They can ask you",
+    "You ask, they must answer",
+    "You ask, they don't have to answer"
+   ],
+   "items": [
+    {
+     "t": "\"What salary are you looking for?\"",
+     "b": 1,
+     "why": "Asking what you hope to earn in the new job is legal. It's also the question most likely to make you blurt out your current pay."
+    },
+    {
+     "t": "\"How big was your bonus last year?\"",
+     "b": 0,
+     "why": "The law covers past benefits and bonuses too, not just salary. There's an exception for pay that's public by law, such as government salaries."
+    },
+    {
+     "t": "You're applying: \"What's the pay scale for this role?\"",
+     "b": 2,
+     "why": "When an applicant makes a reasonable request, they have to provide it, no matter how small the company is."
+    },
+    {
+     "t": "HR calls your old employer to ask what you used to earn",
+     "b": 0,
+     "why": "Going around you is still seeking an applicant's past pay. The law also bars asking through someone else."
+    },
+    {
+     "t": "You already work there: \"What's the pay scale for my position?\"",
+     "b": 2,
+     "why": "When an employee asks for the pay scale of the position they hold, the employer has to provide it. Few people know they have this right."
+    },
+    {
+     "t": "You already work there: \"How much does Kevin make?\"",
+     "b": 3,
+     "why": "You're allowed to ask, and they can't retaliate. But no law makes them tell you what a specific person earns."
+    },
+    {
+     "t": "\"What would make you leave your current job?\"",
+     "b": 1,
+     "why": "Legal, and a soft trap. Answer with the work you want to do, not with the number you make now."
+    }
+   ]
+  },
+  {
+   "id": "e3",
+   "type": "calc",
+   "title": "Up $10,000 and poorer",
+   "hint": "Multiply each percentage by that job's own salary. Insurance is a monthly cost.",
+   "q": "Say you make $118,000 and get an offer of $128,000. You're a family of four on your employer's health plan. Compare the two packages for one year, before taxes.",
+   "data": [
+    [
+     "Base salary: current / new",
+     "$118,000 / $128,000"
+    ],
+    [
+     "Annual bonus: current / new",
+     "10% of salary / none"
+    ],
+    [
+     "Employer retirement contribution: current / new",
+     "5% of salary / 3% of salary"
+    ],
+    [
+     "Family insurance, your monthly cost: current / new",
+     "$310 / $890"
+    ]
+   ],
+   "fields": [
+    {
+     "label": "Current package, full year",
+     "unit": "$",
+     "answer": 131980,
+     "tol": 5
+    },
+    {
+     "label": "New package, full year",
+     "unit": "$",
+     "answer": 121160,
+     "tol": 5
+    },
+    {
+     "label": "New base salary needed to break even",
+     "unit": "$",
+     "answer": 138505,
+     "tol": 60
+    }
+   ],
+   "solution": [
+    "Current package: 118,000 + 11,800 bonus + 5,900 retirement − 310 × 12 = 131,980.",
+    "New package: 128,000 + 3,840 retirement − 890 × 12 = 121,160. That's $10,820 less.",
+    "Break even: salary × 1.03 − 10,680 = 131,980. Salary = 142,660 / 1.03 ≈ $138,505."
+   ],
+   "meaning": "The $10,000 \"raise\" is really a $10,820 cut. The $138,505 is there so you know your walk-away point, not so you can read it to them: say it out loud and you've given away your current package. If you want to bring up insurance, talk about their plan: \"Your family premium is $890 a month. Can the base reflect that?\""
+  },
+  {
+   "id": "e4",
+   "type": "write",
+   "title": "One email, one ask, the whole package",
+   "hint": "Check your draft: is there a percentage someone could use to work out your current pay?",
+   "q": "Write an email replying to a job offer, in under 100 words. If you have a real offer, use it. If not, use this one: a credit union is hiring a Loan Operations Lead, the posting says $112,000 to $144,000, and they offered $119,000. What they need most is someone to lead branch audits, and you've led two. You want to start on March 22.",
+   "voice": false,
+   "minWords": 45,
+   "rubric": [
+    {
+     "c": "Says clearly that you want the job before asking for anything",
+     "pts": 1
+    },
+    {
+     "c": "Exactly one salary number, placed within the posted range",
+     "pts": 3
+    },
+    {
+     "c": "The reason is work they need and you've done, not your personal situation",
+     "pts": 3
+    },
+    {
+     "c": "Doesn't reveal current pay, not even through a percentage",
+     "pts": 2
+    },
+    {
+     "c": "Asks for the whole package at once and gives a date you can sign",
+     "pts": 1
+    }
+   ],
+   "model": "Hi Rachel, thank you for the offer. I want this role. The posting lists $112,000 to $144,000, and what your team needs most, leading branch audits, is work I've already done twice. I'd like to ask for $134,000, one remote day a week, and a start date of March 22. With those in place, I can sign by Friday. Do you have ten minutes today? (One number, one piece of proof, two extras, one signing date. Not a word about current pay.)"
+  },
+  {
+   "id": "e5",
+   "type": "dialogue",
+   "title": "Rachel calls back",
+   "hint": "Every time she gives a number, ask what it's standing on.",
+   "scene": "You just emailed to ask for $134,000 for a job with a range of $112,000 to $144,000. The offer stands at $119,000. Your walk-away point, which only you know: $126,000. Your current job pays its bonus on March 15. You have no other offers.",
+   "them": "Rachel, the credit union's recruiter",
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": "Thanks for the email! Before I take 134 to the hiring manager, what are you making now?",
+     "options": [
+      {
+       "t": "I'm at 98 right now. Honestly, I've been underpaid there for a couple of years. Does that change anything?",
+       "pts": 0,
+       "react": "The complaint evaporates and the 98 stays. From here on, every number gets compared to it.",
+       "next": "n2b"
+      },
+      {
+       "t": "I'd rather stick to this role. My number comes from the range and the audits I've already led.",
+       "pts": 3,
+       "react": "You don't disclose, you don't scold, and you give her exactly the line she needs to take back to her boss.",
+       "next": "n2a"
+      },
+      {
+       "t": "You can't legally ask me that in California. Do you want to rephrase the question?",
+       "pts": 1,
+       "react": "Right on the law, wrong move. Rachel is about to go ask for money on your behalf, and you just put her on the defensive.",
+       "next": "n2a"
+      }
+     ]
+    },
+    "n2a": {
+     "say": "Fair enough. 134 is a stretch, though. The manager was thinking around 122.",
+     "options": [
+      {
+       "t": "Okay, 122 works for me. I know you're doing what you can, and I don't want to make this difficult for anyone.",
+       "pts": 0,
+       "react": "That's $4,000 below your walk-away point, just to keep things smooth. She said the manager \"was thinking\" 122. She never said that was all there is.",
+       "next": "n3b"
+      },
+      {
+       "t": "Could we just meet in the middle, then? Something like 128 would be fine.",
+       "pts": 1,
+       "react": "Above your walk-away point, but you gave up $6,000 in one sentence and still don't know where 122 came from.",
+       "next": "n3"
+      },
+      {
+       "t": "What does 122 assume? If it's someone who still has to learn audits, I don't.",
+       "pts": 3,
+       "react": "You make the number stand on its reason. It doesn't stand very well.",
+       "next": "n3"
+      }
+     ]
+    },
+    "n2b": {
+     "say": "Got it, 98. So 119 is already a 21% raise for you. That's pretty generous, right?",
+     "options": [
+      {
+       "t": "That number belongs to a different job. This one is posted at 112 to 144, with audits.",
+       "pts": 3,
+       "react": "Even after a slip, you can recover: send the 98 back where it belongs and pull the range back to the table.",
+       "next": "n3"
+      },
+      {
+       "t": "It is generous, and I appreciate it. If 134 is too much, could we still get a little closer to it?",
+       "pts": 1,
+       "react": "Polite, but you just agreed to use 98 as the yardstick. Ask for \"a little closer\" and she can add pocket change and be done.",
+       "next": "n3"
+      },
+      {
+       "t": "When you put it that way, sure. Could you maybe round it up to 120 for me?",
+       "pts": 0,
+       "react": "She switched yardsticks and you went along. You just turned a $15,000 ask into $1,000.",
+       "next": "n3b"
+      }
+     ]
+    },
+    "n3": {
+     "say": "Okay, I talked to her. I can get you 127. That's the ceiling on base.",
+     "options": [
+      {
+       "t": "127 is more than I need, so let's do it. Can you send the paperwork today?",
+       "pts": 1,
+       "react": "It really is above your walk-away point. But you told her you had room to spare, and you forgot all about the start date.",
+       "next": "n4b"
+      },
+      {
+       "t": "If base stops at 127, can you add a 6,000 sign-on and a March 22 start? I'd sign Friday.",
+       "pts": 3,
+       "react": "You accept the ceiling, switch to another pocket, and give her a signature in return.",
+       "next": "n4a"
+      },
+      {
+       "t": "I actually have another offer at 135, so you'd have to beat that one, I'm afraid.",
+       "pts": 0,
+       "react": "That offer doesn't exist. All she has to say is \"send it over\" and you're stuck, and the trust goes before the money does.",
+       "next": "n4b"
+      }
+     ]
+    },
+    "n3b": {
+     "say": "Great, so we have a number. Anything else before I write it up?",
+     "options": [
+      {
+       "t": "No, that's everything. Thank you for all your help with this, Rachel. When will I get the letter?",
+       "pts": 0,
+       "react": "She opened the door for you to fix it, and you thanked her and closed it. A number below your walk-away point is about to be put in writing.",
+       "next": "end"
+      },
+      {
+       "t": "Yes. I agreed too quickly. With the audits in this role, the base has to be 127.",
+       "pts": 3,
+       "react": "Walking it back is awkward, but only for a minute. You own the mistake, give the reason, and name a number above your walk-away point.",
+       "next": "n4b"
+      },
+      {
+       "t": "Is there any chance of a sign-on bonus? 1,000, 2,000, anything at all would be nice.",
+       "pts": 1,
+       "react": "Switching pockets is a good instinct. But with \"anything at all,\" whatever she gives will do, and the salary is still below your walk-away point.",
+       "next": "end"
+      }
+     ]
+    },
+    "n4a": {
+     "say": "I can do 4,000 and March 22. You'd have to pay the 4,000 back if you leave within a year.",
+     "options": [
+      {
+       "t": "Perfect. 4,000 and March 22, it's a deal. I'll give notice this afternoon. Anything else you need?",
+       "pts": 1,
+       "react": "So far it's all just words on the phone. Give notice now and you've closed your old door before the new one is open.",
+       "next": "end"
+      },
+      {
+       "t": "Why would I pay back the 4,000? I'm the one leaving a job for this. Don't you trust me?",
+       "pts": 0,
+       "react": "A repayment clause on a sign-on bonus is common. Ask how it works and you're fine. Get angry about it and you lose the $4,000.",
+       "next": "end"
+      },
+      {
+       "t": "That works. Please put all of it in the letter, payback terms too, and I'll sign Friday.",
+       "pts": 3,
+       "react": "Salary, sign-on bonus, and start date are all in writing before you give notice at your current job.",
+       "next": "end"
+      }
+     ]
+    },
+    "n4b": {
+     "say": "Well, 127 is what I can put in writing. Could you start February 22?",
+     "options": [
+      {
+       "t": "I'm committed here through March 15. Please put 127 and March 22 in the letter.",
+       "pts": 3,
+       "react": "You keep the bonus at your current job without having to mention it, and you ask for all of it in writing.",
+       "next": "end"
+      },
+      {
+       "t": "February 22 works. I'll make it happen on my end. Can you send the letter today?",
+       "pts": 0,
+       "react": "You just gave up the March 15 bonus to hand her four weeks she was only floating as an idea.",
+       "next": "end"
+      },
+      {
+       "t": "Can I sign first, and then we figure out the start date together later?",
+       "pts": 1,
+       "react": "Once you've signed, you're out of cards. The start date is easiest to get while they're still waiting for your signature.",
+       "next": "end"
+      }
+     ]
+    }
+   },
+   "debrief": "Rachel brought out three yardsticks: your current pay, the manager's idea, then the ceiling. Each time, your job was to pull things back to the range and the work you've done. When the salary really does stop, switch to another pocket. The person on the other side isn't your opponent. She needs a line to take back to her boss, and you're the one who writes it."
+  }
+ ],
+ "cards": [
+  {
+   "id": "c1",
+   "q": "A recruiter in California asks, \"What are you making now?\" How do you answer without disclosing or picking a fight?",
+   "a": "\"I'd rather stick to this role.\" Then go back to the pay scale and one thing they need that you've already done."
+  },
+  {
+   "id": "c2",
+   "q": "\"That's only 5% above what I make now.\" What's wrong with that line?",
+   "a": "Anyone can work out your current pay from it. If you volunteer it, California lets them use it to set your salary."
+  },
+  {
+   "id": "c3",
+   "q": "An offer is $10,000 more than you make now. What do you add and subtract before you celebrate?",
+   "a": "Bonus, employer retirement contribution, what you pay for family insurance. Compare full-year totals, not base salaries."
+  },
+  {
+   "id": "c4",
+   "q": "They say, \"That's the ceiling on base.\" What's your next move?",
+   "a": "Switch pockets: sign-on bonus, start date, remote days, a pay review. Attach the date you'll sign. Then get it all in writing."
+  }
+ ],
+ "mission": {
+  "do": "Even if you're not planning to change jobs, find one California job posting today for the work you do, with a pay range on it. Put your base salary next to that range, then write one line of proof that earns you the upper half.",
+  "report": "Where do you stand in the range? What's your line of proof (leave out the company name and your salary)?"
+ },
+ "changelog": [
+  {
+   "v": 1,
+   "date": "2026-12-31",
+   "note": "First version."
+  },
+  {
+   "v": 2,
+   "date": "2026-12-31",
+   "note": "Rewrote the wrong answers to be as long and as plausible as the best one, so length gives nothing away."
+  },
+  {
+   "v": 3,
+   "date": "2026-12-31",
+   "note": "Added weak questions among the wrong answers, so a question mark gives nothing away."
+  },
+  {
+   "v": 4,
+   "date": "2026-12-31",
+   "note": "Weak answers now sound like someone decent at the job, so form gives nothing away."
+  },
+  {
+   "v": 5,
+   "date": "2026-12-31",
+   "note": "Made terms consistent with the glossary."
+  }
+ ]
+}

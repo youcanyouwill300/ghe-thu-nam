@@ -5,7 +5,7 @@
   "module": "Thế trận nâng cao",
   "title": "Lương mới: họ không được hỏi, bạn đừng tự khai",
   "minutes": 16,
-  "version": 4,
+  "version": 5,
   "verified": "2026-12-31",
   "added": "2026-12-31",
   "expires": "2027-12-31",
@@ -78,8 +78,8 @@
     "Cộng gói hiện tại một năm: lương, thưởng, phần chủ góp quỹ hưu, trừ tiền bảo hiểm bạn tự trả. Làm y vậy với gói mới. Ghi điểm dừng ra giấy, giữ cho riêng mình.",
     "Chọn một con số trong nửa trên, đỡ bằng một việc bạn đã làm mà tin tuyển đang cần.",
     "Chờ có lời mời rồi mới xin. Nói bạn muốn nhận, rồi xin một lần: lương, một hai món phụ, ngày bạn ký được.",
-    "Lương hết chỗ thì hỏi: \"What else can move?\" Thưởng ký, ngày bắt đầu, ngày làm ở nhà, hẹn xét lương sau sáu tháng.",
-    "Mọi thứ nằm trong thư mời, hai bên ký xong, rồi mới báo nghỉ chỗ cũ."
+    "Lương hết chỗ thì hỏi: \"What else can move?\" Sign-on bonus, ngày bắt đầu, ngày làm ở nhà, hẹn xét lương sau sáu tháng.",
+    "Mọi thứ nằm trong thư mời nhận việc, hai bên ký xong, rồi mới báo nghỉ chỗ cũ."
   ],
   "twist": [
     {
@@ -246,7 +246,7 @@
       "q": "Giả sử bạn đang lãnh $118,000 và được mời $128,000. Nhà bốn người, dùng bảo hiểm của chủ. So hai gói trong một năm, trước thuế.",
       "data": [
         [
-          "Lương gốc: cũ / mới",
+          "Lương cơ bản: cũ / mới",
           "$118,000 / $128,000"
         ],
         [
@@ -276,7 +276,7 @@
           "tol": 5
         },
         {
-          "label": "Lương gốc mới phải là bao nhiêu để hai gói bằng nhau",
+          "label": "Lương cơ bản mới phải là bao nhiêu để hai gói bằng nhau",
           "unit": "$",
           "answer": 138505,
           "tol": 60
@@ -411,7 +411,7 @@
             {
               "t": "If base stops at 127, can you add a 6,000 sign-on and a March 22 start? I'd sign Friday.",
               "pts": 3,
-              "react": "(Lương dừng ở 127 thì thêm thưởng ký và ngày bắt đầu nhé?) Nhận cái trần, đổi sang túi tiền khác, và trả lại cô một chữ ký.",
+              "react": "(Lương dừng ở 127 thì thêm sign-on bonus và ngày bắt đầu nhé?) Nhận cái trần, đổi sang túi tiền khác, và trả lại cô một chữ ký.",
               "next": "n4a"
             },
             {
@@ -457,13 +457,13 @@
             {
               "t": "Why would I pay back the 4,000? I'm the one leaving a job for this. Don't you trust me?",
               "pts": 0,
-              "react": "Điều khoản trả lại đi kèm thưởng ký là chuyện hay gặp. Hỏi nó chạy ra sao thì được, giận nó thì mất $4,000.",
+              "react": "Điều khoản trả lại đi kèm sign-on bonus là chuyện hay gặp. Hỏi nó chạy ra sao thì được, giận nó thì mất $4,000.",
               "next": "end"
             },
             {
               "t": "That works. Please put all of it in the letter, payback terms too, and I'll sign Friday.",
               "pts": 3,
-              "react": "(Ghi hết vào thư, cả điều khoản trả lại.) Lương, thưởng ký, ngày bắt đầu đều thành chữ trước khi bạn báo nghỉ chỗ cũ.",
+              "react": "(Ghi hết vào thư, cả điều khoản trả lại.) Lương, sign-on bonus, ngày bắt đầu đều thành chữ trước khi bạn báo nghỉ chỗ cũ.",
               "next": "end"
             }
           ]
@@ -509,16 +509,16 @@
     {
       "id": "c3",
       "q": "Lời mời cao hơn lương cũ $10,000. Cộng trừ gì trước khi mừng?",
-      "a": "Thưởng, phần chủ góp quỹ hưu, tiền bảo hiểm cả nhà bạn tự trả. So tổng cả năm, không so lương gốc."
+      "a": "Thưởng, phần chủ góp quỹ hưu, tiền bảo hiểm cả nhà bạn tự trả. So tổng cả năm, không so lương cơ bản."
     },
     {
       "id": "c4",
       "q": "Họ nói: \"That's the ceiling on base.\" Bước tiếp theo?",
-      "a": "Đổi túi tiền: thưởng ký, ngày bắt đầu, ngày làm ở nhà, hẹn xét lương. Kèm ngày bạn ký. Rồi xin tất cả bằng chữ."
+      "a": "Đổi túi tiền: sign-on bonus, ngày bắt đầu, ngày làm ở nhà, hẹn xét lương. Kèm ngày bạn ký. Rồi xin tất cả bằng chữ."
     }
   ],
   "mission": {
-    "do": "Dù chưa định đổi việc, hôm nay tìm một tin tuyển ở California cho đúng việc bạn đang làm, có ghi khung lương. Đặt lương gốc của bạn cạnh khung đó, rồi viết một câu bằng chứng đáng nửa trên.",
+    "do": "Dù chưa định đổi việc, hôm nay tìm một tin tuyển ở California cho đúng việc bạn đang làm, có ghi khung lương. Đặt lương cơ bản của bạn cạnh khung đó, rồi viết một câu bằng chứng đáng nửa trên.",
     "report": "Bạn đang đứng ở đâu trong khung? Câu bằng chứng của bạn là gì (đừng ghi tên công ty hay số lương)?"
   },
   "changelog": [
@@ -541,6 +541,11 @@
       "v": 4,
       "date": "2026-12-31",
       "note": "Câu dở viết như lời người khá nghề, để không đoán được theo hình thức."
+    },
+    {
+      "v": 5,
+      "date": "2026-12-31",
+      "note": "Thống nhất tên gọi theo bảng thuật ngữ."
     }
   ]
 }

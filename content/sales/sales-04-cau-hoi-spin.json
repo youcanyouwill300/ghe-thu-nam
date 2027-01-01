@@ -5,7 +5,7 @@
   "module": "Hỏi và đọc người",
   "title": "Bốn loại câu hỏi làm khách tự nói ra lý do mua",
   "minutes": 15,
-  "version": 5,
+  "version": 6,
   "verified": "2026-12-31",
   "hook": "Bạn giải thích mười phút, khách gật mười phút, rồi nói \"để chị coi lại\". Hôm sau chị mua của một người chỉ hỏi năm câu. Người đó không giỏi hơn. Chị ấy chỉ tin lời của một người: chính chị.",
   "outcome": "Sau bài này bạn làm được: dẫn một cuộc nói chuyện qua bốn loại câu hỏi, và để khách tự nói ra con số họ đang mất trước khi bạn nhắc tới sản phẩm.",
@@ -371,7 +371,7 @@
           "pts": 2
         }
       ],
-      "model": "Khách: anh Tín, tiệm giặt ủi. S: \"Máy sấy anh xài mấy năm rồi?\" P: \"Lúc nào nó làm anh bực nhất?\" \"Có hôm nào phải trả đồ trễ không?\" I: \"Trả trễ thì khách mối họ nói sao?\" \"Hôm máy hư, ai đứng ra gọi từng người?\" N: \"Nếu cả tháng không phải gọi xin lỗi ai thì anh rảnh ra để làm gì?\" Đoán: \"Bà xã anh gọi, bả cằn nhằn quá trời.\" Nối: \"Cằn nhằn... chị đứng tiệm chung với anh mỗi ngày hả?\""
+      "model": "Khách: anh Tín, tiệm giặt ủi. S: \"Máy sấy anh xài mấy năm rồi?\" P: \"Lúc nào nó làm anh bực nhất?\" \"Bao lâu thì có một hôm phải trả đồ trễ?\" I: \"Trả trễ thì khách mối họ nói sao?\" \"Hôm máy hư, ai đứng ra gọi từng người?\" N: \"Nếu cả tháng không phải gọi xin lỗi ai thì anh rảnh ra để làm gì?\" Đoán: \"Bà xã anh gọi, bả cằn nhằn quá trời.\" Nối: \"Cằn nhằn... chị đứng tiệm chung với anh mỗi ngày hả?\""
     }
   ],
   "cards": [
@@ -419,6 +419,11 @@
       "v": 5,
       "date": "2026-12-31",
       "note": "Câu dở viết như lời người khá nghề, để không đoán được theo hình thức."
+    },
+    {
+      "v": 6,
+      "date": "2026-12-31",
+      "note": "Đổi một câu mẫu có/không thành câu hỏi mở, cho khớp tiêu chí chấm."
     }
   ]
 }

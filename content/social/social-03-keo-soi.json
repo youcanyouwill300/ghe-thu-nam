@@ -5,14 +5,14 @@
   "module": "Mở cửa",
   "title": "Kéo sợi: câu hỏi thứ hai mới ăn điểm",
   "minutes": 14,
-  "version": 6,
+  "version": 7,
   "verified": "2026-12-31",
   "hook": "'Cuối tuần của bạn sao?' 'Ờ, cũng được.' 'Của mình tuyệt lắm, mình mới đi Cabo về!' Trò này có tên trong tạp chí khoa học: boomerasking. Câu hỏi ném ra chưa kịp chạm đất đã bay về tay người ném, và người nghe biết hết.",
   "outcome": "Sau bài này bạn làm được: từ một câu nói bất kỳ của người kia, tìm ra ba sợi để kéo và giữ cuộc trò chuyện mười phút mà không cần danh sách chủ đề.",
   "idea": [
     "Hết chuyện để nói thường không phải vì thiếu chủ đề. Là vì bạn đang nghĩ câu tiếp theo **của mình** nên không nghe thấy ba câu tiếp theo nằm sẵn trong lời họ.",
     "Mỗi câu người ta nói có ba loại sợi. **Sự việc**: ở đâu, cái gì. **Con người**: ai, họ là ai với bạn. **Chữ có nhiệt**: 'hơi điên', 'cuối cùng', 'may mà'. Chữ có nhiệt là sợi dày nhất, vì họ đã tự tay đặt nó vào.",
-    "Câu hỏi được lợi nhất là **câu hỏi nối**: câu không thể hỏi nếu bạn không nghe câu trước. Nó chứng minh bạn đang ở đây.",
+    "Câu hỏi được lợi nhất là **câu hỏi nối tiếp**: câu không thể hỏi nếu bạn không nghe câu trước. Nó chứng minh bạn đang ở đây.",
     "Nhưng hỏi mãi thành thẩm vấn. Nhịp dùng được: **hỏi hai, cho một**. Hai lần kéo sợi của họ, rồi đặt một mẩu của mình cạnh đó. Khi cạn, quay về một sợi cũ: 'Khoan, lúc nãy bạn nói suýt nghỉ việc, là sao?' Người ta nhớ mặt người nhớ lời mình."
   ],
   "visual": {
@@ -95,8 +95,8 @@
   "line": "Kéo sợi để hiểu thì người ta mở ra. Kéo để moi, như dò lương, dò chuyện nhà người khác, thì chỉ được một lần, và họ sẽ kể lại với người khác về cảm giác đó.",
   "evidence": {
     "strength": "moderate",
-    "finding": "Qua ba nghiên cứu trò chuyện trực tiếp, Huang và cộng sự (2017) thấy người hỏi nhiều hơn, nhất là hỏi câu nối tiếp, được đối phương thích hơn. Nghiên cứu về boomerasking (2025) thấy người hỏi rồi tự trả lời phần mình bị xem là thiếu chân thành, và người nghe thích ai kể thẳng về mình hơn.",
-    "limits": "Phần dữ liệu hẹn hò tốc hành từng bị một nhóm khác phản biện, nhóm tác giả đã đáp lại. Bài 2017 có Francesca Gino là đồng tác giả, người bị Harvard kết luận sửa dữ liệu ở ít nhất bốn nghiên cứu (bà phủ nhận). Một cuộc kiểm toán độc lập công bố 2025 chỉ thấy lỗi nhỏ và giữ nguyên kết luận. Nhịp 'hỏi hai, cho một' là kinh nghiệm, không phải con số từ thí nghiệm.",
+    "finding": "Qua ba nghiên cứu trò chuyện trực tiếp, Huang và cộng sự (2017) thấy người hỏi nhiều hơn, nhất là câu hỏi nối tiếp, được đối phương thích hơn. Nghiên cứu về boomerasking (2025) thấy người hỏi rồi tự trả lời phần mình bị xem là thiếu chân thành, và người nghe thích ai kể thẳng về mình hơn.",
+    "limits": "Phần dữ liệu hẹn hò tốc độ từng bị một nhóm khác phản biện, nhóm tác giả đã đáp lại. Bài 2017 có Francesca Gino là đồng tác giả, người bị Harvard kết luận sửa dữ liệu ở ít nhất bốn nghiên cứu (bà phủ nhận). Một cuộc kiểm toán độc lập công bố 2025 chỉ thấy lỗi nhỏ và giữ nguyên kết luận. Nhịp 'hỏi hai, cho một' là kinh nghiệm, không phải con số từ thí nghiệm.",
     "sources": [
       {
         "title": "Huang và cộng sự: It doesn't hurt to ask, question-asking increases liking",
@@ -132,7 +132,7 @@
       "title": "Kéo sợi nào?",
       "hint": "Tìm chữ mà người nói không cần thiết phải thêm vào, nhưng đã thêm.",
       "passage": "Chị Ngân, khách quen của quán, nói: 'Chị mới bán cái tiệm nail rồi. Mười hai năm. Giờ sáng dậy không biết làm gì, kỳ ghê.'",
-      "q": "Câu nối nào mở được nhiều nhất?",
+      "q": "Câu hỏi nối tiếp nào mở được nhiều nhất?",
       "options": [
         {
           "t": "Bán được giá không chị? Nghe nói tiệm khu đó giờ cao lắm, chắc chị cũng gom được một khoản kha khá.",
@@ -161,12 +161,12 @@
       "type": "write",
       "title": "Một câu, ba sợi",
       "hint": "Lặp lại một chữ của họ trong mỗi câu hỏi.",
-      "q": "Với MỖI câu dưới đây, viết một câu nối bám vào chữ có nhiệt, dưới 15 từ. (a) 'Tui vừa nghỉ Facebook được ba tháng, đỡ hẳn.' (b) 'I almost didn't come tonight.' (c) 'Ba em ổng mới chịu đi bác sĩ.' Sau đó chọn một câu và viết thêm một mẩu của bạn để đặt cạnh.",
+      "q": "Với MỖI câu dưới đây, viết một câu hỏi nối tiếp bám vào chữ có nhiệt, dưới 15 từ. (a) 'Tui vừa nghỉ Facebook được ba tháng, đỡ hẳn.' (b) 'I almost didn't come tonight.' (c) 'Ba em ổng mới chịu đi bác sĩ.' Sau đó chọn một câu và viết thêm một mẩu của bạn để đặt cạnh.",
       "voice": false,
       "minWords": 35,
       "rubric": [
         {
-          "c": "Cả ba câu nối đều dùng lại chữ hoặc ý có nhiệt trong câu gốc",
+          "c": "Cả ba câu hỏi nối tiếp đều dùng lại chữ hoặc ý có nhiệt trong câu gốc",
           "pts": 3
         },
         {
@@ -189,7 +189,7 @@
       "type": "dialogue",
       "title": "Gọi điện cho khách cũ",
       "hint": "Nghe chữ 'thiệt tình' và 'may'. Hai chữ đó không nằm đó cho vui.",
-      "scene": "Bạn gọi cho cô Lý, khách từ năm ngoái, để hỏi thăm. Không bán gì hôm nay. Cô không thấy mặt bạn, nên bạn chỉ có giọng nói và câu nối.",
+      "scene": "Bạn gọi cho cô Lý, khách từ năm ngoái, để hỏi thăm. Không bán gì hôm nay. Cô không thấy mặt bạn, nên bạn chỉ có giọng nói và câu hỏi nối tiếp.",
       "them": "Cô Lý, 58 tuổi, Westminster",
       "start": "n1",
       "nodes": {
@@ -304,7 +304,7 @@
         {
           "t": "Tú: Dễ thương ghê, rồi bà có đòi đi chợ không? Chứ ngoại mình thay khớp gối xong là đi chợ liền, cả nhà năm người chạy theo, bà còn trả giá được hai ký xoài! ",
           "hit": true,
-          "why": "Boomerask đội lốt câu nối. Tú hỏi về ngoại của Hạ rồi tự trả lời bằng ngoại của mình, dài hơn cả phần Hạ vừa kể."
+          "why": "Boomerask đội lốt câu hỏi nối tiếp. Tú hỏi về ngoại của Hạ rồi tự trả lời bằng ngoại của mình, dài hơn cả phần Hạ vừa kể."
         },
         {
           "t": "Hạ: Haha, ngoại Tú dữ thiệt. "
@@ -386,6 +386,11 @@
       "v": 6,
       "date": "2026-12-31",
       "note": "Câu dở viết như lời người khéo, để không đoán được theo hình thức."
+    },
+    {
+      "v": 7,
+      "date": "2026-12-31",
+      "note": "Thống nhất tên gọi theo bảng thuật ngữ."
     }
   ]
 }

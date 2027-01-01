@@ -47,3 +47,4 @@ body{font-size:16px;line-height:1.55}h1,h2,h3{font-weight:640;letter-spacing:-.0
 /* đăng nhập: không hình, một cột chữ và một cột ô nhập, ngăn bằng đường kẻ */
 .vao{grid-template-columns:minmax(0,1fr) 420px;max-width:980px;margin:auto;align-items:center}.vao-c{display:none}.vao-l{padding:40px 64px 40px 24px}.vao-l h1{font-size:34px}.vao-l p:last-child{color:var(--mute);max-width:44ch;margin:0}.vao-t{font-size:16px}.vao-f{width:auto;padding:20px 24px 20px 64px;border-left:1px solid var(--line)}
 @media(max-width:800px){.vao{grid-template-columns:minmax(0,1fr);align-content:start;min-height:0}.vao-l{padding:32px 20px 20px}.vao-l h1{font-size:25px}.vao-f{border:0;border-top:1px solid var(--line);padding:24px 20px 40px}}
+:lang(en) .g-m .g-b td:nth-child(4)::after{content:" min"}.g0 .ngu{font-size:14px;padding:6px 8px;color:var(--mute)}.g0 .ngu .ic{width:17px;height:17px}

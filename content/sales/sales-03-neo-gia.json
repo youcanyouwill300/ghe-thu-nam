@@ -5,7 +5,7 @@
   "module": "Nền móng thế mạnh",
   "title": "Neo giá: số tròn là một lời thú nhận",
   "minutes": 15,
-  "version": 3,
+  "version": 4,
   "verified": "2026-12-31",
   "hook": "Hai người bán cùng một món trên eBay. Một người đề $1,000, người kia đề $1,040. Người để số tròn nhận những lời trả giá thấp hơn hẳn, trong khi cả hai chưa nói với ai câu nào. Con số đã nói giùm: \"Tôi muốn bán cho xong.\"",
   "outcome": "Sau bài này bạn làm được: chọn mở số trước hay chờ, ra một con số hoặc một dải số kèm lý do trong một câu, và gỡ được số neo của người khác trước khi trả giá.",
@@ -101,7 +101,7 @@
   "line": "Neo cao mà có lý do là đàm phán. Bịa \"người khác trả tôi $2,000 rồi\" là nói dối về dữ kiện, và chỉ cần một cú điện thoại là lộ.",
   "evidence": {
     "strength": "moderate",
-    "finding": "Galinsky và Mussweiler (2001): bên ra số trước được kết quả tốt hơn, nhưng lợi thế đó mất khi bên kia tập trung vào lựa chọn thay thế, điểm bỏ đi của đối thủ, hoặc mục tiêu của chính mình. Loschelder (2016), 1,320 người: số càng lẻ càng có lợi với dân không chuyên, còn với chuyên gia thì hiệu ứng lên rồi xuống. Ames và Mason (2015): một số kiểu dải số cho kết quả tốt hơn mà không hại quan hệ.",
+    "finding": "Galinsky và Mussweiler (2001): bên ra số trước được kết quả tốt hơn, nhưng lợi thế đó mất khi bên kia tập trung vào lựa chọn thay thế, điểm dừng của đối thủ, hoặc mục tiêu của chính mình. Loschelder (2016), 1,320 người: số càng lẻ càng có lợi với dân không chuyên, còn với chuyên gia thì hiệu ứng lên rồi xuống. Ames và Mason (2015): một số kiểu dải số cho kết quả tốt hơn mà không hại quan hệ.",
     "limits": "Phần lớn là bài tập đóng vai. Dữ liệu eBay là thị trường thật nhưng là đồ bán online, không phải dịch vụ. Dải số có giới hạn về độ rộng và độ quá đáng.",
     "sources": [
       {
@@ -416,6 +416,11 @@
       "v": 3,
       "date": "2026-12-31",
       "note": "Câu dở viết như lời người khá nghề, để không đoán được theo hình thức."
+    },
+    {
+      "v": 4,
+      "date": "2026-12-31",
+      "note": "Thống nhất tên gọi theo bảng thuật ngữ."
     }
   ]
 }

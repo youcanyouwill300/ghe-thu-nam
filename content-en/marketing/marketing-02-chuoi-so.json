@@ -1,0 +1,319 @@
+{
+ "id": "marketing-02-chuoi-so",
+ "subject": "marketing",
+ "order": 2,
+ "module": "Reading the money",
+ "title": "Nearly triple the CPM, less than half the cost per lead",
+ "minutes": 13,
+ "version": 2,
+ "verified": "2026-12-31",
+ "expires": "2027-06-30",
+ "hook": "Ad A has a $9 CPM. Ad B has a $24 CPM. Someone in a hurry turns off B. By the end of the week, leads from B cost $15 and leads from A cost $37.50. The ad that got shut off was the one carrying the whole account.",
+ "outcome": "Take a CPL that just spiked, break it into its links, and say exactly how much of the jump each link caused.",
+ "idea": [
+  "Picture renting a storefront that 1,000 people walk past. **CPM** is the rent. **CTR** is how many come inside, so **CPC = CPM ÷ (1000 × CTR)**. **CVR** is how many leave their number, so **CPL = CPC ÷ CVR**. Divide by your close rate and you have the cost per customer. The whole account hangs on one chain.",
+  "The rent may be high because real buyers walk by. Meta says something similar: when you optimize for conversions, CPM may not be a good yardstick, because the system may pay for expensive placements to get you cheaper conversions.",
+  "When CPL goes up, don't call a meeting to guess. For CPM, divide **new by old**. For CTR and CVR, divide **old by new**, because when those two fall, your cost goes up. Multiply the three ratios and you get exactly the increase in CPL. The biggest ratio is the link to look into first.",
+  "The biggest trap is the **average of averages**. Two groups with CPLs of $10 and $50 rarely give you an overall CPL of $30. Always add up the money, add up the leads, and only then divide."
+ ],
+ "visual": {
+  "type": "table",
+  "title": "Two ads, one chain",
+  "head": [
+   "Link",
+   "A",
+   "B"
+  ],
+  "rows": [
+   [
+    "CPM",
+    "$9",
+    "$24"
+   ],
+   [
+    "CTR",
+    "0.6%",
+    "2.0%"
+   ],
+   [
+    "CPC",
+    "$1.50",
+    "$1.20"
+   ],
+   [
+    "CVR to lead",
+    "4%",
+    "8%"
+   ],
+   [
+    "CPL",
+    "$37.50",
+    "$15.00"
+   ]
+  ],
+  "note": "B loses the first line and wins every other one. Anyone who reads only the first line turns off the wrong ad. (Made-up numbers.)"
+ },
+ "example": {
+  "title": "CPL went from $20 to $30. What did it?",
+  "body": [
+   "Say last week looked like this: CPM $15, CTR 1.5%, CVR 5%. That makes CPC $1.00 and CPL $20. This week: CPM $16.50, CTR 1.1%, CVR 5%. CPC is $1.50 and CPL is $30.",
+   "Break it apart. CPM contributed 16.5/15 = **1.10x**. CTR contributed 1.5/1.1 = **1.36x** (flipped, because a lower CTR means a higher cost). CVR contributed 1.0. Multiply: 1.10 × 1.36 = 1.5, exactly 30/20.",
+   "The conclusion fits in one line: \"The landing page hasn't changed, ad space got a little pricier, and most of this is fewer people clicking.\" Now you know to look at the ad, not the landing page."
+  ]
+ },
+ "steps": [
+  "Open the report and keep only 5 columns: spend, impressions, link clicks, leads, customers. Calculate every rate yourself from those.",
+  "Compare two periods of the same length, covering the same days of the week.",
+  "Find new/old for CPM and old/new for CTR and CVR. Multiply them and check the result against the CPL ratio.",
+  "Circle the link that moved most. Look for the cause there and nowhere else.",
+  "Walk the chain backward to set your ceilings: start from the cost per customer you can live with, then work out your maximum CPL, CPC, and CPM."
+ ],
+ "twist": [
+  {
+   "when": "Your boss asks, \"What's a good CPM in our industry?\"",
+   "do": "Answer with your own ceiling: \"At our current rates, we can afford up to $21. Above that, we should worry.\" Benchmarks online rarely say who was in the sample or how it was measured."
+  },
+  {
+   "when": "Comparing Meta with Google Search",
+   "do": "Don't compare CPC. Someone typing a search and someone scrolling a feed have very different CVRs and close rates. Compare cost per customer."
+  },
+  {
+   "when": "Brand advertising that doesn't ask for leads",
+   "do": "This chain can't measure it. Use reach, plus a separate test (lessons 6 and 12)."
+  }
+ ],
+ "line": "In any given week, you can always find one metric that went up. Bragging about CTR in the week your cost per customer doubled is a false report, even if every number in it is real.",
+ "evidence": {
+  "strength": "practice",
+  "finding": "Google defines CTR as clicks divided by impressions. Meta's guidance says to focus on the event you optimize for, and that CPM may not be a good signal when you optimize for conversions, because the system may buy more expensive impressions to get cheaper conversions.",
+  "limits": "The formulas are definitions and arithmetic, so they always hold. But breaking down the chain tells you only WHERE the problem is, not WHY. Meta also has its own reasons to want you to look at CPM less, so keep checking against cost per customer.",
+  "sources": [
+   {
+    "title": "Meta Business Help: Understand fluctuations in ad performance",
+    "url": "https://www.facebook.com/business/help/1364841787225722",
+    "year": 2026
+   },
+   {
+    "title": "Google Ads Help: Clickthrough rate (CTR): Definition",
+    "url": "https://support.google.com/google-ads/answer/2615875?hl=en",
+    "year": 2026
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "id": "e4",
+   "type": "spot",
+   "title": "Who does this report fool?",
+   "hint": "Try recalculating each number from spend, impressions, clicks, and leads.",
+   "q": "Find 3 mistakes in this report. Raw data: $3,000 spent, 200,000 impressions, 2,000 clicks, 120 leads.",
+   "parts": [
+    {
+     "t": "This week the account spent $3,000 "
+    },
+    {
+     "t": "at a $15 CPM, "
+    },
+    {
+     "t": "with a 10% CTR, ",
+     "hit": true,
+     "why": "2,000 / 200,000 = 1%, not 10%. One extra zero, and the whole room nods along."
+    },
+    {
+     "t": "a $1.50 CPC, "
+    },
+    {
+     "t": "and 120 leads. "
+    },
+    {
+     "t": "CPL was $25, "
+    },
+    {
+     "t": "and 12% of clicks became leads. ",
+     "hit": true,
+     "why": "120 / 2,000 = 6%. The writer probably divided by 1,000."
+    },
+    {
+     "t": "Last week's CPL was $20, "
+    },
+    {
+     "t": "so CPL is up 20%, ",
+     "hit": true,
+     "why": "Going from 20 to 25 is a 25% increase. Divide by the old number, not the new one."
+    },
+    {
+     "t": "and for now we mainly need to watch it for another week."
+    }
+   ],
+   "why": "The other numbers are all correct, which is how the mistakes slip through. Good operators have a habit: in every report they get, they redo one line in their head."
+  },
+  {
+   "id": "e3",
+   "type": "sort",
+   "title": "Which link did it?",
+   "hint": "Work out the ratio for each link before you drag.",
+   "q": "Each line is a week when CPL got worse. Sort them by the link that caused most of it.",
+   "buckets": [
+    "CPM (price of ad space)",
+    "CTR (the ad)",
+    "CVR (landing page/form)"
+   ],
+   "items": [
+    {
+     "t": "CPM $12 → $19, CTR 1.6% → 1.6%, CVR 7% → 6.8%",
+     "b": 0,
+     "why": "CPM contributed 1.58x, CVR only 1.03x. Look at peak season, an audience that's too narrow, or a low ad quality ranking."
+    },
+    {
+     "t": "CPM $14 → $15, CTR 2.0% → 1.1%, CVR 6% → 6%",
+     "b": 1,
+     "why": "CTR contributed 1.82x. People see the ad and no longer click."
+    },
+    {
+     "t": "CPM $16 → $16, CTR 1.3% → 1.4%, CVR 9% → 4%",
+     "b": 2,
+     "why": "CVR contributed 2.25x, while CTR actually improved. Something just changed after the click: the page, the form, or the tracking."
+    },
+    {
+     "t": "CPM $10 → $13, CTR 1.0% → 0.6%, CVR 5% → 5%",
+     "b": 1,
+     "why": "CPM contributed 1.3x, CTR 1.67x. Both got worse, but CTR did more of the damage."
+    },
+    {
+     "t": "CPM $20 → $22, CTR 1.5% → 1.6%, CVR 8% → 5%",
+     "b": 2,
+     "why": "CVR contributed 1.6x. CTR went up while CVR went down, so the new ad may be promising something the page doesn't have."
+    },
+    {
+     "t": "CPM $11 → $20, CTR 1.2% → 1.0%, CVR 6% → 6%",
+     "b": 0,
+     "why": "CPM contributed 1.82x, CTR 1.2x. Look at the price of ad space first."
+    }
+   ]
+  },
+  {
+   "id": "e1",
+   "type": "calc",
+   "title": "Walk the chain backward: your CPM ceiling",
+   "hint": "Go from customers back to leads, leads back to clicks, and clicks back to 1,000 impressions.",
+   "q": "You need 20 customers this month. 8% of leads become customers. The highest CPL you can afford is $20. The landing page turns 6% of clicks into leads, and CTR is 1.4%.",
+   "data": [
+    [
+     "Customers needed",
+     "20"
+    ],
+    [
+     "Leads who become customers",
+     "8%"
+    ],
+    [
+     "Maximum CPL",
+     "$20"
+    ],
+    [
+     "Landing page CVR",
+     "6%"
+    ],
+    [
+     "CTR",
+     "1.4%"
+    ]
+   ],
+   "fields": [
+    {
+     "label": "Leads needed",
+     "unit": "leads",
+     "answer": 250,
+     "tol": 1
+    },
+    {
+     "label": "Maximum budget",
+     "unit": "$",
+     "answer": 5000,
+     "tol": 10
+    },
+    {
+     "label": "Maximum CPC",
+     "unit": "$",
+     "answer": 1.2,
+     "tol": 0.01
+    },
+    {
+     "label": "Maximum CPM",
+     "unit": "$",
+     "answer": 16.8,
+     "tol": 0.1
+    }
+   ],
+   "solution": [
+    "Leads: 20 / 8% = 250.",
+    "Budget: 250 × $20 = $5,000.",
+    "Maximum CPC: $20 × 6% = $1.20 (every 100 clicks bring 6 leads, and 6 × 20 = $120 per 100 clicks).",
+    "Maximum CPM: 1,000 impressions × 1.4% = 14 clicks, and 14 × $1.20 = $16.80."
+   ],
+   "meaning": "Now \"Is a $14 CPM high?\" has a real answer: no, you have $2.80 to spare. If CPM goes to $19, you know you'd have to get CTR to about 1.6% or CVR to nearly 7% just to stay even."
+  },
+  {
+   "id": "e2",
+   "type": "choice",
+   "title": "What's the average CPL?",
+   "hint": "Add up the money first. Add up the leads. Divide last.",
+   "passage": "Weekly report: the \"Parents\" ad set spent $500 for 50 leads, a $10 CPL. The \"Shop owners\" ad set spent $1,500 for 30 leads, a $50 CPL.",
+   "q": "What's the account's overall CPL, and what should you tell the client?",
+   "options": [
+    {
+     "t": "$30. \"Shop owners\" is dragging the average up, so turn it off",
+     "ok": false,
+     "why": "($10 + $50)/2 is an average of averages. And turning it off for a high CPL is a verdict before you know who in there became a customer."
+    },
+    {
+     "t": "$25. See how many customers each group brings in, then decide",
+     "ok": true,
+     "why": "$2,000 / 80 leads = $25. One shop owner may be worth ten times what a parent is, and CPL can't tell you that."
+    },
+    {
+     "t": "$25. Move all the money to \"Parents,\" since it's five times cheaper",
+     "ok": false,
+     "why": "Right math, rushed decision. This is how people who are good with numbers slip up: they see cheap and pile in, and next month sales complains that nobody was serious about buying."
+    },
+    {
+     "t": "$40. Weight each group's CPL by its share of the spend",
+     "ok": false,
+     "why": "($10 × 25%) + ($50 × 75%) = $40 sounds very professional, but CPL has to be weighted by leads, not by dollars."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "c1",
+   "q": "CPM $20, CTR 2%, CVR 10%. What's the CPL? Do it in your head.",
+   "a": "1,000 impressions bring 20 clicks, so CPC is $1. It takes 10 clicks to get a lead, so CPL is $10."
+  },
+  {
+   "id": "c2",
+   "q": "CPL is up 1.5x. What's the fastest way to tell whether it's the ad or the landing page?",
+   "a": "Take old/new for CTR and old/new for CVR. Start with whichever ratio is closer to 1.5."
+  },
+  {
+   "id": "c3",
+   "q": "Why isn't a high CPM bad news by itself?",
+   "a": "It's only the price of ad space. If CTR and CVR make up for it, leads are still cheap. Worry only when CPM passes the ceiling you worked out from cost per customer."
+  }
+ ],
+ "mission": {
+  "do": "Take one real ad report (yours, a friend's, or a screenshot of a case study online) and recalculate 3 metrics from the raw numbers.",
+  "report": "Did any number not add up? Which link was weakest?"
+ },
+ "changelog": [
+  {
+   "v": 1,
+   "date": "2026-12-31",
+   "note": "First version."
+  },
+  {
+   "date": "2026-12-31",
+   "note": "Changed the pace of the practice: opens with a different exercise type, fewer exercises on the same point."
+  }
+ ]
+}

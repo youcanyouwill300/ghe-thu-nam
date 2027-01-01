@@ -1,5 +1,5 @@
 // ĐÊM: bảng điều khiển nền tối. Thanh bên có biểu tượng, áp phích nhân vật 3D, số liệu trong ô, nút khuyết góc.
-import { icon, esc, five, plan, cta, news, miss, notes, event, link, pct, them, muc, han } from '../ui.js';
+import { icon, esc, five, plan, cta, news, miss, notes, event, link, pct, them, muc, han, ngu } from '../ui.js';
 import { fmt } from '../util.js';
 import { face } from '../scenes.js';
 
@@ -7,7 +7,7 @@ const anh = (k, d = '') => `<img src="img/${k}${d}.webp" alt="" loading="lazy">`
 const vong = (n, t) => `<svg class="vong" viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="33"/><circle cx="40" cy="40" r="33" pathLength="100" stroke-dasharray="${n ?? 0} 100" class="v"/><text x="40" y="47">${t}</text></svg>`;
 const o = (i, t, so, them) => `<li>${icon(i)}<small>${t}</small><b>${so}</b>${them || ''}</li>`;
 export default {
-  shell: N => `<aside class="ben"><a class="brand" href="#ban">Ghế<br>Thứ Năm</a><nav aria-label="Chính">${N.map((n, i) => link(n, i > 4 ? 'phu' : '')).join('')}</nav></aside><nav class="vien" aria-label="Chính">${N.slice(0, 5).map(n => link(n)).join('')}</nav>${them(N)}`,
+  shell: N => `<aside class="ben"><a class="brand" href="#ban">Ghế<br>Thứ Năm</a><nav aria-label="Chính">${N.map((n, i) => link(n, i > 4 ? 'phu' : '')).join('')}</nav>${ngu()}</aside><nav class="vien" aria-label="Chính">${N.slice(0, 5).map(n => link(n)).join('')}</nav>${them(N)}`,
   avatar: (k, c) => `<span class="mask ${c} ${k}">${anh(k)}</span>`,
   hero: k => `<img class="fig" src="img/${k === 'boss' ? 'boss' : k + '-dung'}.webp" alt="">`,
   home: D => `<div class="d"><header class="d-h"><div><p class="ng">${D.date}</p><h1>${D.hello}</h1><p>${D.sub}</p></div><p class="d-cta">${cta(D)}</p></header>${event(D)}${notes(D)}

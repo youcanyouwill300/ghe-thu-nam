@@ -1,0 +1,389 @@
+{
+ "id": "social-01-liking-gap",
+ "subject": "social",
+ "order": 1,
+ "module": "Open the door",
+ "title": "They like you more than you think",
+ "minutes": 13,
+ "version": 7,
+ "verified": "2026-12-31",
+ "hook": "The party's over. You're driving home, replaying the joke that fell flat at 8:40. One lane over, someone from your table is driving home too. They're replaying a moment that went wrong. Theirs, not yours.",
+ "outcome": "Walk away from any conversation, separate what a camera would catch from the movie in your head, and send one text within 24 hours based on what the camera caught.",
+ "idea": [
+  "When two strangers finish talking, most of them underestimate how much the other person liked them. Researchers call this the **liking gap**. The part worth noticing: in the first experiment, the shyer the person, the bigger the gap. People who weren't very shy had almost no gap at all.",
+  "Why? You can hear something the other person can't: the critic in your head. Outsiders who watch the video guess fairly well who liked whom. So **the signals are there**. The people in the conversation miss them because they're busy grading themselves.",
+  "The cost isn't the feeling. It's what you do next: you don't text, you don't invite, you leave early, you say less to be safe. Then the other person decides you must not like them.",
+  "Saying less isn't as safe as it feels, either. In one experiment that randomly assigned people to talk anywhere from 30% to 70% of the time, **the ones who talked more were liked more**. That's not an order to take over the room. It's permission to fill your half of the conversation."
+ ],
+ "visual": {
+  "type": "bars",
+  "title": "The shyer you are, the further off you guess",
+  "unit": " points",
+  "rows": [
+   {
+    "label": "Very shy",
+    "value": 1.14,
+    "hot": true
+   },
+   {
+    "label": "In between",
+    "value": 0.55
+   },
+   {
+    "label": "Not very shy",
+    "value": 0.25
+   }
+  ],
+  "note": "The gap between how much people were actually liked and how much they thought they were, on a 7-point scale (Boothby 2018, Study 1a). Very small groups, 10 people each. The 0.25 gap wasn't statistically significant."
+ },
+ "media": [
+  {
+   "id": "m1",
+   "type": "phim",
+   "title": "Two cars on the way home",
+   "truoc": "idea",
+   "src": "social-01-duong-ve.json",
+   "giay": 77,
+   "dan": "Friday night, a table for four. Watch the dinner, then guess what the person one lane over is thinking.",
+   "thay": "Tu loses the end of a joke and the table goes quiet for two seconds. Vy asks him a question and tells a story about her clinic. Driving home, Tu is sure everyone found him boring, and Vy is sure she bugged him with her questions. Both of them underestimate how much they were liked. The next morning, Tu goes by what a camera would have caught and texts to ask about the scheduling crash. Vy is happy to answer. A made-up story, for illustration."
+  }
+ ],
+ "example": {
+  "title": "The text that almost didn't get sent",
+  "body": [
+   "Say you were at a mixer in Irvine last night and talked for 15 minutes with Vy, who runs operations for a clinic. On the drive home you remember exactly one moment: you said \"uh... so...\" and lost your train of thought.",
+   "Write down what a camera would have caught and the night looks different. Vy asked you three questions, told you about the scheduling system crashing, and stayed five more minutes after her friend called her over. So you text based on that, not on the movie."
+  ],
+  "script": [
+   {
+    "who": "You",
+    "say": "Hey Vy, I really enjoyed talking last night. I'm still wondering about that scheduling crash on Monday. Did you ever get it back up?"
+   },
+   {
+    "who": "Vy",
+    "say": "You remembered that! We did, but it took my whole lunch."
+   },
+   {
+    "who": "You",
+    "say": "Sounds like you're owed a lunch. I'll be near your clinic next week. Would Wednesday or Thursday work?"
+   }
+  ]
+ },
+ "steps": [
+  "Within 10 minutes of leaving, write down three things the other person **said or did**. Only what a camera would catch.",
+  "On a separate line, write \"my movie\": whatever you're beating yourself up about. Leave it there. Don't argue with it.",
+  "Ask yourself: if a friend told me only those three things, what would I tell them to do?",
+  "Do that within 24 hours. Usually it's a text that brings back one specific detail they told you."
+ ],
+ "twist": [
+  {
+   "when": "They really are cold",
+   "do": "A camera can catch this too: one-word answers, not a single question back, eyes and feet pointed somewhere else the whole time. If you see all three, say thanks and move on. Not everyone has to like you."
+  },
+  {
+   "when": "You're attracted to them",
+   "do": "Now the error can flip. Speed-dating research finds that we tend to project our own interest onto the other person, and that men tend to read in more interest than is there. Enjoying a conversation with you isn't the same as being into you. If you want to know, ask them out clearly, then take the answer gracefully."
+  },
+  {
+   "when": "They're senior and busy",
+   "do": "Write less, and don't ask for a reply: \"I tried what you suggested yesterday and it worked. Thank you.\" If you don't hear back, that doesn't tell you anything either."
+  },
+  {
+   "when": "Relatives and your parents' friends",
+   "do": "Many older Vietnamese relatives compliment you sideways: they put food on your plate, ask what you make, tell you you're too thin. Count how often they come back to talk to you, not how many compliments you get."
+  }
+ ],
+ "line": "The liking gap isn't a license to ignore a no. Two texts with no reply is something a camera would catch, and it's telling you to stop.",
+ "evidence": {
+  "strength": "strong",
+  "finding": "Boothby and colleagues (2018) found that people underestimated how much their conversation partners liked them: in the lab, among college dorm mates over several months, and in a workshop open to the public. An analysis published in 2026 that pooled multiple samples found the gap again across different studies and conditions. Hirschi and colleagues (2023) found that people assigned to talk more were liked more, the opposite of what people predicted.",
+  "limits": "These are averages, not a promise for any one person. The shyness numbers come from a sample of 30 people. The 30–70% talking-time experiment used pairs of strangers and didn't test 90%. Writing down three things is how I apply this. Nobody has tested that step on its own.",
+  "sources": [
+   {
+    "title": "Boothby, Cooney, Sandstrom & Clark: The Liking Gap in Conversations",
+    "url": "https://europepmc.org/article/MED/30183512",
+    "year": 2018
+   },
+   {
+    "title": "Liking gap(s) in getting-acquainted interactions (pooled samples)",
+    "url": "https://europepmc.org/article/MED/41128167",
+    "year": 2026
+   },
+   {
+    "title": "Speak Up! Mistaken Beliefs About How Much to Talk in Conversations",
+    "url": "https://europepmc.org/article/MED/35818304",
+    "year": 2023
+   },
+   {
+    "title": "Emotion Projection, Sexual Desire and the Sexual Overperception Bias (speed-date)",
+    "url": "https://europepmc.org/article/MED/34389894",
+    "year": 2021
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "id": "e1",
+   "type": "sort",
+   "title": "Camera, or the movie in your head?",
+   "hint": "If a stranger watching the video couldn't nod along to the sentence, it's the movie.",
+   "q": "You just left a dinner for eight. Put each thought in the right bucket.",
+   "buckets": [
+    "A camera would catch it",
+    "The movie in your head"
+   ],
+   "items": [
+    {
+     "t": "Duy asked how long I've been at my company",
+     "b": 0,
+     "why": "A real question, and it was about you. That's a signal."
+    },
+    {
+     "t": "The whole table was bored when I talked about interest rates",
+     "b": 1,
+     "why": "\"The whole table was bored\" is a verdict on seven people's minds. All a camera saw was someone reaching for the fish sauce."
+    },
+    {
+     "t": "Tram took out her phone while I was talking",
+     "b": 0,
+     "why": "It happened. But stop there. Whether she was bored or her kid texted, you don't know yet."
+    },
+    {
+     "t": "Tram took out her phone because I was boring",
+     "b": 1,
+     "why": "Same scene, plus the word \"because.\" Wherever \"because\" shows up, the movie has started."
+    },
+    {
+     "t": "On the way out, Duy said, \"We should do this again\"",
+     "b": 0,
+     "why": "He said it out loud. It might just be politeness, and the cheapest way to find out is to suggest a specific day."
+    },
+    {
+     "t": "Duy was only being polite",
+     "b": 1,
+     "why": "Could be true, but you have no evidence yet. Modest people often mistake a pessimistic guess for being realistic."
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "type": "choice",
+   "title": "9 a.m. the next day",
+   "hint": "A good text is easy to answer, and it doesn't make the other person reassure you.",
+   "passage": "Last night you met Marcus at a networking event. He told you he's training for his first half marathon, in Long Beach, has a long run this Saturday, and swears the course is flat. He laughed a lot and asked to connect on LinkedIn. What you remember most is mispronouncing the name of his company.",
+   "q": "Which message do you send?",
+   "options": [
+    {
+     "t": "Hey Marcus, great meeting you last night! Sorry I was a bit off, long week. Hope I didn't talk your ear off.",
+     "ok": false,
+     "why": "Polite, sincere, and it backfires. You just showed him the movie in your head and handed him the job of making you feel better."
+    },
+    {
+     "t": "Hi Marcus, great connecting. I'd love to explore potential synergies between our work. Free for a call this week?",
+     "ok": false,
+     "why": "It skips everything the two of you actually talked about. You could send this to 500 people, so he'll read it like a message that went to 500 people."
+    },
+    {
+     "t": "Marcus, good luck on Saturday's long run. I want to hear if the Long Beach course is as flat as you claimed.",
+     "ok": true,
+     "why": "It picks up something he cares about, teases him a little, and leaves the door open for next time without pushing."
+    },
+    {
+     "t": "Don't send anything yet. Wait and see if he reaches out first, so you know he actually wants to stay in touch.",
+     "ok": false,
+     "why": "Sounds mature, but there's a good chance he's waiting for the same thing. When you both wait, you both decide the other one wasn't interested."
+    }
+   ]
+  },
+  {
+   "id": "e3",
+   "type": "dialogue",
+   "title": "Coffee with Vy",
+   "hint": "Count the questions Vy asks you. Each one is an invitation to take up some space.",
+   "scene": "Your first coffee after the mixer, at a place in Garden Grove. You're worried you're boring. Your goal: notice the signals and do your share of the talking, about half.",
+   "them": "Vy, clinic operations",
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": "OK, I've been talking forever. What about you? How does an econ student end up doing this?",
+     "options": [
+      {
+       "t": "Oh, nothing special. Your story's way better. So what happened with the clinic?",
+       "pts": 0,
+       "react": "You thought you were giving her the floor. What Vy heard was: don't ask about me. She opened a door and you closed it, very politely.",
+       "next": "n2b"
+      },
+      {
+       "t": "I interned at a bank. First week, I sat there while a customer screamed about a $35 fee. I was hooked. Money shows you who people are.",
+       "pts": 3,
+       "react": "One scene, one number, one opinion of your own. Vy has three things she can ask about.",
+       "next": "n2a"
+      },
+      {
+       "t": "Well, finance is stable. The pay's decent, there's room to move up, and it's a good fit with econ, so it just made sense to me at the time.",
+       "pts": 1,
+       "react": "You answered, but it's a line from a cover letter. Nothing wrong with it. Vy just doesn't know you any better.",
+       "next": "n2b"
+      }
+     ]
+    },
+    "n2a": {
+     "say": "Yes! Our patients too. You don't really know someone until the copay comes up. So you think everybody turns ugly?",
+     "options": [
+      {
+       "t": "That probably sounded really negative, sorry. I didn't mean it like that. Most of our customers are super nice.",
+       "pts": 0,
+       "react": "Vy's laughing and you're apologizing. The movie just cut in between you.",
+       "next": "n3"
+      },
+      {
+       "t": "No, some people get better. One lady was drowning in debt and still showed up with dessert for us.",
+       "pts": 3,
+       "react": "You kept the thread going and showed another side of it. Now you're building something together, not interviewing each other.",
+       "next": "n3"
+      },
+      {
+       "t": "I guess it depends on the person. What's the worst one you've had?",
+       "pts": 2,
+       "react": "Good question, but she just asked about you and got one short line. Give a little more before you toss it back.",
+       "next": "n3"
+      }
+     ]
+    },
+    "n2b": {
+     "say": "Um... yeah, same old clinic stuff. Wait, I've been doing all the talking. Are you bored?",
+     "options": [
+      {
+       "t": "Not at all, you tell it so well. I've always been more of a listener anyway. So what happened next with the clinic?",
+       "pts": 1,
+       "react": "Warm, but she's still talking alone. A good listener who gives nothing back starts to feel like an examiner.",
+       "next": "n3"
+      },
+      {
+       "t": "Not bored, just thinking about our customers. We had a guy scream over a $35 fee. Yours must be worse?",
+       "pts": 3,
+       "react": "Great save. You explain the silence, then put a story of your own on the table.",
+       "next": "n3"
+      },
+      {
+       "t": "Oh no, I'm sorry. I'm terrible at this. Have I been boring you this whole time?",
+       "pts": 0,
+       "react": "Now Vy has to comfort you. She asked because she wanted to know about you, not to hear you grade yourself.",
+       "next": "n3"
+      }
+     ]
+    },
+    "n3": {
+     "say": "Shoot, it's five already. I have to go pick up my kid. This was really fun.",
+     "options": [
+      {
+       "t": "It really was! You should go, your kid's waiting and traffic's awful right now. Let's get coffee again when things calm down.",
+       "pts": 1,
+       "react": "\"When things calm down\" usually means never. You had a clear signal in your hand and didn't use it.",
+       "next": "end"
+      },
+      {
+       "t": "Five already? I think I talked too much today. Did I wear you out?",
+       "pts": 0,
+       "react": "Vy just said it was fun, and you argued with her. A good signal got buried under the movie.",
+       "next": "end"
+      },
+      {
+       "t": "I had fun too. You still owe me the end of the scheduling story. Same time next Wednesday?",
+       "pts": 3,
+       "react": "You take the compliment, pick up the unfinished thread, and name a day. Easy to say no to, easy to say yes to.",
+       "next": "end"
+      }
+     ]
+    }
+   },
+   "debrief": "Vy sent four signals: she asked about you, she laughed, she worried you were bored, and she told you outright it was fun. Worrying about being boring uses up the attention you need to notice those four things."
+  },
+  {
+   "id": "e4",
+   "type": "write",
+   "title": "Save a connection that's going cold",
+   "hint": "Open your calendar or call log for the last 30 days. There's a name in there.",
+   "q": "Think of someone you met recently and never texted because you figured they weren't interested. Write: (1) three things from that meeting a camera would have caught, (2) one line of the movie in your head, (3) the text you'll send, which brings back one specific detail they told you. Three sentences at most.",
+   "voice": false,
+   "minWords": 45,
+   "rubric": [
+    {
+     "c": "All three things were said or done, with no \"because\" and no \"probably\"",
+     "pts": 3
+    },
+    {
+     "c": "The text brings back a detail that belongs only to that person",
+     "pts": 3
+    },
+    {
+     "c": "The text doesn't apologize, put you down, or ask for reassurance",
+     "pts": 2
+    },
+    {
+     "c": "There's one easy question to answer or one specific invitation",
+     "pts": 2
+    }
+   ],
+   "model": "(1) Phuoc stood there talking with me until they were stacking the chairs. He asked if I'd bought an electric car yet. He showed me a photo of the charger he put in his garage himself. (2) Movie: \"I asked dumb questions and he was being nice.\" (3) \"Hey Phuoc, I'm pricing out a home charger and thought of your garage. Did you run the 240V line yourself or hire someone?\""
+  }
+ ],
+ "cards": [
+  {
+   "id": "c1",
+   "q": "You leave a get-together feeling like they found you boring. What two things do you do right away?",
+   "a": "Write down three things a camera would have caught. Then text within 24 hours based on those, because shy people tend to underestimate the most."
+  },
+  {
+   "id": "c2",
+   "q": "An introverted friend says, \"I just stay quiet and listen. It's safest.\" What do you say?",
+   "a": "People believe that. But when it was tested with random assignment, the ones who talked more (up to 70% of the time) were liked more. Aim for about half."
+  },
+  {
+   "id": "c3",
+   "q": "When should you suspect you're overestimating someone's interest, not underestimating it?",
+   "a": "When you're attracted to them. We tend to project our own interest onto them. Ask clearly, then take the answer."
+  }
+ ],
+ "mission": {
+  "do": "Today, text someone you met in the past 30 days and never followed up with. Bring back one specific detail they told you.",
+  "report": "Before you hit send, how interested did you think they'd be, out of 10? How did they answer, and what do you think the real number is?"
+ },
+ "changelog": [
+  {
+   "v": 1,
+   "date": "2026-12-31",
+   "note": "First version."
+  },
+  {
+   "v": 2,
+   "date": "2026-12-31",
+   "note": "Rewrote the wrong answers to be as long and as plausible as the best one, so length gives nothing away."
+  },
+  {
+   "v": 3,
+   "date": "2026-12-31",
+   "note": "Added weak questions among the wrong answers, so a question mark gives nothing away."
+  },
+  {
+   "v": 4,
+   "date": "2026-12-31",
+   "note": "Weak answers now sound like someone who is good with people, so form gives nothing away."
+  },
+  {
+   "v": 5,
+   "date": "2026-12-31",
+   "note": "Added a short film: two cars on the way home, with a pause to guess."
+  },
+  {
+   "v": 6,
+   "date": "2026-12-31",
+   "note": "Made terms consistent with the glossary."
+  },
+  {
+   "v": 7,
+   "date": "2026-12-31",
+   "note": "Added two details to the setup so the right message has something to stand on."
+  }
+ ]
+}

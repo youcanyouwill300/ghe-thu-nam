@@ -1,0 +1,382 @@
+{
+ "id": "social-08-tin-lanh",
+ "subject": "social",
+ "order": 8,
+ "module": "Network and standing",
+ "title": "Cold messages, warm calls, and how to ask for a favor",
+ "minutes": 15,
+ "version": 6,
+ "verified": "2026-12-31",
+ "hook": "Researchers sent 45 people out to ask strangers to fill in a survey, some face to face, some by email. Both groups guessed that about half would say yes. Face to face: more than 70%. Email: about 2%. Same request, different door.",
+ "outcome": "Pick the right channel for each ask, and write a cold message under 60 words that a busy person wants to answer.",
+ "idea": [
+  "When you write the email, you know you mean well. The person opening it sees only an unfamiliar name. So **the heavier the ask, the warmer the channel**: text, then voice, then face to face.",
+  "We avoid calling because we expect it to be awkward. In one experiment on reconnecting with old friends, a phone call built a stronger bond than email and was **no more awkward**. The awkwardness was only in the prediction.",
+  "A cold message (one sent to someone who doesn't know you) has one job: open a small door. Three lines: **Why you** (a detail only this person has), **Small ask** (done in two minutes), **Easy out** (saying no costs nothing).",
+  "And do ask. People who need help tend to underestimate how willing others are and overestimate how put out they'll feel. An experiment with Japanese and American participants also found that people liked someone more after being **asked directly** for a favor, but not after helping without being asked. A good ask is a compliment: you have something I don't."
+ ],
+ "visual": {
+  "type": "compare",
+  "title": "Same ask, two messages",
+  "left": {
+   "head": "The one that gets skipped",
+   "items": [
+    "Hi, hope you're doing well!",
+    "Who you are, plus three sentences about your company",
+    "Would love to pick your brain",
+    "\"Call me whenever you're free\""
+   ]
+  },
+  "right": {
+   "head": "The one that gets answered",
+   "items": [
+    "A detail that belongs only to them",
+    "Who you are, in eight words",
+    "One question they can answer while waiting for an elevator",
+    "\"If you're swamped, skip this. I get it.\""
+   ]
+  },
+  "note": "Past 60 words, you're writing for yourself, not for them."
+ },
+ "example": {
+  "title": "Text, then voice, then face to face",
+  "body": [
+   "Say you want to learn how Renata, a real estate agent in Irvine, built her video channel. You don't ask for lunch in the first message. You climb one step at a time: a DM with one question, a voice message to say thanks, and only then coffee.",
+   "Notice that step two uses your voice. After 20 seconds of hearing you, Renata is no longer talking to a profile picture."
+  ],
+  "script": [
+   {
+    "who": "You (DM)",
+    "say": "Renata, your video on the ugly kitchen house had me until the last second. I make finance content. Did you script that ending or find it while editing? Totally fine to skip this."
+   },
+   {
+    "who": "Renata",
+    "say": "Found it in editing! I film everything twice, happy version and honest version."
+   },
+   {
+    "who": "You (voice message)",
+    "say": "I tried your 'honest version' last night, and it's the first video my sister didn't skip. Thank you. If I bring coffee to your next open house, can I steal ten minutes?"
+   }
+  ]
+ },
+ "steps": [
+  "Weigh the ask: two minutes, twenty minutes, or their reputation? The heavier it is, the warmer the channel.",
+  "Write the \"why you\" line. If it would still be true sent to someone else, rewrite it.",
+  "Ask for exactly one thing, with a limit on it. Add the easy out. Cut to under 60 words.",
+  "If they go quiet, follow up once after about a week, with something new. Still quiet? Let it go.",
+  "When someone helps you, report back. This is the step most people forget."
+ ],
+ "twist": [
+  {
+   "when": "An older person in the Vietnamese community",
+   "do": "The warmest channel is stopping by in person with a box of pastries. If you text first, greet them properly and say whose family you're from: \"Hello Mrs. Le, my mom is Thu, from the fabric shop.\" The name of someone you both know is worth more than any resume."
+  },
+  {
+   "when": "Phone calls make you nervous",
+   "do": "Write out just the first line and the last line. First line: \"This'll take two minutes. Is now OK?\" Stand up when you call. Let the middle take care of itself."
+  },
+  {
+   "when": "They say \"send me an email\"",
+   "do": "It's usually a polite no, but it can be a \"not yet.\" Ask one question so the email has a target: \"Will do. What would you most want to see in it?\""
+  },
+  {
+   "when": "A neighbor or school parent you just met",
+   "do": "Ask for something small, in their wheelhouse, and over when it's over: \"You're good with plants. What's wrong with my lemon tree?\" Asking them to watch your kids in week two can wait."
+  }
+ ],
+ "line": "Sending a cold message to make a connection is one thing. Mass texting or calling to sell is another, with its own laws about the recipient's consent. Don't dress up a sales campaign as \"just connecting.\"",
+ "evidence": {
+  "strength": "moderate",
+  "finding": "Roghanizad and Bohns found that asking face to face worked far better than email, and the people asking didn't see it coming. Kumar and Epley (2021) found that channels with a voice created stronger bonds than text without being more awkward. Flynn and Lake (2008) found that people underestimate their chances of getting help, by as much as 50%. Zhao and Epley (2022, more than 2,100 people) found that people who need help misjudge both how willing helpers are and how good helping feels.",
+  "limits": "The 70% versus 2% gap comes from strangers and a small request. With people who already know you, the gap could be very different. Asking face to face also creates pressure: some people say yes because no is hard to say. The \"being asked makes them like you\" study (Niiya, 2016) is only one experiment. The 60-word and one-week marks come from experience on the job.",
+  "sources": [
+   {
+    "title": "Scientific American: In-Person Requests Are More Effective Than Electronic Ones",
+    "url": "https://www.scientificamerican.com/article/in-person-requests-are-more-effective-than-electronic-ones/",
+    "year": 2017
+   },
+   {
+    "title": "Kumar & Epley: It's surprisingly nice to hear you",
+    "url": "https://europepmc.org/article/MED/32915017",
+    "year": 2021
+   },
+   {
+    "title": "Flynn & Lake: If you need help, just ask",
+    "url": "https://europepmc.org/article/MED/18605856",
+    "year": 2008
+   },
+   {
+    "title": "Zhao & Epley: Surprisingly Happy to Have Helped",
+    "url": "https://europepmc.org/article/MED/36067802",
+    "year": 2022
+   },
+   {
+    "title": "Niiya: Does a Favor Request Increase Liking Toward the Requester?",
+    "url": "https://europepmc.org/article/MED/26392141",
+    "year": 2016
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "id": "e1",
+   "type": "spot",
+   "title": "Take apart a cold message",
+   "hint": "Where does a busy person have to do extra work, and which lines could go to anyone?",
+   "q": "Find the 4 spots that make Renata want to scroll past this message.",
+   "parts": [
+    {
+     "t": "Hi Renata, "
+    },
+    {
+     "t": "I hope this message finds you well! ",
+     "hit": true,
+     "why": "The first few words are what shows on the lock screen, and you spent them on a line everybody sends."
+    },
+    {
+     "t": "I'm Minh, I make finance videos in Garden Grove. "
+    },
+    {
+     "t": "I'm a huge fan of your amazing content. ",
+     "hit": true,
+     "why": "\"Amazing content\" suggests you haven't watched any of it. One true detail beats three adjectives."
+    },
+    {
+     "t": "The honest take on the ugly kitchen house made me trust you more, not less. "
+    },
+    {
+     "t": "I'd love to pick your brain over coffee or a call sometime. ",
+     "hit": true,
+     "why": "You're asking for an hour on the topic of \"everything.\" Busy people don't turn that down. They just don't answer."
+    },
+    {
+     "t": "Did you plan that ending, or find it in editing? "
+    },
+    {
+     "t": "Let me know your availability this week and I'll send over a calendar invite. ",
+     "hit": true,
+     "why": "Homework for someone who hasn't said yes. It sounds like the meeting is already settled."
+    },
+    {
+     "t": "If you're slammed, no worries at all."
+    }
+   ],
+   "why": "Take those four spots out and what's left is already a good message: who you are, why Renata, one question, one easy out."
+  },
+  {
+   "id": "e2",
+   "type": "choice",
+   "title": "Pick the right door",
+   "hint": "What does this ask take from her: two minutes, or her reputation?",
+   "passage": "You want to ask Hien, your old boss, for a letter of recommendation for a master's program. You're still close, but you haven't talked in four months. The deadline is five weeks away.",
+   "q": "Which approach fits best?",
+   "options": [
+    {
+     "t": "Email the full package: program link, deadline, resume, and suggested points for the letter to save her work.",
+     "ok": false,
+     "why": "Very considerate, wrong order. She opens it and finds a stack of work before she's had a chance to say \"sure, I'll help.\" This package goes second."
+    },
+    {
+     "t": "Text \"I have a favor to ask. Do you have five minutes for a call tonight or tomorrow?\" Then call.",
+     "ok": true,
+     "why": "A heavy ask travels by voice. The text only asks for five minutes and is honest that there's a favor, so she doesn't have to guess."
+    },
+    {
+     "t": "Like and comment on her posts for a few weeks to warm things up, then bring it up.",
+     "ok": false,
+     "why": "She'll see through that string of likes the moment you ask. You're close enough to just say it."
+    },
+    {
+     "t": "Text \"Would you write me a recommendation letter? It's due in five weeks, and it's totally fine if you can't.\"",
+     "ok": false,
+     "why": "It has an easy out, which beats most people. But in a text she can't hear why this matters to you."
+    }
+   ]
+  },
+  {
+   "id": "e3",
+   "type": "dialogue",
+   "title": "Calling a busy person",
+   "hint": "Ask for permission on time first, then one \"why you\" line.",
+   "scene": "You're calling Linda Park, a veteran CPA, on a referral from Phuoc. You want 15 minutes to learn how she built a steady flow of referred clients.",
+   "them": "Linda Park, CPA, 60",
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": "This is Linda.",
+     "options": [
+      {
+       "t": "Hi Linda, how are you today? Is your week going well? I hope I'm not catching you at a bad time.",
+       "pts": 0,
+       "react": "From an unknown number, this sounds exactly like a sales call. She's ready to hang up.",
+       "next": "n2b"
+      },
+      {
+       "t": "Hi Linda, it's Minh, a friend of Phuoc Le's. This is a two-minute ask. Is now a terrible time?",
+       "pts": 3,
+       "react": "A name she knows, a time limit, and a question where \"no\" works in your favor.",
+       "next": "n2a"
+      },
+      {
+       "t": "Hi, sorry to bother you. I know you're super busy, and you don't know me, but my name is Minh...",
+       "pts": 1,
+       "react": "Nearly twenty words before any information. The padding is meant to be polite, and it uses up the one thing she's short on.",
+       "next": "n2b"
+      }
+     ]
+    },
+    "n2a": {
+     "say": "Phuoc, sure. I've got two minutes. Go.",
+     "options": [
+      {
+       "t": "He says every client you have came from another client. I'm trying to build that. Could I ask you three questions, 15 minutes, any morning?",
+       "pts": 3,
+       "react": "Why her, what you're working on, and one ask with a limit. You still have a minute left.",
+       "next": "n3"
+      },
+      {
+       "t": "Great. So I work in finance. I've been thinking a lot about my career. Phuoc said you'd be amazing to talk to.",
+       "pts": 1,
+       "react": "The clock is running and there's no question yet. She's starting to open her email.",
+       "next": "n3"
+      },
+      {
+       "t": "I'm looking for a mentor. Phuoc says you're the best. Could we talk 1 hour a month, for the next few years?",
+       "pts": 0,
+       "react": "You're asking for a relationship of several years in a two-minute call. Mentor is something people become. They rarely sign up for it.",
+       "next": "n3"
+      }
+     ]
+    },
+    "n2b": {
+     "say": "What is this regarding?",
+     "options": [
+      {
+       "t": "Fair question. Phuoc Le told me to call you. He says all your clients come from referrals, and I want to learn how. Nothing to sell.",
+       "pts": 3,
+       "react": "Four short sentences, and each one does a job. \"Nothing to sell\" answers exactly what she was suspicious of.",
+       "next": "n3"
+      },
+      {
+       "t": "Nothing important. I know you're busy. Should I call back another time?",
+       "pts": 0,
+       "react": "Your nerves just spoke for you. She won't remember you, and the next call will be harder.",
+       "next": "n3"
+      },
+      {
+       "t": "We both know Phuoc. I just wanted to connect. Could we explore ways to help each other?",
+       "pts": 1,
+       "react": "Easy to hear, impossible to picture. \"Explore\" is the word people use when they haven't finished thinking.",
+       "next": "n3"
+      }
+     ]
+    },
+    "n3": {
+     "say": "Hm. I'm buried until April. Send me an email.",
+     "options": [
+      {
+       "t": "OK, will do. Thank you so much for your time. Good luck with the rest of the season.",
+       "pts": 1,
+       "react": "This could be the end of it. An email with no target will sit under 300 other tax-season emails.",
+       "next": "end"
+      },
+      {
+       "t": "It's only 15 minutes, I promise I'm quick. I can do 7 am, any day you like. Could we squeeze it in before April?",
+       "pts": 0,
+       "react": "She gave you a real reason and you argued with it. There goes the respect you'd just earned.",
+       "next": "end"
+      },
+      {
+       "t": "Will do, on April 20th. One thing I'd love your answer on is what people get wrong about referrals.",
+       "pts": 3,
+       "react": "You accept the no, turn it into a date after tax season, and ask for a ten-second answer. She may even answer on the spot.",
+       "next": "end"
+      }
+     ]
+    }
+   },
+   "debrief": "Linda isn't cold, she's busy. Every line you say either saves her seconds or spends them. The caller she remembers is the one who left some on the clock."
+  },
+  {
+   "id": "e4",
+   "type": "write",
+   "title": "A 20-second voice message",
+   "hint": "Say their name first. Smile while you record. They can hear it.",
+   "q": "Pick someone you want to reconnect with or ask for something small. Write a voice message script of about 20 seconds (40–60 words) with: why them, one small ask or no ask at all, and an easy out. Then record it once, no retakes.",
+   "voice": true,
+   "minWords": 35,
+   "rubric": [
+    {
+     "c": "Has a detail that's true only of this person",
+     "pts": 3
+    },
+    {
+     "c": "The ask is small and there's only one, or it says clearly that there's no ask",
+     "pts": 3
+    },
+    {
+     "c": "Has a real way out, so the listener doesn't feel they owe anything",
+     "pts": 2
+    },
+    {
+     "c": "Sounds like talking: short sentences, room to breathe, not read off a page",
+     "pts": 2
+    }
+   ],
+   "model": "Hey Phuoc, it's Minh. I drove by the old office today, and that tree we used to eat lunch under is gone. Kind of broke my heart. Nothing's up, I just wanted to hear your voice. If you're ever driving alone, give me a call. If not, no worries, I know it's your busy season."
+  }
+ ],
+ "cards": [
+  {
+   "id": "c1",
+   "q": "You're about to ask for something big in a long, thoughtful email. What do you change?",
+   "a": "Text to ask for five minutes, be honest that there's a favor, then call or meet. The heavier the ask, the warmer the channel. Paperwork goes later."
+  },
+  {
+   "id": "c2",
+   "q": "The three lines of a cold message?",
+   "a": "Why you (a detail that's only theirs), small ask (one thing, two minutes), easy out. Under 60 words."
+  },
+  {
+   "id": "c3",
+   "q": "\"I won't ask, I'd just be bothering them.\" What does the research say?",
+   "a": "People who need help tend to underestimate how willing others are and overestimate how put out they'll feel. Ask small, ask directly, give an easy out."
+  }
+ ],
+ "mission": {
+  "do": "Today, ask one person for something that takes under two minutes and is right in their wheelhouse. Ask face to face or by voice, not in writing.",
+  "report": "Before you asked, what odds did you give a yes? What happened, and how did their face or voice change when you asked?"
+ },
+ "changelog": [
+  {
+   "v": 1,
+   "date": "2026-12-31",
+   "note": "First version"
+  },
+  {
+   "v": 2,
+   "date": "2026-12-31",
+   "note": "Rewrote the weaker options to be as long and as reasonable as the best one, so length doesn't give it away."
+  },
+  {
+   "v": 3,
+   "date": "2026-12-31",
+   "note": "Added weak questions as options, so a question mark doesn't give the answer away."
+  },
+  {
+   "v": 4,
+   "date": "2026-12-31",
+   "note": "Weaker options now sound like a skilled speaker, so form doesn't give the answer away."
+  },
+  {
+   "v": 5,
+   "date": "2026-12-31",
+   "note": "Weaker options now sound like a skilled speaker, so form doesn't give the answer away."
+  },
+  {
+   "v": 6,
+   "date": "2026-12-31",
+   "note": "Made terms consistent with the glossary."
+  }
+ ]
+}

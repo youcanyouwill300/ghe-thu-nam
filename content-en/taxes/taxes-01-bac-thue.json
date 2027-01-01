@@ -1,0 +1,431 @@
+{
+ "id": "taxes-01-bac-thue",
+ "subject": "taxes",
+ "order": 1,
+ "module": "How your taxes work",
+ "title": "Can a raise ever cost you money? Brackets and cliffs",
+ "minutes": 17,
+ "version": 4,
+ "verified": "2026-12-31",
+ "expires": "2027-12-31",
+ "hook": "Your boss offers you another $2,000 a year, and your answer is no. Minh, the made-up person in this lesson, is single, earns $66,000, and is afraid that \"jumping to the 22% bracket\" means losing money. It's true that the $2,000 crosses the 22% line for 2026. But if he takes it, he still pockets $1,271. Saying no means paying $1,271 to hold on to a wrong idea.",
+ "outcome": "Look at any extra income and say within a minute which layers of tax it goes through and how much you really keep.",
+ "idea": [
+  "Tax brackets are a **staircase**, not a switch. The 22% rate applies only to the money **above** the line; every dollar below it keeps its old rate. For 2026, a single person pays 10% and 12% on taxable income up to $50,400. Only what's above that is taxed at 22%.",
+  "Two numbers, two different jobs. Your **marginal rate** is the tax on your next dollar; use it to make decisions. Your **effective rate** is total tax divided by total income; use it to see where you stand. People panic when they take the first number and multiply it by their whole salary.",
+  "In California, one extra dollar of wages goes through **four layers**: federal income tax, state income tax, FICA at 7.65%, and SDI at 1.3% (for 2026, on all wages, with no cap). Every tax strategy in this course is really a way to skip one or more of those layers.",
+  "Here's the twist: **cliffs are real**. They just aren't in the brackets. A few credits disappear completely when you go one dollar over. Starting in 2026, household income above 400% of the federal poverty level ends the premium tax credit for marketplace insurance. California's renter's credit for 2026 also stops at an AGI of $55,830 if you're single."
+ ],
+ "visual": {
+  "type": "stack",
+  "title": "A $10,000 bonus on top of a $90,000 salary (single, CA, 2026)",
+  "unit": "$",
+  "parts": [
+   {
+    "label": "You keep",
+    "value": 5975,
+    "tone": "b"
+   },
+   {
+    "label": "Federal 22%",
+    "value": 2200,
+    "tone": "a"
+   },
+   {
+    "label": "California 9.3%",
+    "value": 930,
+    "tone": "c"
+   },
+   {
+    "label": "FICA 7.65% + SDI 1.3%",
+    "value": 895,
+    "tone": "d"
+   }
+  ],
+  "note": "The bonus is taxed at 40.25%, but federal income tax on the full $90,000 is only about 12.2%. The two numbers answer two different questions."
+ },
+ "example": {
+  "title": "Taking apart Minh's $2,000 raise",
+  "body": [
+   "Minh takes the $16,100 standard deduction (2026). On a $66,000 salary, his taxable income is $49,900. At $68,000, it's $51,900. The 22% line is at $50,400, so the first $500 is taxed at 12% and the other $1,500 at 22%.",
+   "Federal takes $60 + $330 = $390. California takes 8%, or $160. FICA is $153 and SDI is $26. That's $729 in all, which leaves $1,271.",
+   "If the full $51,900 were taxed at 22%, the way Minh imagined, his tax would jump by more than $5,000. The law has never worked that way."
+  ]
+ },
+ "steps": [
+  "Take your annual salary and subtract the standard deduction (2026: $16,100 single, $32,200 for a married couple filing jointly) to get your approximate taxable income.",
+  "Find the bracket your **last** dollar falls in. That's your federal marginal rate.",
+  "Do it again for California: subtract $5,900 (single, 2026), then look it up in the FTB's table.",
+  "If it's wages, add 7.65% for FICA and 1.3% for SDI. Capital gains and bank interest don't get those two layers.",
+  "Before you turn down income, ask: am I right next to a **cliff**? If not, take it."
+ ],
+ "twist": [
+  {
+   "when": "The money comes on a 1099, not as wages",
+   "do": "Swap the 7.65% FICA for self-employment tax of about 14.13% of net profit, and there's no automatic SDI. Lesson 5 does the full math."
+  },
+  {
+   "when": "You're at the edge of the premium tax credit cliff",
+   "do": "A traditional 401(k) contribution or a deductible IRA contribution can pull your income back under the line. Here, $1 more contributed can be worth thousands."
+  },
+  {
+   "when": "Your salary is over $184,500 (2026)",
+   "do": "The 6.2% for Social Security stops at that line. SDI doesn't stop. And wages above $200,000 pay an extra 0.9% for Medicare on the part over."
+  }
+ ],
+ "line": "Use your marginal rate to make decisions, not to scare people or sell them something. Telling a client \"you're paying 40% in taxes\" when her effective rate is 12% is a false statement.",
+ "evidence": {
+  "strength": "strong",
+  "finding": "The official IRS and FTB tax tables write the tax for each bracket as a fixed amount plus a percentage of whatever is over the line. For example, 2026, single: $5,800 plus 22% of the amount over $50,400.",
+  "limits": "The figures here come from the formula. When taxable income is under $100,000, a real return uses the Tax Table, so it may differ by a few dollars. As of December 31, 2026, California hadn't published its 2027 tables.",
+  "sources": [
+   {
+    "title": "IRS Rev. Proc. 2025-32: figures for tax year 2026",
+    "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+    "year": 2025
+   },
+   {
+    "title": "FTB: 2026 California Tax Rate Schedules",
+    "url": "https://www.ftb.ca.gov/forms/2026/2026-540-tax-rate-schedules.pdf",
+    "year": 2026
+   },
+   {
+    "title": "FTB Tax News 10/2026: standard deduction, exemption credit, renter's credit 2026",
+    "url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/2026/10.html",
+    "year": 2026
+   },
+   {
+    "title": "EDD: SDI Rates and Withholding",
+    "url": "https://edd.ca.gov/en/payroll_taxes/rates_and_withholding/",
+    "year": 2026
+   },
+   {
+    "title": "IRS Topic 751: Social Security and Medicare withholding rates",
+    "url": "https://www.irs.gov/taxtopics/tc751",
+    "year": 2026
+   },
+   {
+    "title": "IRS: 2026 Form 1040-ES",
+    "url": "https://www.irs.gov/pub/irs-pdf/f1040es.pdf",
+    "year": 2026
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "id": "e1",
+   "type": "choice",
+   "title": "Should she take the extra hours?",
+   "hint": "Only the part above the line gets the new rate.",
+   "passage": "Lan is single, and her 2026 taxable income is $50,000 so far. The 22% line is $50,400. Her boss is offering overtime worth $3,000. A coworker's advice: \"Just take $400 of it. Any more and you lose money.\"",
+   "q": "Looking only at federal income tax, how much more does Lan pay if she takes all $3,000?",
+   "options": [
+    {
+     "t": "$660, because all $3,000 is taxed at 22%",
+     "ok": false,
+     "why": "Close, but it misses the first $400, which is still in the 12% bracket."
+    },
+    {
+     "t": "$5,660, because moving up a bracket re-taxes all her income at 22%",
+     "ok": false,
+     "why": "This is the myth itself. No dollar below the line gets re-taxed."
+    },
+    {
+     "t": "$620, because $400 is taxed at 12% and $2,600 at 22%",
+     "ok": true,
+     "why": "$48 + $572 = $620. Lan keeps $2,380 before the other layers. Her coworker's advice would cost her money."
+    },
+    {
+     "t": "$360, because her bracket for the year is locked in at 12%",
+     "ok": false,
+     "why": "Brackets don't get \"locked in.\" Each extra dollar takes the next spot on the staircase."
+    }
+   ]
+  },
+  {
+   "id": "e6",
+   "type": "tudo",
+   "title": "Pour a salary onto the staircase",
+   "hint": "The tax table applies to taxable income, meaning salary after subtracting $16,100.",
+   "q": "Drag the salary and watch the tax fill each bracket. Three puzzles, two tries each.",
+   "src": "bac-thang.js",
+   "so": {
+    "tru": 16100,
+    "bac": [
+     [
+      12400,
+      0.1
+     ],
+     [
+      50400,
+      0.12
+     ],
+     [
+      105700,
+      0.22
+     ],
+     [
+      201775,
+      0.24
+     ]
+    ],
+    "max": 140000
+   },
+   "thay": "Single, 2026, subtract $16,100 first. The first $12,400 is taxed at 10%, up to $50,400 at 12%, up to $105,700 at 22%. So a salary has to reach $66,500 before it touches the 22% line. Going from $66,000 to $68,000 adds $390 in federal tax. At a salary of about $73,600, the tax equals 10% of the whole salary even though the next dollar is taxed at 22%.",
+   "rut": "Moving up a bracket changes the color of the **new dollars** only. To decide whether to take more money, look at the bracket of your next dollar. To see how much tax you're carrying, look at the average line.",
+   "key": [
+    {
+     "t": "The 22% line is at a salary of $66,500",
+     "ok": true,
+     "why": "The $50,400 in the table plus the $16,100 standard deduction."
+    },
+    {
+     "t": "The 22% line is at a salary of $50,400",
+     "ok": false,
+     "why": "That's taxable income. You still have to add back the deduction."
+    },
+    {
+     "t": "From $66,000 to $68,000: $390 more",
+     "ok": true,
+     "why": "$500 at 12% is $60, and $1,500 at 22% is $330."
+    },
+    {
+     "t": "From $66,000 to $68,000: $5,678 more",
+     "ok": false,
+     "why": "That would only be right if all the income were re-taxed at 22%. The law doesn't do that."
+    },
+    {
+     "t": "The average hits 10% at a salary of about $73,600",
+     "ok": true,
+     "why": "By then the next dollar is already taxed at 22%, more than double the average."
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "type": "calc",
+   "title": "The tax map of one salary",
+   "hint": "Subtract the standard deduction first. Start with the bracket's fixed amount, then add the tax on the excess.",
+   "q": "Tax year 2026, single, California, $90,000 in W-2 wages, no other deductions. Figure it the way the return does.",
+   "data": [
+    [
+     "Federal standard deduction",
+     "$16,100"
+    ],
+    [
+     "Federal: over $50,400",
+     "$5,800 + 22% of the excess"
+    ],
+    [
+     "California standard deduction",
+     "$5,900"
+    ],
+    [
+     "California: over $75,197",
+     "$3,310.88 + 9.3% of the excess"
+    ],
+    [
+     "CA exemption credit (comes straight off the tax)",
+     "$158"
+    ]
+   ],
+   "fields": [
+    {
+     "label": "Federal taxable income",
+     "unit": "$",
+     "answer": 73900,
+     "tol": 1
+    },
+    {
+     "label": "Federal income tax",
+     "unit": "$",
+     "answer": 10970,
+     "tol": 10
+    },
+    {
+     "label": "Federal effective rate on the salary",
+     "unit": "%",
+     "answer": 12.2,
+     "tol": 0.2
+    },
+    {
+     "label": "California tax after the exemption credit",
+     "unit": "$",
+     "answer": 3981,
+     "tol": 12
+    }
+   ],
+   "solution": [
+    "Federal: 90,000 − 16,100 = $73,900.",
+    "5,800 + 22% × (73,900 − 50,400) = 5,800 + 5,170 = $10,970.",
+    "10,970 / 90,000 ≈ 12.2%.",
+    "California: 90,000 − 5,900 = $84,100. Tax: 3,310.88 + 9.3% × 8,903 ≈ $4,138.86. Minus $158 leaves about $3,981."
+   ],
+   "meaning": "The federal marginal rate is 22%, but the effective rate is only 12.2%. When you're weighing a 401(k) contribution, use 22% + 9.3%. When you're comparing yourself with last year, use the effective rate."
+  },
+  {
+   "id": "e3",
+   "type": "sort",
+   "title": "Staircase or cliff?",
+   "hint": "Ask: if you go one dollar over, do you lose a few cents or the whole thing?",
+   "q": "Sort each 2026 income threshold into the right type.",
+   "buckets": [
+    "Staircase: only the part over is affected",
+    "Cliff: go over and you lose all of it"
+   ],
+   "items": [
+    {
+     "t": "Single taxable income passes $105,700 (24% bracket)",
+     "b": 0,
+     "why": "Only the part over $105,700 is taxed at 24%."
+    },
+    {
+     "t": "Household income passes 400% of the poverty level while you're getting the premium tax credit",
+     "b": 1,
+     "why": "Starting in 2026, going over means you no longer qualify for the credit."
+    },
+    {
+     "t": "Wages pass $200,000, adding 0.9% for Medicare",
+     "b": 0,
+     "why": "The 0.9% applies only to the part over the threshold."
+    },
+    {
+     "t": "Single AGI passes $55,830 when you claim California's renter's credit",
+     "b": 1,
+     "why": "That's an eligibility limit: go over it and you don't get the credit."
+    },
+    {
+     "t": "A long-term capital gain pushes taxable income past $49,450 (0% to 15%)",
+     "b": 0,
+     "why": "The part of the gain below the line still gets 0%."
+    },
+    {
+     "t": "California taxable income passes $75,197 (8% to 9.3%)",
+     "b": 0,
+     "why": "Still a staircase, just a different table."
+    }
+   ]
+  },
+  {
+   "id": "e4",
+   "type": "calc",
+   "title": "What's left of a $10,000 bonus",
+   "hint": "Four layers. Add up the percentages first.",
+   "q": "Same person with the $90,000 salary. At the end of 2026 a $10,000 bonus comes in, paid as wages. Taxable income after the bonus is still in the 22% federal and 9.3% California brackets.",
+   "data": [
+    [
+     "Federal",
+     "22%"
+    ],
+    [
+     "California",
+     "9.3%"
+    ],
+    [
+     "FICA",
+     "7.65%"
+    ],
+    [
+     "SDI",
+     "1.3%"
+    ]
+   ],
+   "fields": [
+    {
+     "label": "Total marginal rate",
+     "unit": "%",
+     "answer": 40.25,
+     "tol": 0.05
+    },
+    {
+     "label": "What you keep",
+     "unit": "$",
+     "answer": 5975,
+     "tol": 5
+    },
+    {
+     "label": "If all $10,000 goes into a traditional 401(k), federal and state income tax deferred",
+     "unit": "$",
+     "answer": 3130,
+     "tol": 5
+    }
+   ],
+   "solution": [
+    "22 + 9.3 + 7.65 + 1.3 = 40.25%.",
+    "10,000 × (1 − 0.4025) = $5,975.",
+    "The 401(k) defers federal and state tax: 10,000 × 31.3% = $3,130. FICA and SDI still have to be paid."
+   ],
+   "meaning": "Same $10,000: take it in cash and $5,975 is left. Put it in the 401(k) and nearly all of it goes to work for you first, with income tax due later, when you withdraw."
+  },
+  {
+   "id": "e5",
+   "type": "write",
+   "title": "Clear it up for a coworker in 60 seconds",
+   "hint": "Use the picture of a staircase or buckets, and one specific number.",
+   "q": "A coworker says, \"I'm not picking up any more shifts. Move up a bracket and you take home less.\" Explain it with a worked number, let them save face, and point out when that worry would actually be right.",
+   "voice": true,
+   "minWords": 45,
+   "rubric": [
+    {
+     "c": "Makes clear that the new rate applies only to the part over the line",
+     "pts": 3
+    },
+    {
+     "c": "Gives a number example that shows how much you keep",
+     "pts": 3
+    },
+    {
+     "c": "Names at least one real cliff (a credit or subsidy you lose by going over)",
+     "pts": 2
+    },
+    {
+     "c": "Talks as an equal, and nobody loses face",
+     "pts": 2
+    }
+   ],
+   "model": "A lot of people think that, and it does sound logical. But it's really more like buckets. When the 12% bucket is full, the extra spills into the 22% bucket, and nothing changes for what's already in the old one. Say you make an extra $1,000 and all of it lands in the 22% bucket. Federal takes $220, and after state, FICA, and SDI you still take home about $600. There's one case where I'd be careful: if your family gets a subsidy for marketplace health insurance and your income is right near the limit, because going over means losing the subsidy. Does your family get that?"
+  }
+ ],
+ "cards": [
+  {
+   "id": "c1",
+   "q": "Your 2026 taxable income (single) is $50,000 and you earn $3,000 more. How much does your federal tax go up?",
+   "a": "$620: $400 in the 12% bracket and $2,600 in the 22% bracket. The earlier dollars don't get re-taxed."
+  },
+  {
+   "id": "c2",
+   "q": "Deciding on a 401(k) contribution: marginal rate or effective rate?",
+   "a": "Marginal, because a contribution comes off your very top dollars. Effective only tells you your overall load."
+  },
+  {
+   "id": "c3",
+   "q": "What layers does an extra dollar of wages go through in California?",
+   "a": "Federal income tax, state income tax, FICA at 7.65%, and SDI (1.3% in 2026, 1.4% in 2027)."
+  }
+ ],
+ "mission": {
+  "do": "Open your last paystub of 2026. Find the 4 layers: Federal, CA, Social Security + Medicare, and SDI. Add them up and divide by your gross pay for the year.",
+  "report": "What's your real percentage? Is it higher or lower than the number you had in your head?"
+ },
+ "changelog": [
+  {
+   "v": 1,
+   "date": "2026-12-31",
+   "note": "First version."
+  },
+  {
+   "date": "2026-12-31",
+   "note": "Rewrote the opening."
+  },
+  {
+   "v": 3,
+   "date": "2026-12-31",
+   "note": "Added a hands-on exercise: drag the salary and watch the tax fill each bracket."
+  },
+  {
+   "v": 4,
+   "date": "2026-12-31",
+   "note": "Corrected the Tax Table cutoff: under $100,000, per the IRS Form 1040 instructions."
+  }
+ ]
+}

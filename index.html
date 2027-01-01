@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Ghế Thứ Năm</title>
-<meta name="claude:search" content="A Vietnamese-language daily learning app for working adults. Four professors teach sales and negotiation, digital marketing, US and California taxes, and social networking. Up to five short lessons a day with scored exercises, spaced-repetition review, live role-play against Claude, a diary and feedback. Every finished lesson adds a building to an animated 3D city; staying away three days triggers a random event. Terms are explained under every page. Five switchable interfaces: dark dashboard, bright conversational, adventure map, quiet three-pane professional, and full-screen color cards. Also: study app, bàn học, học mỗi ngày, flashcards.">
+<meta name="claude:search" content="A daily learning app in Vietnamese and English for working adults. Four professors teach sales and negotiation, digital marketing, US and California taxes, and social networking. Up to five short lessons a day with scored exercises, spaced-repetition review, live role-play against Claude, a diary and feedback. Every finished lesson adds a building to an animated 3D city; staying away three days triggers a random event. Terms are explained under every page. Five switchable interfaces: dark dashboard, bright conversational, adventure map, quiet three-pane professional, and full-screen color cards. Also: study app, bàn học, học mỗi ngày, flashcards.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="Mỗi ngày 15 phút: đàm phán, digital marketing, thuế Mỹ và California, giao tiếp. Bài ngắn, bài tập có chấm, thẻ ôn đúng lúc sắp quên.">
 <meta property="og:title" content="Ghế Thứ Năm">
@@ -17,15 +17,16 @@
 <link rel="stylesheet" href="app.css">
 <link rel="stylesheet" href="scenes.css">
 <link rel="stylesheet" id="uicss" href="ui/dem.css">
+<script>(function(){var r=document.documentElement,q=/[?&]lang=(en|vi)\b/.exec(location.search),l='vi';try{if(q){localStorage.setItem('ghe5:ngu',q[1]);localStorage.setItem('ghe5:ngu:gui','1')}l=localStorage.getItem('ghe5:ngu')||'vi'}catch(e){if(q)l=q[1]}r.lang=l==='en'?'en':'vi';if(q)history.replaceState(null,'',location.pathname+location.hash);if(r.lang==='en')document.title='The Fifth Seat'})()</script>
 <script>try{var u=localStorage.getItem('ghe5:ui');if(/^(dem|nang|trinh|gon|sac)$/.test(u)){document.getElementById('uicss').href='ui/'+u+'.css'}else u='dem';document.documentElement.dataset.ui=u}catch(e){document.documentElement.dataset.ui='dem'}</script>
 </head>
 <body>
 <div id="shell"></div>
 <p id="bar" hidden></p>
-<main id="app" tabindex="-1"><p class="boot">Đang mở</p></main>
-<footer class="foot"><p>Ghế Thứ Năm. Bốn giáo sư, một ghế cho bạn.</p><p>Nội dung để học, không thay lời khuyên thuế hay pháp lý cho hồ sơ riêng của bạn.</p></footer>
+<main id="app" tabindex="-1"><p class="boot" data-en="Opening">Đang mở</p></main>
+<footer class="foot"><p data-en="The Fifth Seat. Four professors, and one seat for you.">Ghế Thứ Năm. Bốn giáo sư, một ghế cho bạn.</p><p data-en="For learning. Not tax or legal advice for your own situation.">Nội dung để học, không thay lời khuyên thuế hay pháp lý cho hồ sơ riêng của bạn.</p></footer>
 <div id="toast" role="status"></div>
 <script src="vendor/ts-fsrs-6.0.1.umd.js"></script>
-<script type="module" src="js/main.js"></script>
+<script>(function(){var en=document.documentElement.lang==='en',s=document.createElement('script');if(en)document.querySelectorAll('[data-en]').forEach(function(e){e.textContent=e.dataset.en});s.type='module';s.src=(en?'js-en':'js')+'/main.js';document.body.append(s)})()</script>
 </body>
 </html>

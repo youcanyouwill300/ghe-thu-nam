@@ -5,14 +5,14 @@
  "module": "Giáp và giọng",
  "title": "Kể chuyện có giọng: viết để nói, nói để nhớ",
  "minutes": 16,
- "version": 1,
+ "version": 2,
  "verified": "2026-12-31",
  "hook": "Người kể lẫn người nghe đều đoán rằng chuyện lạ thì hay hơn. Thử thật thì ngược: người ta thích nghe chuyện về điều chính họ đã từng trải. Chuyến lặn biển ở Maldives của bạn có thể thua một buổi chiều kẹt xe trên xa lộ 405.",
  "outcome": "Sau bài này bạn làm được: biến một chuyện nhỏ hôm nay thành bản kể 45 giây có cảnh, có cú lệch, có ý của bạn, dùng được cho cả bàn tiệc lẫn video ngắn.",
  "idea": [
   "Chuyện lạ khó kể vì đầy lỗ hổng: người nghe chưa từng tới đó, bạn quên giải thích, họ lạc. Chuyện quen thì họ **tự lấp chỗ trống bằng đời mình**. Nên bắt đầu ở nơi ai cũng từng đứng, rồi mới đưa họ tới chỗ của riêng bạn.",
   "Khung bốn nhịp. **Cảnh**: ở đâu, ai, một đồ vật. **Lệch**: chỗ mọi thứ không như dự tính. **Nghĩa**: một câu bạn rút ra, chỉ bạn mới nói vậy. **Cửa**: một câu hỏi hoặc một hình ảnh cho người nghe bước vào.",
-  "Dùng **chữ thấy được**. 'Khó khăn tài chính' thì không ai thấy gì. 'Hộp bánh đựng 11 cái thẻ' thì thấy. Phân tích hàng triệu bài đăng cho thấy bài có chữ cụ thể được chia sẻ nhiều hơn. Và giữ một chút **chưa biết**: đọc giả rời đi khi đã đoán được kết.",
+  "Dùng **chữ thấy được**. 'Khó khăn tài chính' thì không ai thấy gì. 'Hộp bánh đựng 11 cái thẻ' thì thấy. Phân tích hàng triệu bài đăng cho thấy bài có chữ cụ thể được chia sẻ nhiều hơn. Và giữ một chút **chưa biết**: độc giả rời đi khi đã đoán được kết.",
   "**Giọng** không phải là giọng trầm. Giọng là ba thứ gộp lại: chữ bạn dùng ngoài đời, điều bạn dám nghiêng về một phía, và chi tiết chỉ bạn để ý. Cách nhanh nhất để có nó: đừng viết. **Nói vào điện thoại rồi chép lại**, xong mới cắt."
  ],
  "visual": {
@@ -149,7 +149,7 @@
    "hint": "Bắt đầu nơi ai cũng từng đứng. Ý nghĩa đi sau cú lệch, không đi trước.",
    "q": "Xếp sáu câu thành một bản kể 45 giây để nói trước ống kính.",
    "items": [
-    "Sân bay John Wayne, 5 giờ sáng, tôi đứng sau một ông chú cởi giày không ra.",
+    "Sân bay John Wayne mấy năm trước, 5 giờ sáng, tôi đứng sau một ông chú cởi giày không ra.",
     "Cả hàng thở dài. Tôi cũng thở dài.",
     "Rồi ông quay lại, xin lỗi bằng tiếng Việt, giọng Quảng y như ba tôi.",
     "Tôi ngồi xuống sàn cởi dây giày cho ông, tự nhiên thấy mình đã thở dài với ba.",
@@ -271,6 +271,11 @@
    "v": 1,
    "date": "2026-12-31",
    "note": "Bản đầu"
+  },
+  {
+   "v": 2,
+   "date": "2026-12-31",
+   "note": "Thêm mốc \"mấy năm trước\": sân bay Mỹ đã bỏ lệ cởi giày từ tháng 7/2025."
   }
  ]
 }

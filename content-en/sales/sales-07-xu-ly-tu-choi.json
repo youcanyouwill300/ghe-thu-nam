@@ -1,0 +1,395 @@
+{
+ "id": "sales-07-xu-ly-tu-choi",
+ "subject": "sales",
+ "order": 7,
+ "module": "Selling what people fear",
+ "title": "\"Let me think about it\": three objections, three diagnoses",
+ "minutes": 15,
+ "version": 6,
+ "verified": "2026-12-31",
+ "hook": "\"Let me think about it.\" A beginner backs off. A pushy one asks, \"What's there to think about?\" Both lose the client for the same mistake: they answered the sentence, and that sentence is almost never the reason.",
+ "outcome": "Take an objection, find the real reason with one question, answer it once, and hand the decision back to the client.",
+ "idea": [
+  "An objection is **the lid**, not the pot. \"Let me think about it\" can mean they don't understand it yet, they're afraid of getting it wrong, or they need to check with their spouse. \"It's too expensive\" can mean they don't have the money, don't see the value, or are comparing you to something else. Treat the wrong illness and the best medicine won't help.",
+  "Don't argue. In a meta-analysis of motivational interviewing (a style of addiction counseling), when counselors were **confrontational or preachy**, clients tended to voice fewer reasons to change and more reasons to **stay the same**. The harder you push, the more they act as the lawyer for \"no.\"",
+  "Four beats to use instead of arguing: **Acknowledge** (one sentence, no \"but\"), **Narrow** (ask for the real reason), **Answer** (one point, one piece of evidence), **Hand back** (return the decision, with a small next step).",
+  "The line **\"it's completely up to you\"** is famous for getting more people to say yes. A meta-analysis of 52 experiments found a medium effect, g = 0.44. Among the seven least biased studies, the effect was no longer detectable. Say it anyway, because it's true and it's decent. Just don't count on it to work magic."
+ ],
+ "visual": {
+  "type": "table",
+  "title": "The medicine cabinet: ask first, then prescribe",
+  "head": [
+   "They say",
+   "Ask, to narrow it down",
+   "Your answer, once you know"
+  ],
+  "rows": [
+   [
+    "\"Let me think about it\"",
+    "\"Which part do you want to think through most?\"",
+    "\"Let's take 2 minutes on just that part, then you keep thinking.\""
+   ],
+   [
+    "\"It's too expensive\"",
+    "\"Compared to what? Or is it this month?\"",
+    "\"If it's this month, we can move the date. No pressure.\""
+   ],
+   [
+    "\"I don't trust it\"",
+    "\"What would you need to see to feel comfortable?\"",
+    "\"You can check that here yourself, without me.\""
+   ],
+   [
+    "\"I have to ask my wife\"",
+    "\"What's the first thing she'll ask?\"",
+    "\"I can write out the answer, or the three of us can get on a call.\""
+   ]
+  ],
+  "note": "The middle column matters most. Without it, the right column is just memorized lines."
+ },
+ "example": {
+  "title": "\"Let me think about it,\" from a very polite client",
+  "body": [
+   "Say Mike is looking at a debt consolidation loan. He's polite, which means you'll never learn the reason unless you ask. Give him two doors, both easy to open."
+  ],
+  "script": [
+   {
+    "who": "Mike",
+    "say": "Sounds good. Let me think about it."
+   },
+   {
+    "who": "You",
+    "say": "Of course. Usually when people tell me that, it's either the numbers or it just doesn't feel right yet. Which one is closer?"
+   },
+   {
+    "who": "Mike",
+    "say": "Honestly? I don't want another loan."
+   },
+   {
+    "who": "You",
+    "say": "That makes sense. So the real question is whether this ends the debt or just moves it. Can I show you that one line, and then you decide?"
+   }
+  ]
+ },
+ "steps": [
+  "Stay silent for one second. It shows you were listening, not waiting for your turn.",
+  "**Acknowledge** in one complete sentence: \"You want to be sure it's right.\" Don't attach a \"but.\"",
+  "**Narrow**: offer two possibilities and ask which is closer.",
+  "**Answer** exactly one point. If it takes more than 20 seconds, you're arguing.",
+  "**Hand back**: \"What do you think?\" plus a small next step with a day and time.",
+  "If the same reason comes back a second time, stop. Leave on good terms and ask if you may call back once, and only once."
+ ],
+ "twist": [
+  {
+   "when": "People who avoid saying no outright (common among Vietnamese clients)",
+   "do": "Give them a no that lets everyone save face: \"If it's not right for you, just say so. I'd be glad to know for sure.\" Many people tell the truth right after that sentence."
+  },
+  {
+   "when": "A skilled negotiator says, \"It's too expensive\"",
+   "do": "It may only be a test. Answer with a trade: \"If price is the only thing left, how much would have to come off for us to sign?\""
+  },
+  {
+   "when": "A friend",
+   "do": "Keep the friendship separate from the money: \"We're still friends if you don't buy. Be honest with me, what doesn't feel right?\""
+  }
+ ],
+ "line": "Asking once more helps them say it. Asking a third time after they've clearly said no is harassment, and if they tell you not to call again, you have to stop calling.",
+ "evidence": {
+  "strength": "moderate",
+  "finding": "Magill et al. (2014), 12 studies: counseling that goes against motivational interviewing was associated with less talk in favor of change (r = −.17) and more talk in favor of staying the same (r = .07). Fillon et al. (2023), 52 experiments: the \"you're free to decide\" line had a medium effect (g = 0.44), but the seven least biased studies gave g = 0.11, not distinguishable from zero.",
+  "limits": "Magill studied addiction counseling, the results are correlations, and the numbers are all small; this lesson borrows them for sales. The four beats, Acknowledge, Narrow, Answer and Hand back, are professional practice and haven't been tested on their own.",
+  "sources": [
+   {
+    "title": "Magill et al.: The technical hypothesis of motivational interviewing",
+    "url": "https://europepmc.org/article/MED/24841862",
+    "year": 2014
+   },
+   {
+    "title": "Fillon et al.: The Effectiveness of the \"But-you-are-free\" technique",
+    "url": "https://open.lnu.se/index.php/metapsychology/article/view/2640",
+    "year": 2023
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "id": "e1",
+   "type": "sort",
+   "title": "Diagnose from the details",
+   "hint": "Look at what comes with the objection, not at the objection.",
+   "q": "It's the same \"Let me think about it\" every time, but the detail that comes with it points to a different cause. Sort each one under the most likely cause to ask about next.",
+   "buckets": [
+    "Doesn't understand yet",
+    "Afraid of deciding wrong",
+    "Can't decide alone",
+    "Doesn't want to buy"
+   ],
+   "items": [
+    {
+     "t": "\"...so is that fee one time or every month?\"",
+     "b": 0,
+     "why": "If they're still asking how it works, you haven't been clear. Your fault, and easy to fix."
+    },
+    {
+     "t": "\"...last time I signed fast, too, and I regretted it.\"",
+     "b": 1,
+     "why": "This fear has a history. Don't add more benefits. Tell them how to get out."
+    },
+    {
+     "t": "\"...we'll see when my husband gets home tonight.\"",
+     "b": 2,
+     "why": "The person who decides isn't here. Help her explain it accurately, or set a time for all three of you."
+    },
+    {
+     "t": "\"...yeah, yeah, just email it to me,\" in a flat voice, with no questions.",
+     "b": 3,
+     "why": "No questions, no date. Give them a no that's easy to say."
+    },
+    {
+     "t": "\"...what if I do it and things get worse?\"",
+     "b": 1,
+     "why": "They're asking about the worst case. Answer that worst case directly."
+    },
+    {
+     "t": "\"...my mom's putting in part of this money, too.\"",
+     "b": 2,
+     "why": "Whoever puts in money gets a vote."
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "type": "choice",
+   "title": "\"That's expensive\"",
+   "hint": "You don't know yet what she's comparing it to.",
+   "passage": "You quote $480 to prepare a set of documents. Ms. Loan, who owns a dessert cafe, winces: \"Wow, that's expensive.\" You don't know anything else yet.",
+   "q": "What should you say next?",
+   "options": [
+    {
+     "t": "\"Okay. Expensive next to someone else's price, or expensive for this month?\"",
+     "ok": true,
+     "why": "It separates two completely different problems. If it's another price, compare what's included, counting the hours she'd have to put in herself. If it's this month, talk about the payment date. It hasn't cost you a cent."
+    },
+    {
+     "t": "\"Well, if you spread $480 over a whole year, it only comes to about $1.30 a day, you know.\"",
+     "ok": false,
+     "why": "Everybody knows the break-it-down trick. If she's comparing you to someone who quoted $300, this line misses completely."
+    },
+    {
+     "t": "\"All right, I'll bring it down to $400 for you, but please don't tell anyone else I did.\"",
+     "ok": false,
+     "why": "One wince just earned her $80. She'll wince again, and she'll decide your first price was made up."
+    },
+    {
+     "t": "\"You get what you pay for, though. The cheap places do pretty sloppy work.\"",
+     "ok": false,
+     "why": "You just told her she can't tell the difference, and you ran down a competitor she never mentioned."
+    }
+   ]
+  },
+  {
+   "id": "e3",
+   "type": "order",
+   "title": "Four beats, plus a way out",
+   "hint": "Acknowledge before you narrow. Hand it back before you set a time.",
+   "q": "The client says, \"Your company's so new. I don't really trust it.\" Put your lines in order.",
+   "items": [
+    "\"When it's your paperwork and your money, you should be suspicious.\"",
+    "\"Are you worried we'll disappear, or that we won't do it right?\"",
+    "\"So it's about disappearing. Here's our license number. You can look it up on the state's own website.\"",
+    "\"If you look it up and something seems off, we stop there. No hard feelings.\"",
+    "\"Can I call once, Thursday at noon, to hear what you found?\""
+   ],
+   "why": "Evidence offered before you know what the doubt is only hits by luck. The right to stop comes before the appointment, because an appointment feels much lighter once there's a way out."
+  },
+  {
+   "id": "e4",
+   "type": "dialogue",
+   "title": "Tuan says, \"Let me think about it\"",
+   "hint": "Offer two possibilities and ask which is closer.",
+   "scene": "You just finished presenting a life insurance plan at $95/month. Tuan nodded the whole way through.",
+   "them": "Tuan, 38, an AC technician with two young kids",
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": "Sounds pretty good. Let me think about it.",
+     "options": [
+      {
+       "t": "It's $95 a month, and you've been nodding this whole time. What's left to think about?",
+       "pts": 0,
+       "react": "Now Tuan has to prove there's something to think about. You just hired him as the lawyer for \"no.\"",
+       "next": "n2b"
+      },
+      {
+       "t": "It's 20 years, so you should. Is it the $95 you want to think about, or whether you need it at all?",
+       "pts": 3,
+       "react": "You fully acknowledged it, then split it in two. All he has to do is pick.",
+       "next": "n2a"
+      },
+      {
+       "t": "Of course, take all the time you need with it. Would a few days be enough? Just text me when you've made up your mind.",
+       "pts": 1,
+       "react": "Polite and useless. You don't know what he's thinking about, so you can't help.",
+       "next": "n2b"
+      }
+     ]
+    },
+    "n2a": {
+     "say": "Well... $95 is okay. But I'm healthy as a horse. Paying for 20 years and getting nothing back would hurt.",
+     "options": [
+      {
+       "t": "You're up on a ladder every day, though. It only takes one fall. Who does your wife lean on then?",
+       "pts": 0,
+       "react": "You're scaring a man who climbs ladders every day with his own job. He'll change the subject or get up and leave.",
+       "next": "n3"
+      },
+      {
+       "t": "True, you'd get nothing back, but all insurance works that way. After 20 years of car insurance, did you ever get a dime of it back?",
+       "pts": 1,
+       "react": "Honest, but the \"but\" erased the first half, and \"all insurance works that way\" doesn't make it hurt less.",
+       "next": "n3"
+      },
+      {
+       "t": "It'd hurt because nothing happened in 20 years. If one kind paid you back but cost twice as much, which would hurt less?",
+       "pts": 3,
+       "react": "You named what bothers him, then let him compare two real prices. He stops arguing with you and starts weighing it himself.",
+       "next": "n3"
+      }
+     ]
+    },
+    "n2b": {
+     "say": "Yeah, well, let me talk to my wife first.",
+     "options": [
+      {
+       "t": "You're the man of the house, so you can make this call. Sign now and just let her know when you get home tonight.",
+       "pts": 0,
+       "react": "You poked his ego to get a signature. Tonight his wife will cancel it, and he'll get a talking-to.",
+       "next": "n3"
+      },
+      {
+       "t": "Sure. Could I come by this weekend and talk with both of you?",
+       "pts": 2,
+       "react": "You're getting the right person in the room. Even better if you knew ahead of time what worries her.",
+       "next": "n3"
+      },
+      {
+       "t": "Sure. What's the first thing she'll ask? I'll get you ready so you don't end up in trouble.",
+       "pts": 3,
+       "react": "A good recovery. You recognized the decision-maker who isn't there, used a little humor, and got at the real reason through her question.",
+       "next": "n3"
+      }
+     ]
+    },
+    "n3": {
+     "say": "She'll probably ask what happens if money gets tight and we stop paying.",
+     "options": [
+      {
+       "t": "Coverage ends, and you don't get back what you paid. So pick an amount you could cover in your worst month. What would that be?",
+       "pts": 3,
+       "react": "You said the bad part straight, then turned it into a way to choose the right amount. It's also how you keep a policy from being canceled.",
+       "next": "end"
+      },
+      {
+       "t": "That hardly ever happens. It's only $95 a month and you've got steady work, so why worry yourself over it?",
+       "pts": 0,
+       "react": "A real question got a wave of the hand. His wife won't wave it off.",
+       "next": "end"
+      },
+      {
+       "t": "There's a grace period of a few weeks, and it's spelled out in the policy. Should I send you that section tonight so you can read it with her?",
+       "pts": 2,
+       "react": "The information is right. But you missed the chance to choose a premium based on their worst month.",
+       "next": "end"
+      }
+     ]
+    }
+   },
+   "debrief": "\"Let me think about it\" had three layers: the number, the fear of wasting money, then his wife's real question. You didn't win a single argument. You just lifted the lid three times."
+  },
+  {
+   "id": "e6",
+   "type": "write",
+   "title": "Your own medicine cabinet",
+   "hint": "Write the way you talk, not the way a book does.",
+   "q": "Write down the three objections you hear most at work. For each one: an Acknowledge line with no \"but,\" a Narrow line with two possibilities, and an Answer for the possibility you run into most. Read each set aloud and cut any line you stumble on.",
+   "voice": true,
+   "minWords": 70,
+   "rubric": [
+    {
+     "c": "The three objections are real, written word for word",
+     "pts": 2
+    },
+    {
+     "c": "The Acknowledge line has no \"but,\" \"though\" or \"however\"",
+     "pts": 2
+    },
+    {
+     "c": "The Narrow line offers two reasons that are truly different",
+     "pts": 3
+    },
+    {
+     "c": "The Answer takes under 20 seconds and ends by handing the decision back",
+     "pts": 3
+    }
+   ],
+   "model": "(1) \"I have to ask my wife.\" Acknowledge: \"Money decisions at home take two people.\" Narrow: \"Would she worry about the amount, or about whether we can be trusted?\" Answer: \"If it's trust, here's our license number. Look it up together tonight, it takes 2 minutes. If anything seems off, we drop it.\" (2) \"Just send me an email.\" Acknowledge: \"It's good to see it with your own eyes.\" Narrow: \"Do you want the part about fees or the part about the commitment?\" Answer: \"I'll send exactly one page on fees. If it's not for you, just text me NO.\" (3) \"I already have someone.\" Acknowledge: \"Having someone you know is worth a lot.\" Narrow: \"Are you happy with everything, or is there one thing you wish they'd do differently?\" Answer: \"If you're happy with everything, keep them. If there's that one thing, I'll do only that.\""
+  }
+ ],
+ "cards": [
+  {
+   "id": "c1",
+   "q": "A client says, \"It's too expensive.\" Which two words do you ask before anything else?",
+   "a": "\"Compared to?\" To another company, to what they have this month, or to what they think they'll get."
+  },
+  {
+   "id": "c2",
+   "q": "Why does arguing well lose clients?",
+   "a": "Push hard and they come up with more reasons to stay put, and people believe the reasons that come out of their own mouths."
+  },
+  {
+   "id": "c3",
+   "q": "Is \"it's completely up to you\" a secret formula for getting a yes?",
+   "a": "Not proven. Across 52 experiments the effect was medium, but in the least biased studies it was close to nothing. Say it because it's true, and don't rely on it."
+  },
+  {
+   "id": "c4",
+   "q": "A client gives the same reason a second time after you've answered it. What do you do?",
+   "a": "Stop. Leave on good terms and ask permission to follow up once, and only once. A third time is harassment."
+  }
+ ],
+ "mission": {
+  "do": "Today, when someone says \"I'll think about it\" or \"That's expensive,\" ask one Narrow question with two possibilities, then stop talking.",
+  "report": "How was the real reason different from the first thing they said?"
+ },
+ "changelog": [
+  {
+   "v": 1,
+   "date": "2026-12-31",
+   "note": "First version."
+  },
+  {
+   "date": "2026-12-31",
+   "note": "Removed a conversation that repeated the same point."
+  },
+  {
+   "v": 3,
+   "date": "2026-12-31",
+   "note": "Rewrote the wrong answers to be as long and as plausible as the best one, so length gives nothing away."
+  },
+  {
+   "v": 4,
+   "date": "2026-12-31",
+   "note": "Added weak questions among the wrong answers, so a question mark gives nothing away."
+  },
+  {
+   "v": 5,
+   "date": "2026-12-31",
+   "note": "Weak answers now sound like someone decent at the job, so form gives nothing away."
+  },
+  {
+   "v": 6,
+   "date": "2026-12-31",
+   "note": "Made terms consistent with the glossary."
+  }
+ ]
+}

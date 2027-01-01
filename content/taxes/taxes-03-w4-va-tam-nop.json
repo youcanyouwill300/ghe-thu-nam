@@ -5,7 +5,7 @@
   "module": "Bản đồ tiền thuế",
   "title": "W-4 và tạm nộp: đừng cho IRS vay không lãi",
   "minutes": 16,
-  "version": 4,
+  "version": 5,
   "verified": "2026-12-31",
   "expires": "2027-12-31",
   "hook": "$3,600 tiền refund, nhìn như trúng số. Chia cho 12, nó thành $300 mỗi tháng bạn cho IRS mượn, lãi 0%. Nếu cùng lúc đó bạn đang gánh thẻ tín dụng 22%, 'cú trúng số' này tốn của bạn khoảng $495 tiền lãi.",
@@ -311,9 +311,9 @@
               "next": "n2a"
             },
             {
-              "t": "Con có hai trăm, dì hơn sáu ngàn. Vậy chắc người khai của con dở thật. Dì cho con số của họ, năm nay con qua đó khai.",
+              "t": "Con có hai trăm, dì hơn sáu ngàn. Vậy chắc người khai thuế của con dở thật. Dì cho con số của họ, năm nay con qua đó khai.",
               "pts": 0,
-              "react": "Bạn vừa để dì tin rằng refund lớn là do tài người khai.",
+              "react": "Bạn vừa để dì tin rằng refund lớn là do tài người khai thuế.",
               "next": "n2b"
             }
           ]
@@ -388,7 +388,7 @@
           ]
         }
       },
-      "debrief": "Refund lớn là quyết định về thời gian, không phải tài năng của người khai. Muốn ai đổi thói quen này thì nối nó với món nợ họ đang trả lãi, rồi cho họ một lưới an toàn bằng số."
+      "debrief": "Refund lớn là quyết định về thời gian, không phải tài năng của người khai thuế. Muốn ai đổi thói quen này thì nối nó với món nợ họ đang trả lãi, rồi cho họ một lưới an toàn bằng số."
     }
   ],
   "cards": [
@@ -431,6 +431,11 @@
       "v": 4,
       "date": "2026-12-31",
       "note": "Câu dở viết như lời người khá rành, để không đoán được theo hình thức."
+    },
+    {
+      "v": 5,
+      "date": "2026-12-31",
+      "note": "Thống nhất tên gọi theo bảng thuật ngữ."
     }
   ]
 }

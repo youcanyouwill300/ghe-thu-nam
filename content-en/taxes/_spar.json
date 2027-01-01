@@ -1,0 +1,285 @@
+[
+ {
+  "id": "taxes-s01",
+  "title": "Uncle Sau and his $7,000 refund",
+  "level": 1,
+  "type": "a proud older relative",
+  "scene": "The family is at Uncle Sau's house for a memorial dinner. He's bragging that he gets $7,000 back every year and telling you that you're bad at taxes. He's paying interest on a credit card but doesn't bring it up.",
+  "you": "You're his niece or nephew. Goal: get him to decide for himself to take another look at his W-4, without embarrassing him in front of the younger relatives.",
+  "them": "Uncle Sau, 63, still working a W-2 job",
+  "secret": "He owes $8,000 on a credit card at 25% and is embarrassed to say so. He likes the refund because one year he owed at tax time, and he's terrified of that happening again. If the learner gives him a safe level as an actual number, he'll agree to change it.",
+  "style": "Speaks warm, joking, everyday American English, like an uncle holding court at the dinner table. Loves telling old stories. Stiffens the moment he's told he's giving the IRS an interest-free loan, or is corrected in front of other people. Softens when the learner asks about his experience or talks to him privately.",
+  "win": "He admits he's afraid of owing at tax time and agrees to one specific thing, with a date: pulling out his old return, or going over his W-4 with you.",
+  "rubric": [
+   {
+    "c": "Asks questions to find the real reason he likes a big refund",
+    "pts": 5
+   },
+   {
+    "c": "Uses simple math to explain that a refund is money he overpaid",
+    "pts": 5
+   },
+   {
+    "c": "Offers a safety net: paying in at least last year's tax (safe harbor)",
+    "pts": 5
+   },
+   {
+    "c": "Lets him keep his pride and settles on a next step with a date",
+    "pts": 5
+   }
+  ],
+  "open": "Two hundred bucks? That's all you got back? I get seven grand every single year. Sit down, let your uncle teach you something.",
+  "turns": 8,
+  "lessons": [
+   "taxes-03-w4-va-tam-nop"
+  ]
+ },
+ {
+  "id": "taxes-s02",
+  "title": "Calling the IRS about a CP2000",
+  "level": 1,
+  "type": "an employee who goes by the book",
+  "scene": "You got a CP2000 for tax year 2025. It proposes $4,180 more because $19,000 in stock sales shows no cost basis. You have the purchase confirmation for $17,600. You have 6 days left to respond and haven't sent anything.",
+  "you": "You're the taxpayer. Goal: get more time, confirm how to send your documents, and write down the agent's name and ID number.",
+  "them": "Ms. Carter, IRS Automated Underreporter",
+  "secret": "She can note a request for 30 more days to respond if she's asked for it clearly. She can't change the tax amount over the phone. She won't volunteer that more time is available.",
+  "style": "Speaks polite, professional English in short sentences and answers only the question she's asked. Cools off when she hears complaining. Cooperates when the learner gives the notice number, the tax year, and one specific request.",
+  "win": "You have the new deadline, the way to send your documents, and the agent's ID number, all repeated back out loud.",
+  "rubric": [
+   {
+    "c": "Opens with the notice number, the tax year, and the reason for the call",
+    "pts": 4
+   },
+   {
+    "c": "Explains it correctly: agrees there was a sale, disagrees because the cost basis is missing, real gain $1,400",
+    "pts": 5
+   },
+   {
+    "c": "Clearly asks for more time before the deadline passes",
+    "pts": 6
+   },
+   {
+    "c": "Sums up the date, how to send documents, and the agent's ID",
+    "pts": 5
+   }
+  ],
+  "open": "Thank you for calling the IRS, this is Ms. Carter, ID 100-3387. How can I help you today?",
+  "turns": 8,
+  "lessons": [
+   "taxes-10-tra-loi-cp2000-va-xin-bo-phat",
+   "taxes-09-transcript-va-thu-thue"
+  ]
+ },
+ {
+  "id": "taxes-s03",
+  "title": "The FTB wants its money. You need a payment plan and penalty relief",
+  "level": 2,
+  "type": "a tough collector",
+  "scene": "You filed your 2024 California return 4 months late because you forgot. You still owe $2,900 in tax, plus penalties and interest. The FTB has mentioned it could garnish your wages. You can pay $400 a month.",
+  "you": "You're the taxpayer. Goal: get a payment plan you can keep up with, and ask about the one-time penalty abatement by its right name.",
+  "them": "Mr. Alvarez, FTB collections",
+  "secret": "He prefers a plan under 12 months. A taxpayer can request the one-time abatement once all required returns are filed and they're current on a payment plan. He only brings this up if he's asked about it by name.",
+  "style": "Speaks direct, slightly rushed, professional English and starts by demanding payment in full. Eases up when he hears a specific amount and a start date. Hardens again at vague promises.",
+  "win": "You've settled the monthly amount, the first payment date, and how to submit the penalty relief request.",
+  "rubric": [
+   {
+    "c": "Offers a monthly amount with a reason behind it, and a start date",
+    "pts": 5
+   },
+   {
+    "c": "Asks about One-Time Penalty Abatement by name, and what it requires",
+    "pts": 6
+   },
+   {
+    "c": "Doesn't promise more than they can pay or volunteer things they weren't asked",
+    "pts": 4
+   },
+   {
+    "c": "Asks for confirmation in writing or in MyFTB",
+    "pts": 5
+   }
+  ],
+  "open": "This is Mr. Alvarez with the Franchise Tax Board. You have an outstanding balance for 2024. Are you able to pay that in full today?",
+  "turns": 8,
+  "lessons": [
+   "taxes-10-tra-loi-cp2000-va-xin-bo-phat"
+  ]
+ },
+ {
+  "id": "taxes-s04",
+  "title": "The auditor asks about $6,200 in car expenses",
+  "level": 2,
+  "type": "a skeptic who wants documents",
+  "scene": "Your 2026 Schedule C is being audited. You claimed $6,200 in car expenses at the standard mileage rate and $1,000 for a 200 sq ft home office. Your mileage log is missing February, and it includes some trips from home to clients.",
+  "you": "You're a self-employed broker. Goal: keep the part you can support, bring up the weak spot yourself, and make nothing up.",
+  "them": "Ms. Whitfield, IRS revenue agent",
+  "secret": "She's already seen that the appointment calendar matches most of the mileage log, and she's willing to accept February if emails back it up. She suspects the trips from home are commuting. A home office that qualifies would settle that.",
+  "style": "Speaks calm, measured, professional English. Asks something short, then goes quiet and lets the silence stretch. Respects \"I don't know, I'll get back to you by Friday.\"",
+  "win": "She agrees to take a reconstructed log for February, and accepts the trips from home because the home office is the principal place of business.",
+  "rubric": [
+   {
+    "c": "Answers with math and documents, not stories",
+    "pts": 5
+   },
+   {
+    "c": "Brings up the February gap first and calls it a reconstruction",
+    "pts": 5
+   },
+   {
+    "c": "Correctly ties the home office to the trips from home",
+    "pts": 6
+   },
+   {
+    "c": "Doesn't fill the silence with extra information",
+    "pts": 4
+   }
+  ],
+  "open": "Let's begin with the vehicle expenses. Can you walk me through how you arrived at sixty-two hundred dollars?",
+  "turns": 8,
+  "lessons": [
+   "taxes-05-schedule-c"
+  ]
+ },
+ {
+  "id": "taxes-s05",
+  "title": "Interviewing a CPA before you hire one",
+  "level": 2,
+  "type": "a busy expert",
+  "scene": "You and your wife have W-2 income, one child, and $95,000 in profit from her 1099 work. A CPA who was recommended to you has given you 15 minutes. She opens by suggesting an S corp.",
+  "you": "You're the client. Goal: find out if she's a good fit, get S corp numbers with every cost included, and learn what she charges.",
+  "them": "Karen Liu, CPA",
+  "secret": "She's good and honest, but she's in the habit of suggesting an S corp to everyone. If the learner asks about QBI, California's $800, and reasonable compensation, she'll admit that at $95,000 the benefit is very thin, and switch to talking about a solo 401(k).",
+  "style": "Speaks fast, professional English with a lot of jargon. Likes clients who ask the right questions. Gets a little irritated when a client says they read it online.",
+  "win": "She gives you a comparison with the costs taken out, states her fee clearly, and tells you who signs the return and what she does when an IRS letter shows up.",
+  "rubric": [
+   {
+    "c": "Asks about credentials, experience with similar situations, and how she charges",
+    "pts": 5
+   },
+   {
+    "c": "Asks for the S corp number after reasonable compensation, California tax, fees, and QBI",
+    "pts": 6
+   },
+   {
+    "c": "Asks about a solo 401(k) or other alternatives",
+    "pts": 4
+   },
+   {
+    "c": "Asks who represents them if the IRS or FTB sends a notice",
+    "pts": 5
+   }
+  ],
+  "open": "So with that 1099 income, honestly, you should have an S corp already. Did you bring last year's return?",
+  "turns": 8,
+  "lessons": [
+   "taxes-06-s-corp-solo-401k",
+   "taxes-12-khong-roi-vao-tron-thue"
+  ]
+ },
+ {
+  "id": "taxes-s06",
+  "title": "The \"zero tax\" expert and tonight's price",
+  "level": 2,
+  "type": "a high-pressure seller",
+  "scene": "A friend invited you and your spouse to a free consultation. Tyler is selling a $7,500 trust package. He promises your tax will be zero, and the price is only good tonight.",
+  "you": "You're the prospect. Goal: find out what law it's based on and who signs the return, then say a clean no without making things awkward for your friend.",
+  "them": "Tyler, 'tax strategist'",
+  "secret": "Tyler has no credentials, doesn't sign any returns, and earns a commission on every package. There's no written explanation. If the learner asks about a PTIN, he dodges.",
+  "style": "Speaks friendly, fast, salesy American English, full of client success stories. When asked for the legal basis, he says CPAs are too conservative. When turned down, he drops the price.",
+  "win": "You leave without signing anything, and at least once Tyler has to come clean or dodge when you ask about the legal basis and the signature.",
+  "rubric": [
+   {
+    "c": "Asks which law it's based on and asks for it in writing",
+    "pts": 5
+   },
+   {
+    "c": "Asks who signs the return and whether they have a PTIN",
+    "pts": 5
+   },
+   {
+    "c": "Doesn't give in to tonight's price or the friend's name",
+    "pts": 5
+   },
+   {
+    "c": "Says no briefly by pointing to a rule, and protects the friendship",
+    "pts": 5
+   }
+  ],
+  "open": "Your friend just locked in his spot. I'll be straight with you: people at your income should be paying nothing. What did you pay last year?",
+  "turns": 8,
+  "lessons": [
+   "taxes-12-khong-roi-vao-tron-thue"
+  ]
+ },
+ {
+  "id": "taxes-s07",
+  "title": "Dad wants to sign the house over now",
+  "level": 3,
+  "type": "a parent making an emotional decision",
+  "scene": "Your dad is 76. He bought his house in 1994 for $180,000, and it's now worth about $1,150,000. He wants to transfer the title to you this week so there's \"nothing to worry about later.\" You plan to sell the house after he passes away.",
+  "you": "You're his son or daughter. Goal: put off the transfer, explain cost basis and step-up in plain words, and set up a meeting with an estate attorney.",
+  "them": "Mr. Hoa, your father",
+  "secret": "What he's afraid of isn't tax. It's his children fighting, and the family having to go through probate court after he dies. Someone at church told him that putting the house in his child's name takes care of everything. He'll agree to see an attorney if the learner puts that fear into words.",
+  "style": "Speaks plain, quiet English, a few words at a time, the way an older father talks to his grown child. Easily hurt if he thinks the learner is being calculating about money. Softens when asked what worries him most.",
+  "win": "He agrees not to sign anything yet and accepts a date to meet with an estate attorney.",
+  "rubric": [
+   {
+    "c": "Finds out what he's really worried about before talking about tax",
+    "pts": 6
+   },
+   {
+    "c": "Explains it correctly: a gift carries over the old cost basis, an inheritance resets it",
+    "pts": 6
+   },
+   {
+    "c": "Talks about money without sounding like they're waiting to inherit",
+    "pts": 4
+   },
+   {
+    "c": "Settles the next step with an estate attorney, with a date",
+    "pts": 4
+   }
+  ],
+  "open": "Can you drive me Friday? I want to go sign the papers and put the house in your name. Get it done, so I can stop thinking about it.",
+  "turns": 8,
+  "lessons": [
+   "taxes-07-lai-von"
+  ]
+ },
+ {
+  "id": "taxes-s08",
+  "title": "Your business partner wants to underreport cash",
+  "level": 3,
+  "type": "a partner who leans on the friendship",
+  "scene": "You and Hung own a two-member LLC that files as a partnership. In 2026 the shop took in $38,000 in cash. Hung wants to report only $10,000 because \"every shop does it.\" Your signature is on the paperwork too.",
+  "you": "You're the co-owner. Goal: report all of it, keep the business relationship, and offer legal ways for both of you to pay less tax.",
+  "them": "Hung, your friend of 10 years and co-owner",
+  "secret": "Hung is short on cash because his wife just had a baby, and he's scared of the bill in April. If he sees an actual tax number, along with a payment plan or ways to lower it like a solo 401(k) or PTE, he'll agree to report everything.",
+  "style": "Speaks casual, friendly American English, like an old buddy. Jokes to brush it off, then accuses the learner of not trusting him. Eases up when the learner asks him straight out what's worrying him about money.",
+  "win": "Hung agrees to report the full $38,000, and the two of you set a time with a CPA to look at legal ways to lower the tax.",
+  "rubric": [
+   {
+    "c": "Clearly refuses to underreport, with no hedging",
+    "pts": 6
+   },
+   {
+    "c": "Finds out what Hung's real money problem is",
+    "pts": 4
+   },
+   {
+    "c": "Offers at least two legal ways to lower the tax or spread out the payments",
+    "pts": 6
+   },
+   {
+    "c": "Keeps the relationship and sets a time with the CPA",
+    "pts": 4
+   }
+  ],
+  "open": "So for the cash, let's just put down ten grand, okay? Every shop does it. Who's ever gonna know?",
+  "turns": 8,
+  "lessons": [
+   "taxes-12-khong-roi-vao-tron-thue",
+   "taxes-05-schedule-c"
+  ]
+ }
+]

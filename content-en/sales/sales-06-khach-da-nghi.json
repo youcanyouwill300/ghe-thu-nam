@@ -1,0 +1,422 @@
+{
+ "id": "sales-06-khach-da-nghi",
+ "subject": "sales",
+ "order": 6,
+ "module": "Selling what people fear",
+ "title": "Selling to someone who's been burned: bad news first",
+ "minutes": 15,
+ "version": 5,
+ "verified": "2026-12-31",
+ "expires": "2027-12-31",
+ "hook": "A client asks, \"So you can definitely cut it in half?\" You say, \"Definitely.\" That one word just did two things. The skeptic now knows you're like the ones before you, and if you're selling debt relief, you've stepped into territory the law prohibits.",
+ "outcome": "Lay out the downsides of a financial product in the first 60 seconds, covering what the law requires, in a way that makes a skeptic stay and keep listening.",
+ "idea": [
+  "Skeptics aren't stubborn. They have experience. Three advertising experiments found that a message that **admits the downsides** raised people's intention to buy, but **only among people who tend to be skeptical**. Less skeptical people responded about the same either way. Lead with the downsides and you win the hard ones without losing the easy ones.",
+  "Four things to say before they can ask: **what it costs, how long it takes, how it could make things worse, and how to get out**. The fourth is the one people rarely mention, and it carries the most weight. Someone who's been scammed fears being trapped more than being overcharged.",
+  "The federal Telemarketing Sales Rule, as it applies to debt relief sold by phone, practically forces you to do this. **No fee** until at least one debt has been settled, the client has agreed to the settlement, and the client has made at least one payment under it. You have to disclose up front the cost, the time, the damage to credit and the risk of being sued.",
+  "California adds more. You must provide the disclosures and the unsigned contract **at least three calendar days before the client signs**, and if you negotiate in Vietnamese, there **must be a Vietnamese version**. Don't hide those three days. A scammer never gives anyone three days."
+ ],
+ "visual": {
+  "type": "compare",
+  "title": "What a skeptic hears",
+  "left": {
+   "head": "What makes them run",
+   "items": [
+    "\"Trust me\"",
+    "\"Guaranteed to cut it 50%\"",
+    "Risks come up only if they ask"
+   ]
+  },
+  "right": {
+   "head": "What makes them stay",
+   "items": [
+    "\"Don't trust me, check me\"",
+    "\"Nobody can promise a number\"",
+    "Risks first, in plain words"
+   ]
+  },
+  "note": "The right side sells better to the hard ones, and it's also the side that follows the law."
+ },
+ "example": {
+  "title": "The first sixty seconds with Ms. Mai",
+  "body": [
+   "Say Ms. Mai, who's in her sixties, once paid a company $2,000 and it vanished. Don't tell her how good your company is. Hand her the scalpel and let her open you up."
+  ],
+  "script": [
+   {
+    "who": "Ms. Mai",
+    "say": "You people take the money first and then disappear, right?"
+   },
+   {
+    "who": "You",
+    "say": "The law bans charging a fee before a debt is settled. If anyone asks for money first, us or anybody else, hang up on them."
+   },
+   {
+    "who": "Ms. Mai",
+    "say": "So is it guaranteed to go down?"
+   },
+   {
+    "who": "You",
+    "say": "No, nobody can guarantee that. Your credit score will drop, and creditors can still call you and can sue you. This fits some people, and others are better off filing for bankruptcy. Would you like to go through it and see which group you're in?"
+   }
+  ]
+ },
+ "steps": [
+  "Ask what happened to them before. Hear all of it, and don't defend your industry.",
+  "Say the four bad things first: money, time, risk, how to get out.",
+  "Give them ways to check on you that don't go through you: read the law, look up the license, show the contract to family.",
+  "Say clearly who should NOT buy. If that's them, tell them so.",
+  "Set a date for when they've finished reading the contract, not a date to \"close.\""
+ ],
+ "twist": [
+  {
+   "when": "Someone too trusting who'll sign anything",
+   "do": "That's a danger in the other direction. Have them tell you the downsides in their own words. People who sign without understanding are the ones who cancel and file complaints."
+  },
+  {
+   "when": "A family member at the table objects",
+   "do": "Turn and invite them in: \"Go ahead, ask me the hard questions for her.\" Once an objector is being asked, they don't have to raise their voice."
+  },
+  {
+   "when": "Meeting in person instead of by phone",
+   "do": "The TSR's phone rules may not apply in the same way, but California's debt settlement law doesn't distinguish between a call and a meeting. Ask your company's compliance department."
+  }
+ ],
+ "line": "Don't promise results, don't charge an advance fee, don't hide the risks. Cross that line and you lose your license, get sued, and a client loses real money. This lesson is general information. It doesn't replace an attorney or your compliance department.",
+ "evidence": {
+  "strength": "strong",
+  "finding": "Hernandez et al. (2022), three experiments: two-sided messages raised intention to buy by raising credibility, but only among people skeptical of advertising. The TSR (16 CFR 310.3, 310.4) and Civil Code 1788.302 set out when a fee may be collected, what must be disclosed first, the right to withdraw at any time, and California's three-day rule.",
+  "limits": "The \"strong\" rating covers the law currently in force. The psychology rests on three advertising experiments that measured intention to buy, not on calls selling financial services. The laws have exceptions and can change, so check them again before you write an official script.",
+  "sources": [
+   {
+    "title": "Hernandez et al.: When transparency pays off",
+    "url": "https://doi.org/10.1111/ijcs.12841",
+    "year": 2022
+   },
+   {
+    "title": "FTC: Debt Relief Services & the TSR, A Guide for Business",
+    "url": "https://www.ftc.gov/business-guidance/resources/debt-relief-services-telemarketing-sales-rule-guide-business",
+    "year": 2026
+   },
+   {
+    "title": "16 CFR 310.4 (Cornell LII)",
+    "url": "https://www.law.cornell.edu/cfr/text/16/310.4",
+    "year": 2024
+   },
+   {
+    "title": "16 CFR 310.3 (Cornell LII)",
+    "url": "https://www.law.cornell.edu/cfr/text/16/310.3",
+    "year": 2024
+   },
+   {
+    "title": "California Civil Code 1788.302",
+    "url": "https://california.public.law/codes/ca_civ_code_section_1788.302",
+    "year": 2022
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "id": "e1",
+   "type": "sort",
+   "title": "Which lines are you allowed to say?",
+   "hint": "Ask: does this line promise a result, charge up front, or hide a risk?",
+   "q": "You sell debt settlement by phone to clients in California.",
+   "buckets": [
+    "Okay to say",
+    "Not allowed"
+   ],
+   "items": [
+    {
+     "t": "\"Every one of our clients gets their debt cut in half.\"",
+     "b": 1,
+     "why": "It promises both the size of the reduction and the success rate."
+    },
+    {
+     "t": "\"You can stop at any time, with no penalty.\"",
+     "b": 0,
+     "why": "Correct under both federal and California law."
+    },
+    {
+     "t": "\"There's a $299 file-opening fee up front, and we credit it back later.\"",
+     "b": 1,
+     "why": "A new name doesn't change what it is. Until a debt has been settled, you can't ask for a fee or accept one."
+    },
+    {
+     "t": "\"Stopping your payments won't affect your credit at all.\"",
+     "b": 1,
+     "why": "Misstating the effect on credit is one of the things the TSR prohibits by name."
+    },
+    {
+     "t": "\"I'm sending the contract today. The earliest you can sign it is three days from now.\"",
+     "b": 0,
+     "why": "That matches California's three calendar days."
+    },
+    {
+     "t": "\"This is Khoa with Anh Duong. This is a sales call about our debt relief service.\"",
+     "b": 0,
+     "why": "The TSR requires you to say who the seller is and that this is a sales call."
+    }
+   ]
+  },
+  {
+   "id": "e3",
+   "type": "calc",
+   "title": "What does \"save 55%\" really come to?",
+   "hint": "Add what goes to creditors and what goes to the service, then compare that to the debt at the start.",
+   "q": "Say a client enrolls $30,000 of debt. Every debt gets settled at 45% of the original balance. The fee is 22% of the enrolled debt. The ad says \"save 55%.\"",
+   "data": [
+    [
+     "Debt at enrollment",
+     "$30,000"
+    ],
+    [
+     "Settlement rate",
+     "45%"
+    ],
+    [
+     "Fee",
+     "22% of enrolled debt"
+    ],
+    [
+     "The ad",
+     "\"Save 55%\""
+    ]
+   ],
+   "fields": [
+    {
+     "label": "Paid to creditors",
+     "unit": "$",
+     "answer": 13500,
+     "tol": 1
+    },
+    {
+     "label": "Service fee",
+     "unit": "$",
+     "answer": 6600,
+     "tol": 1
+    },
+    {
+     "label": "What the client really saves",
+     "unit": "%",
+     "answer": 33,
+     "tol": 0.2
+    }
+   ],
+   "solution": [
+    "30,000 × 45% = $13,500.",
+    "30,000 × 22% = $6,600.",
+    "Total paid: 13,500 + 6,600 = $20,100. Saved: 30,000 − 20,100 = $9,900.",
+    "9,900 / 30,000 = 33%."
+   ],
+   "meaning": "Under FTC guidance, a savings figure has to account for fees, and a claim about overall results has to count the people who dropped out and the debts that never settled. So even 33% is the best case. The forgiven debt may also count as taxable income. Say 33% before clients work it out for themselves."
+  },
+  {
+   "id": "e4",
+   "type": "dialogue",
+   "title": "Ms. Mai wants to catch you out",
+   "hint": "Each time she tests you, hand her another way to check on you.",
+   "scene": "Ms. Mai is calling back after reading your flyer. She once lost $2,000 to a \"debt relief\" company. Your goal: she reads the contract for herself and sets a day to talk again.",
+   "them": "Ms. Mai, 61, Garden Grove",
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": "The last one was a sweet talker like you, too. Then he took two thousand dollars from me.",
+     "options": [
+      {
+       "t": "Two thousand dollars... Looking back, what was the first warning sign?",
+       "pts": 3,
+       "react": "You asked so she'd bring out her own yardstick. In a minute you'll invite her to use it on you.",
+       "next": "n2a"
+      },
+      {
+       "t": "We have a real office, and we've been in business ten years. Would you like to come by and see it for yourself?",
+       "pts": 1,
+       "react": "The last one probably said he had an office, too. You're asking for trust with the same kind of proof that fooled her.",
+       "next": "n2b"
+      },
+      {
+       "t": "I'm so sorry to hear that. Let's put the $2,000 behind us. Can I tell you about our new program?",
+       "pts": 0,
+       "react": "She just showed you a wound and you told her to get over it. That wound is the conversation.",
+       "next": "n2b"
+      }
+     ]
+    },
+    "n2a": {
+     "say": "He had me pay up front. Then I called and called, and nobody picked up.",
+     "options": [
+      {
+       "t": "We're different, so you can relax. Here's my direct number. Call any time and I'll pick up. Go ahead, try it right now.",
+       "pts": 0,
+       "react": "\"You can relax\" is what skeptics hear most often right before they lose their money.",
+       "next": "n3"
+      },
+      {
+       "t": "Then watch me on those two things. The law bans a fee before any debt is settled. If we ask for money first, hang up.",
+       "pts": 3,
+       "react": "You used her yardstick, put the law behind it, and gave her the right to walk away.",
+       "next": "n3"
+      },
+      {
+       "t": "That was a scam, Ms. Mai. The government's cracking down hard now, and they shut those places down. Did you ever report them?",
+       "pts": 1,
+       "react": "The right direction, but vague. She needs to know what the crackdown covers so she can check for herself.",
+       "next": "n3"
+      }
+     ]
+    },
+    "n2b": {
+     "say": "See, that's exactly what he said. Fine, send me whatever paperwork you want.",
+     "options": [
+      {
+       "t": "I'll send it right now. What's your email? Everything's in there, so just open it whenever you have some free time.",
+       "pts": 1,
+       "react": "The paperwork will get sent. Nothing about it makes her open it.",
+       "next": "n3"
+      },
+      {
+       "t": "Please don't think that. I do this work to help our own community. We wouldn't cheat our own people, would we?",
+       "pts": 0,
+       "react": "You're using a shared background as a guarantee. The last one was probably from the community, too.",
+       "next": "n3"
+      },
+      {
+       "t": "I'll send it now. Check two things for me: when we charge, and how you cancel. If either one's missing, throw it out.",
+       "pts": 3,
+       "react": "You went from asking for trust to giving her an inspection to do. Now she has a reason to open it.",
+       "next": "n3"
+      }
+     ]
+    },
+    "n3": {
+     "say": "All right, tell me the truth. Is there any harm in doing this?",
+     "options": [
+      {
+       "t": "There are risks, sure. They're all spelled out in the contract. Can I send it over so you can read that part first?",
+       "pts": 1,
+       "react": "You passed it off to the paperwork. A skeptic hears, \"There's something in there.\"",
+       "next": "n4"
+      },
+      {
+       "t": "Only a little, and the good outweighs the bad. The first few months are inconvenient, then it gets easier. What worries you?",
+       "pts": 0,
+       "react": "\"Only a little\" may be a misrepresentation. Getting sued isn't a little.",
+       "next": "n4"
+      },
+      {
+       "t": "Yes. Your credit score drops, creditors can sue, and forgiven debt may be taxed. Sometimes bankruptcy is the better fit.",
+       "pts": 3,
+       "react": "Direct, complete, in plain words. This is where she starts to hear that you're not like the last one.",
+       "next": "n4"
+      }
+     ]
+    },
+    "n4": {
+     "say": "Hmm. At least you're willing to say it. So what now?",
+     "options": [
+      {
+       "t": "I'll send the contract in Vietnamese. By law you get at least three days. Read it with your daughter, and I'll call Monday at 10 with answers.",
+       "pts": 3,
+       "react": "A Vietnamese version, three days, family, a specific day and time. Each one is something a scammer wouldn't dare give.",
+       "next": "end"
+      },
+      {
+       "t": "Now we can get your file started. It only takes about 15 minutes. Can you read me your Social Security number?",
+       "pts": 0,
+       "react": "You had just earned a little trust, and you spent all of it in one sentence.",
+       "next": "end"
+      },
+      {
+       "t": "Take your time and think it over, a week or a month, whatever you need. I'm not going to rush you. When you feel ready, you can just give me a call.",
+       "pts": 1,
+       "react": "Not pushing is good, but you let it drift. She won't call.",
+       "next": "end"
+      }
+     ]
+    }
+   },
+   "debrief": "You didn't ask Ms. Mai to trust you. You handed her four scalpels: the law on fees, the list of risks, the Vietnamese version, and three days."
+  },
+  {
+   "id": "e5",
+   "type": "write",
+   "title": "Sixty seconds of bad news",
+   "hint": "Four points: money, time, risk, how to get out. Then say who shouldn't buy.",
+   "q": "Pick a product you sell now or used to sell. Write a 60-second opening that leads with the downsides, in the words you'd really use with an older client. Read it aloud and listen for the places where your voice dodges.",
+   "voice": true,
+   "minWords": 70,
+   "rubric": [
+    {
+     "c": "Includes both cost and time, as a number or a specific range",
+     "pts": 3
+    },
+    {
+     "c": "States at least two real risks, with no \"only a little\" or \"don't worry\"",
+     "pts": 3
+    },
+    {
+     "c": "Says clearly how to get out and who shouldn't buy",
+     "pts": 2
+    },
+    {
+     "c": "Gives the client one way to check that doesn't go through you",
+     "pts": 2
+    }
+   ],
+   "model": "Before I get to the good part, let me give you the bad part. This insurance is $140 a month, and it only does what it's meant to do if you pay in for at least 20 years. If you stop in the first few years, you get very little back, sometimes nothing. If you don't have three months of emergency savings yet, hold off on buying. If you want to stop, call the insurance company directly. You don't have to go through me. You can look up my license number on the state's website, and I'll read it to you right now."
+  }
+ ],
+ "cards": [
+  {
+   "id": "c1",
+   "q": "A client asks, \"Are you sure you can get it reduced?\" How do you answer honestly and still keep the client?",
+   "a": "\"Nobody can guarantee that. Let me tell you when it doesn't work, and you can see which group you're in.\""
+  },
+  {
+   "id": "c2",
+   "q": "When can a debt relief company that sells by phone collect its fee?",
+   "a": "Once at least one debt has been settled, the client has agreed to the settlement, and the client has made at least one payment under it."
+  },
+  {
+   "id": "c3",
+   "q": "How does California's three-day rule for debt settlement work, and how do you use it to sell?",
+   "a": "The client gets the disclosures and the unsigned contract at least three calendar days before signing. Show it off: a scammer won't give anyone three days."
+  },
+  {
+   "id": "c4",
+   "q": "Who responds best when you lead with the downsides?",
+   "a": "People who tend to be skeptical. In the experiments, less skeptical people reacted the same to both versions, so you don't lose them."
+  }
+ ],
+ "mission": {
+  "do": "In one sales or persuasion conversation today, bring up the biggest weakness of your offer before the other person asks.",
+  "report": "How did they react in the next 10 seconds? Did they ask more or pull back?"
+ },
+ "changelog": [
+  {
+   "v": 1,
+   "date": "2026-12-31",
+   "note": "First version."
+  },
+  {
+   "date": "2026-12-31",
+   "note": "Removed a duplicate exercise; added the requirement to state the seller and the purpose of the call."
+  },
+  {
+   "v": 3,
+   "date": "2026-12-31",
+   "note": "Rewrote the wrong answers to be as long and as plausible as the best one, so length gives nothing away."
+  },
+  {
+   "v": 4,
+   "date": "2026-12-31",
+   "note": "Added weak questions among the wrong answers, so a question mark gives nothing away."
+  },
+  {
+   "v": 5,
+   "date": "2026-12-31",
+   "note": "Weak answers now sound like someone decent at the job, so form gives nothing away."
+  }
+ ]
+}

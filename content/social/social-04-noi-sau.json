@@ -5,7 +5,7 @@
   "module": "Đi sâu, rời đẹp",
   "title": "Sâu thêm một nấc, đừng nhảy ba nấc",
   "minutes": 14,
-  "version": 5,
+  "version": 6,
   "verified": "2026-12-31",
   "hook": "Hai người chưa từng gặp nhau được đưa một câu hỏi: 'Kể về một lần bạn khóc trước mặt người khác.' Trước khi nói, họ đoán sẽ ngượng lắm. Nói xong, họ báo bớt ngượng hơn hẳn mức đã đoán, và thấy gần người kia hơn cả khi tán chuyện TV.",
   "outcome": "Sau bài này bạn làm được: đưa một cuộc nói chuyện từ sự việc tới chuyện thật bằng đúng một nấc mỗi lần, và biết dừng ở nấc nào.",
@@ -47,7 +47,7 @@
     "script": [
       {
         "who": "Bạn",
-        "say": "Nói thật là tôi không biết bơi. Đưa cháu đi học mà tôi đứng cách hồ ba thước."
+        "say": "Nói thật là tôi không biết bơi. Đưa con đi học mà tôi đứng cách hồ ba thước."
       },
       {
         "who": "Anh Hoà",
@@ -337,6 +337,11 @@
       "v": 5,
       "date": "2026-12-31",
       "note": "Câu dở viết như lời người khéo, để không đoán được theo hình thức."
+    },
+    {
+      "v": 6,
+      "date": "2026-12-31",
+      "note": "Thống nhất tên gọi theo bảng thuật ngữ."
     }
   ]
 }

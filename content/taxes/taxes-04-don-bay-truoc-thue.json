@@ -5,10 +5,10 @@
  "module": "Đòn bẩy hợp pháp",
  "title": "401(k), HSA, Roth: đồng nào né được lớp nào",
  "minutes": 18,
- "version": 1,
+ "version": 2,
  "verified": "2026-12-31",
  "expires": "2027-12-31",
- "hook": "Ai cũng nói HSA là tài khoản tốt nhất nước Mỹ. Ở California thì chưa chắc: bang này coi như HSA không tồn tại và đánh thuế cả tiền lãi bên trong mỗi năm. Vậy mà người hiểu luật vẫn góp. Lý do nằm ở lớp thuế thứ tư, lớp mà 401(k) không đụng tới được.",
+ "hook": "Ai cũng nói HSA là tài khoản tốt nhất nước Mỹ. Ở California thì chưa chắc: bang này coi như HSA không tồn tại và đánh thuế cả tiền lãi bên trong mỗi năm. Vậy mà người hiểu luật vẫn góp. Lý do nằm ở một lớp thuế mà 401(k) không đụng tới được.",
  "outcome": "Với một khoản tiền để dành, bạn tính được nó né những lớp thuế nào và xếp được thứ tự góp cho riêng mình.",
  "idea": [
   "Mỗi tài khoản là một **vé né lớp**. Traditional 401(k) né thuế thu nhập liên bang và California, nhưng vẫn chịu FICA. HSA trừ qua lương né liên bang và FICA, nhưng California vẫn đánh. Đừng hỏi cái nào tốt nhất, hỏi cái nào né được lớp dày nhất **của bạn**.",
@@ -327,7 +327,7 @@
    "type": "write",
    "title": "Email HR đòi quyền lợi của mình",
    "hint": "Hỏi câu trả lời được bằng có/không hoặc một con số.",
-   "q": "Viết email tiếng Anh, 5 câu trở lại, hỏi HR: công thức match, có Roth 401(k) không, góp HSA qua payroll được không, và 401(k) plan có nhận rollover từ traditional IRA không.",
+   "q": "Viết email tiếng Anh, 5 tới 7 câu, hỏi HR: công thức match, có Roth 401(k) không, góp HSA qua payroll được không, và 401(k) plan có nhận rollover từ traditional IRA không.",
    "minWords": 40,
    "rubric": [
     {
@@ -381,6 +381,11 @@
    "v": 1,
    "date": "2026-12-31",
    "note": "Bản đầu"
+  },
+  {
+   "v": 2,
+   "date": "2026-12-31",
+   "note": "Sửa cách gọi lớp thuế cho khớp bài 1, và độ dài email cho khớp bài mẫu."
   }
  ]
 }

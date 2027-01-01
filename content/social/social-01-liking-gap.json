@@ -5,7 +5,7 @@
   "module": "Mở cửa",
   "title": "Họ thích bạn hơn bạn tưởng",
   "minutes": 13,
-  "version": 5,
+  "version": 7,
   "verified": "2026-12-31",
   "hook": "Tiệc tan, bạn lái xe về và tua lại câu đùa bị hụt lúc 8 giờ 40. Ở làn bên cạnh, người vừa ngồi cùng bàn với bạn cũng đang lái xe về. Họ cũng đang tua lại một câu hụt. Của họ, không phải của bạn.",
   "outcome": "Sau bài này bạn làm được: sau mỗi cuộc gặp, tách được dữ kiện khỏi cuốn phim tự quay trong đầu, rồi gửi một tin nhắn trong 24 giờ dựa trên dữ kiện.",
@@ -82,7 +82,7 @@
     },
     {
       "when": "Bạn đang thấy người đó hấp dẫn",
-      "do": "Lúc này sai số có thể lật chiều. Nghiên cứu về hẹn hò tốc hành thấy ta hay phóng sự quan tâm của mình lên người kia, và nam giới có xu hướng đọc thừa tín hiệu. Thích nói chuyện với bạn chưa phải là thích bạn. Muốn biết thì rủ rõ ràng, rồi nhận câu trả lời cho nhẹ nhàng."
+      "do": "Lúc này sai số có thể lật chiều. Nghiên cứu về hẹn hò tốc độ thấy ta hay phóng sự quan tâm của mình lên người kia, và nam giới có xu hướng đọc thừa tín hiệu. Thích nói chuyện với bạn chưa phải là thích bạn. Muốn biết thì rủ rõ ràng, rồi nhận câu trả lời cho nhẹ nhàng."
     },
     {
       "when": "Người kia cấp cao, bận rộn",
@@ -170,7 +170,7 @@
       "type": "choice",
       "title": "Sáng hôm sau, 9 giờ",
       "hint": "Tin nhắn tốt làm người kia dễ trả lời, và không bắt họ phải trấn an bạn.",
-      "passage": "Tối qua bạn gặp Marcus ở một buổi networking. Anh ấy kể đang tập cho half marathon đầu tiên ở Long Beach, cười nhiều, xin LinkedIn của bạn. Bạn thì nhớ nhất đoạn mình phát âm sai tên công ty anh ấy.",
+      "passage": "Tối qua bạn gặp Marcus ở một buổi networking. Anh ấy kể đang tập cho half marathon đầu tiên ở Long Beach, thứ Bảy này chạy bài dài, khoe đường đua phẳng lì. Anh cười nhiều, xin LinkedIn của bạn. Bạn thì nhớ nhất đoạn mình phát âm sai tên công ty anh ấy.",
       "q": "Tin nào nên gửi?",
       "options": [
         {
@@ -274,10 +274,10 @@
           ]
         },
         "n3": {
-          "say": "Chết, 5 giờ rồi, mình phải đón cháu. Bữa nay vui ghê á.",
+          "say": "Chết, 5 giờ rồi, mình phải đón con. Bữa nay vui ghê á.",
           "options": [
             {
-              "t": "Vui thiệt. Thôi Vy đi đi kẻo cháu chờ, giờ này kẹt xe lắm. Khi nào rảnh mình làm ly cà phê nữa nha.",
+              "t": "Vui thiệt. Thôi Vy đi đi kẻo con chờ, giờ này kẹt xe lắm. Khi nào rảnh mình làm ly cà phê nữa nha.",
               "pts": 1,
               "react": "'Khi nào rảnh' thường là không bao giờ. Bạn có tín hiệu rõ ràng trong tay mà không dùng.",
               "next": "end"
@@ -374,6 +374,16 @@
       "v": 5,
       "date": "2026-12-31",
       "note": "Thêm phim ngắn: hai chiếc xe trên đường về, có chỗ dừng để đoán."
+    },
+    {
+      "v": 6,
+      "date": "2026-12-31",
+      "note": "Thống nhất tên gọi theo bảng thuật ngữ."
+    },
+    {
+      "v": 7,
+      "date": "2026-12-31",
+      "note": "Thêm hai chi tiết vào đề để tin nhắn đúng có chỗ dựa."
     }
   ]
 }

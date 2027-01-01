@@ -1,0 +1,487 @@
+{
+ "id": "taxes-05-schedule-c",
+ "subject": "taxes",
+ "order": 5,
+ "module": "Legal ways to pay less",
+ "title": "1099s and Schedule C: deductions that hold up in an audit",
+ "minutes": 20,
+ "version": 5,
+ "verified": "2026-12-31",
+ "expires": "2027-12-31",
+ "hook": "Take two people with 1099 income. Each drives 1,800 miles a year from home to the first client of the day. Why can one of them deduct every mile while the other deducts $0 because the IRS calls it commuting? The whole difference is a 100-square-foot corner of a room.",
+ "outcome": "Fill out a Schedule C from gross receipts to SE tax, and know in advance which piece of paper protects each deduction.",
+ "idea": [
+  "With 1099 income you're the employee and the boss at once, so you pay both halves of FICA. It's called **self-employment tax**: 15.3% of 92.35% of net profit, or about 14.13%. It starts once that 92.35% reaches $400, which is about $433 of net profit, even if you don't owe any income tax.",
+  "In return, every dollar of legitimate expense cuts **three layers at once**. In the 22% and 9.3% brackets, $100 of expenses lowers your tax by about $39. Not $100. Buying something you don't need for the \"write-off\" is spending $100 to save $39.",
+  "**The hidden value of a home office.** The deduction itself is small: the simplified method is $5 per square foot, up to 300, or $1,500. The valuable part is that it makes your home your **principal place of business**. From then on, the miles from home to a client aren't commuting. They're business miles.",
+  "People who lose deductions in an audit usually didn't make them up. They **wrote them down later**. The IRS accepts a log kept weekly as timely. A log written in one sitting in April looks exactly like a log written in one sitting in April."
+ ],
+ "visual": {
+  "type": "stack",
+  "title": "What $100 of legitimate expenses does (22% + 9.3% brackets, with QBI, 2026)",
+  "unit": "$",
+  "parts": [
+   {
+    "label": "Less SE tax",
+    "value": 14.13,
+    "tone": "a"
+   },
+   {
+    "label": "Less federal income tax",
+    "value": 16.36,
+    "tone": "b"
+   },
+   {
+    "label": "Less California tax",
+    "value": 8.64,
+    "tone": "c"
+   },
+   {
+    "label": "Still out of your pocket",
+    "value": 60.87,
+    "tone": "d"
+   }
+  ],
+  "note": "The federal part is only 16.36 because the expense also shrinks your QBI deduction and your deduction for half of SE tax."
+ },
+ "example": {
+  "title": "Quan's Schedule C, tax year 2026",
+  "body": [
+   "Quan has a W-2 job, a wife, and a young child, and he brings in $42,000 of 1099 income on the side. He drives 3,000 miles in the first half of the year and 2,500 in the second. In 2026 the IRS changed the rate partway through: 72.5¢ through June 30, 76¢ from July 1. His car expense is $2,175 + $1,900 = $4,075.",
+   "His 150-square-foot workspace: $750. Software: $600. Meals with clients: $480, of which only half, $240, is deductible. Net profit: **$36,335**. SE tax: $5,134.",
+   "What makes this file hold up: a mileage log filled in every Sunday night, a photo of a corner with nothing but a work desk in it, and the client's name written right on each restaurant receipt."
+  ]
+ },
+ "steps": [
+  "Open one bank account and one card used only for the business. It's the cheapest bookkeeping system there is.",
+  "If you own the car and want the standard mileage rate, you have to choose it the first year you use the car for business. In later years you can still switch to actual expenses.",
+  "Five minutes every Sunday: date, destination, purpose, miles. Write down the odometer on January 1 and December 31.",
+  "Pick an area you use only for work, on a regular basis. Measure it and take a dated photo.",
+  "Meal receipts: write down the client's name and what you discussed, and deduct 50%.",
+  "Set aside about 30% of every payment that comes in. That money already belongs to the IRS and FTB."
+ ],
+ "twist": [
+  {
+   "when": "You only have a W-2 and work from home",
+   "do": "There's no home office deduction on the federal return, even if your employer requires you to work from home. California still lets you itemize unreimbursed employee expenses, the part above 2% of federal AGI. Asking your employer to reimburse you is usually worth more."
+  },
+  {
+   "when": "A client pays you less than $2,000 and doesn't send a 1099-NEC",
+   "do": "The threshold for sending a 1099-NEC went up to $2,000 for payments made in 2026. That threshold is for the payer. You still have to report every dollar."
+  },
+  {
+   "when": "You've had losses several years in a row",
+   "do": "The IRS will ask whether this is a business or a hobby. Keep proof that you run it like someone who wants a profit: a separate account, books, changes you made when you were losing money."
+  }
+ ],
+ "line": "A real deduction without the paperwork costs you money. A deduction that isn't real but gets claimed anyway can bring a fraud penalty of 75% of the underpaid tax, and with a fraudulent return there's no time limit on the IRS.",
+ "evidence": {
+  "strength": "strong",
+  "finding": "IRS Topic 554 sets the $400 threshold and the 92.35% formula. Publication 463 allows a deduction for driving from a home office that qualifies as your principal place of business to another work location in the same line of work. With no office at all, the trip to your first client is commuting.",
+  "limits": "The 39% figure is an example for one specific income level, below the Social Security cap and with QBI. The editions of Publications 463 and 587 we read were for 2025.",
+  "sources": [
+   {
+    "title": "IRS Topic 554: Self-employment tax",
+    "url": "https://www.irs.gov/taxtopics/tc554",
+    "year": 2026
+   },
+   {
+    "title": "IRS: Standard mileage rates (72.5¢ and 76¢ for 2026)",
+    "url": "https://www.irs.gov/tax-professionals/standard-mileage-rates",
+    "year": 2026
+   },
+   {
+    "title": "IRS Publication 463: Travel, Gift, and Car Expenses",
+    "url": "https://www.irs.gov/pub/irs-pdf/p463.pdf",
+    "year": 2025
+   },
+   {
+    "title": "IRS Topic 509: Business use of home",
+    "url": "https://www.irs.gov/taxtopics/tc509",
+    "year": 2026
+   },
+   {
+    "title": "IRS Publication 587: Business Use of Your Home",
+    "url": "https://www.irs.gov/pub/irs-pdf/p587.pdf",
+    "year": 2025
+   },
+   {
+    "title": "IRS: Am I required to file a Form 1099",
+    "url": "https://www.irs.gov/businesses/small-businesses-self-employed/am-i-required-to-file-a-form-1099-or-other-information-return",
+    "year": 2026
+   },
+   {
+    "title": "FTB: Deductions (employee expenses in CA)",
+    "url": "https://www.ftb.ca.gov/file/personal/deductions/index.html",
+    "year": 2026
+   },
+   {
+    "title": "IRS Publication 17: penalties",
+    "url": "https://www.irs.gov/pub/irs-pdf/p17.pdf",
+    "year": 2025
+   },
+   {
+    "title": "IRS Topic 305: Recordkeeping",
+    "url": "https://www.irs.gov/taxtopics/tc305",
+    "year": 2026
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "id": "e1",
+   "type": "calc",
+   "title": "Fill out Quan's Schedule C",
+   "hint": "Split the miles between the two rates, and count only half the meals.",
+   "q": "Tax year 2026. Work out each line.",
+   "data": [
+    [
+     "Gross receipts (line 1)",
+     "$42,000"
+    ],
+    [
+     "Miles January 1–June 30, at 72.5¢",
+     "3,000"
+    ],
+    [
+     "Miles July 1–December 31, at 76¢",
+     "2,500"
+    ],
+    [
+     "Home office, $5/sq ft",
+     "150 sq ft"
+    ],
+    [
+     "Software",
+     "$600"
+    ],
+    [
+     "Meals with clients (before the 50% cut)",
+     "$480"
+    ],
+    [
+     "SE tax",
+     "net profit × 92.35% × 15.3%"
+    ]
+   ],
+   "fields": [
+    {
+     "label": "Line 9: Car expenses",
+     "unit": "$",
+     "answer": 4075,
+     "tol": 1
+    },
+    {
+     "label": "Line 24b: Deductible meals",
+     "unit": "$",
+     "answer": 240,
+     "tol": 1
+    },
+    {
+     "label": "Line 30: Home office",
+     "unit": "$",
+     "answer": 750,
+     "tol": 1
+    },
+    {
+     "label": "Line 31: Net profit",
+     "unit": "$",
+     "answer": 36335,
+     "tol": 2
+    },
+    {
+     "label": "Schedule SE: SE tax",
+     "unit": "$",
+     "answer": 5134,
+     "tol": 3
+    },
+    {
+     "label": "Deduction for half of SE tax",
+     "unit": "$",
+     "answer": 2567,
+     "tol": 2
+    }
+   ],
+   "solution": [
+    "3,000 × 0.725 = 2,175. 2,500 × 0.76 = 1,900. Total $4,075.",
+    "480 × 50% = $240.",
+    "150 × 5 = $750.",
+    "42,000 − 4,075 − 240 − 750 − 600 = $36,335.",
+    "36,335 × 0.9235 ≈ 33,555. × 0.153 ≈ $5,134.",
+    "Half is $2,567, deducted on Schedule 1, before AGI."
+   ],
+   "meaning": "That $5,134 isn't even the income tax yet. It's why a first year of 1099 work so often ends with a surprise bill in April."
+  },
+  {
+   "id": "e2",
+   "type": "sort",
+   "title": "All of it, part of it, or none",
+   "hint": "Ask: is this a cost of the business or a cost of living?",
+   "q": "You're a broker with 1099 income, a qualifying home office, and the standard mileage rate. Sort these 2026 expenses.",
+   "buckets": [
+    "Fully deductible",
+    "Partly deductible",
+    "Not deductible"
+   ],
+   "items": [
+    {
+     "t": "Gas, when you already use the standard mileage rate",
+     "b": 2,
+     "why": "The per-mile rate already includes gas, insurance, and repairs. Adding gas would be deducting it twice."
+    },
+    {
+     "t": "Lunch going over a file with a client",
+     "b": 1,
+     "why": "Business meals are 50% deductible."
+    },
+    {
+     "t": "Parking when you go to meet a client",
+     "b": 0,
+     "why": "Parking and tolls for business are deductible on top of the standard mileage rate."
+    },
+    {
+     "t": "An $80 year-end gift for one client",
+     "b": 1,
+     "why": "Business gifts are deductible up to $25 per person per year."
+    },
+    {
+     "t": "The phone bill for a phone you use for work and home",
+     "b": 1,
+     "why": "Only the business share. Keep a note of how you got the percentage."
+    },
+    {
+     "t": "A monthly subscription for customer management software",
+     "b": 0,
+     "why": "An ordinary and necessary expense in this line of work."
+    },
+    {
+     "t": "Your child's whole bedroom, because there's a work desk in the corner",
+     "b": 2,
+     "why": "It fails the exclusive-use rule. Only the area used solely for work counts."
+    }
+   ]
+  },
+  {
+   "id": "e3",
+   "type": "spot",
+   "title": "Four weak spots in a mileage log",
+   "hint": "Ask of each line: where to, what for, and when was it written down?",
+   "q": "These are notes sent to an auditor. This person has no home office and no other office either. Tap the 4 weak spots.",
+   "parts": [
+    {
+     "t": "Mileage log, 2026. Odometer January 1: 41,220. Odometer December 31: 52,870. "
+    },
+    {
+     "t": "I put this log back together from memory in April 2027. ",
+     "hit": true,
+     "why": "It's no longer a timely record. Evidence carries weight when it's written close to when things happened."
+    },
+    {
+     "t": "March 3: from client Lam to the attorney's office in Irvine to meet client Tran, signed documents, 18 miles. "
+    },
+    {
+     "t": "March 4: out on business, 60 miles. ",
+     "hit": true,
+     "why": "No destination and no purpose, so it proves nothing."
+    },
+    {
+     "t": "March 5: from the attorney's office to the bank to drop off client Tran's file, 7 miles. "
+    },
+    {
+     "t": "March 6: from home to the first client of the day, 22 miles. ",
+     "hit": true,
+     "why": "Without a home office, this trip is commuting and can't be deducted."
+    },
+    {
+     "t": "All the remaining months: exactly 500 miles each. ",
+     "hit": true,
+     "why": "Round, identical numbers are a sign of estimating."
+    },
+    {
+     "t": "Attached: my Google Calendar appointments for the whole year."
+    }
+   ],
+   "why": "A weak log can still save part of the deduction: a calendar and emails help you rebuild it. But call it what it is, a reconstruction. Don't hand it over as the original log."
+  },
+  {
+   "id": "e4",
+   "type": "dialogue",
+   "title": "The auditor says, \"Show me\"",
+   "hint": "Answer exactly what was asked, with paper.",
+   "scene": "An audit at an IRS office for your 2026 Schedule C. You claimed $4,075 in car expenses and $750 for a home office. Your mileage log is missing August.",
+   "them": "Ms. Reyes, IRS examiner",
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": "I'd like to start with the car expenses on line 9. How did you arrive at $4,075?",
+     "options": [
+      {
+       "t": "I drive for work almost every day, to clients, suppliers, the bank. If anything, I claimed too little.",
+       "pts": 0,
+       "react": "There's no number in it, and it hints that you estimated.",
+       "next": "n2b"
+      },
+      {
+       "t": "Standard mileage: 3,000 miles at 72.5 cents through June, 2,500 at 76 cents after. Here is the log with both odometer readings.",
+       "pts": 3,
+       "react": "The math, both correct 2026 rates, and the paper. She can check it on the spot.",
+       "next": "n2a"
+      },
+      {
+       "t": "My preparer worked it out. I gave her my miles, and she applied the 2026 rates. I can ask her for the breakdown and call you tomorrow.",
+       "pts": 1,
+       "react": "It may be true, but the signature on the return is yours. Her question is still open.",
+       "next": "n2b"
+      }
+     ]
+    },
+    "n2a": {
+     "say": "The log looks good, but I don't see any entries for August.",
+     "options": [
+      {
+       "t": "I missed August. I can rebuild it from my calendar and client emails, and label it as a reconstruction. Would that work?",
+       "pts": 3,
+       "react": "You admit the gap, offer a way to fill it, and call it what it is. The other eleven months keep their credibility.",
+       "next": "n3"
+      },
+      {
+       "t": "August looks just like July: same clients, same routes. Could you use the July total for both months?",
+       "pts": 1,
+       "react": "An estimate with nothing behind it. You could lose the whole month.",
+       "next": "n3"
+      },
+      {
+       "t": "That's odd. I logged every trip that month, 31 days with no gaps, so the app must have deleted it.",
+       "pts": 0,
+       "react": "If that isn't true, this is where your file goes from missing paperwork to missing honesty.",
+       "next": "n3"
+      }
+     ]
+    },
+    "n2b": {
+     "say": "I'll need something in writing. Do you have a mileage log or any records from the time?",
+     "options": [
+      {
+       "t": "Yes. A weekly log, plus calendar entries that match. August is missing, and I'll reconstruct it from emails.",
+       "pts": 3,
+       "react": "Back on track: paper first, and the gap comes out before she has to ask.",
+       "next": "n3"
+      },
+      {
+       "t": "Could we settle on half? That's about $2,000, and I know I drove at least that much for work.",
+       "pts": 0,
+       "react": "You just haggled as if the number were made up.",
+       "next": "n3"
+      },
+      {
+       "t": "I should have something at home, receipts or maybe a calendar. I'll go through my files and get back to you.",
+       "pts": 1,
+       "react": "Not wrong, but naming a specific day would be more professional.",
+       "next": "n3"
+      }
+     ]
+    },
+    "n3": {
+     "say": "Now the home office. Is that space used for anything else?",
+     "options": [
+      {
+       "t": "It's 150 square feet, mostly for work. The kids do homework there maybe twice a week, but I'm in there every day.",
+       "pts": 0,
+       "react": "\"Mostly\" breaks the exclusive-use requirement. If that's the truth, this deduction shouldn't have been claimed in the first place.",
+       "next": "end"
+      },
+      {
+       "t": "The part I claimed is used only for work, and nothing else is kept there. Here are the measurements and a dated photo.",
+       "pts": 3,
+       "react": "You answered exactly what the rule asks: a separate area, with proof.",
+       "next": "end"
+      },
+      {
+       "t": "No, it's just my office.",
+       "pts": 2,
+       "react": "Short and correct. Add the measurements and a photo and the question is closed.",
+       "next": "end"
+      }
+     ]
+    }
+   },
+   "debrief": "An auditor isn't grading whether you seem trustworthy. She's checking whether the paperwork is complete. Numbers first, paper next, and bring up gaps early and call them what they are. Only use these sample lines when they're true for you."
+  },
+  {
+   "id": "e5",
+   "type": "choice",
+   "title": "Buy a laptop at year-end for the \"write-off\"?",
+   "hint": "Figure how much money really leaves your pocket after tax.",
+   "q": "It's December 28. You have solid 1099 income and a combined marginal rate of about 39%. Friends tell you to buy a $2,000 laptop \"because it's deductible.\" Your old laptop still works fine. What's the right way to think about it?",
+   "options": [
+    {
+     "t": "Buy it, because that money would go to the IRS either way",
+     "ok": false,
+     "why": "Only about $780 of it is tax money. The other $1,220 is yours."
+    },
+    {
+     "t": "Buy it, as long as you put it on the business card",
+     "ok": false,
+     "why": "It makes no difference which card pays. The question is whether you need it."
+    },
+    {
+     "t": "Don't buy anything big at year-end, because a large deduction invites an audit",
+     "ok": false,
+     "why": "Buying something you really need in December is perfectly normal."
+    },
+    {
+     "t": "Buy it only if you'd need one in the next few months anyway",
+     "ok": true,
+     "why": "If you'll need it soon, buying by December 31 moves the deduction up a year. If you don't need it, you've just lost about $1,220 of real money."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "c1",
+   "q": "Why can a small home office be worth more than $1,500?",
+   "a": "It makes your home your principal place of business, so miles from home to a client are deductible instead of being commuting."
+  },
+  {
+   "id": "c2",
+   "q": "What is SE tax figured on, and where does it start?",
+   "a": "15.3% of 92.35% of net profit, once that 92.35% reaches $400. Half of it is deducted before AGI."
+  },
+  {
+   "id": "c3",
+   "q": "At a combined rate of 39%, what does $1,000 of business expenses really cost you?",
+   "a": "About $610. A deduction lowers your taxable income. It doesn't refund the purchase."
+  }
+ ],
+ "mission": {
+  "do": "Tonight, take a photo of your odometer and save it with the date. The start of the year is the best time to begin a mileage log.",
+  "report": "What does the odometer say, and which day of the week will you fill in the log?"
+ },
+ "changelog": [
+  {
+   "v": 1,
+   "date": "2026-12-31",
+   "note": "First version."
+  },
+  {
+   "date": "2026-12-31",
+   "note": "Rewrote the opening."
+  },
+  {
+   "v": 3,
+   "date": "2026-12-31",
+   "note": "Rewrote the wrong answers to be as long and as reasonable as the best one, so length doesn't give it away."
+  },
+  {
+   "v": 4,
+   "date": "2026-12-31",
+   "note": "Made the weaker lines sound like someone who knows the subject fairly well, so the form of the sentence doesn't give it away."
+  },
+  {
+   "v": 5,
+   "date": "2026-12-31",
+   "note": "Stated the $400 self-employment tax threshold precisely: it applies to 92.35% of net profit, per IRS Topic 554."
+  }
+ ]
+}

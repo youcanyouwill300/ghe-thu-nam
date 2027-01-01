@@ -5,6 +5,7 @@ import * as may from './dongbo.js';
 import * as store from './store.js';
 import * as kingdom from './kingdom.js';
 import * as city from './cityui.js';
+import { ngu } from './ui.js';
 
 const LOI = { sai_mk: 'Tên đăng nhập hoặc mật khẩu chưa đúng.', da_co: 'Tên đăng nhập này đã có người dùng. Chọn tên khác.', sai_dang: 'Xem lại tên đăng nhập và tên hiển thị.', cho_chut: 'Sai quá nhiều lần. Chờ 15 phút rồi thử lại, hoặc nhờ quản trị viên đặt lại mật khẩu.', qua_tai: 'Kho đang bận hoặc hôm nay đã đủ người mới. Thử lại sau ít phút.', het_phien: 'Phiên đăng nhập đã hết. Đăng nhập lại giúp mình.', chan_luu: 'Trình duyệt này đang chặn việc lưu. Mở ở cửa sổ thường, không phải ẩn danh.', khong_duoc: 'Bạn không có quyền làm việc này.' };
 export const loi = e => { if (!e?.code) console.error(e); return LOI[e?.code] || 'Chưa nối được với kho. Kiểm tra mạng rồi thử lại.'; };
@@ -21,7 +22,7 @@ function mau(INDEX, n = 26) {
 export function cua(app, INDEX) {
   const co = store.coSan(), het = store.state.hetPhien; let moi = false;
   const ve = () => {
-    app.innerHTML = `<section class="vao"><div class="vao-c" data-city="vao" data-xa="104" aria-hidden="true"></div><div class="vao-l"><p class="vao-t">Ghế Thứ Năm</p><h1>Mỗi ngày mười lăm phút, một thành phố lớn dần</h1><p>Đàm phán, digital marketing, thuế Mỹ và California, giao tiếp. Học xong một bài thì dựng được một công trình.</p></div>
+    app.innerHTML = `<section class="vao"><div class="vao-c" data-city="vao" data-xa="104" aria-hidden="true"></div><div class="vao-l"><p class="vao-t">Ghế Thứ Năm${ngu()}</p><h1>Mỗi ngày mười lăm phút, một thành phố lớn dần</h1><p>Đàm phán, digital marketing, thuế Mỹ và California, giao tiếp. Học xong một bài thì dựng được một công trình.</p></div>
     <form class="vao-f" novalidate><h2>${moi ? 'Tạo tài khoản' : 'Đăng nhập'}</h2>${het ? '<p class="lim">Bạn đã bị đăng xuất trên máy này. Đăng nhập lại để học tiếp, bài đã làm vẫn được giữ.</p>' : ''}
       ${o('v-id', 'Tên đăng nhập', 'type="text" name="username" autocomplete="username" autocapitalize="none" spellcheck="false" maxlength="24" required', moi ? 'Từ 3 chữ cái không dấu hoặc số. Không cần email.' : '')}
       ${moi ? o('v-ten', 'Tên hiển thị', 'type="text" name="name" autocomplete="nickname" maxlength="40" required', 'Người khác thấy tên này trên bảng xếp hạng. Dùng biệt danh cũng được.') : ''}

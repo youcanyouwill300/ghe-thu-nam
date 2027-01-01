@@ -5,14 +5,14 @@
   "module": "Nền móng thế mạnh",
   "title": "BATNA: quyền lực nằm ở cánh cửa thoát",
   "minutes": 14,
-  "version": 4,
+  "version": 5,
   "verified": "2026-12-31",
-  "hook": "Hai người cùng ngồi xuống hỏi tăng lương, cùng năng lực, cùng câu chữ. Một người có thư mời làm việc trong túi. Sếp không hề biết lá thư đó tồn tại, vậy mà người này vẫn ra về với nhiều tiền hơn. Lá thư làm việc của nó trước khi ai kịp nói câu nào.",
-  "outcome": "Trước bất kỳ cuộc nói chuyện nào có thứ bạn muốn, bạn viết ra được trong 3 phút: cửa thoát của mình, điểm bỏ đi, và cửa thoát của người kia.",
+  "hook": "Hai người cùng ngồi xuống hỏi tăng lương, cùng năng lực, cùng câu chữ. Một người có thư mời nhận việc trong túi. Sếp không hề biết lá thư đó tồn tại, vậy mà người này vẫn ra về với nhiều tiền hơn. Lá thư làm việc của nó trước khi ai kịp nói câu nào.",
+  "outcome": "Trước bất kỳ cuộc nói chuyện nào có thứ bạn muốn, bạn viết ra được trong 3 phút: cửa thoát của mình, điểm dừng, và cửa thoát của người kia.",
   "idea": [
     "**BATNA** (Best Alternative To a Negotiated Agreement) là việc tốt nhất bạn sẽ làm nếu cuộc này không thành. Không phải điều bạn mơ, mà là điều bạn **thật sự làm được** vào sáng mai.",
-    "Từ BATNA bạn suy ra **điểm bỏ đi** (reservation point): mức tệ nhất vẫn còn hơn cửa thoát. Dưới mức đó thì đứng dậy, không cần tức giận, vì ngoài kia có thứ tốt hơn.",
-    "Người kia cũng có hai con số đó. Khoảng chồng nhau giữa hai điểm bỏ đi gọi là **ZOPA**. Có ZOPA thì chuyện còn lại là ai lấy được phần nào. Không có ZOPA thì nói hay đến mấy cũng chỉ ra một thoả thuận bạn sẽ hối hận.",
+    "Từ BATNA bạn suy ra **điểm dừng** (reservation point): mức tệ nhất vẫn còn hơn cửa thoát. Dưới mức đó thì đứng dậy, không cần tức giận, vì ngoài kia có thứ tốt hơn.",
+    "Người kia cũng có hai con số đó. Khoảng chồng nhau giữa hai điểm dừng gọi là **ZOPA**. Có ZOPA thì chuyện còn lại là ai lấy được phần nào. Không có ZOPA thì nói hay đến mấy cũng chỉ ra một thoả thuận bạn sẽ hối hận.",
     "Cú lật mà ít người để ý: **thế mạnh không đứng yên**. Bạn nâng nó bằng việc làm trước cuộc gặp, gọi thêm hai chỗ, hỏi thêm một báo giá, để dành ba tháng chi phí. Một giờ đi tìm cửa thoát thường đáng giá hơn một giờ tập nói."
   ],
   "visual": {
@@ -52,14 +52,14 @@
       "src": "sales-01-hai-nguoi.json",
       "giay": 83,
       "dan": "Cùng ông sếp, cùng câu mở đầu, hai kết quả. Xem người thứ hai có gì mà người đầu không có.",
-      "thay": "Khải và Thảo cùng lương $85,000, cùng thành tích, cùng xin $95,000 và cùng nghe câu $88,000 là hết cỡ. Khải không có chỗ nào khác để đi nên gật. Thảo đã có thư mời $94,000, nên cô nói mức đó chưa nhận được, hỏi cần gì để tới $95,000, rồi im. Sếp đi hỏi tài chính và đồng ý $95,000. Chênh nhau $7,000 mỗi năm nhờ BATNA. Các con số là giả sử."
+      "thay": "Khải và Thảo cùng lương $85,000, cùng thành tích, cùng xin $95,000 và cùng nghe câu $88,000 là hết cỡ. Khải không có chỗ nào khác để đi nên gật. Thảo đã có thư mời nhận việc $94,000, nên cô nói mức đó chưa nhận được, hỏi cần gì để tới $95,000, rồi im. Sếp đi hỏi tài chính và đồng ý $95,000. Chênh nhau $7,000 mỗi năm nhờ BATNA. Các con số là giả sử."
     }
   ],
   "example": {
     "title": "Đàm phán hoa hồng với một công ty đối tác",
     "body": [
       "Giả sử bạn đang nhận $300 mỗi hồ sơ. Công ty A muốn giữ nguyên. Trước cuộc gặp bạn gọi công ty B và C: B trả $340 nhưng giải ngân chậm 30 ngày, C trả $320.",
-      "Cửa thoát thật của bạn là C ở $320, vì tiền chậm 30 ngày của B gây kẹt dòng tiền. Vậy điểm bỏ đi với A là khoảng $320. Bạn chưa cần khoe C. Bạn chỉ cần **biết** nó tồn tại, giọng nói của bạn đã khác."
+      "Cửa thoát thật của bạn là C ở $320, vì tiền chậm 30 ngày của B gây kẹt dòng tiền. Vậy điểm dừng với A là khoảng $320. Bạn chưa cần khoe C. Bạn chỉ cần **biết** nó tồn tại, giọng nói của bạn đã khác."
     ],
     "script": [
       {
@@ -82,7 +82,7 @@
   },
   "steps": [
     "Viết ra 3 việc bạn sẽ làm nếu cuộc này đổ. Gạch bỏ cái bạn sẽ không thật sự làm.",
-    "Chọn cái tốt nhất còn lại, quy nó ra tiền hoặc thời gian. Đó là điểm bỏ đi.",
+    "Chọn cái tốt nhất còn lại, quy nó ra tiền hoặc thời gian. Đó là điểm dừng.",
     "Đoán BATNA của họ: nếu bạn đứng dậy, ngày mai họ phải làm gì, tốn bao nhiêu, mất bao lâu?",
     "Dành 30 phút làm cửa thoát của bạn tốt lên trước khi bước vào.",
     "Trong phòng: hỏi để biết cửa thoát của họ, đừng tự khai cửa thoát của mình khi nó yếu."
@@ -145,7 +145,7 @@
         {
           "t": "Chỗ $2,250, cộng thêm phí dọn và 10 phút đi",
           "ok": true,
-          "why": "Ký được ngay, dùng được ngay. Nhớ cộng chi phí dọn: điểm bỏ đi thật có thể là khoảng $2,300 chứ không phải $2,250."
+          "why": "Ký được ngay, dùng được ngay. Nhớ cộng chi phí dọn: điểm dừng thật có thể là khoảng $2,300 chứ không phải $2,250."
         },
         {
           "t": "Làm việc ở nhà, vì chi phí gần như bằng 0",
@@ -184,13 +184,13 @@
       ],
       "fields": [
         {
-          "label": "Điểm bỏ đi của bạn",
+          "label": "Điểm dừng của bạn",
           "unit": "$",
           "answer": 1300,
           "tol": 1
         },
         {
-          "label": "Điểm bỏ đi của người mua",
+          "label": "Điểm dừng của người mua",
           "unit": "$",
           "answer": 2150,
           "tol": 1
@@ -294,7 +294,7 @@
             {
               "t": "$2,200, con ký luôn hai năm trong tuần này. Cô khỏi lo thêm một phòng trống.",
               "pts": 3,
-              "react": "Con số cụ thể, dưới điểm bỏ đi của bạn, kèm thứ cô quý nhất: sự chắc chắn.",
+              "react": "Con số cụ thể, dưới điểm dừng của bạn, kèm thứ cô quý nhất: sự chắc chắn.",
               "next": "end"
             },
             {
@@ -306,7 +306,7 @@
             {
               "t": "Dưới $2,300 thì con ở, trên thì con đi. Con nói thẳng vậy cho cô dễ tính.",
               "pts": 1,
-              "react": "Bạn vừa khai điểm bỏ đi. Từ giờ cô biết chính xác lấy của bạn được tới đâu: $2,299.",
+              "react": "Bạn vừa khai điểm dừng. Từ giờ cô biết chính xác lấy của bạn được tới đâu: $2,299.",
               "next": "end"
             }
           ]
@@ -319,7 +319,7 @@
       "type": "write",
       "title": "BATNA cho một cuộc thật của bạn",
       "hint": "Chọn chuyện nhỏ cũng được: giá sửa xe, lịch làm, chia việc nhà.",
-      "q": "Chọn một cuộc nói chuyện có thật trong 7 ngày tới mà bạn muốn được điều gì đó. Viết: (1) cửa thoát tốt nhất của bạn, (2) điểm bỏ đi bằng con số hoặc điều kiện rõ ràng, (3) cửa thoát của người kia và nó làm họ tốn gì, (4) một việc làm trong 30 phút để cửa thoát của bạn tốt hơn.",
+      "q": "Chọn một cuộc nói chuyện có thật trong 7 ngày tới mà bạn muốn được điều gì đó. Viết: (1) cửa thoát tốt nhất của bạn, (2) điểm dừng bằng con số hoặc điều kiện rõ ràng, (3) cửa thoát của người kia và nó làm họ tốn gì, (4) một việc làm trong 30 phút để cửa thoát của bạn tốt hơn.",
       "minWords": 50,
       "rubric": [
         {
@@ -327,7 +327,7 @@
           "pts": 3
         },
         {
-          "c": "Điểm bỏ đi là con số hoặc điều kiện kiểm được",
+          "c": "Điểm dừng là con số hoặc điều kiện kiểm được",
           "pts": 3
         },
         {
@@ -339,7 +339,7 @@
           "pts": 2
         }
       ],
-      "model": "Sửa xe ở tiệm quen, họ báo $780. (1) Cửa thoát: tiệm thứ hai cách 2 dặm, sáng mai còn chỗ, báo miệng $690. (2) Điểm bỏ đi: $710, vì chở qua tiệm kia mất thêm khoảng $20 tiền thời gian. (3) Tiệm quen mà mất tôi thì trống một khung giờ sáng mai và mất một khách mỗi năm ghé ba lần. (4) 30 phút tới: gọi thêm hai tiệm, xin báo giá bằng tin nhắn để có chữ, hỏi luôn bảo hành bao lâu."
+      "model": "Sửa xe ở tiệm quen, họ báo $780. (1) Cửa thoát: tiệm thứ hai cách 2 dặm, sáng mai còn chỗ, báo miệng $690. (2) Điểm dừng: $710, vì chở qua tiệm kia mất thêm khoảng $20 tiền thời gian. (3) Tiệm quen mà mất tôi thì trống một khung giờ sáng mai và mất một khách mỗi năm ghé ba lần. (4) 30 phút tới: gọi thêm hai tiệm, xin báo giá bằng tin nhắn để có chữ, hỏi luôn bảo hành bao lâu."
     }
   ],
   "cards": [
@@ -383,6 +383,11 @@
       "v": 4,
       "date": "2026-12-31",
       "note": "Thêm phim ngắn: hai người cùng xin tăng lương, có chỗ dừng để đoán."
+    },
+    {
+      "v": 5,
+      "date": "2026-12-31",
+      "note": "Thống nhất tên gọi theo bảng thuật ngữ."
     }
   ]
 }

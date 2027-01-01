@@ -1,0 +1,323 @@
+{
+ "id": "marketing-08-google-search",
+ "subject": "marketing",
+ "order": 8,
+ "module": "Running the channels",
+ "title": "Google Search: you're buying intent, not keywords",
+ "minutes": 15,
+ "version": 2,
+ "verified": "2026-12-31",
+ "expires": "2027-06-30",
+ "hook": "Say you bid on the keyword \"tax help.\" In week one, your money goes to \"tax help phone number IRS,\" \"free tax help near me,\" and \"tax help desk jobs.\" None of those people planned to pay you. Right keyword. Wrong intent.",
+ "outcome": "Open the search terms report, cut the wasted spend in 15 minutes, and choose the match type and max CPC for each group of intent.",
+ "idea": [
+  "Four people type \"refinance.\" One is learning what it means. One is comparing rates. One wants somebody to sit down with this week. One is looking for a job. Google charges you for all four clicks. **Only the third, and sometimes the second, pays that money back.** The keyword is the net. Intent is the fish.",
+  "The net comes in three sizes. **Exact match** [like this]: same meaning or same intent. **Phrase match** \"like this\": includes that meaning. **Broad match**: anything related. Google recommends pairing broad match with Smart Bidding. That's reasonable advice once your account has plenty of conversions, and expensive advice before then.",
+  "**Negative keywords** are the scissors. Here's a trap few people know about: Google handles capitalization and misspellings for you, but NOT synonyms or singulars and plurals. Blocking \"job\" doesn't block \"jobs.\" And a two-word broad match negative only blocks a search that contains both words.",
+  "**Quality Score** (1–10) is a thermometer, not medicine. Google says plainly that it isn't an input in the ad auction. If someone pitches you a plan to \"get Quality Score up to 9,\" ask one question: how much does that lower our cost per customer? Use the score to decide whether to fix the ad or the page, then forget about it."
+ ],
+ "visual": {
+  "type": "matrix",
+  "title": "Which net goes where?",
+  "x": [
+   "few conversions",
+   "many conversions"
+  ],
+  "y": [
+   "vague intent",
+   "ready to buy"
+  ],
+  "xLabel": "Data in the account",
+  "yLabel": "Intent",
+  "cells": [
+   [
+    "Don't buy it. Make content.",
+    "Broad match + Smart Bidding, separate budget, checked weekly"
+   ],
+   [
+    "Exact and phrase match. Start here.",
+    "Keep exact match as the core, add broad match to find new searches"
+   ]
+  ],
+  "note": "The upper left corner is where most small accounts should live for the first three months."
+ },
+ "example": {
+  "title": "$540 in 15 minutes",
+  "body": [
+   "Say a tax office spends $1,800 and gets 45 leads, a $40 CPL. Open the search terms report and sort by cost: \"irs phone number\" $210, \"free tax filing\" $190, \"tax preparer jobs\" $140. Those three lines produced zero leads.",
+   "Cut them, and it's $1,260 for the same 45 leads: a $28 CPL, without touching a word of the ads. That money had been leaking every month, and no report mentioned it because a $40 CPL was still \"on target.\"",
+   "Put the $540 back into the ready-to-buy group and, if CPL holds around $28, you get about 19 more leads. In practice you usually get fewer, because you were already buying most of the best searches."
+  ]
+ },
+ "steps": [
+  "Write 10 searches your customers really type when they're ready to pay today. If they also search in another language, such as Vietnamese, include those, with and without the diacritics.",
+  "Add them as exact and phrase match, grouped by intent, not by similar wording.",
+  "Max CPC = break-even CPL × landing page conversion rate (CVR). Write that number down before Google suggests one.",
+  "Paste in a starter list of negatives: jobs, job, salary, free, phone number, login, reddit, definition. Remember to add both singular and plural.",
+  "Every Monday: search terms report, sorted by cost, read from the top until you've covered 80% of the spend.",
+  "Send closed customers from your CRM back to Google (offline conversions or enhanced conversions for leads) so the system learns from customers, not leads."
+ ],
+ "twist": [
+  {
+   "when": "Google suggests turning on AI Max or broad match for the whole campaign",
+   "do": "Starting in September 2026, campaigns using the campaign-level broad match setting are upgraded to AI Max automatically. Check whether yours has already been switched. If you want to try it, run an experiment, with negative keywords and URL exclusions in place first."
+  },
+  {
+   "when": "Your customers search in Vietnamese",
+   "do": "Volume is low, but intent is very clear and few advertisers compete for it. Try both \"khai thuế san jose\" (tax filing san jose) and the version typed without diacritics, \"khai thue san jose.\" The landing page has to be in Vietnamese."
+  },
+  {
+   "when": "You're in a restricted industry",
+   "do": "In the US, Google only allows ads for debt services if you're an approved nonprofit credit counseling agency that Google has certified. Personal loans have their own rules on repayment terms and APR, and those apply to lead sellers too. Read them before you build the account."
+  }
+ ],
+ "line": "Bidding on a competitor's name may be allowed. Writing an ad that makes people think you ARE the competitor, or a government agency (\"IRS Tax Help Center\"), is no longer competing for customers. It's impersonation.",
+ "evidence": {
+  "strength": "practice",
+  "finding": "Google Ads Help defines the three match types as described above, says negative keywords don't match close variants, so you have to add synonyms and singular or plural forms yourself, and says Quality Score is a diagnostic tool, not an input in the ad auction.",
+  "limits": "All of this comes from Google, which sells the ads, so test advice like \"use broad match with Smart Bidding\" for yourself. The four-way split of intent is a working framework, not research. Financial services policies change often, so reopen the page before you launch.",
+  "sources": [
+   {
+    "title": "Google Ads Help: About keyword matching options",
+    "url": "https://support.google.com/google-ads/answer/7478529?hl=en",
+    "year": 2026
+   },
+   {
+    "title": "Google Ads Help: About negative keywords",
+    "url": "https://support.google.com/google-ads/answer/2453972?hl=en",
+    "year": 2026
+   },
+   {
+    "title": "Google Ads Help: About Quality Score",
+    "url": "https://support.google.com/google-ads/answer/6167118?hl=en",
+    "year": 2026
+   },
+   {
+    "title": "Google Ads Help: About Ad Rank",
+    "url": "https://support.google.com/google-ads/answer/1722122?hl=en",
+    "year": 2026
+   },
+   {
+    "title": "Google Ads Help: Broad match campaign setting and AI Max",
+    "url": "https://support.google.com/google-ads/answer/13389795?hl=en",
+    "year": 2026
+   },
+   {
+    "title": "Google Advertising Policies: Debt services",
+    "url": "https://support.google.com/adspolicy/answer/15189135?hl=en",
+    "year": 2026
+   },
+   {
+    "title": "Google Advertising Policies: Personal loans",
+    "url": "https://support.google.com/adspolicy/answer/15188216?hl=en",
+    "year": 2026
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "id": "e3",
+   "type": "sort",
+   "title": "Would you pay for this person?",
+   "hint": "Picture where they are with that phone in their hand, and what they want in the next 10 minutes.",
+   "q": "You run ads for a refinance advisory office in San Jose. Sort each search.",
+   "buckets": [
+    "Buy, bid high",
+    "Buy, bid low / test separately",
+    "Block"
+   ],
+   "items": [
+    {
+     "t": "refinance consultant near me",
+     "b": 0,
+     "why": "Looking for a person, close by, right now."
+    },
+    {
+     "t": "tư vấn refinance nhà san jose (Vietnamese for \"home refinance advice san jose\")",
+     "b": 0,
+     "why": "Low volume, clear intent, and the language itself is the filter."
+    },
+    {
+     "t": "refinance calculator",
+     "b": 1,
+     "why": "Running numbers, not looking for a person yet. It can bring in customers if you have a calculator on the page and know how to follow up over time."
+    },
+    {
+     "t": "refinance vs heloc",
+     "b": 1,
+     "why": "Comparing options. A good fit for an explainer page and a low bid."
+    },
+    {
+     "t": "loan refinance processor jobs",
+     "b": 2,
+     "why": "Looking for work."
+    },
+    {
+     "t": "chase refinance login",
+     "b": 2,
+     "why": "Already someone else's customer, trying to get into their account."
+    },
+    {
+     "t": "refinance meaning in vietnamese",
+     "b": 2,
+     "why": "Looking up a word. Answer with free content, not ad money."
+    }
+   ]
+  },
+  {
+   "id": "e4",
+   "type": "spot",
+   "title": "A search ad with problems",
+   "hint": "Check three things: does it answer the search, does it overpromise, does it pose as someone else?",
+   "q": "Someone types \"help with tax notice san jose.\" Find 3 things to fix in this ad from a private tax office.",
+   "parts": [
+    {
+     "t": "Headline 1: "
+    },
+    {
+     "t": "IRS Notice Help Center. ",
+     "hit": true,
+     "why": "Sounds like a government agency. It's likely to be disapproved, and people will feel tricked when they reach the page."
+    },
+    {
+     "t": "Headline 2: San Jose Office, Same-Week Appointments. "
+    },
+    {
+     "t": "Description 1: We guarantee your penalty will be removed. ",
+     "hit": true,
+     "why": "Nobody can guarantee what the IRS decides. Promise something you control instead: \"We read your notice and explain your options in 24 hours.\""
+    },
+    {
+     "t": "Description 2: Vietnamese and English speaking staff. "
+    },
+    {
+     "t": "Landing page: the office's general homepage.",
+     "hit": true,
+     "why": "They asked about an IRS letter and got dropped on a homepage. They need a page about tax notices, with a secure way to send a photo of the letter."
+    }
+   ],
+   "why": "The two lines left are the good kind of detail: specific, checkable, and helpful to someone choosing."
+  },
+  {
+   "id": "e1",
+   "type": "calc",
+   "title": "Cut the waste in an account that's making money",
+   "hint": "Waste means the lines that can't produce a customer, not every line that hasn't produced a lead yet.",
+   "q": "Here are 30 days of search terms for a home insurance office. Cut the three lines with the wrong intent. Contribution margin is $360 per policy, 15% of leads become policies, and the landing page converts at 9%.",
+   "data": [
+    [
+     "home insurance san jose",
+     "$900, 36 leads"
+    ],
+    [
+     "cheap home insurance quote",
+     "$600, 20 leads"
+    ],
+    [
+     "home insurance agent salary",
+     "$260, 0 leads"
+    ],
+    [
+     "home insurance claim phone number",
+     "$310, 1 lead (called by mistake)"
+    ],
+    [
+     "what is home insurance",
+     "$180, 0 leads"
+    ]
+   ],
+   "fields": [
+    {
+     "label": "CPL before the cut",
+     "unit": "$",
+     "answer": 39.47,
+     "tol": 0.3
+    },
+    {
+     "label": "CPL after cutting three lines",
+     "unit": "$",
+     "answer": 26.79,
+     "tol": 0.3
+    },
+    {
+     "label": "Break-even CPL",
+     "unit": "$",
+     "answer": 54,
+     "tol": 0.5
+    },
+    {
+     "label": "Max CPC (break-even)",
+     "unit": "$",
+     "answer": 4.86,
+     "tol": 0.05
+    }
+   ],
+   "solution": [
+    "Total: 900 + 600 + 260 + 310 + 180 = $2,250, for 57 leads. CPL ≈ $39.47.",
+    "Cut $750 (salary, phone number, what is): $1,500 left for 56 leads, CPL ≈ $26.79.",
+    "Break-even CPL: 360 × 15% = $54.",
+    "Max CPC: 54 × 9% = $4.86."
+   ],
+   "meaning": "You were profitable before the cut, so nobody complained, and a third of the money still burned every month. \"Still on target\" is where wasted spend hides best."
+  },
+  {
+   "id": "e5",
+   "type": "write",
+   "title": "Brief one ad group",
+   "hint": "Start with the person typing, not with your service.",
+   "q": "Pick a service you know. Write one intent (what situation is the searcher in?), 4 keywords with match types, 6 negative keywords, 2 headlines (≤ 30 characters), and a max CPC with the math.",
+   "minWords": 45,
+   "rubric": [
+    {
+     "c": "The intent describes a real person in a real situation",
+     "pts": 2
+    },
+    {
+     "c": "All 4 keywords share one intent, and each match type has a reason",
+     "pts": 3
+    },
+    {
+     "c": "The negatives account for singular/plural forms or synonyms",
+     "pts": 2
+    },
+    {
+     "c": "The max CPC comes with correct math",
+     "pts": 3
+    }
+   ],
+   "model": "Intent: a nail salon owner just got a letter saying she owes tax and needs to know tonight how serious it is. Keywords: [irs notice help san jose], [what to do about irs letter], \"irs letter accountant,\" \"tax notice help near me.\" Exact match for the two I'm sure of, phrase match to catch other ways of saying it. Negatives: job, jobs, free, phone number, login, template. Headlines: \"Got an IRS Letter? Send Photo\" (29 characters), \"IRS Notices Explained Today\" (27). Bid: $300 contribution margin × 20% close rate = $60 break-even CPL; at a 10% CVR, max CPC is $6. I'd set $4 to leave some profit."
+  }
+ ],
+ "cards": [
+  {
+   "id": "c1",
+   "q": "Does the broad match negative \"loan\" block \"home loans\"?",
+   "a": "No. Negatives don't cover plurals or synonyms for you. Add \"loans\" too."
+  },
+  {
+   "id": "c2",
+   "q": "Your boss wants \"Quality Score from 5 to 9\" as the quarterly goal. What do you say?",
+   "a": "It's a thermometer, not an input in the auction. The goal should be cost per customer. Use the component ratings to decide whether to fix the ad or the page."
+  },
+  {
+   "id": "c3",
+   "q": "Break-even CPL is $40 and CVR is 5%. What's your max CPC?",
+   "a": "$40 × 5% = $2."
+  }
+ ],
+ "mission": {
+  "do": "Type 5 searches your customers would make when they're ready to pay. Screenshot the first 3 ads for the most important one.",
+  "report": "Which ad answers the intent best? Does its landing page pick up exactly where the ad left off?"
+ },
+ "changelog": [
+  {
+   "v": 1,
+   "date": "2026-12-31",
+   "note": "First version."
+  },
+  {
+   "date": "2026-12-31",
+   "note": "Changed the pace of the practice: opens with a different exercise type, fewer exercises on the same point."
+  }
+ ]
+}

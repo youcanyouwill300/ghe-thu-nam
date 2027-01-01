@@ -5,14 +5,14 @@
   "module": "Giáp và giọng",
   "title": "Giải mã thao túng: nút nào đang bị bấm?",
   "minutes": 16,
-  "version": 6,
+  "version": 7,
   "verified": "2026-12-31",
   "hook": "Chiêu 'xin nhỏ trước, xin lớn sau' có trong hầu hết sách tâm lý thuyết phục. Năm 2013, người ta làm lại đúng thí nghiệm gốc ở Ba Lan và Ukraine: không còn hiệu ứng đáng kể. Trong khi đó, lời khen lấy lòng vẫn để lại thiện cảm, kể cả khi người nghe biết rõ nó có mục đích.",
   "outcome": "Sau bài này bạn làm được: nhận ra nút tâm lý nào đang bị bấm trong một lời đề nghị, và mua cho mình 24 giờ bằng một câu không làm ai mất mặt.",
   "idea": [
     "Mọi chiêu ảnh hưởng đều bấm vào một phản xạ tốt của bạn: biết ơn, giữ lời, thương người, muốn được quý. Người bị thao túng không ngốc. Họ thường là người **tử tế có phản xạ nhanh**.",
     "Năm nút hay gặp. **Nợ ơn**: cho trước rồi đòi. **Leo thang**: xin nhỏ rồi lớn, hoặc xin thật lớn rồi 'nhường' xuống. **Khen**: rót cho bạn vui rồi mới hỏi. **Dồn dập**: thân thật nhanh, hứa thật lớn, kéo bạn khỏi người thân. **Tội lỗi và gấp**: 'chỉ có em giúp được, tối nay thôi'.",
-    "Ranh giới giữa ảnh hưởng và thao túng là một câu hỏi: **nếu người kia biết hết điều mình đang làm, họ còn vui vẻ đồng ý không?** Bạn tặng khách một bản phân tích và nói rõ là miễn phí để họ thử: ảnh hưởng. Bạn tặng rồi tuần sau nhắc 'em đã giúp anh rồi mà': thao túng.",
+    "Lằn ranh giữa ảnh hưởng và thao túng là một câu hỏi: **nếu người kia biết hết điều mình đang làm, họ còn vui vẻ đồng ý không?** Bạn tặng khách một bản phân tích và nói rõ là miễn phí để họ thử: ảnh hưởng. Bạn tặng rồi tuần sau nhắc 'em đã giúp anh rồi mà': thao túng.",
     "Cách đỡ không cần thông minh hơn họ. Cần **chậm hơn** họ. Chiêu nào cũng yếu đi khi có ba thứ: thời gian, giấy trắng mực đen, và một người thứ ba biết chuyện."
   ],
   "visual": {
@@ -442,6 +442,11 @@
       "v": 6,
       "date": "2026-12-31",
       "note": "Câu dở viết như lời người khéo, để không đoán được theo hình thức."
+    },
+    {
+      "v": 7,
+      "date": "2026-12-31",
+      "note": "Thống nhất tên gọi theo bảng thuật ngữ."
     }
   ]
 }

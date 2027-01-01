@@ -5,15 +5,15 @@
   "module": "Bán thứ người ta sợ",
   "title": "Để suy nghĩ đã, mắc quá, không tin: ba câu, ba bệnh",
   "minutes": 15,
-  "version": 5,
+  "version": 6,
   "verified": "2026-12-31",
   "hook": "\"Để anh suy nghĩ đã.\" Người mới lùi lại. Người hung hăng hỏi \"suy nghĩ gì nữa anh?\". Cả hai mất khách vì cùng một lỗi: họ trả lời câu nói, trong khi câu nói đó gần như không bao giờ là lý do.",
   "outcome": "Sau bài này bạn làm được: nhận một lời từ chối, tách ra lý do thật bằng một câu hỏi, trả lời đúng một lần, rồi trả quyền quyết định lại cho khách.",
   "idea": [
     "Lời từ chối là **cái nắp**, không phải cái nồi. \"Để suy nghĩ\" có thể là chưa hiểu, sợ sai, hoặc phải hỏi vợ. \"Mắc quá\" có thể là thiếu tiền, chưa thấy đáng, hoặc đang so với một thứ khác. Trả lời nhầm bệnh thì thuốc hay mấy cũng vô ích.",
-    "Đừng cãi. Trong một tổng hợp về phỏng vấn tạo động lực (tư vấn cai nghiện), kiểu nói **đối đầu, dạy đời** đi kèm với việc người nghe nói ít lý do để thay đổi hơn, và nói nhiều lý do để **giữ nguyên** hơn. Bạn càng đẩy, họ càng đứng ra làm luật sư cho chữ \"không\".",
+    "Đừng cãi. Trong một phân tích gộp về phỏng vấn tạo động lực (tư vấn cai nghiện), kiểu nói **đối đầu, dạy đời** đi kèm với việc người nghe nói ít lý do để thay đổi hơn, và nói nhiều lý do để **giữ nguyên** hơn. Bạn càng đẩy, họ càng đứng ra làm luật sư cho chữ \"không\".",
     "Bốn nhịp thay cho cãi: **Nhận** (một câu, không \"nhưng\"), **Tách** (hỏi lý do thật), **Trả lời** (một ý, một bằng chứng), **Trao** (đưa quyền lại, kèm bước nhỏ).",
-    "Câu **\"anh cứ tự nhiên quyết\"** nổi tiếng là làm tăng đồng ý. Tổng hợp 52 thí nghiệm thấy hiệu ứng vừa, g = 0.44. Lọc còn bảy nghiên cứu ít sai lệch nhất thì không còn thấy hiệu ứng. Vẫn nên nói, vì nó đúng và tử tế. Đừng tính nó là phép màu."
+    "Câu **\"anh cứ tự nhiên quyết\"** nổi tiếng là làm tăng đồng ý. Phân tích gộp 52 thí nghiệm thấy hiệu ứng vừa, g = 0.44. Lọc còn bảy nghiên cứu ít sai lệch nhất thì không còn thấy hiệu ứng. Vẫn nên nói, vì nó đúng và tử tế. Đừng tính nó là phép màu."
   ],
   "visual": {
     "type": "table",
@@ -385,6 +385,11 @@
       "v": 5,
       "date": "2026-12-31",
       "note": "Câu dở viết như lời người khá nghề, để không đoán được theo hình thức."
+    },
+    {
+      "v": 6,
+      "date": "2026-12-31",
+      "note": "Thống nhất tên gọi theo bảng thuật ngữ."
     }
   ]
 }

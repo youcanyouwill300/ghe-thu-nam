@@ -1,0 +1,358 @@
+{
+ "id": "taxes-09-transcript-va-thu-thue",
+ "subject": "taxes",
+ "order": 11,
+ "module": "Dealing with the IRS and FTB",
+ "title": "IRS transcripts and tax letters: read before you worry",
+ "minutes": 16,
+ "version": 4,
+ "verified": "2026-12-31",
+ "expires": "2027-12-31",
+ "hook": "An envelope from the IRS. You open it and see a number: $2,796 in this lesson's case. Many people's first reflex is to reach for their wallet. But that letter may not be a bill yet, and the number was calculated before the IRS knew what you paid for the stock.",
+ "outcome": "Pull the file the IRS already has on you, check it against your return before they do, and sort any tax letter in 5 minutes.",
+ "idea": [
+  "The IRS has its own copy of many of the forms you get: W-2, 1099, 1098, 5498. Its computers match them against your return. You can see that copy, free, in your IRS Individual Online Account. It's called the **wage and income transcript**.",
+  "The smartest time to use it is **before you file**. Data for the year that just ended is generally available from the first week of February, but it may be incomplete because not every company has filed by then. Use it to find forms you forgot, not to replace the ones you have.",
+  "Tax letters come in three kinds, and the kind decides everything: a **proposal** (the IRS's CP2000, the FTB's NPA), a **notice that gives you the right to go to court** (CP3219A, with 90 days to file a petition with the U.S. Tax Court), and a **bill**. With the first two you don't owe anything for certain yet, but the clock is running.",
+  "Check whether it's real before you check the amount. The IRS says its first contact is generally by **mail**, and that it doesn't call demanding immediate payment or threatening arrest. The CP or LTR number is in the right-hand corner of the letter, and you can look it up on IRS.gov."
+ ],
+ "visual": {
+  "type": "flow",
+  "title": "Your first five minutes with a tax letter",
+  "steps": [
+   {
+    "t": "Real or fake",
+    "d": "Look up the CP/LTR number on IRS.gov, check your online account"
+   },
+   {
+    "t": "What kind",
+    "d": "Proposal, 90-day notice, or bill"
+   },
+   {
+    "t": "Which year, what deadline",
+    "d": "Put the deadline on your calendar, a week early"
+   },
+   {
+    "t": "Which line is different",
+    "d": "Go line by line against your return and transcript"
+   },
+   {
+    "t": "Answer in writing",
+    "d": "Agree or not, respond before the deadline"
+   }
+  ],
+  "note": "Don't call a phone number that came in a text or email. Use the one you find on IRS.gov or FTB.ca.gov."
+ },
+ "example": {
+  "title": "Thu's letter",
+  "body": [
+   "Say Thu gets a CP2000: $12,710 of unreported income, $2,796 in additional tax. She opens her wage and income transcript. Two things aren't on her return: $310 of interest from an old account, and $12,400 in stock **sale proceeds**.",
+   "The interest she really did forget. But she paid $11,900 for that stock. The 1099-B didn't report her cost basis to the IRS, so the computer treated it as zero.",
+   "What she actually left out is $310 + $500 = $810, about $178 in tax. Thu doesn't need to fight the letter. She just needs to supply the facts the computer didn't have."
+  ]
+ },
+ "steps": [
+  "Set up an Individual Online Account on IRS.gov and a MyFTB account for California. Do it when things are quiet, not when a letter shows up.",
+  "Mid-February: download your wage and income transcript and check off each line you already have in your files.",
+  "After you file: download your account transcript to see whether your return was processed and your payments were credited to the right year.",
+  "When a letter comes: look up the number, write down what kind it is, write down the deadline. Don't pay and don't call anyone until those three are done.",
+  "Keep your records for 3 years from the date you file. Keep proof of an asset's cost basis until that period runs out for the year you sell it."
+ ],
+ "twist": [
+  {
+   "when": "You're applying for a mortgage",
+   "do": "Lenders usually need a tax return transcript. It shows your return as originally filed, with no later changes. If you've filed an amended return, have an account transcript or record of account ready too."
+  },
+  {
+   "when": "You're looking out for older parents",
+   "do": "Older people are a common target for fake IRS calls. Agree on one line: \"Thank you, I'll wait for the letter.\" Then they hang up and call you."
+  },
+  {
+   "when": "Someone already filed using your Social Security number",
+   "do": "Don't just file another return on top of it. Follow the identity theft instructions on IRS.gov, and use Form 14039 when you're asked to."
+  }
+ ],
+ "line": "A transcript only shows what the IRS has received. It doesn't tell you what you have to report. Income without a 1099 still goes on your return. Knowing they haven't seen it and leaving it off on purpose is where fraud begins.",
+ "evidence": {
+  "strength": "strong",
+  "finding": "The IRS describes five types of free transcripts and says the wage and income transcript for the current processing year is generally available from the first week of February. Its CP2000 page says plainly that the notice is not a bill.",
+  "limits": "Transcripts only include documents filed with the IRS and are limited to about 85 income documents, so people who trade a lot may not see everything.",
+  "sources": [
+   {
+    "title": "IRS: Transcript types and ways to order them",
+    "url": "https://www.irs.gov/individuals/transcript-types-for-individuals-and-ways-to-order-them",
+    "year": 2026
+   },
+   {
+    "title": "IRS: Understanding your CP2000 series notice",
+    "url": "https://www.irs.gov/individuals/understanding-your-cp2000-series-notice",
+    "year": 2026
+   },
+   {
+    "title": "IRS Topic 652: Notice of underreported income, CP2000",
+    "url": "https://www.irs.gov/taxtopics/tc652",
+    "year": 2026
+   },
+   {
+    "title": "IRS: Understanding your CP3219A notice",
+    "url": "https://www.irs.gov/individuals/understanding-your-cp3219a-notice",
+    "year": 2026
+   },
+   {
+    "title": "IRS: Notices and letters search",
+    "url": "https://www.irs.gov/individuals/understanding-your-irs-notice-or-letter",
+    "year": 2026
+   },
+   {
+    "title": "IRS: Dirty Dozen tax scams for 2026",
+    "url": "https://www.irs.gov/newsroom/dirty-dozen-tax-scams-for-2026-irs-reminds-taxpayers-to-watch-out-for-dangerous-threats",
+    "year": 2026
+   },
+   {
+    "title": "FTB 7275: Notice of Proposed Assessment information",
+    "url": "https://www.ftb.ca.gov/forms/misc/7275.html",
+    "year": 2017
+   },
+   {
+    "title": "IRS Topic 305: Recordkeeping",
+    "url": "https://www.irs.gov/taxtopics/tc305",
+    "year": 2026
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "id": "e1",
+   "type": "calc",
+   "title": "Match the transcript to the return",
+   "hint": "Find the lines the IRS has that the return doesn't. For stock, separate the proceeds from the gain.",
+   "q": "Thu's 2025 transcript: W-2 $84,000, interest $240, interest $310, 1099-B proceeds $12,400 (basis not reported), 1099-NEC $3,000. Her return: W-2 $84,000, interest $240, 1099-NEC $3,000. She has proof she paid $11,900 for the stock. Use a 22% tax rate on everything and ignore state tax.",
+   "data": [
+    [
+     "Missing, per the computer",
+     "interest + all of the proceeds"
+    ],
+    [
+     "Actually missing",
+     "interest + (proceeds − cost basis)"
+    ],
+    [
+     "Tax rate",
+     "22%"
+    ]
+   ],
+   "fields": [
+    {
+     "label": "Unreported income, per the IRS",
+     "unit": "$",
+     "answer": 12710,
+     "tol": 1
+    },
+    {
+     "label": "Tax the IRS proposes",
+     "unit": "$",
+     "answer": 2796,
+     "tol": 1
+    },
+    {
+     "label": "Income actually left out",
+     "unit": "$",
+     "answer": 810,
+     "tol": 1
+    },
+    {
+     "label": "Tax actually owed on it",
+     "unit": "$",
+     "answer": 178,
+     "tol": 1
+    },
+    {
+     "label": "What one purchase confirmation saves",
+     "unit": "$",
+     "answer": 2618,
+     "tol": 2
+    }
+   ],
+   "solution": [
+    "310 + 12,400 = $12,710.",
+    "12,710 × 22% ≈ $2,796.",
+    "310 + (12,400 − 11,900) = $810.",
+    "810 × 22% ≈ $178.",
+    "2,796 − 178 = $2,618."
+   ],
+   "meaning": "Most of the amount in the letter comes from one blank box. That's why you find the line that's different before you think about paying."
+  },
+  {
+   "id": "e2",
+   "type": "sort",
+   "title": "Which transcript do you need?",
+   "hint": "Return is the original tax return. Account is what happened afterward. Wage and income is what payers sent in.",
+   "q": "Pick the right type of transcript for each job.",
+   "buckets": [
+    "Tax return transcript",
+    "Tax account transcript",
+    "Wage and income transcript"
+   ],
+   "items": [
+    {
+     "t": "A lender reviewing your mortgage application",
+     "b": 0,
+     "why": "The IRS says this type usually meets the needs of mortgage lenders."
+    },
+    {
+     "t": "Finding a 1099-INT you don't remember getting",
+     "b": 2,
+     "why": "This is the list of forms payers sent to the IRS."
+    },
+    {
+     "t": "Checking that your January estimated payment went to the right year",
+     "b": 1,
+     "why": "The account transcript shows payments and any changes after you filed."
+    },
+    {
+     "t": "Looking up the original AGI on last year's return",
+     "b": 0,
+     "why": "This one has most of the lines from your return, as filed."
+    },
+    {
+     "t": "Seeing your tax after the IRS adjusted it",
+     "b": 1,
+     "why": "A return transcript doesn't show changes made after filing."
+    },
+    {
+     "t": "Rebuilding your income for a year when you lost all the paperwork",
+     "b": 2,
+     "why": "It has that year's W-2s, 1099s, and 1098s, going back up to 9 years."
+    }
+   ]
+  },
+  {
+   "id": "e3",
+   "type": "spot",
+   "title": "Would the IRS really write this?",
+   "hint": "Ask: how do they want to be paid, how did they reach you, and is there a threat?",
+   "q": "Your mom sends you a screenshot of an \"IRS notice\" she got by text. Tap the 4 signs that it's fake.",
+   "parts": [
+    {
+     "t": "Notice regarding tax year 2025. "
+    },
+    {
+     "t": "This text message is your first and final notice. ",
+     "hit": true,
+     "why": "The IRS generally makes first contact by mail."
+    },
+    {
+     "t": "Our records show a difference between your return and third-party information. "
+    },
+    {
+     "t": "Pay $1,940 within 2 hours to avoid arrest. ",
+     "hit": true,
+     "why": "The IRS says it doesn't demand immediate payment or threaten arrest."
+    },
+    {
+     "t": "You have the right to disagree with this change. "
+    },
+    {
+     "t": "Scan the QR code to verify your bank login. ",
+     "hit": true,
+     "why": "QR codes that lead to fake sites are on the 2026 Dirty Dozen list."
+    },
+    {
+     "t": "Penalties and interest may apply to unpaid balances. "
+    },
+    {
+     "t": "Payment accepted by gift card or crypto only. ",
+     "hit": true,
+     "why": "No tax agency asks to be paid in gift cards."
+    }
+   ],
+   "why": "Impostors mix real sentences with fake ones. Don't judge the tone. Judge three things: how it reached you, how they want to be paid, and how fast."
+  },
+  {
+   "id": "e4",
+   "type": "order",
+   "title": "A letter comes. What's first?",
+   "hint": "Real or fake first, then the deadline. Money comes last.",
+   "q": "You get a paper letter in the mail marked CP2000, for 2025. Put the steps in a sensible order.",
+   "items": [
+    "Look up CP2000 on IRS.gov and check your online account",
+    "Put the response deadline on your calendar",
+    "Go through the letter line by line against your return and transcript",
+    "Gather proof for the lines you disagree with",
+    "Send the response form with your documents before the deadline, and keep proof you sent it"
+   ],
+   "why": "The deadline goes on the calendar before the analysis because you can ask for more time while you're still within it. Paying isn't on the list: until you know whether the letter is right, it isn't time for that."
+  },
+  {
+   "id": "e5",
+   "type": "choice",
+   "title": "Which letter is most urgent?",
+   "hint": "Which one has the most money at stake and also takes away a right for good if you're late?",
+   "q": "You open your mail after a long trip. All four letters are real, and each deadline is exactly 10 days away. Which one do you handle first?",
+   "options": [
+    {
+     "t": "An IRS CP2000 about $900 of unreported interest",
+     "ok": false,
+     "why": "You can ask for more time to respond. If you're late, there's generally still another notice to come."
+    },
+    {
+     "t": "A $350 IRS bill for 2024",
+     "ok": false,
+     "why": "Being late costs you more interest and penalties, but you don't lose any major right."
+    },
+    {
+     "t": "An IRS CP3219A for $6,000, Tax Court still open",
+     "ok": true,
+     "why": "The 90-day deadline to file a petition can't be extended, even while the IRS is still talking with you."
+    },
+    {
+     "t": "An IRS letter saying your refund was cut by $120 over a math error",
+     "ok": false,
+     "why": "If you agree, you don't need to respond. If you don't, call by the date on the notice: miss it and you lose your formal right to have the change reversed and your right to go to Tax Court. But this one is only $120."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "c1",
+   "q": "A CP2000 says you left out $12,400 from a stock sale. What do you suspect first?",
+   "a": "The IRS only sees the proceeds, not the cost basis. Find your purchase record and refigure the real gain."
+  },
+  {
+   "id": "c2",
+   "q": "Why look at your wage and income transcript before you file?",
+   "a": "To find a 1099 or W-2 you forgot. The early-February version may be incomplete, so it doesn't replace the forms you have."
+  },
+  {
+   "id": "c3",
+   "q": "What are the three kinds of tax letters?",
+   "a": "A proposal (CP2000, NPA), a 90-day notice with the right to go to Tax Court (CP3219A), and a bill."
+  }
+ ],
+ "mission": {
+  "do": "Set up or sign in to your Individual Online Account on IRS.gov. Download your wage and income transcript for tax year 2025 and compare it with your return.",
+  "report": "Does the IRS have any line you didn't report? If so, is it real income or just a missing cost basis?"
+ },
+ "changelog": [
+  {
+   "v": 1,
+   "date": "2026-12-31",
+   "note": "First version."
+  },
+  {
+   "date": "2026-12-31",
+   "note": "Rewrote the opening."
+  },
+  {
+   "v": 3,
+   "date": "2026-12-31",
+   "note": "Made the terms consistent with the glossary."
+  },
+  {
+   "v": 4,
+   "date": "2026-12-31",
+   "note": "Made clear that a math-error notice (CP12) has a deadline too, per the IRS page on CP12."
+  }
+ ]
+}

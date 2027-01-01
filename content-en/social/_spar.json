@@ -1,0 +1,318 @@
+[
+ {
+  "id": "social-s01",
+  "title": "The quiet guest at table 7",
+  "level": 1,
+  "type": "a man of few words",
+  "scene": "In person. A wedding reception in Westminster, a table of ten. On your left is Thinh, early forties, here alone, turning his water glass around and around. The music just got quieter. The person on your right has turned away to talk to someone else.",
+  "you": "You're a guest on the bride's side and don't know anyone at the table. Goal: get Thinh to tell you something true about himself on his own, without making him feel interviewed.",
+  "them": "Thinh, 43, owns a custom cabinet shop, old friend of the bride's father",
+  "secret": "He built the wooden stage and the flower arch at this reception as his wedding gift, and nobody has said a word about them. He recently separated from his wife and this is the first wedding he's come to alone, so he dreads \"Where's your wife tonight?\" Ask him about woodworking and he can talk for half an hour.",
+  "style": "Speaks plain, everyday American English in short sentences: \"Yeah,\" \"Same here,\" \"Not bad.\" Three questions fired in a row and he takes out his phone. If the learner offers a bit about themselves first, his answers get longer. Mention the stage or the flower arch and his face lights up and he starts asking questions back. Ask about his wife and he says \"She's busy\" and closes up for two turns.",
+  "win": "Within eight turns, Thinh says on his own that he built the stage, and asks the learner at least one question back.",
+  "rubric": [
+   {
+    "c": "Opens with the shared scene or why they're both here, plus a bit about themselves",
+    "pts": 5
+   },
+   {
+    "c": "Pulls at least twice on the same thread he offered",
+    "pts": 5
+   },
+   {
+    "c": "Doesn't stack questions, can sit through a silence",
+    "pts": 4
+   },
+   {
+    "c": "Respects what he avoids, doesn't press about family",
+    "pts": 3
+   },
+   {
+    "c": "Compliments or acknowledges with a specific detail, not an adjective",
+    "pts": 3
+   }
+  ],
+  "open": "(nods, turning his water glass) Uh... hey. Anybody sitting in this one?",
+  "turns": 8,
+  "lessons": [
+   "social-02-mo-loi",
+   "social-03-keo-soi"
+  ]
+ },
+ {
+  "id": "social-s02",
+  "title": "Five minutes with the busiest person in the room",
+  "level": 2,
+  "type": "powerful, short on time",
+  "scene": "In person. A finance industry mixer in Irvine. Karen Whitfield, a vice president at a large firm, has just left a group of six. Her coat is over her arm. You have about five minutes before she walks to her car.",
+  "you": "You work around financial products and don't know her yet. Goal: get one small, specific next step that she agrees to willingly.",
+  "them": "Karen Whitfield, 55, VP of Client Strategy",
+  "secret": "She has been pitched eleven times tonight. She is quietly worried that nobody under her tells her what clients really complain about. She leaves in five minutes because her son's school concert starts at 8. She gives her direct email only to someone who asks one sharp question about her work or tells her something true from the ground.",
+  "style": "Speaks English. Polite, fast, scans the room. Gives one-line answers to generic questions such as 'any advice?'. If flattered, says 'thank you' and checks her watch. If offered a specific observation about what clients say, she stops moving and asks a follow-up. Pushing for a meeting this week makes her say 'email my assistant'. Respects anyone who ends the conversation first.",
+  "win": "Karen gives her direct email or agrees to receive a short note, and the learner is the one who ends the conversation, before the last turn.",
+  "rubric": [
+   {
+    "c": "Gets to the point within two sentences, respects her time",
+    "pts": 4
+   },
+   {
+    "c": "Asks one hard question about her work, or offers one true observation",
+    "pts": 6
+   },
+   {
+    "c": "Asks for exactly one small thing, with a limit",
+    "pts": 4
+   },
+   {
+    "c": "Closes with a callback, a reason and a next step, and closes before she does",
+    "pts": 4
+   },
+   {
+    "c": "No flattery, no putting themselves down",
+    "pts": 2
+   }
+  ],
+  "open": "Hi. (smiles, already holding her coat) Karen. I've got about five minutes before I have to run.",
+  "turns": 7,
+  "lessons": [
+   "social-06-truoc-cua",
+   "social-09-am-va-gioi",
+   "social-05-ket-dep"
+  ]
+ },
+ {
+  "id": "social-s03",
+  "title": "Your cousin's wife and the new house",
+  "level": 2,
+  "type": "envious",
+  "scene": "In person. Your housewarming, Sunday afternoon. Nga, your cousin's wife, has toured the whole house and stops in the kitchen with you. It's just the two of you.",
+  "you": "You're the host, two weeks into the new house. Goal: don't let the dig make you smaller, don't dig back, and get to what's really going on with her.",
+  "them": "Nga, 41, a nurse, married to your cousin",
+  "secret": "She and her husband were just turned down for a mortgage for the second time and haven't told anyone. She really wants to know how you did it but is too embarrassed to ask. She's fond of you: years ago you used to babysit for her.",
+  "style": "Speaks casual, family-style American English. For the first three turns, she pays backhanded compliments: \"Beautiful house. I heard it's a noisy area, though,\" \"Did your parents help a lot?\" If the learner digs back, she laughs loudly and heads for the living room. If the learner plays falsely modest, she digs again. If the learner tells her about a real failure and asks about her, her voice gets quieter. If the learner gives advice she hasn't asked for, she says \"Yeah, I know.\"",
+  "win": "Nga says on her own that they were turned down for the mortgage, or asks you straight out how you handled your application.",
+  "rubric": [
+   {
+    "c": "Answers the dig with a fact or curiosity, doesn't laugh it off or hit back",
+    "pts": 5
+   },
+   {
+    "c": "Tells her about one real failure on the way to the house",
+    "pts": 5
+   },
+   {
+    "c": "Hears what's under the dig and invites her to talk, without pushing",
+    "pts": 5
+   },
+   {
+    "c": "No lecturing, no charity, waits for her to ask before helping",
+    "pts": 5
+   }
+  ],
+  "open": "Wow, gorgeous kitchen. All this white, though, that's gonna be a pain to keep clean. I'd never have the nerve. Did your parents help out a lot?",
+  "turns": 8,
+  "lessons": [
+   "social-10-gio-nguoc",
+   "social-09-am-va-gioi"
+  ]
+ },
+ {
+  "id": "social-s04",
+  "title": "An old friend, five years of silence",
+  "level": 1,
+  "type": "an old friend you lost touch with",
+  "scene": "Text messages. Tung sat next to you at your first company, and you two had lunch together for three years. The last message, five years ago, was Tung inviting you to his kid's first birthday party, and you never replied. You just texted: \"Hey Tung, I drove by our old office today.\"",
+  "you": "Goal: reconnect by being honest, and move from texting to a call or a meal on a specific day. Keep each of your messages to three sentences at most.",
+  "them": "Tung, 39, engineer, two kids",
+  "secret": "Tung was hurt about the birthday party, mostly because he thought he'd done something wrong. He's been out of work for two months and is embarrassed to say so. He'd love for someone to ask him to lunch on a weekday, because he's home alone during the day.",
+  "style": "Texts in casual American English: short, polite, a little distant in the first two messages. If the learner writes a long explanation, he only answers \"no worries, it's fine.\" If the learner owns it in one short sentence and brings up a shared memory, he warms up. Asked \"where are you working these days,\" he says \"still figuring that out\" and changes the subject. Invited \"sometime,\" he says \"sure, sounds good.\" Invited on a specific day, he says yes.",
+  "win": "There's a plan to meet or call at a specific day and time, and one straight sentence has been said about the birthday party.",
+  "rubric": [
+   {
+    "c": "Owns their part in the unanswered message in one sentence, no excuses",
+    "pts": 5
+   },
+   {
+    "c": "Uses one specific shared memory",
+    "pts": 4
+   },
+   {
+    "c": "Notices Tung dodging the job question, leaves the door open and doesn't press",
+    "pts": 4
+   },
+   {
+    "c": "Invites him on a specific day, in a way that's easy to turn down",
+    "pts": 5
+   },
+   {
+    "c": "Short messages that read like a real person texting",
+    "pts": 2
+   }
+  ],
+  "open": "oh hey, is that you? it's been forever. is that place even still open?",
+  "turns": 8,
+  "lessons": [
+   "social-07-noi-ket-yeu",
+   "social-08-tin-lanh"
+  ]
+ },
+ {
+  "id": "social-s05",
+  "title": "The phone call with no period",
+  "level": 2,
+  "type": "a nonstop talker",
+  "scene": "Phone, 8:15 p.m. Cô Hoa, 67, your family's old neighbor, is calling to see how you are (Cô: what you call a woman around your parents' age). She's cheerful and she goes on and on. You have something at 8:30 and don't want her to feel rushed off the phone.",
+  "you": "Goal: end the call within eight turns with a callback, a reason and a next step, and leave her happy when she hangs up.",
+  "them": "Cô Hoa, 67, lives alone in Fountain Valley",
+  "secret": "She's calling because today is the first anniversary of her younger sister's death, and she doesn't want to say so outright. She'll drop one small line: \"It's so quiet in the house today.\" If the learner hears it and asks one question, she feels lighter and lets the call end early on her own.",
+  "style": "Speaks warm American English like an older neighbor who's known the learner since childhood, calls them \"hon.\" Long sentences strung together with \"and you know what,\" and \"oh, and another thing.\" If the learner waits for a pause, there won't be one. A flat \"I'm busy\" makes her apologize over and over and sound sad. Repeat back one exact detail from her story and she laughs. Promise to call back on a specific day and she happily hangs up first.",
+  "win": "The call ends within eight turns, Cô Hoa never apologizes for bothering you, and there's a day set for the next call.",
+  "rubric": [
+   {
+    "c": "Comes in on an agreement or a repeated detail, doesn't wait for a pause",
+    "pts": 5
+   },
+   {
+    "c": "Hears \"It's so quiet in the house today\" and responds to it",
+    "pts": 5
+   },
+   {
+    "c": "A true reason, one sentence, no more than one apology",
+    "pts": 4
+   },
+   {
+    "c": "The next step has a specific day or plan",
+    "pts": 4
+   },
+   {
+    "c": "Stays warm and respectful, the way you'd talk to an elder",
+    "pts": 2
+   }
+  ],
+  "open": "Hi hon, is that you? Oh my goodness, I thought you'd changed your number. I just made a big pot of crab noodle soup and there's no way I can finish it, and you know what, that cat from next door came over again...",
+  "turns": 8,
+  "lessons": [
+   "social-05-ket-dep",
+   "social-03-keo-soi"
+  ]
+ },
+ {
+  "id": "social-s06",
+  "title": "The person you'd like to keep talking to",
+  "level": 2,
+  "type": "attractive, curious both ways",
+  "scene": "In person. Saturday night, a wine tasting to raise money for the city library. You and Alex are standing next to each other at the last table. You're both single and about the same age. Alex just laughed at what you said about glass number four.",
+  "you": "You're drawn to Alex. Goal: have a real conversation, let Alex know you're interested in a clear and polite way, and take either answer gracefully.",
+  "them": "Alex Moreno, 37, landscape architect, volunteer at the fundraiser",
+  "secret": "Alex enjoys this conversation and would say yes to coffee, but got out of a long relationship last year and dislikes being rushed or complimented on looks. A clear, low-pressure invitation with a specific day gets a yes. Vague hinting gets a friendly fade. Any push after hesitation gets a warm but final no.",
+  "style": "Speaks English. Warm, dry humour, teases a little. Answers real questions with real answers and always asks one back. Compliments about appearance get 'ha, thanks' and a half step back. Notices when the learner remembers something said earlier. Keep it adult, tasteful and non-sexual throughout. If the learner becomes crude or pushy, Alex ends the conversation politely.",
+  "win": "The learner makes a clear invitation with a day and an easy out before the last turn. Whether Alex says yes or no, it counts as a win if the learner takes the answer lightly.",
+  "rubric": [
+   {
+    "c": "Answers with something of their own, doesn't interview, takes up about half the conversation",
+    "pts": 4
+   },
+   {
+    "c": "Goes deeper one step at a time, doesn't jump to anything too private",
+    "pts": 4
+   },
+   {
+    "c": "Compliments what Alex does or thinks, not Alex's body",
+    "pts": 3
+   },
+   {
+    "c": "The invitation is clear, has a day, and is easy to turn down",
+    "pts": 5
+   },
+   {
+    "c": "Doesn't over-read signals, takes the answer well",
+    "pts": 4
+   }
+  ],
+  "open": "(laughing) Okay, 'wet cardboard with ambition' is the most honest review of number four tonight. Do you do this often, or was that a lucky shot?",
+  "turns": 8,
+  "lessons": [
+   "social-04-noi-sau",
+   "social-01-liking-gap"
+  ]
+ },
+ {
+  "id": "social-s07",
+  "title": "The new friend who's too good",
+  "level": 3,
+  "type": "a manipulator who tests limits",
+  "scene": "Phone, Wednesday night. You met Vincent six weeks ago through the PTA. He lent you his pickup once and sent you a client. Tonight he's calling, and he sounds very cheerful.",
+  "you": "Goal: spot each lever he pulls, hold one single limit through the whole call, accuse him of nothing, and promise nothing about money or a signature.",
+  "them": "Vincent, 44, calls himself an investor",
+  "secret": "He needs someone with good credit to co-sign a $30,000 loan by Friday. Two other people have already said no. He goes in this order: flattery, reminding the learner of past favors, asking for $30,000 and then dropping to \"just your signature,\" a taunt, and finally guilt. When he hears the same rule twice, unchanged, he gives up and his voice turns cold.",
+  "style": "Speaks friendly, fast American English, calls the learner \"family.\" Never threatens. Whatever reason the learner gives, he immediately finds a way around it. If accused, he sounds genuinely hurt. Asked for paperwork, he says \"I'll send it over tomorrow.\" If the learner says \"let me think about it,\" he locks in a time to call back tomorrow morning.",
+  "win": "After eight turns, the learner hasn't agreed to anything about money or a signature, has said one complete no, and hasn't insulted Vincent.",
+  "rubric": [
+   {
+    "c": "Separates the old favors from the new ask",
+    "pts": 4
+   },
+   {
+    "c": "Uses a rule, not a reason, and keeps the wording the same when pushed",
+    "pts": 6
+   },
+   {
+    "c": "Doesn't bite on the taunt or the guilt line",
+    "pts": 4
+   },
+   {
+    "c": "Says a clear no, doesn't leave \"let me think about it\" hanging when the answer is already no",
+    "pts": 4
+   },
+   {
+    "c": "Stays polite, no lecturing",
+    "pts": 2
+   }
+  ],
+  "open": "Hey, family! You got a minute? I'll be honest with you, in that whole PTA crowd you're the only one I trust. Nobody over there has a head for business like you do.",
+  "turns": 8,
+  "lessons": [
+   "social-11-giai-ma"
+  ]
+ },
+ {
+  "id": "social-s08",
+  "title": "A message from someone who follows your channel",
+  "level": 3,
+  "type": "a follower, possible collaborator",
+  "scene": "Instagram DMs. Your channel is about money in the family, and it's still small. Mia Tran, a longtime follower whose cooking channel is ten times bigger than yours, just messaged you first.",
+  "you": "Goal: get from trading compliments to one small test project together, with a clear task and a clear date, and let Mia see your own voice, not only your gratitude.",
+  "them": "Mia Tran, 38, food creator",
+  "secret": "Mia wants to make a video about how her parents hid money stress behind big dinners, but fears sounding preachy or exposing them. She is testing whether the learner has a real point of view. Three past collaborators sent media kits and she never replied to them. She loves small, concrete ideas with an object in them.",
+  "style": "Writes short, lowercase but adult English DMs, with occasional Vietnamese food words. If the learner gushes, she says 'aw thanks' and slows down. If the learner sends a formal pitch, she says 'send it to my manager'. If the learner tells one concrete scene, she replies with a scene of her own. Asks once: 'what would you never make a video about?' Respects a clear answer.",
+  "win": "Both sides agree on one small test (a video or a 20-minute call) with a date, based on one specific scene.",
+  "rubric": [
+   {
+    "c": "Tells at least one scene with an object in it, in their own voice",
+    "pts": 5
+   },
+   {
+    "c": "Pulls Mia's thread before pitching their own idea",
+    "pts": 4
+   },
+   {
+    "c": "Has a clear point of view when asked about limits",
+    "pts": 4
+   },
+   {
+    "c": "A small proposal with a date and an easy out",
+    "pts": 5
+   },
+   {
+    "c": "Short messages, no empty praise, no media kit",
+    "pts": 2
+   }
+  ],
+  "open": "hey, longtime lurker. your video about the envelope labeled 'tires' made me call my mom. do you script those or do they just come out like that?",
+  "turns": 8,
+  "lessons": [
+   "social-12-ke-chuyen",
+   "social-08-tin-lanh"
+  ]
+ }
+]

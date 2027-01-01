@@ -1,0 +1,322 @@
+{
+ "id": "marketing-07-meta-ads",
+ "subject": "marketing",
+ "order": 7,
+ "module": "Running the channels",
+ "title": "Meta Ads from scratch, especially if you sell financial services",
+ "minutes": 15,
+ "version": 2,
+ "verified": "2026-12-31",
+ "expires": "2027-06-30",
+ "hook": "Say someone who sells insurance launches a first campaign: women 35–50, three ZIP codes with a lot of Vietnamese families, and the opening line \"Drowning in debt?\" All three choices make sense by the habits of the trade. All three run into Meta's rules.",
+ "outcome": "Build a lead campaign for a financial product in the right category, with enough budget to get out of the learning phase, and know which edits won't send you back to the start.",
+ "idea": [
+  "In the US, ads for financial products and services must declare the **Special Ad Category** \"Financial products and services\" at the campaign level. Once you do, these are removed or limited: age, gender, ZIP code, exclusions, and lookalike audiences. If you don't, your ads may be rejected.",
+  "Losing those targeting options isn't a disaster. **The creative becomes your targeting tool.** A video in Vietnamese about buying a first home picks its own audience, no age box needed.",
+  "The **learning phase** usually ends after about 50 results within a week of the last significant edit. That gives you a minimum daily budget of **CPL × 50 ÷ 7** for EACH ad set. Spread your budget over five ad sets and you lock all five into \"Learning limited.\"",
+  "Changing the audience, the creative, or the optimization event, adding a new ad, or pausing for 7 days or more all restart learning. Moving the budget from $100 to $101 usually doesn't. Going from $100 to $1,000 might. The \"20%\" rule everyone repeats isn't on this Meta help page."
+ ],
+ "visual": {
+  "type": "flow",
+  "title": "From nothing to a working campaign",
+  "steps": [
+   {
+    "t": "Foundation",
+    "d": "Business account, verification, licenses, a page with a privacy policy"
+   },
+   {
+    "t": "Tracking",
+    "d": "Pixel + Conversions API, one real test lead that reaches the CRM"
+   },
+   {
+    "t": "Campaign",
+    "d": "Leads objective, Special Ad Category declared, country set"
+   },
+   {
+    "t": "Ad set",
+    "d": "One ad set with a wide audience, budget ≥ CPL × 50 ÷ 7"
+   },
+   {
+    "t": "Ads",
+    "d": "3–5 ads with different IDEAS, not different colors"
+   },
+   {
+    "t": "Leave it alone",
+    "d": "7 days. Touch it only if something breaks"
+   }
+  ],
+  "note": "Tracking comes before spending. Do it the other way around and you lose the data from your most expensive week."
+ },
+ "example": {
+  "title": "$60 a day, three ad sets, none out of the learning phase",
+  "body": [
+   "Say CPL is about $25 and you split $60 a day evenly across three ad sets. The whole account gets around 17 leads a week, 5 or 6 per ad set. Each one needs 50. Three months from now, they'll still say \"Learning limited.\"",
+   "Combine them into one ad set: 17 leads a week, still not enough. Now there are three ways out: raise the budget to about $179 a day, lower CPL, or optimize for something that happens more often. The third is the cheapest and the riskiest. Optimize for \"opened the form\" and you'll get a lot of people who... open the form.",
+   "Learning limited isn't a death sentence, either. If your CPL is good and customers are closing, let it run."
+  ]
+ },
+ "steps": [
+  "Sort out licensing and business verification first. Meta requires financial advertisers to verify, and may ask for proof that you're authorized to operate.",
+  "Submit a test lead yourself and follow it from the ad to the CRM to the caller's phone.",
+  "Create a Leads campaign, choose the Special Ad Category, and choose United States.",
+  "Calculate CPL × 50 ÷ 7. If you can't fund two ad sets, open only one.",
+  "Write 3–5 ads, each about a different worry, with no line that claims to know the reader's situation.",
+  "Leave it alone for 7 days, then read the numbers the way you did in lesson 4."
+ ],
+ "twist": [
+  {
+   "when": "You only have $20 a day",
+   "do": "Don't optimize for closed customers. Run one ad set with one strong ad, send people to messages or a form, and call every one of them yourself. The algorithm can't help you yet, but the calls can."
+  },
+  {
+   "when": "Selling to Vietnamese customers in the US",
+   "do": "Without lookalikes or tight ZIP codes, let language do the filtering: spoken Vietnamese in the first 2 seconds, Vietnamese text with its diacritics on screen, a familiar setting. People who don't understand it will scroll past."
+  },
+  {
+   "when": "Lots of leads, mostly junk",
+   "do": "Add one question to the form that people have to type an answer to. Once you have about 200 leads a month or more, send results from your CRM back to Meta and optimize for lead quality."
+  }
+ ],
+ "line": "Declaring the wrong category, using clever wording to get around the age or race limits, or asking for a Social Security number in an ad form: losing your account is the mild outcome. Discrimination in lending is also a matter of federal law, not just Meta's rules.",
+ "evidence": {
+  "strength": "practice",
+  "finding": "Meta's help page says that since January 2025 the financial category has been mandatory for advertisers who are in the US or target people in the US, with limits on age, gender, ZIP code, exclusions, and lookalike audiences. The learning phase usually ends after about 50 results in the week after the last significant edit. Meta's policy bans ads that imply the viewer is in financial trouble.",
+  "limits": "These are platform rules, not research on what works, and Meta changes them often: the financial policy page was updated twice in October 2026 alone. Open these pages again before you launch. The advice that creative is your targeting tool is common practice in the trade.",
+  "sources": [
+   {
+    "title": "Meta Business Help: How to choose a Special Ad Category",
+    "url": "https://www.facebook.com/business/help/298000447747885",
+    "year": 2026
+   },
+   {
+    "title": "Meta Business Help: About the learning phase",
+    "url": "https://www.facebook.com/business/help/112167992830700",
+    "year": 2026
+   },
+   {
+    "title": "Meta Business Help: Significant edits and the learning phase",
+    "url": "https://www.facebook.com/business/help/316478108955072",
+    "year": 2026
+   },
+   {
+    "title": "Meta Transparency Center: Financial and Insurance Products and Services",
+    "url": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/financial-services/",
+    "year": 2026
+   },
+   {
+    "title": "Meta Transparency Center: Privacy Violations and Personal Attributes",
+    "url": "https://transparency.meta.com/policies/ad-standards/objectionable-content/privacy-violations-personal-attributes/",
+    "year": 2026
+   },
+   {
+    "title": "Meta for Developers: Conversion Leads integration",
+    "url": "https://developers.facebook.com/documentation/ads-commerce/conversions-api/conversion-leads-integration",
+    "year": 2026
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "id": "e3",
+   "type": "spot",
+   "title": "Review a campaign before you hit Publish",
+   "hint": "Think like a reviewer: what's aimed at the person instead of describing the service?",
+   "q": "This is a campaign for a home loan advice service in California. Find 4 things that will cause trouble.",
+   "parts": [
+    {
+     "t": "Campaign objective: Leads. "
+    },
+    {
+     "t": "Special Ad Category: left blank, \"since we only give advice.\" ",
+     "hit": true,
+     "why": "Ads for financial services in the US have to declare it. Leave it blank and the ad may be rejected. Make it a habit and you put the whole account at risk."
+    },
+    {
+     "t": "Location: California. "
+    },
+    {
+     "t": "Audience: ages 28–45, excluding anyone over 45. ",
+     "hit": true,
+     "why": "Age and exclusions are both limited in this category, and shutting older people out of a chance to borrow is a serious legal matter."
+    },
+    {
+     "t": "Budget: $150 a day for one ad set. "
+    },
+    {
+     "t": "Opening line: \"Credit so bad you got turned down for a loan?\" ",
+     "hit": true,
+     "why": "It implies something about the reader's finances. Talk about the service instead: \"Home loan advice in plain English, even if an application came back before.\""
+    },
+    {
+     "t": "The form asks for name, phone number, city, "
+    },
+    {
+     "t": "and the last 4 digits of the SSN to \"speed things up.\"",
+     "hit": true,
+     "why": "Ads can't ask for personal identification or financial details like this. Collect it later, inside the lender's secure system."
+    }
+   ],
+   "why": "All four mistakes come from good intentions: better targeting, faster service. In finance, \"better targeting\" is exactly what the law looks at most closely."
+  },
+  {
+   "id": "e1",
+   "type": "calc",
+   "title": "How much money does it take to finish learning?",
+   "hint": "Leads per week = daily budget × 7 ÷ CPL.",
+   "q": "An account has $120 a day, split evenly across 4 ad sets. Average CPL is $20.",
+   "data": [
+    [
+     "Daily budget",
+     "$120"
+    ],
+    [
+     "Number of ad sets",
+     "4"
+    ],
+    [
+     "CPL",
+     "$20"
+    ],
+    [
+     "Learning phase mark",
+     "about 50 results / week"
+    ]
+   ],
+   "fields": [
+    {
+     "label": "Leads per week, EACH ad set",
+     "unit": "leads",
+     "answer": 10.5,
+     "tol": 0.3
+    },
+    {
+     "label": "Leads per week if combined into one ad set",
+     "unit": "leads",
+     "answer": 42,
+     "tol": 0.5
+    },
+    {
+     "label": "Daily budget for one ad set to reach 50",
+     "unit": "$",
+     "answer": 142.86,
+     "tol": 1.5
+    }
+   ],
+   "solution": [
+    "Whole account: 120 × 7 / 20 = 42 leads a week.",
+    "Divided by 4: 10.5 leads per ad set, about a fifth of what each one needs.",
+    "Needed: 50 × 20 / 7 ≈ $143 a day for one ad set."
+   ],
+   "meaning": "Combining them takes you from 10.5 to 42, close to the mark without another dollar. An extra $23 a day gets you there. Someone else would say \"we need almost five times the budget.\" All you have to do is delete three ad sets."
+  },
+  {
+   "id": "e2",
+   "type": "sort",
+   "title": "Does this edit restart learning?",
+   "hint": "Ask: does this change make the system go looking for different people?",
+   "q": "Sort each action according to Meta's current help page.",
+   "buckets": [
+    "Restarts learning",
+    "Depends how much",
+    "No effect"
+   ],
+   "items": [
+    {
+     "t": "Add a new ad to an ad set that's running",
+     "b": 0,
+     "why": "It's on the list of significant edits. That's why you should launch new ads in batches instead of a few every day."
+    },
+    {
+     "t": "Raise the budget from $100 to $101",
+     "b": 2,
+     "why": "Meta uses this exact example: it's unlikely to restart learning."
+    },
+    {
+     "t": "Raise the budget from $100 to $1,000",
+     "b": 1,
+     "why": "It may restart learning, depending on the size of the change. Meta doesn't give a fixed percentage on this page."
+    },
+    {
+     "t": "Pause an ad set for 10 days, then turn it back on",
+     "b": 0,
+     "why": "If it's paused for 7 days or more, learning restarts when you turn it back on."
+    },
+    {
+     "t": "Change the wording of an ad that's doing well",
+     "b": 0,
+     "why": "Any change to the creative counts. To try new wording, make a separate ad. Don't operate on the one that's working."
+    },
+    {
+     "t": "Raise the cost per result goal from $20 to $26",
+     "b": 1,
+     "why": "It's in the \"may\" group, depending on how big the change is."
+    },
+    {
+     "t": "Add a new ad set to a campaign that uses Advantage+ campaign budget",
+     "b": 2,
+     "why": "This doesn't make the existing ad sets start learning again."
+    }
+   ]
+  },
+  {
+   "id": "e5",
+   "type": "write",
+   "title": "Write an ad that passes review and still hits home",
+   "hint": "Talk about the service and the moment, not about what's wrong with the reader.",
+   "q": "Write a Meta ad for a financial service you know, in whatever language your customers speak: 2 opening sentences, 2–3 sentences of body copy, and one call to action. Don't imply anything about the reader's situation, and don't promise a result.",
+   "voice": true,
+   "minWords": 40,
+   "rubric": [
+    {
+     "c": "The first two sentences have a scene or a concrete detail that lets the right people pick themselves",
+     "pts": 3
+    },
+    {
+     "c": "Doesn't state or imply that the reader is in debt, poor, or has bad credit",
+     "pts": 3
+    },
+    {
+     "c": "Doesn't promise a sure result (approval, the lowest rate)",
+     "pts": 2
+    },
+    {
+     "c": "The call to action says exactly what happens after the click",
+     "pts": 2
+    }
+   ],
+   "model": "Thirty pages of loan paperwork, and the bank wants a signature by Friday. That's when a lot of first-time buyers wish somebody were sitting next to them. We go through your home loan documents with you in plain English: every fee, every deadline, and which lines to ask the bank about. Tap to pick a time. A real person will call within 10 minutes of that time, from a 408 number, and the first call is free."
+  }
+ ],
+ "cards": [
+  {
+   "id": "c1",
+   "q": "CPL is $30. About how much a day does one ad set need to get out of the learning phase?",
+   "a": "30 × 50 ÷ 7 ≈ $214."
+  },
+  {
+   "id": "c2",
+   "q": "Financial ads in the US can't target by age, gender, or ZIP code. So what do you target with?",
+   "a": "The creative: language, setting, and a specific worry in the first 2 seconds. People it isn't for will scroll past."
+  },
+  {
+   "id": "c3",
+   "q": "Four ad sets all say \"Learning limited.\" What's the cheapest thing to try?",
+   "a": "Combine them. The data pools in one place and it doesn't cost another dollar."
+  }
+ ],
+ "mission": {
+  "do": "Open the Meta Ad Library (it's public) and find a financial ad that's running now, in any language you read well. Pick one and read it like a reviewer.",
+  "report": "Which line might break the rules? Which line is good enough that you'd want to learn from it?"
+ },
+ "changelog": [
+  {
+   "v": 1,
+   "date": "2026-12-31",
+   "note": "First version."
+  },
+  {
+   "date": "2026-12-31",
+   "note": "Changed the pace of the practice: opens with a different exercise type, fewer exercises on the same point."
+  }
+ ]
+}

@@ -1,0 +1,380 @@
+{
+ "id": "social-02-mo-loi",
+ "subject": "social",
+ "order": 2,
+ "module": "Open the door",
+ "title": "Opening lines: three doors that beat the weather",
+ "minutes": 13,
+ "version": 6,
+ "verified": "2026-12-31",
+ "hook": "A morning train in Chicago, everyone silent. Researchers asked riders which makes for a better trip: sitting quietly alone, or talking to a stranger. They guessed sitting alone. The riders who were assigned to talk reported the opposite. The whole car is quiet because everyone thinks the person next to them wants quiet.",
+ "outcome": "Walk up to a stranger at a wedding, a mixer or the gym and open with one of three doors, within 10 seconds.",
+ "idea": [
+  "An opening line doesn't have to be clever. It has to be **easy to answer**. People don't freeze because you're boring. They freeze because your question makes them work out what to say.",
+  "Three doors are open almost anywhere. **Shared scene**: something you can both see right now. **Why they're here**: what brought them to this place. **Small ask**: an opinion, or ten seconds of directions.",
+  "The formula: **an observation + a bit of yourself + a small question**. The bit of yourself is what most people leave out. With it, the question sounds like conversation. Without it, you sound like a security guard checking IDs.",
+  "There's nothing wrong with the weather. It's just a door that opens onto a wall. \"Hot out, huh?\" \"Yep. Hot.\" If you want to use it, add something: \"It's this hot and the bride's in a three-layer áo dài. I'm impressed.\""
+ ],
+ "visual": {
+  "type": "table",
+  "title": "Same three doors, four places",
+  "head": [
+   "Place",
+   "Shared scene / Why they're here",
+   "Small ask"
+  ],
+  "rows": [
+   [
+    "Wedding",
+    "Are you with the bride or the groom? I barely know either side",
+    "Which sauce goes with this?"
+   ],
+   [
+    "Mixer",
+    "First time here? I only know the bartender so far",
+    "Which talk was worth staying for?"
+   ],
+   [
+    "Gym",
+    "That last set looked brutal. How many more?",
+    "Mind checking my form on one rep?"
+   ],
+   [
+    "Coffee shop",
+    "I got the table with the outlet. Best thing that's happened all day",
+    "Which pastry here is worth the money?"
+   ]
+  ],
+  "note": "At the gym: only between sets, and only once their headphones are off."
+ },
+ "example": {
+  "title": "The person standing alone by the cheese",
+  "body": [
+   "Say you walk into a mixer in Costa Mesa: 60 people, and you don't know any of them. Don't squeeze into the group that's laughing loudly. Find someone standing alone. They're hoping somebody will come rescue them, same as you.",
+   "Come up from the front, not from behind, stop about an arm's length away, and start talking. The longer you hover waiting for the right moment, the more it looks like you're following them."
+  ],
+  "script": [
+   {
+    "who": "You",
+    "say": "I've been guarding this cheese for ten minutes so I don't have to network. Are you hiding too?"
+   },
+   {
+    "who": "Priya",
+    "say": "Ha, completely. My coworker dragged me here and vanished."
+   },
+   {
+    "who": "You",
+    "say": "Classic. What does he do that needs this many business cards?"
+   }
+  ]
+ },
+ "steps": [
+  "Walk in, look around once, and pick someone standing alone, or a group of three with a gap in the circle.",
+  "Pick a door. Is there something you can both see? If not, ask why they're here: \"Who do you know here?\"",
+  "Put a bit of yourself in before the question mark. One sentence is plenty.",
+  "Once they answer, pull the thread one more time. If the answers are still short after two tries, tell them to have a good one and move on. You're out 20 seconds."
+ ],
+ "twist": [
+  {
+   "when": "A stranger in a public place",
+   "do": "Keep it short and give them a way out: \"Quick question, then I'll leave you alone.\" When people can see the exit, they're more likely to stay."
+  },
+  {
+   "when": "Older Vietnamese guests",
+   "do": "Greet them and say who you are first, then ask: \"Hi, Cô. I'm Minh, a friend of Tri's. Are you with the bride's family?\" (Cô is what you call a woman around your parents' age.) Skip the greeting and even a great line comes across as rude."
+  },
+  {
+   "when": "A group that's already deep in conversation",
+   "do": "Stand at the edge, listen for 20 seconds, laugh along, then ask about the thing they're already on: \"Wait, so who ended up paying?\" Don't cut in to introduce yourself."
+  },
+  {
+   "when": "You find them attractive",
+   "do": "Same three doors, same voice, and don't open with their looks. Compliment something they chose or did: \"That's a great book to read at a bar.\""
+  }
+ ],
+ "line": "Headphones still on, eyes still down, two one-word answers in a row: that's your answer. Stay any longer and you're not being friendly, you're in their way.",
+ "evidence": {
+  "strength": "moderate",
+  "finding": "In Chicago, commuters assigned to talk to a stranger reported a more pleasant trip than those who sat alone, while a separate group predicted the opposite. A repeat of the experiment around London also found that talking went better, and suggested people hold back because they're afraid the other person doesn't want to talk. A meta-analysis of seven studies (2,304 people) concluded that fears about talking to strangers are often overblown.",
+  "limits": "The London commuters did predict correctly that talking would be enjoyable. What they dreaded was getting started. Results are self-reported, and participants were told to do it, which gave them a built-in excuse. None of these studies compared specific opening lines: the three doors and the formula come from professional experience.",
+  "sources": [
+   {
+    "title": "Epley & Schroeder: Mistakenly seeking solitude",
+    "url": "https://europepmc.org/article/MED/25019381",
+    "year": 2014
+   },
+   {
+    "title": "Schroeder, Lyons & Epley: Hello, stranger?",
+    "url": "https://europepmc.org/article/MED/34618536",
+    "year": 2022
+   },
+   {
+    "title": "Sandstrom & Boothby: Why do people avoid talking to strangers? A mini meta-analysis",
+    "url": "https://repository.essex.ac.uk/28669/",
+    "year": 2021
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "id": "e1",
+   "type": "sort",
+   "title": "Which door, or is it a wall?",
+   "hint": "Try answering each one yourself. If you freeze or can only nod, it's a wall.",
+   "q": "You're at a wedding, at a table for ten where you don't know anyone. Sort each opening line.",
+   "buckets": [
+    "Shared scene",
+    "Why they're here",
+    "Small ask",
+    "Wall"
+   ],
+   "items": [
+    {
+     "t": "Did the MC just call the groom by the wrong name, or did I mishear that?",
+     "b": 0,
+     "why": "You both just witnessed it. Easy to answer, and a little funny."
+    },
+    {
+     "t": "Do you know Tri from school or from work?",
+     "b": 1,
+     "why": "It asks what brought them here. Everyone has an answer, and every answer leads to a story."
+    },
+    {
+     "t": "So what do you do?",
+     "b": 3,
+     "why": "It asks about their role, but out in the world, not in this room. As a first question, it can sound like you're checking whether they're worth talking to. Save it for minute five."
+    },
+    {
+     "t": "Do you know where the gift envelopes go? I'm not even sure I'm at the right table",
+     "b": 2,
+     "why": "A ten-second favor, plus a joke at your own expense. The person you ask gets to feel useful."
+    },
+    {
+     "t": "Great party, huh?",
+     "b": 3,
+     "why": "The only possible answer is \"Yeah, it is.\" Add something and it opens up: \"Great party. I've never seen a grandpa dance that hard.\""
+    },
+    {
+     "t": "Is this little box of cookies for us or is it decoration? I'm afraid to touch it",
+     "b": 0,
+     "why": "It's sitting right in front of you both, along with an awkwardness everybody at the table feels."
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "type": "choice",
+   "title": "The person next to you at the gym, week six",
+   "hint": "You need a line that doesn't wreck their workout.",
+   "passage": "A gym in Westminster, 6 a.m. For six weeks, you and someone on the same schedule have been nodding at each other. Today they just took off their headphones to wipe down a machine.",
+   "q": "Which opener fits best?",
+   "options": [
+    {
+     "t": "Six weeks of nodding, I figured I should learn your name. I'm Minh.",
+     "ok": true,
+     "why": "It names the one thing you two share and gives your own name first. Short, funny, and they can answer and get right back to their set."
+    },
+    {
+     "t": "Hey, sorry to bother you, I know you're busy, I just wanted to say hi, no worries if not.",
+     "ok": false,
+     "why": "Three layers of apology for one hello. They start to worry something's wrong, and then you give them nothing to respond to."
+    },
+    {
+     "t": "You have a great physique. What's your routine?",
+     "ok": false,
+     "why": "The second half is fine. The first half grades the body of someone whose name you don't know. Most people will get guarded, even if you don't mean anything by it."
+    },
+    {
+     "t": "Do you know if they're fixing the shower soon?",
+     "ok": false,
+     "why": "A small ask, and a safe one. But after six weeks of nodding, a question about the shower puts you right back to nodding tomorrow. You have more to work with than that."
+    }
+   ]
+  },
+  {
+   "id": "e4",
+   "type": "write",
+   "title": "Three opening lines, out loud",
+   "hint": "Say each one three times. If you're still tripping on the third try, it's too long.",
+   "q": "Pick a place you'll be in the next 7 days. Write three opening lines and say them out loud: one shared scene, one why they're here, one small ask. Each one needs a bit of yourself in it. If you use another language with some of the people there, do at least one in that language.",
+   "voice": true,
+   "minWords": 35,
+   "rubric": [
+    {
+     "c": "Three different doors, and they fit the place you picked",
+     "pts": 3
+    },
+    {
+     "c": "Each line has a bit of you in it, not just a question",
+     "pts": 3
+    },
+    {
+     "c": "Someone could answer within 5 seconds without having to think",
+     "pts": 2
+    },
+    {
+     "c": "Sounds like a person talking, under 20 words each",
+     "pts": 2
+    }
+   ],
+   "model": "Hai's baby's one-month celebration, Sunday. Shared scene: \"That baby is sleeping right next to the speaker. I'm impressed.\" Then: \"Were yours that easy?\" Why they're here: \"I work with Hai, so I don't know anyone. Are you family, or a friend from school?\" Small ask: \"I grabbed the wrong sauce twice already. Which one goes with this?\""
+  },
+  {
+   "id": "e3",
+   "type": "dialogue",
+   "title": "Saturday morning on the sideline",
+   "hint": "Every time you speak, give her a bit of yourself.",
+   "scene": "You're at your nephew's soccer game in Irvine. Next to the empty chair is Denise, a parent you've now seen three weeks in a row without saying a word. She's holding a coffee and watching the field.",
+   "them": "Denise, a parent on your nephew's team",
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": "(nods hello, looks back at the field)",
+     "options": [
+      {
+       "t": "Beautiful morning for a game. Not a cloud up there. Can you believe this weather?",
+       "pts": 1,
+       "react": "Pleasant, and a door that opens onto a wall. All she can do is agree with the sky.",
+       "next": "n2b"
+      },
+      {
+       "t": "Hi, sorry to bother you. This seat looks free. Is it okay if I sit here?",
+       "pts": 1,
+       "react": "Polite, but you don't need permission for an empty seat. She says \"Of course,\" and her part is done.",
+       "next": "n2b"
+      },
+      {
+       "t": "Three Saturdays and I still can't tell who's winning. Which one's yours?",
+       "pts": 3,
+       "react": "Shared scene, a joke on yourself, and a question any parent wants to answer.",
+       "next": "n2a"
+      }
+     ]
+    },
+    "n2a": {
+     "say": "Ha. The goalie. The one picking grass right now.",
+     "options": [
+      {
+       "t": "Grass is underrated. Mine's the nephew running the wrong way. How did yours end up in goal?",
+       "pts": 3,
+       "react": "You give back something in the same tone, then ask a question that's bound to have a story behind it.",
+       "next": "n3"
+      },
+      {
+       "t": "That's so cute. Kids are so funny at this age. Don't they grow up fast?",
+       "pts": 1,
+       "react": "Kind, and so general that all she can do is smile. Her actual kid just turned into \"kids.\"",
+       "next": "n3"
+      },
+      {
+       "t": "There's a great goalie academy near here. They start them young. Want me to send you the link?",
+       "pts": 0,
+       "react": "She's joking about her kid, and you offer to fix the kid. The advice got there before your name did.",
+       "next": "n3"
+      }
+     ]
+    },
+    "n2b": {
+     "say": "Mm. (moves her bag over) At least it's not hot yet.",
+     "options": [
+      {
+       "t": "Yeah, really nice out. Good day for it. Well, enjoy the game. (turns to watch)",
+       "pts": 0,
+       "react": "You figure you've been polite enough and you bail. Week four, you're both back to nodding.",
+       "next": "n3"
+      },
+      {
+       "t": "My nephew's number 8. Nobody's told him which goal is ours. Is one of them yours?",
+       "pts": 3,
+       "react": "Nice recovery. You put something of your own on the table, then ask what brings her here.",
+       "next": "n3"
+      },
+      {
+       "t": "I've seen you here 3 weeks in a row now. Do you live around here? Is it a long drive for you?",
+       "pts": 1,
+       "react": "An honest question, but from a stranger it sounds a little like prying. It's safer to ask about something you can both see.",
+       "next": "n3"
+      }
+     ]
+    },
+    "n3": {
+     "say": "My daughter's the goalie. She asked for it. She wanted the position where she could be alone.",
+     "options": [
+      {
+       "t": "The whole team depends on the goalie, though. Does she know how important that job is to everyone else?",
+       "pts": 1,
+       "react": "You're defending something that doesn't need defending. She wasn't complaining. She was quietly bragging.",
+       "next": "end"
+      },
+      {
+       "t": "Is she shy? My nephew was too. He grew out of it in about a year. How old is she?",
+       "pts": 0,
+       "react": "You meant to relate, but you just called her daughter's personality a phase.",
+       "next": "end"
+      },
+      {
+       "t": "That might be the smartest reason I've heard for picking a job. Where does she get it from?",
+       "pts": 3,
+       "react": "You see the girl the way her mother does, then invite Denise to talk about herself.",
+       "next": "end"
+      }
+     ]
+    }
+   },
+   "debrief": "Three turns, nobody asked \"So what do you do?\", and you already know something memorable about her daughter. Next week all you need is \"How's the goalie?\" An opening line has exactly one job: to make the second line easy."
+  }
+ ],
+ "cards": [
+  {
+   "id": "c1",
+   "q": "You're about to say \"Hot out, huh?\" How do you turn it into a door in one second?",
+   "a": "Add a bit of yourself or something you can both see, then a small question: \"This hot, and the groom's still in a full suit. Do you feel bad for him too?\""
+  },
+  {
+   "id": "c2",
+   "q": "You walk into a room of 60 strangers. Who do you go up to first, and which door do you use?",
+   "a": "Someone standing alone, or a group of three with a gap in the circle. Open with something you can both see. If there's nothing, ask what brought them here."
+  },
+  {
+   "id": "c3",
+   "q": "Two short answers in a row. What does it mean, and what do you do?",
+   "a": "That's all the information you need. Tell them to have a good one and move on. You're out 20 seconds, not your dignity."
+  }
+ ],
+ "mission": {
+  "do": "Today, open with one stranger using the small ask: your barista, the person behind you in line, someone walking a dog. When it's done, say thanks and go. No need to stretch it out.",
+  "report": "What exactly did you say? What were you afraid of beforehand, and did it happen?"
+ },
+ "changelog": [
+  {
+   "v": 1,
+   "date": "2026-12-31",
+   "note": "First version."
+  },
+  {
+   "v": 2,
+   "date": "2026-12-31",
+   "note": "Changed the pacing: write your own three openers first, then use them right away on the sideline."
+  },
+  {
+   "v": 3,
+   "date": "2026-12-31",
+   "note": "Rewrote the wrong answers to be as long and as plausible as the best one, so length gives nothing away."
+  },
+  {
+   "v": 4,
+   "date": "2026-12-31",
+   "note": "Added weak questions among the wrong answers, so a question mark gives nothing away."
+  },
+  {
+   "v": 5,
+   "date": "2026-12-31",
+   "note": "Weak answers now sound like someone who is good with people, so form gives nothing away."
+  },
+  {
+   "v": 6,
+   "date": "2026-12-31",
+   "note": "Weak answers now sound like someone who is good with people, so form gives nothing away."
+  }
+ ]
+}

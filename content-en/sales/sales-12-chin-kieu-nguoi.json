@@ -1,0 +1,380 @@
+{
+ "id": "sales-12-chin-kieu-nguoi",
+ "subject": "sales",
+ "order": 12,
+ "module": "Advanced moves",
+ "title": "What their first two sentences tell you",
+ "minutes": 14,
+ "version": 5,
+ "verified": "2026-12-31",
+ "hook": "Two people call about the same service. The first says, \"Are you licensed?\" The second says, \"Make it quick, I've got a customer.\" You give both of them the same opening and lose both within a minute. There was nothing wrong with the opening. It just answered a question nobody asked.",
+ "outcome": "Listen to someone's first two sentences, guess what they're protecting, lead with exactly that, and check your guess with one question.",
+ "idea": [
+  "The first two sentences usually tell you what someone is **protecting**. Four things come up most: **safety** (don't cheat me), **respect** (don't look down on me), **control** (don't push me), **time** (don't keep me waiting). Don't sort people into types. The same person can protect time in the morning and respect in the afternoon.",
+  "Listen to the **words**, not the tone. A sharp tone could be fear, a busy day, or hurt pride. Words are clearer: \"licensed,\" \"the last place,\" \"make it quick,\" \"I've been doing this for twenty years.\" Wait for the second sentence, because the first may just be hello.",
+  "Once you've heard it, **change what goes first**. The price stays the same, the facts stay the same, and you still tell them the downsides. Give someone protecting time the conclusion first, then the reasons. Give someone protecting safety the way out first, then the benefits. Same content, different door.",
+  "And you will guess wrong. Across 25 experiments, trying to put yourself in someone else's shoes didn't consistently make people's guesses more accurate. Talking to the person directly did. So always add **one either-or check**: \"Do you need to be sure first, or do you need it fast first?\""
+ ],
+ "visual": {
+  "type": "table",
+  "title": "What they're protecting, what you lead with",
+  "head": [
+   "You hear",
+   "Protecting",
+   "Lead with"
+  ],
+  "rows": [
+   [
+    "\"The last place said that too\"",
+    "Safety",
+    "Ways to verify you and ways to get out, then the benefits"
+   ],
+   [
+    "\"I know how this works\"",
+    "Respect",
+    "Their opinion, then yours"
+   ],
+   [
+    "\"Don't push me\"",
+    "Control",
+    "The options, then your offer"
+   ],
+   [
+    "\"I have three minutes\"",
+    "Time",
+    "The conclusion, then the reasons"
+   ]
+  ],
+  "note": "Hearing two at once is normal. Ask which one matters more."
+ },
+ "example": {
+  "title": "One service, two doors",
+  "body": [
+   "Say you review the books for small shops: $200, two hours. Huong and Quan both call the same morning. Same price, same work.",
+   "Swap the two answers and you lose them both. Huong would hear someone in a hurry to get paid. Quan would hear a sales introduction."
+  ],
+  "script": [
+   {
+    "who": "Huong",
+    "say": "The last place messed up and I got fined. How do I know you'll get it right?"
+   },
+   {
+    "who": "You",
+    "say": "I'll send you the numbers of two shops I work with, and you can call them yourself. If you're not happy after the first session, you stop. Where did the last place go wrong?"
+   },
+   {
+    "who": "Quan",
+    "say": "I've got three minutes. What do you do, and how much?"
+   },
+   {
+    "who": "You",
+    "say": "$200. You'll have a list of the errors by Thursday. What else do you need to know to decide?"
+   }
+  ]
+ },
+ "steps": [
+  "Stay quiet for their first two sentences. Write down the exact words they use, not your opinion of them.",
+  "Pick one: safety, respect, control, or time.",
+  "Put that in the first sentence you say. Leave the price, the scope, and the risks as they are.",
+  "Check with one either-or question: \"Is it the price that bothers you, or being locked in?\"",
+  "If they correct you, good. Go with the word they just gave you."
+ ],
+ "twist": [
+  {
+   "when": "Friends and family",
+   "do": "They're protecting the relationship. Bring up the number early so the friendship doesn't have to carry it: \"I charge other people $800. For you it's $500, half up front, so it never gets awkward.\""
+  },
+  {
+   "when": "They open with anger",
+   "do": "In experiments, people concede more to an angry opponent. Ask yourself: am I about to give in because of the argument or because of the volume? Ask what happened, then ask for five minutes."
+  },
+  {
+   "when": "They tell you \"I don't know much about this\"",
+   "do": "They may be afraid of being overcharged and embarrassed to say so. Give the market price before you quote yours, and show them where they can check it."
+  }
+ ],
+ "line": "You listen for what people need so you can come in through the right door, not so you can find a weak spot and press on it. With older people, people who aren't used to negotiating, and people in crisis, you owe more clarity. You don't get to take more.",
+ "evidence": {
+  "strength": "practice",
+  "finding": "Eyal, Steffel, and Epley (2018), 25 experiments: putting yourself in someone else's position didn't consistently make guesses more accurate; talking with them directly did. Galinsky (2008), three studies: people who thought about the opponent's point of view found hidden agreements and captured more value, while empathy helped less and sometimes hurt. Van Kleef (2004): people conceded more to an angry opponent than to a happy one.",
+  "limits": "No experiment has tested these four needs or the \"first two sentences\" method. That comes from experience in the trade. The anger effect was measured over a computer, and it disappeared once the angry side had already made large concessions.",
+  "sources": [
+   {
+    "title": "Eyal, Steffel & Epley: Perspective mistaking",
+    "url": "https://europepmc.org/article/MED/29620401",
+    "year": 2018
+   },
+   {
+    "title": "Galinsky et al.: Why it pays to get inside the head of your opponent",
+    "url": "https://europepmc.org/article/MED/18399891",
+    "year": 2008
+   },
+   {
+    "title": "Van Kleef et al.: The interpersonal effects of anger and happiness",
+    "url": "https://europepmc.org/article/MED/14717628",
+    "year": 2004
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "id": "e1",
+   "type": "sort",
+   "title": "What are they protecting?",
+   "hint": "Ignore the tone. Find the word that carries the most weight.",
+   "q": "Here are the first two sentences from six people. What is each one protecting most?",
+   "buckets": [
+    "Safety",
+    "Respect",
+    "Control",
+    "Time"
+   ],
+   "items": [
+    {
+     "t": "\"Hey, hi. Just send me half a page, I'll read it in the elevator.\"",
+     "b": 3,
+     "why": "Put the conclusion in the first line. Save the reasons for the last line, for anyone who wants them."
+    },
+    {
+     "t": "\"Who are you with? What if I stop halfway through?\"",
+     "b": 0,
+     "why": "They haven't bought yet and they're already asking how to get out. Answer that first, then keep going."
+    },
+    {
+     "t": "\"I opened this shop when you were in grade school. You're going to teach me?\"",
+     "b": 1,
+     "why": "Ask for their opinion on one specific point before you give yours."
+    },
+    {
+     "t": "\"Our prices are fixed. I don't like going back and forth.\"",
+     "b": 2,
+     "why": "They set a rule so nobody can push them. Respect the rule, then ask, \"So what can change?\""
+    },
+    {
+     "t": "\"Skip the lecture, everybody knows that. So what's next?\"",
+     "b": 1,
+     "why": "Easy to mistake for time. The words that count are \"everybody knows that\": they don't want to be treated like a beginner."
+    },
+    {
+     "t": "\"Leave it with me and I'll look. If I need you, I'll call. Don't call me.\"",
+     "b": 2,
+     "why": "It sounds like a no, but they're claiming the right to choose when. Let them set the date."
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "type": "choice",
+   "title": "\"I don't like being sold to\"",
+   "hint": "Three of these talk about respect. Only one shows it.",
+   "passage": "Ashley, who manages a medical office, opens with: \"Hi. Just so you know, I don't like being sold to. I'll decide on my own time.\"",
+   "q": "Which reply leads with the right thing?",
+   "options": [
+    {
+     "t": "\"Totally fair. Take your time, I'd want the same. This price is good until Friday, so there's no rush at all before then.\"",
+     "ok": false,
+     "why": "It says \"take your time,\" then drops a deadline right behind it. Ashley hears both and believes the second one."
+    },
+    {
+     "t": "\"No pressure at all. Let me just walk you through what we do, start to finish, and then you can decide on your own time.\"",
+     "ok": false,
+     "why": "The words say no pressure, but she has to sit through the whole pitch. Her control gets pushed to the end."
+    },
+    {
+     "t": "\"Fair enough. There are two ways to do this, or you can leave things as they are. Which is worth a look?\"",
+     "ok": true,
+     "why": "Options come before the offer, and \"leave things as they are\" is a real one. She's in the driver's seat from the first line."
+    },
+    {
+     "t": "\"Got it. I'll send our license and three references first, so you know we're legit.\"",
+     "ok": false,
+     "why": "A good line for someone protecting safety. Ashley doesn't suspect you of being a crook. She doesn't want to be pushed."
+    }
+   ]
+  },
+  {
+   "id": "e3",
+   "type": "dialogue",
+   "title": "Mr. Phat says \"make it quick\"",
+   "hint": "His sentence has two halves. Which one weighs more?",
+   "scene": "You're calling back Mr. Phat, who left his number on your page. Your bookkeeping service is $300 a month. Goal: a 15-minute meeting, no discount.",
+   "them": "Mr. Phat, 58, barbershop owner",
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": "Yeah, I'm busy, make it quick. And don't go asking for my bank account number.",
+     "options": [
+      {
+       "t": "Quick, then: $300 a month, I handle all the books, and you never touch the paperwork. Want to start this month?",
+       "pts": 1,
+       "react": "You heard the first half. The second half, the bank account, he said out loud and nobody answered.",
+       "next": "n2b"
+      },
+      {
+       "t": "One minute, and I don't need an account number. Want the price first, or how to check me out first?",
+       "pts": 3,
+       "react": "You answer both halves, then let him choose which one weighs more.",
+       "next": "n2a"
+      },
+      {
+       "t": "You don't have to worry about that with us. We run an honest business, and we've had a good name for ten years.",
+       "pts": 0,
+       "react": "You guessed his worry correctly, but answered it by praising yourself. He has nothing to check.",
+       "next": "n2b"
+      }
+     ]
+    },
+    "n2a": {
+     "say": "Check you out? How? The last place talked a good game too.",
+     "options": [
+      {
+       "t": "Call two shops I work with, no need to tell me. And the last place, where did it go wrong?",
+       "pts": 3,
+       "react": "A way to check that doesn't run through you, then a question about his exact words, \"the last place.\"",
+       "next": "n3"
+      },
+      {
+       "t": "I'll send over the contract so you can see for yourself. It's all spelled out in there, and you can go through it line by line.",
+       "pts": 1,
+       "react": "Having it in writing is good. But the last place probably had paperwork too, and you haven't asked what happened.",
+       "next": "n3"
+      },
+      {
+       "t": "We're nothing like those places. Give me one month and you'll see the difference right away. Can we do that?",
+       "pts": 0,
+       "react": "The last guy said that too. You just asked him to trust first and check later.",
+       "next": "n3"
+      }
+     ]
+    },
+    "n2b": {
+     "say": "See, you sound just like the last place. Look, I've got a customer.",
+     "options": [
+      {
+       "t": "Then let me take it down to $250. Try it for just one month, and if you don't like it, we stop.",
+       "pts": 0,
+       "react": "He never complained about the price. Cutting it now only makes him more suspicious.",
+       "next": "n3"
+      },
+      {
+       "t": "Can I get 30 more seconds? I'll run through the main benefits, really fast.",
+       "pts": 1,
+       "react": "You're still treating this as a time problem. He has time to be suspicious. He just has no time for an ad.",
+       "next": "n3"
+      },
+      {
+       "t": "I missed something. What did the last place do that made you warn me about your account?",
+       "pts": 3,
+       "react": "You admit you missed it, then go back to the words that matter most. Guess wrong and fix it fast, and you still have a call.",
+       "next": "n3"
+      }
+     ]
+    },
+    "n3": {
+     "say": "They pulled money out for two months and did nothing. I never got it back. So what do you want from me?",
+     "options": [
+      {
+       "t": "I understand. We do three things each month: record the books, check invoices, send a report. Can I take you through each one?",
+       "pts": 0,
+       "react": "He just showed you where it hurts, and you went back to your opening pitch.",
+       "next": "end"
+      },
+      {
+       "t": "You pay the $300 at month-end, with the report in your hand, and you can stop anytime. Can I stop by for 15 minutes Monday morning?",
+       "pts": 3,
+       "react": "The way out comes first, tied to exactly what happened to him. The price doesn't change, and there's a day.",
+       "next": "end"
+      },
+      {
+       "t": "Take your time and think it over, a week if you like. If you decide you need us, just give me a call back.",
+       "pts": 1,
+       "react": "Not pushing is good. But he just asked \"what do you want from me?\", which means he's waiting for an offer.",
+       "next": "end"
+      }
+     ]
+    }
+   },
+   "debrief": "\"Quick\" was louder. \"Bank account\" mattered more. If you only hear the first half, you'll talk faster and lose him faster. The price was still $300. Only the way out moved to the front."
+  },
+  {
+   "id": "e4",
+   "type": "write",
+   "title": "Write their first two sentences in advance",
+   "hint": "Write their lines in the words they really use. Don't summarize.",
+   "q": "Pick someone you'll talk to this week. Write: (1) the first two sentences you expect from them, (2) what they're protecting and which word tells you, (3) a reply that puts that first, (4) your either-or check, (5) the line you'd switch to if you guessed wrong. Say 3 and 4 out loud.",
+   "voice": true,
+   "minWords": 50,
+   "rubric": [
+    {
+     "c": "Their two sentences sound like a real person and use specific words",
+     "pts": 2
+    },
+    {
+     "c": "Picks one need and points to the exact word behind it",
+     "pts": 2
+    },
+    {
+     "c": "The reply puts that need first without changing the price or hiding the downsides",
+     "pts": 3
+    },
+    {
+     "c": "The check has two real directions, and there's another way to go if the guess is wrong",
+     "pts": 3
+    }
+   ],
+   "model": "The person: Mr. Son, my office landlord, who's about to raise the rent. (1) \"Rents are going up everywhere. I've been doing this for twenty years.\" (2) Respect; the words are \"twenty years.\" (3) \"You know this area better than I do. When a tenant has paid on time for 18 months straight, what do you think is fair?\" (4) \"Do you need a higher total, or do you need to know the space won't sit empty?\" (5) If he brushes it off with \"just get to it, I have an appointment,\" it's time: \"I'd like to stay at $650 and sign for a year. If that works, I'll bring the papers by on Friday.\""
+  }
+ ],
+ "cards": [
+  {
+   "id": "c1",
+   "q": "They open with, \"Make it quick, I have a meeting.\" What goes first?",
+   "a": "The conclusion: a number, a date, one thing to say yes to. Reasons come later. And hear out the rest of the sentence; it may weigh more than \"quick.\""
+  },
+  {
+   "id": "c2",
+   "q": "You think you know what the other person is protecting. What do you do before you trust that?",
+   "a": "Ask one either-or question: \"Do you need to be sure first, or do you need it fast first?\" Asking gets you closer. Guessing doesn't."
+  },
+  {
+   "id": "c3",
+   "q": "Someone keeps correcting you. What line turns them into an ally?",
+   "a": "\"Could you show me the weakest part?\" They're protecting respect, and they have to read your draft before they can grade it."
+  },
+  {
+   "id": "c4",
+   "q": "They say, \"The price is fixed. No negotiating.\" What are they protecting, and what do you ask?",
+   "a": "Control. \"Understood. So what can change?\" Quantity, term, payment date, what's included."
+  }
+ ],
+ "mission": {
+  "do": "In your next conversation that matters, stay quiet for their first two sentences. Remember the one word that carried the most weight, put what they're protecting in your first sentence, then ask one either-or question.",
+  "report": "Which word told you? Did the check show you were right or wrong?"
+ },
+ "changelog": [
+  {
+   "v": 1,
+   "date": "2026-12-31",
+   "note": "First version."
+  },
+  {
+   "date": "2026-12-31",
+   "note": "Rewritten around one skill: listening to the first two sentences. Down from 24 minutes to 14."
+  },
+  {
+   "v": 3,
+   "date": "2026-12-31",
+   "note": "Rewrote the wrong answers to be as long and as plausible as the best one, so length gives nothing away."
+  },
+  {
+   "v": 4,
+   "date": "2026-12-31",
+   "note": "Added weak questions among the wrong answers, so a question mark gives nothing away."
+  },
+  {
+   "v": 5,
+   "date": "2026-12-31",
+   "note": "Weak answers now sound like someone decent at the job, so form gives nothing away."
+  }
+ ]
+}

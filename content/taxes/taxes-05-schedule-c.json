@@ -5,13 +5,13 @@
   "module": "Đòn bẩy hợp pháp",
   "title": "1099 và Schedule C: khoản trừ đứng vững khi bị hỏi",
   "minutes": 20,
-  "version": 4,
+  "version": 5,
   "verified": "2026-12-31",
   "expires": "2027-12-31",
   "hook": "Thử so hai người làm 1099, cùng chạy 1,800 dặm trong năm, từ nhà tới người khách đầu tiên của ngày. Vì sao một người trừ được từng dặm, còn người kia trừ được $0 vì IRS coi đó là đi làm? Khác nhau đúng một góc phòng 100 square feet.",
   "outcome": "Bạn điền được một Schedule C từ doanh thu tới SE tax, và với mỗi khoản trừ biết trước tờ giấy nào sẽ bảo vệ nó.",
   "idea": [
-    "Có 1099 là bạn vừa là nhân viên vừa là chủ, nên đóng cả hai nửa FICA. Tên của nó là **self-employment tax**: 15.3% trên 92.35% lợi nhuận ròng, tức khoảng 14.13%. Bắt đầu từ $400 lời ròng, kể cả khi bạn không nợ thuế thu nhập.",
+    "Có 1099 là bạn vừa là nhân viên vừa là chủ, nên đóng cả hai nửa FICA. Tên của nó là **self-employment tax**: 15.3% trên 92.35% lợi nhuận ròng, tức khoảng 14.13%. Bắt đầu khi phần 92.35% đó đạt $400, tức lời ròng khoảng $433, kể cả khi bạn không nợ thuế thu nhập.",
     "Đổi lại, mỗi đồng chi phí hợp lệ cắt **ba lớp cùng lúc**. Ở bậc 22% và 9.3%, $100 chi phí làm thuế giảm khoảng $39. Không phải $100. Mua một món không cần để 'write off' là tiêu $100 để tiết kiệm $39.",
     "**Giá trị ẩn của home office.** Bản thân khoản trừ nhỏ: cách đơn giản là $5 mỗi square foot, tối đa 300, tức $1,500. Phần đáng tiền là nó biến nhà bạn thành **nơi kinh doanh chính**. Từ đó, dặm từ nhà tới khách không còn là commute mà là dặm kinh doanh.",
     "Người mất khoản trừ khi bị audit thường không phải vì bịa, mà vì **ghi lại sau**. IRS chấp nhận sổ ghi theo tuần là kịp thời. Cuốn sổ viết một mạch vào tháng 4 trông đúng như một cuốn sổ viết một mạch vào tháng 4."
@@ -446,7 +446,7 @@
     {
       "id": "c2",
       "q": "SE tax tính trên gì, bắt đầu từ bao nhiêu?",
-      "a": "15.3% trên 92.35% lời ròng, từ $400 trở lên. Một nửa được trừ trước AGI."
+      "a": "15.3% trên 92.35% lời ròng, khi phần 92.35% đó đạt $400. Một nửa được trừ trước AGI."
     },
     {
       "id": "c3",
@@ -477,6 +477,11 @@
       "v": 4,
       "date": "2026-12-31",
       "note": "Câu dở viết như lời người khá rành, để không đoán được theo hình thức."
+    },
+    {
+      "v": 5,
+      "date": "2026-12-31",
+      "note": "Nói chính xác mốc $400 của self-employment tax: tính trên 92.35% lời ròng, theo IRS Topic 554."
     }
   ]
 }

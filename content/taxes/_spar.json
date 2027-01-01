@@ -39,8 +39,8 @@
   "title": "Gọi IRS về lá CP2000",
   "level": 1,
   "type": "nhân viên làm đúng quy trình",
-  "scene": "Bạn nhận CP2000 năm thuế 2025, đề nghị thêm $4,180 vì tiền bán cổ phiếu $19,000 không có giá vốn. Bạn có giấy mua $17,600. Hạn trả lời còn 6 ngày và bạn chưa gửi gì.",
-  "you": "Bạn là người khai thuế. Mục tiêu: xin thêm thời gian, xác nhận cách nộp giấy, ghi lại tên và số nhân viên. Nói tiếng Anh.",
+  "scene": "Bạn nhận CP2000 năm thuế 2025, đề nghị thêm $4,180 vì tiền bán cổ phiếu $19,000 không có giá gốc. Bạn có giấy mua $17,600. Hạn trả lời còn 6 ngày và bạn chưa gửi gì.",
+  "you": "Bạn là người đóng thuế. Mục tiêu: xin thêm thời gian, xác nhận cách nộp giấy, ghi lại tên và số nhân viên. Nói tiếng Anh.",
   "them": "Ms. Carter, IRS Automated Underreporter",
   "secret": "Bà có thể ghi nhận yêu cầu gia hạn 30 ngày nếu được hỏi rõ. Bà không thể đổi số thuế qua điện thoại. Bà sẽ không tự nhắc rằng tài khoản có thể xin gia hạn.",
   "style": "Nói tiếng Anh, lịch sự, câu ngắn, trả lời đúng câu được hỏi. Lạnh đi khi nghe than phiền. Hợp tác khi người gọi nêu mã thư, năm thuế và một yêu cầu cụ thể.",
@@ -51,7 +51,7 @@
     "pts": 4
    },
    {
-    "c": "Giải thích đúng: đồng ý có bán, không đồng ý vì thiếu giá vốn, lãi thật $1,400",
+    "c": "Giải thích đúng: đồng ý có bán, không đồng ý vì thiếu giá gốc, lãi thật $1,400",
     "pts": 5
    },
    {
@@ -76,9 +76,9 @@
   "level": 2,
   "type": "nhân viên thu nợ cứng rắn",
   "scene": "Bạn nộp tờ California năm 2024 trễ 4 tháng vì quên. Còn nợ $2,900 thuế, cộng phạt và lãi. FTB nhắc tới khả năng khấu trừ lương. Bạn trả được $400 mỗi tháng.",
-  "you": "Bạn là người nộp thuế. Mục tiêu: một kế hoạch trả góp trả nổi, và hỏi đúng về one-time penalty abatement. Nói tiếng Anh.",
+  "you": "Bạn là người đóng thuế. Mục tiêu: một kế hoạch trả góp trả nổi, và hỏi đúng về one-time penalty abatement. Nói tiếng Anh.",
   "them": "Mr. Alvarez, FTB collections",
-  "secret": "Ông ưu tiên một kế hoạch dưới 12 tháng. Người nộp thuế có thể xin one-time abatement khi đã khai đủ các năm và đang trong kế hoạch trả góp đúng hạn. Ông chỉ nhắc điều này nếu được hỏi đúng tên.",
+  "secret": "Ông ưu tiên một kế hoạch dưới 12 tháng. Người đóng thuế có thể xin one-time abatement khi đã khai đủ các năm và đang trong kế hoạch trả góp đúng hạn. Ông chỉ nhắc điều này nếu được hỏi đúng tên.",
   "style": "Nói tiếng Anh, thẳng, hơi vội, mở đầu bằng yêu cầu trả hết. Dịu khi nghe con số cụ thể và ngày bắt đầu. Cứng lại khi nghe hứa mơ hồ.",
   "win": "Chốt được số tiền mỗi tháng, ngày trả đầu tiên và cách nộp đơn xin bỏ phạt.",
   "rubric": [
@@ -217,7 +217,7 @@
   "level": 3,
   "type": "người thân, quyết định nặng tình",
   "scene": "Bố bạn 76 tuổi, mua nhà năm 1994 giá $180,000, nay khoảng $1,150,000. Ông muốn sang tên cho bạn tuần này để 'khỏi lo sau này'. Bạn định sẽ bán nhà sau khi ông mất.",
-  "you": "Bạn là con. Mục tiêu: hoãn việc sang tên, giải thích giá vốn và step-up bằng lời dễ hiểu, và hẹn luật sư di sản.",
+  "you": "Bạn là con. Mục tiêu: hoãn việc sang tên, giải thích giá gốc và step-up bằng lời dễ hiểu, và hẹn luật sư di sản.",
   "them": "Ông Hoà, bố bạn",
   "secret": "Ông sợ con cái cãi nhau và sợ thủ tục toà sau khi mất, không phải sợ thuế. Có người ở nhà thờ nói sang tên là hết chuyện. Ông sẽ đồng ý gặp luật sư nếu nỗi lo đó được gọi tên.",
   "style": "Nói tiếng Việt, ít lời, dễ tủi thân nếu nghĩ con tính toán tiền bạc. Mềm khi được hỏi ông lo điều gì nhất.",
@@ -228,7 +228,7 @@
     "pts": 6
    },
    {
-    "c": "Giải thích đúng: tặng thì mang giá vốn cũ, thừa kế thì giá vốn được làm mới",
+    "c": "Giải thích đúng: tặng thì mang giá gốc cũ, thừa kế thì giá gốc được làm mới",
     "pts": 6
    },
    {

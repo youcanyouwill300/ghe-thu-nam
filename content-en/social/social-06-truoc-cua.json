@@ -1,0 +1,431 @@
+{
+ "id": "social-06-truoc-cua",
+ "subject": "social",
+ "order": 6,
+ "module": "Go deeper, leave well",
+ "title": "Fifteen minutes before the door: read people, save your battery",
+ "minutes": 15,
+ "version": 6,
+ "verified": "2026-12-31",
+ "hook": "25 experiments asked the same question: does trying to put yourself in someone's shoes help you guess what's going on inside them? No. Sometimes people guessed worse and felt more sure. What does work is so cheap it's almost funny: ask them.",
+ "outcome": "Take 5 minutes before a get-together to fill out a three-column sheet on someone you're about to meet, and budget your social battery for the whole event so you still feel like yourself when you get home.",
+ "idea": [
+  "Books on \"reading people\" sell very well, but the numbers are sad. Across more than 24,000 people asked to tell truth from lies, the average was **54%** right, a little better than a coin flip. Crossed arms may just mean the room is cold.",
+  "So why prepare at all? So you walk in with **the right questions** instead of conclusions. Draw three columns: **Facts** (public, checkable), **Guesses** (what you suspect, always with the word \"might\"), **Check questions** (questions that make a guess stand or fall).",
+  "The other half is your social battery. When people were assigned to act extroverted for a whole week, most felt happier, but **the more introverted ones got more tired and felt less like themselves**. On the other hand, for short stretches, introverts tend to expect it to be worse than it turns out to be.",
+  "Put those together: **short bursts are fine, playing a role all week costs you**. Don't promise yourself, \"I'll be the life of the party tonight.\" Promise three good conversations, two breaks outside, and a time to go home."
+ ],
+ "visual": {
+  "type": "table",
+  "title": "The three-column sheet: David Tran, operations director (fictional)",
+  "head": [
+   "Facts",
+   "Guesses",
+   "Check questions"
+  ],
+  "rows": [
+   [
+    "Left a big bank for a startup last year",
+    "Might like making his own calls",
+    "What do you get to decide now that you couldn't before?"
+   ],
+   [
+    "Has posted three times about training new people",
+    "Might care about mentoring",
+    "Where do new people trip up the most?"
+   ],
+   [
+    "A mutual friend says \"he's quiet\"",
+    "Might not like crowds, or might just have been tired that day",
+    "Don't ask. Suggest a quieter spot and see"
+   ]
+  ],
+  "note": "It's fine if the middle column is wrong. It's not fine to walk in and forget it was a guess."
+ },
+ "example": {
+  "title": "A 120-minute evening, 36 minutes \"on\"",
+  "body": [
+   "Say a partner company is throwing a party Thursday night, 6:00 to 8:00. You show up at 6:05, while the room is still thin and everyone needs someone to talk to.",
+   "The plan: three conversations of about 12 minutes each, with two 10-minute breaks outside. At 7:45 you say goodbye to the host and go. When you leave at the time you set, you're following the plan, not running away."
+  ],
+  "script": [
+   {
+    "who": "You",
+    "say": "Tony, I'm heading out. Thanks for inviting me. I finally met the person whose posts I've been reading all month."
+   },
+   {
+    "who": "Anh Tony",
+    "say": "Already? We're not cutting the cake till eight."
+   },
+   {
+    "who": "You",
+    "say": "I promised myself 7:45. I'll text you the name of that book in the morning."
+   }
+  ]
+ },
+ "steps": [
+  "5 minutes: a three-column sheet for the one or two people you most want to meet. Use only what they've made public.",
+  "3 minutes: pick one opening line and one bit of yourself to give away.",
+  "3 minutes: set your battery budget: how many conversations, two breaks, what time you leave.",
+  "In the room: when you see a signal you can't read, ask instead of interpreting it. \"Want to go somewhere a little quieter?\"",
+  "At home: cross out the guesses that were wrong. This is where you get better."
+ ],
+ "twist": [
+  {
+   "when": "You can't find anything about them",
+   "do": "Ask whoever invited you: \"Anything I should know about her, so I don't put my foot in my mouth?\" One question is enough, and your host can see you care about getting it right."
+  },
+  {
+   "when": "You know too much about them",
+   "do": "Say where you got it right away: \"I read your post on LinkedIn.\" Knowing something and hiding how you know it is creepy. And stick to work. Don't bring up photos of their kids."
+  },
+  {
+   "when": "Your battery dies halfway through",
+   "do": "Switch roles instead of pushing through: carry trays, take photos for people, stand next to someone quiet you already know. You're still there without having to perform."
+  },
+  {
+   "when": "A six-hour family party",
+   "do": "When there's no set time to leave, you need places to recharge: play with the kids, go get ice, do the dishes with one other person. Take 15 minutes at a time. Nobody's ever mad at the person doing the dishes."
+  }
+ ],
+ "line": "Doing your homework means reading what people have already put out for the whole world. Digging through old photos, asking around about their private life, making a fake account to look: at that point you're not preparing anymore, you're stalking.",
+ "evidence": {
+  "strength": "moderate",
+  "finding": "Eyal, Steffel and Epley (2018) ran 25 experiments and found no evidence that trying to put yourself in someone's shoes makes your guesses about them more accurate. Asking them directly did. Bond and DePaulo's meta-analysis (2006): people tell truth from lies 54% of the time. A randomized trial by Jacques-Hamilton (2019, 147 people): acting extroverted for a week helped most people, but the more introverted ones got more tired and felt less authentic.",
+  "limits": "Zelenski (2013) found that in short lab situations, introverts also enjoyed being outgoing, and that they overestimated how unpleasant it would be. The two results differ in how long people did it, so \"short bursts\" is how I reconcile them. Nobody has tested this exact recipe of three conversations and two breaks. The same goes for the three-column sheet.",
+  "sources": [
+   {
+    "title": "Eyal, Steffel & Epley: Perspective mistaking",
+    "url": "https://europepmc.org/article/MED/29620401",
+    "year": 2018
+   },
+   {
+    "title": "Bond & DePaulo: Accuracy of deception judgments",
+    "url": "https://europepmc.org/article/MED/16859438",
+    "year": 2006
+   },
+   {
+    "title": "Jacques-Hamilton, Sun & Smillie: Costs and benefits of acting extraverted",
+    "url": "https://europepmc.org/article/MED/30489119",
+    "year": 2019
+   },
+   {
+    "title": "Zelenski et al.: Trait introverts underpredict the benefits of acting extraverted",
+    "url": "https://europepmc.org/article/MED/23586413",
+    "year": 2013
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "id": "e1",
+   "type": "sort",
+   "title": "Which column?",
+   "hint": "A fact is something two people can fight about and still have to admit. A check question ends in a question mark, and the other person can answer it.",
+   "q": "You're about to meet Quyen, who owns a chain of bakeries. Put each note in the right column.",
+   "buckets": [
+    "Facts",
+    "Guesses",
+    "Check questions"
+   ],
+   "items": [
+    {
+     "t": "She opened her third location, in Fullerton, in September",
+     "b": 0,
+     "why": "There's a date and a place, and anyone can look it up."
+    },
+    {
+     "t": "She's expanding, so she must need capital",
+     "b": 1,
+     "why": "It sounds reasonable, and that's what makes it dangerous. She could be paying off debt, or she might already have an investor."
+    },
+    {
+     "t": "How is the third location different from the first two?",
+     "b": 2,
+     "why": "This one can knock down or hold up a whole bunch of your guesses, and she'll still enjoy answering it."
+    },
+    {
+     "t": "The bakery's page answers every comment, even the bad ones",
+     "b": 0,
+     "why": "You can see it. Why she does it, you still don't know."
+    },
+    {
+     "t": "She's the kind of person who has to control everything",
+     "b": 1,
+     "why": "You just boiled a whole person down to a label based on a few comments. This is a guess dressed up as a fact."
+    },
+    {
+     "t": "Do you answer the comments yourself, or does someone do it for you?",
+     "b": 2,
+     "why": "Exactly what to ask before you decide she controls everything."
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "type": "calc",
+   "title": "Battery budget for Thursday night",
+   "hint": "Being \"on\" only counts the minutes you're in a conversation. Everything else is separate.",
+   "q": "The party runs from 6:00 to 8:00. You plan three conversations of 12 minutes each, two breaks of 10 minutes each, and you'll leave at 7:45. How long do you really have to be \"on,\" and how many free minutes are left for eating, walking around and saying hello?",
+   "data": [
+    [
+     "Party",
+     "120 minutes"
+    ],
+    [
+     "Conversations",
+     "3 × 12 minutes"
+    ],
+    [
+     "Breaks",
+     "2 × 10 minutes"
+    ],
+    [
+     "Leaving early",
+     "15 minutes"
+    ]
+   ],
+   "fields": [
+    {
+     "label": "Minutes \"on\"",
+     "unit": "min",
+     "answer": 36,
+     "tol": 0.5
+    },
+    {
+     "label": "Percent of the whole party",
+     "unit": "%",
+     "answer": 30,
+     "tol": 0.5
+    },
+    {
+     "label": "Free minutes",
+     "unit": "min",
+     "answer": 49,
+     "tol": 0.5
+    }
+   ],
+   "solution": [
+    "On: 3 × 12 = 36 minutes.",
+    "Share: 36 / 120 = 30%.",
+    "Free: 120 − 36 − 20 − 15 = 49 minutes."
+   ],
+   "meaning": "The \"two hours of socializing\" you were dreading is really 36 minutes. And there are 49 free minutes built in, so when a conversation is going well, let it run twice as long and drop another one."
+  },
+  {
+   "id": "e3",
+   "type": "choice",
+   "title": "He crosses his arms",
+   "hint": "Do you have new information, or just one way of interpreting it?",
+   "passage": "You're pitching a partnership idea to Aaron in a coffee shop. He crosses his arms, leans back, and looks out the window for three seconds.",
+   "q": "What's the smartest next step?",
+   "options": [
+    {
+     "t": "Subtly mirror his posture for a minute so the two of you feel in sync, then pick up your pitch where you left off.",
+     "ok": false,
+     "why": "A familiar trick, but you're putting on a body-language show instead of finding out what those three seconds were about."
+    },
+    {
+     "t": "Switch to the profit numbers right away, because crossed arms mean he's resisting.",
+     "ok": false,
+     "why": "You just changed your whole strategy over a sign that could be the air conditioning. Reading gestures this way isn't much better than a coin flip."
+    },
+    {
+     "t": "Talk faster and wrap it up, because he's bored and you shouldn't waste his time.",
+     "ok": false,
+     "why": "That's the movie in a shy person's head: three seconds of silence means boredom. Aaron might be doing math."
+    },
+    {
+     "t": "Stop and ask, \"You went quiet at the pricing part. What's going through your mind?\"",
+     "ok": true,
+     "why": "You name exactly what you saw, don't attach a meaning to it, and ask for new information. Asking is the approach that's been tested and works."
+    }
+   ]
+  },
+  {
+   "id": "e4",
+   "type": "dialogue",
+   "title": "Checking your guess about David Tran",
+   "hint": "You're guessing David is quiet because he's stuck-up. Keep that in the middle column.",
+   "scene": "The partner company's party, 6:20. People told you David is \"quiet, hard to approach.\" You've read three of his posts. He's standing near a loudspeaker with a glass of water.",
+   "them": "David Tran, operations director",
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": "Hi. (nods, looks around the room)",
+     "options": [
+      {
+       "t": "Hi, David. I heard you're pretty quiet. Same here. I'm guessing neither of us is big on crowds, right?",
+       "pts": 0,
+       "react": "You meant it as common ground, but he just found out people are talking about him. A guess isn't something you read out loud.",
+       "next": "n2b"
+      },
+      {
+       "t": "Hi, David. I read your post about people's first month on the job. Can you hear OK here, or should we step into the hall?",
+       "pts": 3,
+       "react": "You say where you know him from, and you test a different guess: maybe the problem is the loudspeaker.",
+       "next": "n2a"
+      },
+      {
+       "t": "Hi, it's David, right? You're in operations? Have things been busy over there lately, or is this more of a slow season for you guys?",
+       "pts": 1,
+       "react": "Safe, but you're wasting the three posts you read. He'll say \"Yeah, pretty busy,\" the way he's been saying it all night.",
+       "next": "n2b"
+      }
+     ]
+    },
+    "n2a": {
+     "say": "Let's step out. My left ear's not great. Next to a speaker like this, I give up.",
+     "options": [
+      {
+       "t": "And here I thought... Sure, let's go. That part about new people being afraid to ask? That was me.",
+       "pts": 3,
+       "react": "There goes the \"stuck-up\" guess. You don't linger on his ear, you go straight to what he likes to talk about.",
+       "next": "n3"
+      },
+      {
+       "t": "Oh, what happened to your ear? Have you had that for a while? Did you see a doctor about it?",
+       "pts": 1,
+       "react": "You do care, but that's three health questions in a row to someone you met two minutes ago. He told you so you'd move, not so you'd examine him.",
+       "next": "n3"
+      },
+      {
+       "t": "Oh, I'm so sorry, I had no idea. That was really thoughtless of me. Let me find you a better place to stand right now.",
+       "pts": 1,
+       "react": "You didn't do anything wrong. Now he has to say \"No, no, you're fine,\" and you've lost two beats.",
+       "next": "n3"
+      }
+     ]
+    },
+    "n2b": {
+     "say": "Yeah... (leans in) Sorry, what was that? It's so loud, I can't hear you.",
+     "options": [
+      {
+       "t": "Oh, nothing, I just wanted to say hi. Go ahead and enjoy the party, I won't bother you.",
+       "pts": 0,
+       "react": "The shy person's most practiced line. You back out right as he leans in to hear you.",
+       "next": "n3"
+      },
+      {
+       "t": "(louder) I SAID, HAVE YOU GUYS BEEN BUSY LATELY? THERE MUST BE A LOT GOING ON IN OPERATIONS, RIGHT?",
+       "pts": 1,
+       "react": "Persistent, but a dull question shouted is just a louder dull question.",
+       "next": "n3"
+      },
+      {
+       "t": "Want to step outside for a minute? I wanted to ask about your post on training new people.",
+       "pts": 3,
+       "react": "You caught the new fact: he can't hear you. New spot, a reason, and on to the good part.",
+       "next": "n3"
+      }
+     ]
+    },
+    "n3": {
+     "say": "That post? I wrote it because my whole first year on the job, I didn't say a word.",
+     "options": [
+      {
+       "t": "A whole year? So what finally got you talking?",
+       "pts": 3,
+       "react": "The new guess is better than the old one: he's not hard to approach, he used to be really shy. You asked about the exact point where that story turns.",
+       "next": "end"
+      },
+      {
+       "t": "I'm shy too. Standing around at parties like this wears me out. Do you hate them as much as I do?",
+       "pts": 1,
+       "react": "You're relating, but he just told you how he got past it, and you pulled him back into complaining. Don't forget, this is his company's party, too.",
+       "next": "end"
+      },
+      {
+       "t": "A whole year of silence, and look at you now. That's impressive. Everyone must really look up to you?",
+       "pts": 1,
+       "react": "A generic compliment closes off a personal story. He'll smile and say, \"I just got lucky.\"",
+       "next": "end"
+      }
+     ]
+    }
+   },
+   "debrief": "\"Hard to approach\" turned out to be one bad ear and one loudspeaker. If you'd walked in with a conclusion, you'd have walked right past him. You walked in with a question, so now you know one more person."
+  },
+  {
+   "id": "e5",
+   "type": "write",
+   "title": "Your own three-column sheet",
+   "hint": "If your middle column doesn't say \"might,\" rewrite it.",
+   "q": "Pick a real person you'll see in the next two weeks. Write two facts, two guesses, and two check questions. Then write your battery budget for that event: how many conversations, when you'll take breaks, what time you'll leave.",
+   "voice": false,
+   "minWords": 60,
+   "rubric": [
+    {
+     "c": "The facts are public, or things they told you themselves",
+     "pts": 2
+    },
+    {
+     "c": "The guesses are clearly marked as guesses, with at least one other explanation",
+     "pts": 3
+    },
+    {
+     "c": "You could ask the check questions in real life without making them feel studied",
+     "pts": 3
+    },
+    {
+     "c": "The battery budget has numbers and a time to leave",
+     "pts": 2
+    }
+   ],
+   "model": "My sister's fiancé, dinner on Saturday. Facts: he's driving down from Sacramento, and he's a night-shift nurse. Guesses: he might be quiet because he's short on sleep, or because a full house makes him nervous; he might be worried my dad will ask about money. Check questions: \"Can you fall asleep right after a night shift?\" \"Everybody's scared of my dad at first. Want me to tell you a few things he loves to talk about?\" Battery: two long conversations, dishes for 15 minutes after the main course, out at 9:00."
+  }
+ ],
+ "cards": [
+  {
+   "id": "c1",
+   "q": "Before a meeting you \"put yourself in their shoes\" and now you feel very sure. What should worry you?",
+   "a": "Confidence goes up, accuracy doesn't. Turn each thing you're sure of into a check question and ask them."
+  },
+  {
+   "id": "c2",
+   "q": "You're an introvert with a two-hour party ahead. What's a sample battery budget?",
+   "a": "Three conversations of about 12 minutes, two breaks, a set time to leave. You're \"on\" for about 30% of the evening. Short bursts are fine. Forcing it all week costs you."
+  },
+  {
+   "id": "c3",
+   "q": "The person across from you goes quiet and leans back when you bring up the price. What do you say?",
+   "a": "Say what you saw without giving it a meaning: \"You got quiet when I brought up the price. What's on your mind?\""
+  }
+ ],
+ "mission": {
+  "do": "Today, write down one guess you have about a coworker or someone in your family, then ask them one question to check it.",
+  "report": "What was the guess, and did their answer hold it up or knock it down? How long had you believed it?"
+ },
+ "changelog": [
+  {
+   "v": 1,
+   "date": "2026-12-31",
+   "note": "First version."
+  },
+  {
+   "v": 2,
+   "date": "2026-12-31",
+   "note": "Rewrote the wrong answers to be as long and as plausible as the best one, so length gives nothing away."
+  },
+  {
+   "v": 3,
+   "date": "2026-12-31",
+   "note": "Added weak questions among the wrong answers, so a question mark gives nothing away."
+  },
+  {
+   "v": 4,
+   "date": "2026-12-31",
+   "note": "Weak answers now sound like someone who is good with people, so form gives nothing away."
+  },
+  {
+   "v": 5,
+   "date": "2026-12-31",
+   "note": "Weak answers now sound like someone who is good with people, so form gives nothing away."
+  },
+  {
+   "v": 6,
+   "date": "2026-12-31",
+   "note": "Corrected a family relationship in the model answer."
+  }
+ ]
+}

@@ -1,0 +1,506 @@
+{
+ "verified": "2026-12-31",
+ "note": "rates là số thập phân. [upTo, rate]: áp cho phần taxable income tới upTo; null = không trần. LTCG và bậc thường xếp chồng: thu nhập thường lấp trước, lãi vốn dài hạn nằm trên.",
+ "years": {
+  "2026": {
+   "federal": {
+    "standard": {
+     "single": 16100,
+     "mfj": 32200,
+     "hoh": 24150
+    },
+    "brackets": {
+     "single": [
+      [
+       12400,
+       0.1
+      ],
+      [
+       50400,
+       0.12
+      ],
+      [
+       105700,
+       0.22
+      ],
+      [
+       201775,
+       0.24
+      ],
+      [
+       256225,
+       0.32
+      ],
+      [
+       640600,
+       0.35
+      ],
+      [
+       null,
+       0.37
+      ]
+     ],
+     "mfj": [
+      [
+       24800,
+       0.1
+      ],
+      [
+       100800,
+       0.12
+      ],
+      [
+       211400,
+       0.22
+      ],
+      [
+       403550,
+       0.24
+      ],
+      [
+       512450,
+       0.32
+      ],
+      [
+       768700,
+       0.35
+      ],
+      [
+       null,
+       0.37
+      ]
+     ],
+     "hoh": [
+      [
+       17700,
+       0.1
+      ],
+      [
+       67450,
+       0.12
+      ],
+      [
+       105700,
+       0.22
+      ],
+      [
+       201750,
+       0.24
+      ],
+      [
+       256200,
+       0.32
+      ],
+      [
+       640600,
+       0.35
+      ],
+      [
+       null,
+       0.37
+      ]
+     ]
+    },
+    "ltcg": {
+     "single": [
+      [
+       49450,
+       0
+      ],
+      [
+       545500,
+       0.15
+      ],
+      [
+       null,
+       0.2
+      ]
+     ],
+     "mfj": [
+      [
+       98900,
+       0
+      ],
+      [
+       613700,
+       0.15
+      ],
+      [
+       null,
+       0.2
+      ]
+     ],
+     "hoh": [
+      [
+       66200,
+       0
+      ],
+      [
+       579600,
+       0.15
+      ],
+      [
+       null,
+       0.2
+      ]
+     ]
+    },
+    "ssWageBase": 184500,
+    "k401": 24500,
+    "ira": 7500,
+    "hsaSelf": 4400,
+    "hsaFamily": 8750,
+    "saltCap": 40400
+   },
+   "california": {
+    "standard": {
+     "single": 5900,
+     "mfj": 11800,
+     "hoh": 11800
+    },
+    "brackets": {
+     "single": [
+      [
+       11456,
+       0.01
+      ],
+      [
+       27157,
+       0.02
+      ],
+      [
+       42861,
+       0.04
+      ],
+      [
+       59498,
+       0.06
+      ],
+      [
+       75197,
+       0.08
+      ],
+      [
+       384109,
+       0.093
+      ],
+      [
+       460927,
+       0.103
+      ],
+      [
+       768213,
+       0.113
+      ],
+      [
+       1000000,
+       0.123
+      ],
+      [
+       null,
+       0.133
+      ]
+     ],
+     "mfj": [
+      [
+       22912,
+       0.01
+      ],
+      [
+       54314,
+       0.02
+      ],
+      [
+       85722,
+       0.04
+      ],
+      [
+       118996,
+       0.06
+      ],
+      [
+       150394,
+       0.08
+      ],
+      [
+       768218,
+       0.093
+      ],
+      [
+       921854,
+       0.103
+      ],
+      [
+       1000000,
+       0.113
+      ],
+      [
+       1536426,
+       0.123
+      ],
+      [
+       null,
+       0.133
+      ]
+     ],
+     "hoh": [
+      [
+       22927,
+       0.01
+      ],
+      [
+       54316,
+       0.02
+      ],
+      [
+       70018,
+       0.04
+      ],
+      [
+       86654,
+       0.06
+      ],
+      [
+       102356,
+       0.08
+      ],
+      [
+       522385,
+       0.093
+      ],
+      [
+       626864,
+       0.103
+      ],
+      [
+       1000000,
+       0.113
+      ],
+      [
+       1044771,
+       0.123
+      ],
+      [
+       null,
+       0.133
+      ]
+     ]
+    },
+    "sdiRate": 0.013,
+    "exemptionCredit": {
+     "single": 158,
+     "mfj": 316,
+     "hoh": 158,
+     "dependent": 491
+    },
+    "note": "Đã cộng sẵn Behavioral Health Services Tax 1% cho phần taxable income trên $1,000,000 vào các bậc cuối, đừng cộng lần nữa. Lãi vốn chịu bậc thường, không có mức ưu đãi. HSA không được trừ. SDI tính trên toàn bộ lương, không trần. Exemption credit là credit (trừ vào thuế) và giảm dần khi federal AGI cao. Từ $100,000 taxable income trở xuống FTB dùng Tax Table nên lệch vài đô so với công thức."
+   }
+  },
+  "2027": {
+   "federal": {
+    "standard": {
+     "single": 16600,
+     "mfj": 33200,
+     "hoh": 24925
+    },
+    "brackets": {
+     "single": [
+      [
+       12800,
+       0.1
+      ],
+      [
+       52025,
+       0.12
+      ],
+      [
+       109125,
+       0.22
+      ],
+      [
+       208325,
+       0.24
+      ],
+      [
+       264550,
+       0.32
+      ],
+      [
+       661375,
+       0.35
+      ],
+      [
+       null,
+       0.37
+      ]
+     ],
+     "mfj": [
+      [
+       25600,
+       0.1
+      ],
+      [
+       104050,
+       0.12
+      ],
+      [
+       218250,
+       0.22
+      ],
+      [
+       416650,
+       0.24
+      ],
+      [
+       529100,
+       0.32
+      ],
+      [
+       793650,
+       0.35
+      ],
+      [
+       null,
+       0.37
+      ]
+     ],
+     "hoh": [
+      [
+       18250,
+       0.1
+      ],
+      [
+       69650,
+       0.12
+      ],
+      [
+       109100,
+       0.22
+      ],
+      [
+       208300,
+       0.24
+      ],
+      [
+       264550,
+       0.32
+      ],
+      [
+       661350,
+       0.35
+      ],
+      [
+       null,
+       0.37
+      ]
+     ]
+    },
+    "ltcg": {
+     "single": [
+      [
+       51050,
+       0
+      ],
+      [
+       563200,
+       0.15
+      ],
+      [
+       null,
+       0.2
+      ]
+     ],
+     "mfj": [
+      [
+       102100,
+       0
+      ],
+      [
+       633600,
+       0.15
+      ],
+      [
+       null,
+       0.2
+      ]
+     ],
+     "hoh": [
+      [
+       68350,
+       0
+      ],
+      [
+       598400,
+       0.15
+      ],
+      [
+       null,
+       0.2
+      ]
+     ]
+    },
+    "ssWageBase": 192300,
+    "k401": 25500,
+    "ira": 7500,
+    "hsaSelf": 4500,
+    "hsaFamily": 9000,
+    "saltCap": 40804
+   },
+   "california": null
+  }
+ },
+ "sources": [
+  {
+   "title": "IRS Rev. Proc. 2025-32 (2026)",
+   "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf"
+  },
+  {
+   "title": "IRS Rev. Proc. 2026-35 (2027)",
+   "url": "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf"
+  },
+  {
+   "title": "IRS: 401(k), IRA 2026 (IR-2025-111)",
+   "url": "https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500"
+  },
+  {
+   "title": "IRS: 401(k), IRA 2027 (IR-2026-136)",
+   "url": "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500"
+  },
+  {
+   "title": "IRS Rev. Proc. 2025-19 (HSA 2026)",
+   "url": "https://www.irs.gov/pub/irs-drop/rp-25-19.pdf"
+  },
+  {
+   "title": "IRS Rev. Proc. 2026-24 (HSA 2027)",
+   "url": "https://www.irs.gov/pub/irs-drop/rp-26-24.pdf"
+  },
+  {
+   "title": "IRS Form 1040-ES 2026 (Social Security wage base 2026: $184,500)",
+   "url": "https://www.irs.gov/pub/irs-pdf/f1040es.pdf"
+  },
+  {
+   "title": "IRS Topic 751 (Social Security wage base 2027: $192,300)",
+   "url": "https://www.irs.gov/taxtopics/tc751"
+  },
+  {
+   "title": "IRS Publication 505 (2026) (trần SALT $40,400, ngưỡng MAGI $505,000)",
+   "url": "https://www.irs.gov/pub/irs-pdf/p505.pdf"
+  },
+  {
+   "title": "IRS Form W-4 2027 (trần SALT $40,804, ngưỡng $510,050)",
+   "url": "https://www.irs.gov/pub/irs-pdf/fw4.pdf"
+  },
+  {
+   "title": "FTB 2026 California Tax Rate Schedules",
+   "url": "https://www.ftb.ca.gov/forms/2026/2026-540-tax-rate-schedules.pdf"
+  },
+  {
+   "title": "FTB Tax News 10/2026 (standard deduction, exemption credit 2026)",
+   "url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/2026/10.html"
+  },
+  {
+   "title": "EDD Rates and Withholding (SDI 2026: 1.3%, SDI 2027: 1.4%)",
+   "url": "https://edd.ca.gov/en/payroll_taxes/rates_and_withholding/"
+  }
+ ]
+}

@@ -1,0 +1,375 @@
+{
+ "id": "marketing-12-nhip-tuan",
+ "subject": "marketing",
+ "order": 12,
+ "module": "Follow-up and operations",
+ "title": "Weekly rhythm: run marketing without chasing the numbers",
+ "minutes": 15,
+ "version": 5,
+ "verified": "2026-12-31",
+ "expires": "2027-06-30",
+ "hook": "Picture two managers with the same budget and the same product. The first opens the dashboard ten times a day and makes six changes a week. The second studies it once, every Monday, and makes two changes a month. The first looks busier. The second has an account that has learned something.",
+ "outcome": "Run marketing in one 45-minute session a week, with written rules for raising and cutting budget, and have an answer when the owner asks, \"Why don't we put everything into ads that bring in customers now?\"",
+ "idea": [
+  "Daily numbers are mostly noise. Meta says outright that spend can go as much as 75% over the daily budget on some days and make up for it on others, and it recommends reading overall results. So: **check daily for breakage, read weekly, set direction monthly**. CAC on added budget should also wait for the month: until those leads have had time to close, it looks higher than it is.",
+  "Rules have to be written **before** you see the numbers. For example: raise budget only when CPL has been under target for 14 days straight and the call team has room; cut only when you've spent more than 3 times the target CPL without a single lead. The thresholds are up to you, as long as they get there before your emotions do.",
+  "Naming campaigns is infrastructure, not tidiness. \"2027-01_Meta_Leads_Mortgage_EN_VideoPage2\" lets the next person, or you six months from now, answer a question in 10 seconds.",
+  "**Brand building and sales activation** aren't rival camps. Activation catches people who need you today. Brand advertising plants a memory in people who'll need you later. Binet and Field suggest roughly 60% for brand and 40% for activation. That's a starting point for the argument, not a law."
+ ],
+ "visual": {
+  "type": "flow",
+  "title": "45 minutes on Monday morning",
+  "steps": [
+   {
+    "t": "5 min",
+    "d": "Is tracking broken? Platform numbers against the CRM"
+   },
+   {
+    "t": "10 min",
+    "d": "This week's funnel next to the 4-week average"
+   },
+   {
+    "t": "10 min",
+    "d": "The step furthest off: likely causes"
+   },
+   {
+    "t": "10 min",
+    "d": "Apply the raise/cut rules, choose ONE change"
+   },
+   {
+    "t": "5 min",
+    "d": "Write the decision log: what, why, what you expect"
+   },
+   {
+    "t": "5 min",
+    "d": "Three lines to the owner"
+   }
+  ],
+  "note": "After a year, the decision log is your most valuable asset. Everybody has a dashboard."
+ },
+ "example": {
+  "title": "The 60:40 number and how to argue with it",
+  "body": [
+   "Binet and Field analyzed 996 campaigns in the awards archive of the IPA, the UK trade body for ad agencies, and found the best business results when activation took about 40% of the budget.",
+   "Byron Sharp, director of the Ehrenberg-Bass Institute, objects strongly and calls award entries a very odd set of data. You can see why: few people enter their failures. Meanwhile, a large study of 288 brands found that TV advertising had a negative marginal ROI for more than 80% of them.",
+   "If you're a small business, don't make 60:40 your target. Keep a small, steady share for being remembered, and measure it by how many people search your name, not by CPL."
+  ]
+ },
+ "steps": [
+  "Pick 6 numbers for the dashboard: spend, leads, leads reached by phone, customers, cost per customer, and searches for your business name. That's all.",
+  "Write the budget rules on half a page and have the owner sign off before the month starts.",
+  "Block 45 minutes every Monday on the calendar. On other days, only check whether something broke.",
+  "One change a week, logged with the number you expect and the date you'll check it.",
+  "At the end of the month, reread the log: how many predictions came true? That percentage measures how good you're getting.",
+  "Run one big test each quarter (lesson 5 or lesson 6)."
+ ],
+ "twist": [
+  {
+   "when": "The owner texts you for numbers every night",
+   "do": "Offer a trade: \"Every Monday at 10 you get three lines from me, and if anything breaks I'll tell you the same day.\" People ask a lot when they don't know when they'll hear."
+  },
+  {
+   "when": "Money is very tight and customers are short",
+   "do": "Put almost everything into activation and calling past customers. Talk about brand once next month's payroll is covered."
+  },
+  {
+   "when": "A small market, like the Vietnamese community in one city",
+   "do": "People who \"don't need it today\" are easy to run into again. Show up steadily with the same name, the same colors, and the same voice. At this scale, being remembered costs less than it does in a big market."
+  },
+  {
+   "when": "You manage an agency and don't run the ads yourself",
+   "do": "Don't approve every single ad. Approve the rules, the decision log, and who owns the accounts. A good agency is relieved to hear that."
+  }
+ ],
+ "line": "A weekly report with only good news is one nobody should trust. It takes just one time, when the owner discovers bad news you've known since Monday, for you to go from advisor to someone who has to be watched.",
+ "evidence": {
+  "strength": "moderate",
+  "finding": "The IPA puts the optimum in its database at a little over 60% for brand building and nearly 40% for sales activation. Shapiro, Hitsch, and Tuchman, studying 288 brands, found a negative marginal ROI on TV advertising for more than 80% of them. Meta advises looking at overall results and being careful with hourly breakdowns.",
+  "limits": "The IPA database is made up of campaigns entered for awards, so it leans toward successes, and Byron Sharp has publicly criticized the 60:40 split. The 288-brand study is about TV ads for established consumer goods, not small service businesses. The 45-minute rhythm and the thresholds in this lesson are common practice and haven't been tested in experiments.",
+  "sources": [
+   {
+    "title": "IPA EffWorks: Eggs in two baskets",
+    "url": "https://ipa.co.uk/initiatives/effworks/effworks-ft-reports/eggs-in-two-baskets"
+   },
+   {
+    "title": "Binet & Field: The long and the short of it, 10 key principles (IPA, slide)",
+    "url": "https://ipa.co.uk/media/14463/long_and_short_of_it_presentation_final_030424.pdf"
+   },
+   {
+    "title": "The FS Forum: the debate over the 60:40 split (Sharp, Field)",
+    "url": "https://thefsforum.co.uk/knowledge-hub/tactic/linkedin-row-breaks-out-over-binet-and-fields-6040-rule/"
+   },
+   {
+    "title": "Shapiro, Hitsch & Tuchman: TV Advertising Effectiveness and Profitability (Kellogg)",
+    "url": "https://www.kellogg.northwestern.edu/academics-research/research/detail/2021/tv-advertising-effectiveness-and-profitability-generalizable-results-from-288",
+    "year": 2021
+   },
+   {
+    "title": "Meta Business Help: Understand fluctuations in ad performance",
+    "url": "https://www.facebook.com/business/help/1364841787225722",
+    "year": 2026
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "id": "e1",
+   "type": "calc",
+   "title": "Day 12 of the month",
+   "hint": "Current pace × 30 days. Then divide the money left by the 18 days left.",
+   "q": "The monthly budget is $9,000 for 30 days. At the end of day 12, the account has spent $4,320 and has 144 leads. Target CPL is $28.",
+   "data": [
+    [
+     "Monthly budget",
+     "$9,000 / 30 days"
+    ],
+    [
+     "Spent through day 12",
+     "$4,320"
+    ],
+    [
+     "Leads through day 12",
+     "144"
+    ],
+    [
+     "Target CPL",
+     "$28"
+    ]
+   ],
+   "fields": [
+    {
+     "label": "Current CPL",
+     "unit": "$",
+     "answer": 30,
+     "tol": 0.2
+    },
+    {
+     "label": "Full-month spend at this pace",
+     "unit": "$",
+     "answer": 10800,
+     "tol": 20
+    },
+    {
+     "label": "Daily spend to land on $9,000",
+     "unit": "$",
+     "answer": 260,
+     "tol": 2
+    }
+   ],
+   "solution": [
+    "CPL: 4,320 / 144 = $30.",
+    "Pace: 4,320 / 12 = $360 a day, × 30 = $10,800.",
+    "Left: 9,000 − 4,320 = $4,680, over 18 days = $260 a day."
+   ],
+   "meaning": "You're 20% ahead of pace while CPL is 7% above target: spending faster to pay more. Drop to $260 a day and say so today. Report it on day 12 and you're managing. Report it on day 28 and you're apologizing."
+  },
+  {
+   "id": "e5",
+   "type": "write",
+   "title": "Three lines to the owner",
+   "hint": "The worst news goes first. Busy people read the first line.",
+   "q": "Use the numbers you just worked out (20% ahead of pace, CPL of $30 against a $28 target). Write a 3–4 line weekly report to the owner: what's happening, why (your hypothesis), what you're doing, and when you'll know. Use no more than one technical term.",
+   "minWords": 30,
+   "rubric": [
+    {
+     "c": "The most important news, good or bad, is in the first line",
+     "pts": 3
+    },
+    {
+     "c": "Numbers come with a comparison (to target or last week), never on their own",
+     "pts": 2
+    },
+    {
+     "c": "One clear decision, with a number",
+     "pts": 3
+    },
+    {
+     "c": "Says what's still uncertain and the day you'll know",
+     "pts": 2
+    }
+   ],
+   "model": "We're spending 20% faster than planned: $4,320 in 12 days instead of $3,600. Each inquiry costs $30, above our $28 target. I think it's because people have seen the current ad too many times, but I'm not certain. Today I'm lowering spend to $260 a day so we still finish the month at $9,000, and on Wednesday I'm swapping in a new ad. By next Monday I'll be able to tell you whether it gets the cost back under $28. Nothing you need to decide yet."
+  },
+  {
+   "id": "e3",
+   "type": "dialogue",
+   "title": "\"Let's double it next month\"",
+   "hint": "Don't argue with his ambition. Argue about the next dollar.",
+   "scene": "You run marketing for a 15-person financial services company. This month you spent $20,000 and got 50 customers. The last increase, from $15,000 to $20,000, added only 7 customers. Contribution margin is $600 per customer. The owner just had a good month.",
+   "them": "Duc, company owner",
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": "Fifty customers this month at a $400 CAC. We're clearly making money. Next month we go to $40,000, and I want 100 customers.",
+     "options": [
+      {
+       "t": "You got it. I'll put together a rollout plan. We've got momentum, so let's move fast. I'll split the budget and schedule the ads this week.",
+       "pts": 0,
+       "react": "By not saying anything, you just promised 100 customers. Next month it'll be \"but you told me we could.\"",
+       "next": "n2b"
+      },
+      {
+       "t": "Our last extra $5,000 brought in just 7 customers, over $700 each. With $600 in contribution margin, that added spend is losing money.",
+       "pts": 3,
+       "react": "You didn't say \"no.\" You showed him the marginal number that the average CAC was hiding.",
+       "next": "n2a"
+      },
+      {
+       "t": "I think we should be careful here. The market's hard to read right now. How about we give it another month and then decide?",
+       "pts": 1,
+       "react": "Right instinct, but \"careful\" sounds like a lack of ambition. You gave him no number to hold on to.",
+       "next": "n2b"
+      }
+     ]
+    },
+    "n2a": {
+     "say": "Then why is the average still $400? Are you sure about this?",
+     "options": [
+      {
+       "t": "Because the first 43 were cheap, about $349 each, and they pull the average down. I'm not 100% sure, so I'd like to take a small step and find out.",
+       "pts": 3,
+       "react": "You explained it in one sentence and were honest about how sure you are. He can trust both.",
+       "next": "n3"
+      },
+      {
+       "t": "I'm sure. $20,000 divided by 50 customers is $400. That's what the system shows, and I've checked it 2 times already. Want to run it yourself on a calculator?",
+       "pts": 1,
+       "react": "That may be correct, but \"that's what the system shows\" makes you someone who reads numbers, not someone who understands them.",
+       "next": "n3"
+      },
+      {
+       "t": "It's all in the file I sent Monday: every cost line, and customers by month. Open it up and you'll see it right away.",
+       "pts": 0,
+       "react": "The owner asked you directly and you pointed him to a file. You lost the chance to lead the conversation.",
+       "next": "n3"
+      }
+     ]
+    },
+    "n2b": {
+     "say": "I pay you to grow this company. Our competitors are pouring money in.",
+     "options": [
+      {
+       "t": "I want 100 customers too. There are two ways: $20,000 more in ads, or one more caller for the leads we already have. Give me 5 minutes to compare them.",
+       "pts": 3,
+       "react": "You got on the same side as his goal, then changed the question from \"do we grow?\" to \"where do we grow?\"",
+       "next": "n3"
+      },
+      {
+       "t": "Pouring money in doesn't mean they're making any. For all we know, they spend $40,000 and lose half of it. Why would we want to chase that?",
+       "pts": 1,
+       "react": "Fair point, but you don't have the competitor's numbers. He'll ask, \"How do you know?\"",
+       "next": "n3"
+      },
+      {
+       "t": "If that's your decision, I'm on it. $40,000, live on the 1st. I'll take care of everything on the ads side.",
+       "pts": 0,
+       "react": "You stepped out of the advisor role right when he needed it most.",
+       "next": "n3"
+      }
+     ]
+    },
+    "n3": {
+     "say": "Okay. So what exactly are you proposing for next month?",
+     "options": [
+      {
+       "t": "Stay at $20,000. I'll improve 2 things, the ads and the landing page. Once CAC is under $400, we can talk about more. Does that work for you?",
+       "pts": 1,
+       "react": "Safe, but it doesn't answer his ambition. He'll be back next week with the same request.",
+       "next": "end"
+      },
+      {
+       "t": "$24,000. Keep the $20,000 and put $4,000 into testing one new channel. The bar is $500 per added customer by day 30. Hit it and we go up. Miss it and I pull back.",
+       "pts": 3,
+       "react": "There's a way up, a threshold, a date, and a way out. An owner can sign off on that.",
+       "next": "end"
+      },
+      {
+       "t": "How about $30,000? It's a fair middle ground. You still get the growth you're after, and I'd worry a lot less than I would at $40,000, so we both come out okay.",
+       "pts": 0,
+       "react": "Splitting the difference isn't an argument. You just showed him that your $700 number didn't matter.",
+       "next": "end"
+      }
+     ]
+    }
+   },
+   "debrief": "An owner doesn't need to hear \"no.\" He needs a number he hasn't seen (what the added spend brought in), a step with a limit, and a date to decide what's next."
+  },
+  {
+   "id": "e4",
+   "type": "choice",
+   "title": "Splitting the budget at a growing office",
+   "hint": "Once you've reached almost everyone who needs you now, where should the next dollar go?",
+   "passage": "A tax office in San Jose, three years old, with steady cash flow. All $12,000 a month goes to Google Search and retargeting. CPL has risen steadily for 9 months despite good optimization, the search terms are clean, and the number of people searching the office's name is flat.",
+   "q": "Which proposal makes the most sense for next quarter?",
+   "options": [
+    {
+     "t": "Move 60% of the budget to brand right away, following the Binet and Field split",
+     "ok": false,
+     "why": "That takes about $7,000 out of the channel that feeds the office, based on an average of award-entry campaigns in the UK. Far more than the evidence supports."
+    },
+    {
+     "t": "Raise Google Search to $18,000 a month to get the earlier momentum back",
+     "ok": false,
+     "why": "Only so many people are searching. CPL rising for 9 months despite optimization is a sign you're buying the last clicks available."
+    },
+    {
+     "t": "Shift 20–25% to content and community, and track searches for the name",
+     "ok": true,
+     "why": "Big enough to show a difference after two quarters, small enough that being wrong won't hurt. Name searches are an early sign, and you can try it in one area first."
+    },
+    {
+     "t": "Leave it as is, since every dollar can be measured and is still profitable",
+     "ok": false,
+     "why": "It's profitable, but the trend only goes one way. If you wait for losses before you change, there's no money left for something that works slowly."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "c1",
+   "q": "Yesterday the account spent 50% over its daily budget. Is something wrong?",
+   "a": "Usually not. Meta says a single day can go as much as 75% over and be made up on other days. Look at the whole week."
+  },
+  {
+   "id": "c2",
+   "q": "Someone says, \"Research proves you have to split 60:40.\" What do you ask?",
+   "a": "Where does the data come from? Mostly campaigns entered for IPA awards, so it leans toward successes. Use it as a starting point, not a target."
+  },
+  {
+   "id": "c3",
+   "q": "Why should rules for raising and cutting budget be written in advance?",
+   "a": "So you decide by a threshold instead of how one good or bad day feels, and so the owner agrees before there's any pressure."
+  }
+ ],
+ "mission": {
+  "do": "Write half a page of budget rules for something you manage: when to raise, when to cut, who decides. Put 45 minutes on your calendar for next Monday.",
+  "report": "Which rule was hardest to write? That's usually where you've been deciding by gut feeling."
+ },
+ "changelog": [
+  {
+   "v": 1,
+   "date": "2026-12-31",
+   "note": "First version."
+  },
+  {
+   "date": "2026-12-31",
+   "note": "Changed the pace of the practice: opens with a different exercise type, fewer exercises on the same point."
+  },
+  {
+   "v": 3,
+   "date": "2026-12-31",
+   "note": "Rewrote the wrong choices to be as long and as reasonable as the best one, so length doesn't give it away."
+  },
+  {
+   "v": 4,
+   "date": "2026-12-31",
+   "note": "Added weak questions as wrong choices, so a question mark doesn't give the answer away."
+  },
+  {
+   "v": 5,
+   "date": "2026-12-31",
+   "note": "Weak choices now sound like someone who knows the job, so their form doesn't give the answer away."
+  }
+ ]
+}

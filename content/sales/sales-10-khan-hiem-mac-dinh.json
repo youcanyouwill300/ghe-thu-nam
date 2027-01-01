@@ -5,13 +5,13 @@
   "module": "Thế trận nâng cao",
   "title": "Khan hiếm, sợ mất, mặc định: dùng sao, đỡ sao",
   "minutes": 15,
-  "version": 7,
+  "version": 9,
   "verified": "2026-12-31",
   "hook": "\"Ưu đãi hết hạn lúc nửa đêm.\" Sáng hôm sau bạn mở lại trang, đồng hồ đếm ngược lại từ 24 giờ. Còn chiêu \"đánh vào nỗi sợ mất\" mà khoá bán hàng nào cũng dạy? Gộp 93 nghiên cứu về lời khuyên phòng bệnh, chênh lệch gần bằng không, và nghiêng về phía ngược lại.",
   "outcome": "Sau bài này bạn làm được: xếp hạng ba chiêu theo bằng chứng thật, dùng mặc định một cách ngay thẳng, và hỏi ba câu gỡ áp lực khi người khác dùng chúng lên bạn.",
   "idea": [
-    "**Mặc định** êm nhất và có số liệu đẹp nhất. Một tổng hợp 58 nghiên cứu, 73,675 người: lựa chọn đặt sẵn được giữ lại nhiều hơn hẳn, d = 0.68. Trong hội thoại: \"Em để sẵn thứ Năm 10 giờ, không tiện thì chị đổi.\"",
-    "**Khan hiếm** kén chỗ. Tổng hợp 131 nghiên cứu cho thấy loại nào hợp hàng nào: \"nhiều người đang mua\" hợp với đồ thực dụng, \"số lượng có hạn\" hợp với trải nghiệm, \"có thời hạn\" hợp với món phải cân nhắc nhiều. Điều kiện để dùng: **nó phải thật**.",
+    "**Mặc định** êm nhất và có số liệu đẹp nhất. Một phân tích gộp 58 nghiên cứu, 73,675 người: lựa chọn đặt sẵn được giữ lại nhiều hơn hẳn, d = 0.68. Trong hội thoại: \"Em để sẵn thứ Năm 10 giờ, không tiện thì chị đổi.\"",
+    "**Khan hiếm** kén chỗ. Phân tích gộp 131 nghiên cứu cho thấy loại nào hợp hàng nào: \"nhiều người đang mua\" hợp với đồ thực dụng, \"số lượng có hạn\" hợp với trải nghiệm, \"có thời hạn\" hợp với món phải cân nhắc nhiều. Điều kiện để dùng: **nó phải thật**.",
     "**Sợ mất** bị thổi phồng. Trong thông điệp phòng bệnh, so nói cái được với nói cái mất, chênh lệch chỉ r = .03, nghiêng về **cái được**. Bán hàng có thể khác, nhưng đừng xây cả bài nói trên nỗi sợ.",
     "Đỡ đòn: áp lực thời gian chỉ sống khi bạn **chưa hỏi gì**. Ba câu: Mai thì cái gì thật sự đổi? Không có hạn thì mình có mua không? Ai đặt sẵn ô này, và lợi cho ai?"
   ],
@@ -81,7 +81,7 @@
   "evidence": {
     "strength": "moderate",
     "finding": "Jachimowicz (2019), 58 nghiên cứu: mặc định có d = 0.68. Barton (2022), 131 nghiên cứu: loại khan hiếm hiệu quả nhất tuỳ loại sản phẩm. O'Keefe và Jensen (2007), 93 nghiên cứu: trong thông điệp phòng bệnh, nói cái được nhỉnh hơn nói cái mất, r = .03.",
-    "limits": "Hiệu ứng mặc định dao động lớn, hai nghiên cứu còn ra ngược. Tổng hợp về nudge nói chung (d = 0.45) bị Maier và cộng sự (2022) phản bác: hết bằng chứng sau khi trừ thiên lệch xuất bản. Số liệu sợ mất là về sức khoẻ, chưa phải bán hàng.",
+    "limits": "Hiệu ứng mặc định dao động lớn, hai nghiên cứu còn ra ngược. Phân tích gộp về nudge nói chung (d = 0.45) bị Maier và cộng sự (2022) phản bác: hết bằng chứng sau khi trừ thiên lệch xuất bản. Số liệu sợ mất là về sức khoẻ, chưa phải bán hàng.",
     "sources": [
       {
         "title": "Jachimowicz và cộng sự: When and why defaults influence decisions (tóm tắt)",
@@ -338,9 +338,9 @@
               "next": "n3"
             },
             {
-              "t": "Sorry, I put that on my wife, but it's my rule. Anything over five hundred, we sleep on it. If it's a yes, I'll call you at nine.",
+              "t": "I have a rule: over five hundred, I sleep on it. If it's a yes, I'll call you at nine.",
               "pts": 3,
-              "react": "(Luật của tôi: trên $500 thì ngủ một đêm.) Rút áp lực ra khỏi hai vợ chồng, đặt vào một cái luật có sẵn. Có giờ hẹn thật.",
+              "react": "(Luật của tôi: trên $500 thì ngủ một đêm.) Áp lực giờ dồn vào một cái luật có sẵn, không dồn vào bạn. Có giờ hẹn thật.",
               "next": "n3"
             },
             {
@@ -438,6 +438,16 @@
       "v": 7,
       "date": "2026-12-31",
       "note": "Câu dở viết như lời người khá nghề, để không đoán được theo hình thức."
+    },
+    {
+      "v": 8,
+      "date": "2026-12-31",
+      "note": "Thống nhất tên gọi theo bảng thuật ngữ."
+    },
+    {
+      "v": 9,
+      "date": "2026-12-31",
+      "note": "Sửa câu trả lời nhắc tới người vợ dù có nhánh chưa nói tới."
     }
   ]
 }

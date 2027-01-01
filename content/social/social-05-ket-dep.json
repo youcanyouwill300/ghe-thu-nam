@@ -5,7 +5,7 @@
   "module": "Đi sâu, rời đẹp",
   "title": "Rời đi lúc còn hay, và được nhớ",
   "minutes": 13,
-  "version": 4,
+  "version": 5,
   "verified": "2026-12-31",
   "hook": "Người ta cho 126 cặp người lạ ngồi nói chuyện, muốn dừng lúc nào thì dừng. Số cặp dừng đúng lúc cả hai cùng muốn: hai. Hai cặp. Phần còn lại có người ngồi cố, có người bị cắt ngang lúc đang hứng, và gần như không ai biết người kia muốn gì.",
   "outcome": "Sau bài này bạn làm được: kết thúc bất kỳ cuộc trò chuyện nào trong 15 giây bằng ba nhịp Nhắc, Lý do, Nối, mà người kia thấy vui chứ không thấy bị bỏ.",
@@ -85,8 +85,8 @@
   "line": "Nhịp Nối là một lời hứa. 'Bữa nào cà phê nha' nói với mười người mà không nhắn ai thì mười người đó học được rằng lời bạn nói không có nghĩa.",
   "evidence": {
     "strength": "moderate",
-    "finding": "Mastroianni và cộng sự (2021) phân tích 932 cuộc trò chuyện: chúng gần như không bao giờ dừng khi cả hai cùng muốn, lệch trung bình khoảng nửa thời lượng, và người ta đoán rất kém ý người kia. Phân tích gộp 174 hệ số về quy tắc đỉnh–cuối (2022) thấy lúc đỉnh và lúc cuối ảnh hưởng lớn tới đánh giá về sau, còn thời lượng gần như không.",
-    "limits": "Quy tắc đỉnh–cuối được đo trên rất nhiều loại trải nghiệm. Áp vào chuyện trò là suy ra của tôi. Nghiên cứu với người lạ dùng mẫu trẻ, quanh Harvard. Ba nhịp Nhắc, Lý do, Nối là kinh nghiệm nghề.",
+    "finding": "Mastroianni và cộng sự (2021) phân tích 932 cuộc trò chuyện: chúng gần như không bao giờ dừng khi cả hai cùng muốn, lệch trung bình khoảng nửa thời lượng, và người ta đoán rất kém ý người kia. Phân tích gộp 174 hệ số về quy tắc đỉnh–kết (2022) thấy lúc đỉnh và lúc cuối ảnh hưởng lớn tới đánh giá về sau, còn thời lượng gần như không.",
+    "limits": "Quy tắc đỉnh–kết được đo trên rất nhiều loại trải nghiệm. Áp vào chuyện trò là suy ra của tôi. Nghiên cứu với người lạ dùng mẫu trẻ, quanh Harvard. Ba nhịp Nhắc, Lý do, Nối là kinh nghiệm nghề.",
     "sources": [
       {
         "title": "Mastroianni và cộng sự: Do conversations end when people want them to?",
@@ -286,7 +286,7 @@
           "pts": 2
         }
       ],
-      "model": "(a) 'Dạ dì nói câu cưới sớm hay muộn cũng phải cưới đúng người, con ghi nhớ. Để con ra phụ ba tiếp bàn bên kia. Lát con đem chè qua cho dì nha.' (b) 'I'm going to be thinking about that zero-meeting Friday idea. I want to say hi to the host before she's swamped. I'll email you the article tomorrow morning.' (c) 'Ông bỏ ghế giám đốc đi học làm gốm, tôi phải kể cả nhà nghe. Giờ tôi đi đón cháu. Chủ nhật tuần sau tôi gọi, ông nhớ cho xem cái chén đầu tiên.'"
+      "model": "(a) 'Dạ dì nói câu cưới sớm hay muộn cũng phải cưới đúng người, con ghi nhớ. Để con ra phụ ba tiếp bàn bên kia. Lát con đem chè qua cho dì nha.' (b) 'I'm going to be thinking about that zero-meeting Friday idea. I want to say hi to the host before she's swamped. I'll email you the article tomorrow morning.' (c) 'Ông bỏ ghế giám đốc đi học làm gốm, tôi phải kể cả nhà nghe. Giờ tôi đi đón con. Chủ nhật tuần sau tôi gọi, ông nhớ cho xem cái chén đầu tiên.'"
     }
   ],
   "cards": [
@@ -330,6 +330,11 @@
       "v": 4,
       "date": "2026-12-31",
       "note": "Câu dở viết như lời người khéo, để không đoán được theo hình thức."
+    },
+    {
+      "v": 5,
+      "date": "2026-12-31",
+      "note": "Thống nhất tên gọi theo bảng thuật ngữ."
     }
   ]
 }

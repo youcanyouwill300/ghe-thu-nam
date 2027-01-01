@@ -5,7 +5,7 @@
   "module": "Thế trận nâng cao",
   "title": "Nhượng bộ: đổi, đừng cho",
   "minutes": 16,
-  "version": 4,
+  "version": 6,
   "verified": "2026-12-31",
   "hook": "Bạn báo $500. Họ nhăn mặt. Bạn nói \"thôi $400\". Họ không vui hơn. Họ vừa học được hai điều: một cái nhăn mặt đáng giá $100, và giá đầu của bạn không phải giá thật.",
   "outcome": "Sau bài này bạn làm được: gắn một điều kiện vào mọi lần nhượng, và đưa ra ba gói đáng giá như nhau với bạn để người kia tự lộ ra họ quý cái gì.",
@@ -229,7 +229,7 @@
         {
           "t": "Giữ $3,800 thêm vài lượt, vì theo đà này họ còn xuống nữa",
           "ok": false,
-          "why": "Bước lùi 400, 200, 60 báo gần chạm đáy. Bạn đứng yên bốn lượt thì họ có quyền thấy bị coi thường."
+          "why": "Bước lùi 400, 200, 60 báo gần chạm đáy. Bạn đứng yên từ đầu tới giờ thì họ có quyền thấy bị coi thường."
         },
         {
           "t": "Nhích lên $4,000 rồi đợi xem họ có xuống tiếp với mình không",
@@ -248,7 +248,7 @@
       "type": "dialogue",
       "title": "Chú Bảy và chữ \"bớt\"",
       "hint": "Chữ \"nếu\" phải ra khỏi miệng trước con số.",
-      "scene": "Bạn chào dịch vụ quản lý trang mạng cho quán phở của chú Bảy: $600/tháng. Điểm bỏ đi: $500 với điều kiện bình thường. Chú nổi tiếng trả tiền chậm.",
+      "scene": "Bạn chào dịch vụ quản lý trang mạng cho quán phở của chú Bảy: $600/tháng. Điểm dừng: $500 với điều kiện bình thường. Chú nổi tiếng trả tiền chậm.",
       "them": "Chú Bảy, 63 tuổi, chủ quán phở, trả giá cả đời",
       "start": "n1",
       "nodes": {
@@ -293,7 +293,7 @@
             {
               "t": "Vậy mình bỏ bài, con làm hình thôi, $400 như chú nói. Mai con qua chụp luôn nha?",
               "pts": 0,
-              "react": "Dưới điểm bỏ đi. Hình lại là phần tốn công nhất của bạn.",
+              "react": "Dưới điểm dừng. Hình lại là phần tốn công nhất của bạn.",
               "next": "n3"
             }
           ]
@@ -333,7 +333,7 @@
             {
               "t": "Dạ $500, nếu chú trả ngày mùng 1 và để con chụp hình một lần cho cả tháng.",
               "pts": 3,
-              "react": "Đúng điểm bỏ đi nhưng đổi được hai thứ đáng tiền: dòng tiền đều và ít chuyến đi hơn. Chú vẫn có con số chẵn của chú.",
+              "react": "Đúng điểm dừng nhưng đổi được hai thứ đáng tiền: dòng tiền đều và ít chuyến đi hơn. Chú vẫn có con số chẵn của chú.",
               "next": "end"
             },
             {
@@ -417,6 +417,16 @@
       "v": 4,
       "date": "2026-12-31",
       "note": "Câu dở viết như lời người khá nghề, để không đoán được theo hình thức."
+    },
+    {
+      "v": 5,
+      "date": "2026-12-31",
+      "note": "Thống nhất tên gọi theo bảng thuật ngữ."
+    },
+    {
+      "v": 6,
+      "date": "2026-12-31",
+      "note": "Sửa số lượt trong lời giải cho khớp đề."
     }
   ]
 }

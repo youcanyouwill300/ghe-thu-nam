@@ -1,0 +1,452 @@
+{
+ "id": "social-11-giai-ma",
+ "subject": "social",
+ "order": 11,
+ "module": "Armor and voice",
+ "title": "Decoding manipulation: which lever are they pulling?",
+ "minutes": 16,
+ "version": 7,
+ "verified": "2026-12-31",
+ "hook": "The \"small ask first, big ask second\" technique is in most books on the psychology of persuasion. In 2013, researchers repeated the original experiment in Poland and Ukraine: no significant effect. Flattery, meanwhile, still leaves people feeling warmer, even when they know exactly what it's for.",
+ "outcome": "Spot which psychological lever is being pulled in an offer, and buy yourself 24 hours with one line that embarrasses nobody.",
+ "idea": [
+  "Every influence tactic pulls on a good reflex of yours: gratitude, keeping your word, caring about people, wanting to be liked. People who get manipulated aren't stupid. They're usually **kind people with fast reflexes**.",
+  "Five common levers. **You owe me**: give first, collect later. **Escalation**: a small ask, then a big one, or a huge ask that \"drops\" to a smaller one. **Flattery**: pour on the praise, then ask. **Too much, too fast**: instant closeness, giant promises, pulling you away from your own people. **Guilt and urgency**: \"You're the only one who can help, and it has to be tonight.\"",
+  "The line between influence and manipulation is one question: **if they knew everything I'm doing, would they still be happy to say yes?** You give a client an analysis and say plainly that it's a free sample: influence. You give it, then a week later remind them, \"After everything I did for you\": manipulation.",
+  "You don't have to be smarter than they are to protect yourself. You have to be **slower**. Every tactic gets weaker around three things: time, a document in writing, and a third person who knows what's going on."
+ ],
+ "visual": {
+  "type": "table",
+  "title": "Quick reference",
+  "head": [
+   "Tactic",
+   "Lever",
+   "How solid is it",
+   "What to say"
+  ],
+  "rows": [
+   [
+    "Small ask, then big",
+    "Wanting to be consistent",
+    "Weak, replications are mixed",
+    "\"This is a new question, so I'll think about it separately.\""
+   ],
+   [
+    "Big ask, then a \"concession\"",
+    "Reciprocity",
+    "Replicated (2021)",
+    "Ask yourself: \"If they'd opened with this number, what would I say?\""
+   ],
+   [
+    "Flattery",
+    "Wanting to be liked",
+    "A few studies",
+    "\"Thank you. Now let's talk about the number.\""
+   ],
+   [
+    "Too much, too fast",
+    "Wanting to be chosen",
+    "Little research, many warnings",
+    "\"I like to take things slow. Let's talk next month.\""
+   ]
+  ],
+  "note": "Knowing the name of a tactic doesn't make you immune. It helps you remember to stop."
+ },
+ "example": {
+  "title": "The \"don't worry about it\" dinner",
+  "body": [
+   "Say Lam, a classmate you haven't seen in ten years, invites you to an expensive restaurant, grabs the check, and tells you that you \"always stood out, even back then.\" Dessert comes with a sheet of paper: an investment opportunity, only two spots left, closing tonight.",
+   "Count the levers: you owe me (the dinner), flattery, scarcity, urgency. Four levers in ninety minutes. Lam may still be a good guy under pressure to hit a quota. You protect yourself the same way."
+  ],
+  "script": [
+   {
+    "who": "Lam",
+    "say": "You're the first person I thought of. There are only two spots, and by tomorrow morning somebody else will have them."
+   },
+   {
+    "who": "You",
+    "say": "Thanks for thinking of me, Lam. I have a rule with money: I don't decide the same day, and someone in my family reads the paperwork first."
+   },
+   {
+    "who": "Lam",
+    "say": "What, you don't trust me?"
+   },
+   {
+    "who": "You",
+    "say": "I do, that's why I'm telling you my actual rule. Send me the full document. If the spots are gone tomorrow, then it wasn't meant to be."
+   }
+  ]
+ },
+ "steps": [
+  "When you feel yourself heating up, too happy or too guilty, that's the alarm. Hands off the pen.",
+  "Ask yourself: which lever? You owe me, escalation, flattery, too much too fast, or guilt and urgency?",
+  "Separate the gift from the ask: \"Without this dinner, would I say yes?\"",
+  "Use a rule instead of a reason: \"I have a rule: I don't decide on money the same day.\" A reason can be argued with. A rule can't.",
+  "Tell a third person about it in a normal voice. Hearing yourself say it is often enough to wake you up."
+ ],
+ "twist": [
+  {
+   "when": "The person pulling the lever is a parent or relative",
+   "do": "Guilt is the lever of people who love each other, so don't call it manipulation to their face. Keep the love, keep the limit: \"I love you, Mom, and I'm not lending your brother any more money. Both of those are true.\""
+  },
+  {
+   "when": "A new person gets close too quickly",
+   "do": "Some people are simply excited. Test it with one word, \"slow\": someone sincere is a little disappointed and waits. Someone with an agenda gets angry, sulks or speeds up."
+  },
+  {
+   "when": "You met online, haven't met in person, and investing comes up",
+   "do": "The FTC's advice: don't send money or gifts to an online love interest you haven't met in person. Keep that rule even when everything they say sounds reasonable. You'll find the warning signs yourself in the last exercise."
+  },
+  {
+   "when": "You're the one selling or asking",
+   "do": "Use these levers in the open: give first without collecting, state a real deadline truthfully, praise what's real. Then add \"it's fine to say no,\" and let them actually say no."
+  }
+ ],
+ "line": "Fake deadlines, an invented second buyer, using someone's secret to pressure them: that's when you trade your name for one signature. With financial clients, this kind of deception can also break the law.",
+ "evidence": {
+  "strength": "moderate",
+  "finding": "In direct replications of the foot-in-the-door experiment in Poland and Ukraine, the technique worked only in Ukraine in 2003 and had no significant effect in either country in 2013. The technique of asking big and then backing down was successfully replicated (2021). Chan and Sengupta (2010) found that even obviously self-serving flattery left an implicit positive feeling.",
+  "limits": "Foot-in-the-door isn't fake: many reviews still find an effect, but a small and uneven one. The flattery research was done with store advertising. \"Love bombing\" has little data so far, mainly one survey of 484 college students, and a survey doesn't prove cause and effect. The five levers are my own grouping, to make them easier to remember.",
+  "sources": [
+   {
+    "title": "Foot-in-the-Door 40 and 50 Years Later: replication in Poland and Ukraine",
+    "url": "https://europepmc.org/article/MED/31475878",
+    "year": 2020
+   },
+   {
+    "title": "A direct replication of the door-in-the-face technique",
+    "url": "https://europepmc.org/article/MED/33030935",
+    "year": 2021
+   },
+   {
+    "title": "AMA: Even Phony Flattery Helps Close Deals (Chan & Sengupta 2010)",
+    "url": "https://www.ama.org/research-insights/research-insight-even-phony-flattery-helps-close-deals/",
+    "year": 2010
+   },
+   {
+    "title": "Love-Bombing: A Narcissistic Approach to Relationship Formation",
+    "url": "https://scholarworks.uark.edu/discoverymag/vol18/iss1/14/",
+    "year": 2017
+   },
+   {
+    "title": "FTC: What To Know About Romance Scams",
+    "url": "https://consumer.ftc.gov/articles/what-know-about-romance-scams",
+    "year": 2026
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "id": "e4",
+   "type": "dialogue",
+   "title": "The next morning, Lam calls",
+   "hint": "Lam will switch levers every time one doesn't work. You keep saying the same thing.",
+   "scene": "You asked for time at dinner. Lam calls at 9 a.m. You haven't finished reading the document and you've already found three vague spots. You'd still like to keep the friendship, if there is one.",
+   "them": "Lam, old classmate",
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": "I'm holding a spot for you. I had to beg my boss till I lost my voice.",
+     "options": [
+      {
+       "t": "Oh man, I'm sorry you had to do that. Let me try to get through it by noon, I'd feel awful if this made you look bad with your boss.",
+       "pts": 0,
+       "react": "\"You owe me\" just turned into a deadline. You never asked Lam to hold anything.",
+       "next": "n2b"
+      },
+      {
+       "t": "Thanks, Lam, but I didn't ask you to hold it. Go ahead and let it go, I'm still reading.",
+       "pts": 3,
+       "react": "Light and clear: you hand back a debt you never took on. Lam's deadline is no longer yours.",
+       "next": "n2a"
+      },
+      {
+       "t": "It feels like you're pressuring me, Lam, and I don't like it.",
+       "pts": 1,
+       "react": "The feeling is right, but open with an accusation and the call becomes about whether Lam is a bad person, not about the document.",
+       "next": "n2b"
+      }
+     ]
+    },
+    "n2a": {
+     "say": "You're so careful now. You used to have guts. What are you scared of?",
+     "options": [
+      {
+       "t": "I'm not scared of anything. I'm the same person I was back then. Fine, where do I wire the money?",
+       "pts": 0,
+       "react": "You just paid real money to prove you're not scared. That's the highest price there is for answering a taunt.",
+       "next": "n3"
+      },
+      {
+       "t": "I was on my own back then. Now I have a family and a lot more to think about. Can you understand that?",
+       "pts": 1,
+       "react": "Reasonable, but it's asking permission to be careful. Any reason you give invites Lam to find a way around it.",
+       "next": "n3"
+      },
+      {
+       "t": "Yep, I'm careful now. Page 4 doesn't say when I can take my money out. Do you know?",
+       "pts": 3,
+       "react": "You accept the word \"careful,\" don't argue, and go back to the document. The taunt drops to the floor.",
+       "next": "n3"
+      }
+     ]
+    },
+    "n2b": {
+     "say": "It has to be by noon today, I'm out of options. I'm doing this for you, I don't get anything out of it.",
+     "options": [
+      {
+       "t": "I know you're looking out for me. My rule's still the same as last night, and it's the same for everyone. I'll answer once I've read it.",
+       "pts": 3,
+       "react": "You repeat the rule and don't produce new reasons, so Lam has nothing new to work around. \"The same for everyone\" lets him save face.",
+       "next": "n3"
+      },
+      {
+       "t": "Be honest with me, Lam. How much commission do you make if I sign? Is it 5%, or 10%?",
+       "pts": 1,
+       "react": "A completely fair question, but fired off right now it sounds like a counterpunch. Asked in a normal voice, it would be the best line here.",
+       "next": "n3"
+      },
+      {
+       "t": "OK, fine. I'll put in a little, $500, just to help a friend out. If the paperwork looks good once I've read it, I'll put in more. Does that work for you?",
+       "pts": 0,
+       "react": "A little to be nice is the first step on the staircase. Next month's opening line will be \"Well, you're already in, so...\"",
+       "next": "n3"
+      }
+     ]
+    },
+    "n3": {
+     "say": "So you don't trust me. After all these years.",
+     "options": [
+      {
+       "t": "Of course I do. Let me check with my family one more time. I'll get back to you this weekend, is that OK?",
+       "pts": 1,
+       "react": "Pass it to your family and Lam will ask to talk to your family. You bought time. You didn't say no.",
+       "next": "end"
+      },
+      {
+       "t": "All what years, Lam? You haven't called me once in ten. Now you call and it's about money, isn't it?",
+       "pts": 0,
+       "react": "Maybe true word for word, and it slams the door. If Lam is really in trouble, he'll never tell you now.",
+       "next": "end"
+      },
+      {
+       "t": "Us being friends and this deal are two separate things. I'm out on the deal. Next week, though, coffee's on me, no paperwork.",
+       "pts": 3,
+       "react": "A complete no, a friendship left whole, and this time nobody owes anybody. Whether Lam shows up will answer the question about the friendship.",
+       "next": "end"
+      }
+     ]
+    }
+   },
+   "debrief": "Lam pulled four levers: you owe me, a taunt, urgency, guilt. You didn't need four clever lines, you needed one rule and one document. The coffee invitation at the end is the cheapest test there is: a real friend shows up."
+  },
+  {
+   "id": "e1",
+   "type": "sort",
+   "title": "Which lever are they pulling?",
+   "hint": "Ask: if I say no, what will the bad feeling be? Owing someone, embarrassment, or fear of missing out?",
+   "q": "Seven lines you might hear this week. Sort them by the main lever.",
+   "buckets": [
+    "You owe me",
+    "Escalation",
+    "Flattery",
+    "Guilt and urgency"
+   ],
+   "items": [
+    {
+     "t": "Remember when I picked you up at the airport at midnight? Not that I'm keeping track...",
+     "b": 0,
+     "why": "\"Not that I'm keeping track\" is what people say while keeping track. The gift just became an invoice."
+    },
+    {
+     "t": "Could you lend me ten thousand? No? OK, then even two thousand would help.",
+     "b": 1,
+     "why": "A big ask that \"drops.\" The other eight thousand was never theirs to give up."
+    },
+    {
+     "t": "With your taste, you'll see it right away. I don't need to explain much.",
+     "b": 2,
+     "why": "Praise that makes you embarrassed to ask. People with real taste ask more questions, not fewer."
+    },
+    {
+     "t": "You're the only one this family can count on. We need an answer tonight.",
+     "b": 3,
+     "why": "Guilt and urgency in one breath: say no and you're the bad guy, and you have no time to think."
+    },
+    {
+     "t": "Just sign this one for me first, it's only one signature. We'll figure out the rest tomorrow.",
+     "b": 1,
+     "why": "One small signature clears the way for \"but you already signed the first one.\" Ask to see the whole packet first."
+    },
+    {
+     "t": "Your instincts are so good, honestly you're wasted at that company.",
+     "b": 2,
+     "why": "Pleasant, and it plants a little discontent. Wait and see whether the next sentence is an offer."
+    },
+    {
+     "t": "If you don't help me, I don't know how I'll get by. The deadline is tomorrow morning.",
+     "b": 3,
+     "why": "It may be true. Because it may be true, you need a third person and a night's sleep even more."
+    }
+   ]
+  },
+  {
+   "id": "e3",
+   "type": "choice",
+   "title": "The \"concession\" at the fundraiser",
+   "hint": "Compare it with what you planned to do before you walked in, not with the first number.",
+   "passage": "The PTA asks you to chair the gala: six months, ten hours a week. You say no. The PTA president smiles: \"OK, then I'll just ask for one little thing: run the auction, about 40 hours.\" You feel relieved and almost nod.",
+   "q": "Which reply handles it best?",
+   "options": [
+    {
+     "t": "Sure, I can manage the auction. I turned down the other one, so let me take this, and you won't have to look for anyone else.",
+     "ok": false,
+     "why": "\"So\" is the lever talking. 40 hours only looks small because it's standing next to 240."
+    },
+    {
+     "t": "I see the door-in-the-face technique you're using there. It's a no from me.",
+     "ok": false,
+     "why": "She may just be sincerely lowering her request. Calling out the tactic embarrasses her and costs you an ally for the whole school year."
+    },
+    {
+     "t": "Oh, I can't, I'm so busy these days. Let me help you out next year, OK?",
+     "ok": false,
+     "why": "You got out, but \"busy\" gets you a request for 20 hours, and \"next year\" is a promise you don't plan to keep."
+    },
+    {
+     "t": "I can't take on 40 hours. I can do one Saturday night, four hours, anywhere you want to put me.",
+     "ok": true,
+     "why": "You go back to your own number and don't answer hers. It's clear, it's useful, and it leaves no opening for round three."
+    }
+   ]
+  },
+  {
+   "id": "e5",
+   "type": "write",
+   "title": "Your own rule",
+   "hint": "A good rule applies to everyone, so nobody feels singled out.",
+   "q": "Write, then say out loud, two rules of your own: one about money, one about time. Then write one line saying no to a relative who's using the guilt lever, keeping both the love and the limit.",
+   "voice": true,
+   "minWords": 40,
+   "rubric": [
+    {
+     "c": "Both rules have clear conditions (an amount, a time, who has to know) and apply to everyone",
+     "pts": 3
+    },
+    {
+     "c": "No reasons attached for people to argue with",
+     "pts": 2
+    },
+    {
+     "c": "The no states both the affection and the limit, joined by \"and,\" not \"but\"",
+     "pts": 3
+    },
+    {
+     "c": "Sounds calm out loud, with no more than one apology",
+     "pts": 2
+    }
+   ],
+   "model": "Money rule: \"For $500 or more, I sleep on it for two nights and my family has to know. It's the same for everyone.\" Time rule: \"I don't take on anything new during the call. I'll let you know tomorrow morning.\" To my oldest brother: \"I love that kid, and I'm not putting my name on any more loans. Saturday I'll come over and go through the budget with you, three hours, and I'll bring the coffee.\""
+  },
+  {
+   "id": "e2",
+   "type": "spot",
+   "title": "Messages from someone who's \"such a great match\"",
+   "hint": "Don't look for the lie. Look for the spots where an ordinary person would wait longer.",
+   "q": "You've been chatting for nine days with Elena, who you met on an app. Find the 4 spots that should slow you down.",
+   "parts": [
+    {
+     "t": "Good morning. How did the client dinner go last night? "
+    },
+    {
+     "t": "I've never felt this understood by anyone. I already told my sister about our future. ",
+     "hit": true,
+     "why": "Nine days, never met, and there's already \"our future.\" It could be excitement, it could be a foot on the gas. To tell them apart, ask to go slow and watch the reaction."
+    },
+    {
+     "t": "You mentioned your dad's knee. I hope the scan was fine. "
+    },
+    {
+     "t": "Let's move to WhatsApp, this app is so slow. ",
+     "hit": true,
+     "why": "The FTC lists leaving the app early as a familiar sign. Real people sometimes want to as well, so it's one mark on the list, not a verdict."
+    },
+    {
+     "t": "I'm reading that book you recommended, chapter two is slow. "
+    },
+    {
+     "t": "I really wanted to video call but my camera broke again on this project overseas. ",
+     "hit": true,
+     "why": "The most valuable word in that line is \"again.\" Always having a reason you can't see their face is a pattern, not bad luck."
+    },
+    {
+     "t": "My uncle taught me a crypto strategy. Start with just $500 and I'll walk you through it. I want us both to be secure. ",
+     "hit": true,
+     "why": "Everything before it leads here. Affection plus investment coaching from someone you've never met: stop, don't send anything, tell someone close to you, and report it to the app."
+    },
+    {
+     "t": "Anyway, eat something real for lunch today."
+    }
+   ],
+   "why": "Notice the ordinary lines in between: asking about your dad, mentioning the book. A good scam isn't made of strange sentences. It's mostly sweet ones and a single one about money. The money rule you just wrote stops exactly that one, and you don't have to prove Elena is lying."
+  }
+ ],
+ "cards": [
+  {
+   "id": "c1",
+   "q": "One question to tell whether you're influencing or manipulating someone?",
+   "a": "If they knew everything I'm doing, would they still be happy to say yes? If not, it's manipulation."
+  },
+  {
+   "id": "c2",
+   "q": "They drop from $10,000 to $2,000 and you feel relieved. What do you ask yourself before you nod?",
+   "a": "If $2,000 had been the first number, what would I say? The relief comes from comparing it with the other number, not from $2,000 being small."
+  },
+  {
+   "id": "c3",
+   "q": "Why does \"I have a rule\" work better than giving a reason?",
+   "a": "A reason can be argued with or worked around. A rule applies to everyone, so it's hard to argue with and nobody feels suspected."
+  }
+ ],
+ "mission": {
+  "do": "Today, catch one time someone (ads count) pulls a lever on you. Name the lever silently and wait ten minutes before you answer.",
+  "report": "Which lever? After ten minutes, was your answer any different?"
+ },
+ "changelog": [
+  {
+   "v": 1,
+   "date": "2026-12-31",
+   "note": "First version"
+  },
+  {
+   "v": 2,
+   "date": "2026-12-31",
+   "note": "Changed the practice order: Lam's call now comes right after the dinner, and the lesson ends with Elena's chat. The romance scam signs moved from the reading into the answer explanations, so you look for them yourself first."
+  },
+  {
+   "v": 3,
+   "date": "2026-12-31",
+   "note": "The sample money rule now says \"$500 or more,\" so it also blocks the $500 request in the find-the-spots exercise."
+  },
+  {
+   "v": 4,
+   "date": "2026-12-31",
+   "note": "Rewrote the weaker options to be as long and as reasonable as the best one, so length doesn't give it away."
+  },
+  {
+   "v": 5,
+   "date": "2026-12-31",
+   "note": "Added weak questions as options, so a question mark doesn't give the answer away."
+  },
+  {
+   "v": 6,
+   "date": "2026-12-31",
+   "note": "Weaker options now sound like a skilled speaker, so form doesn't give the answer away."
+  },
+  {
+   "v": 7,
+   "date": "2026-12-31",
+   "note": "Made terms consistent with the glossary."
+  }
+ ]
+}

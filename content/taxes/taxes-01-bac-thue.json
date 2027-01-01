@@ -5,7 +5,7 @@
   "module": "Bản đồ tiền thuế",
   "title": "Tăng lương có bao giờ lỗ? Bậc thuế và vách đá",
   "minutes": 17,
-  "version": 3,
+  "version": 4,
   "verified": "2026-12-31",
   "expires": "2027-12-31",
   "hook": "Sếp mời nhận thêm $2,000 một năm, và câu trả lời là không. Minh, nhân vật minh hoạ của bài này, độc thân, lương $66,000, sợ 'nhảy bậc 22% là lỗ'. Đúng là $2,000 đó vượt vạch 22% của năm 2026. Nhưng nếu nhận, anh vẫn bỏ túi $1,271. Từ chối là trả $1,271 để giữ một niềm tin sai.",
@@ -77,7 +77,7 @@
   "evidence": {
     "strength": "strong",
     "finding": "Bảng thuế chính thức của IRS và FTB viết thuế mỗi bậc là một số cố định cộng phần trăm của phần vượt vạch. Ví dụ 2026, độc thân: $5,800 cộng 22% của phần trên $50,400.",
-    "limits": "Số trong bài tính bằng công thức. Khi taxable income từ $100,000 trở xuống, tờ khai thật dùng Tax Table nên có thể lệch vài đô. Bảng 2027 của California chưa công bố tính tới 31/12/2026.",
+    "limits": "Số trong bài tính bằng công thức. Khi taxable income dưới $100,000, tờ khai thật dùng Tax Table nên có thể lệch vài đô. Bảng 2027 của California chưa công bố tính tới 31/12/2026.",
     "sources": [
       {
         "title": "IRS Rev. Proc. 2025-32: các con số năm thuế 2026",
@@ -421,6 +421,11 @@
       "v": 3,
       "date": "2026-12-31",
       "note": "Thêm bài thử tay: kéo mức lương và nhìn thuế đổ vào từng bậc."
+    },
+    {
+      "v": 4,
+      "date": "2026-12-31",
+      "note": "Sửa ngưỡng dùng Tax Table: dưới $100,000, theo hướng dẫn Form 1040 của IRS."
     }
   ]
 }

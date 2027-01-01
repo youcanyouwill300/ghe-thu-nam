@@ -1,0 +1,262 @@
+{
+ "sales-01-batna": {
+  "k": "congquan",
+  "t": "The Gate With a Way Out",
+  "c": "cua:3"
+ },
+ "sales-02-dam-phan-an": {
+  "k": "cho",
+  "t": "Four Bargains Market",
+  "c": "ban:gio"
+ },
+ "sales-03-neo-gia": {
+  "k": "cau",
+  "t": "Anchor Bridge",
+  "c": "can:xu,nha"
+ },
+ "sales-04-cau-hoi-spin": {
+  "k": "quan",
+  "t": "Four Questions Tavern",
+  "c": "ban:hoi"
+ },
+ "sales-05-doc-vi": {
+  "k": "haidang",
+  "t": "The People-Reading Lighthouse",
+  "c": "dam:mat"
+ },
+ "sales-06-khach-da-nghi": {
+  "k": "thuongquan",
+  "t": "Bad News First Trading House",
+  "c": "ban:khien"
+ },
+ "sales-07-xu-ly-tu-choi": {
+  "k": "kho",
+  "t": "Three Objections Warehouse",
+  "c": "goi:hoi"
+ },
+ "sales-08-chot-va-giu": {
+  "k": "dongho",
+  "t": "The Quiet Close Tower",
+  "c": "goi:dongho"
+ },
+ "sales-09-doi-dung-cho": {
+  "k": "daugia",
+  "t": "The Trade-Off Exchange",
+  "c": "can:xu,qua"
+ },
+ "sales-10-khan-hiem-mac-dinh": {
+  "k": "kinh",
+  "t": "Only Three Left",
+  "c": "dt:dongho"
+ },
+ "sales-11-ban-chinh-minh": {
+  "k": "rap",
+  "t": "Your Own Stage",
+  "c": "dam:sao"
+ },
+ "sales-12-chin-kieu-nguoi": {
+  "k": "nhapho",
+  "t": "Nine Doors Row",
+  "c": "dam:hoi"
+ },
+ "sales-13-loi-moi-lam-viec": {
+  "k": "thuongquan",
+  "t": "Upper Half Trading House",
+  "c": "giay:but"
+ },
+ "marketing-01-nut-that": {
+  "k": "congquan",
+  "t": "The Funnel Checkpoint",
+  "c": "bang:pheu"
+ },
+ "marketing-02-chuoi-so": {
+  "k": "dudu",
+  "t": "The Metrics Wheel",
+  "c": "bang:cot"
+ },
+ "marketing-03-hoa-von": {
+  "k": "kinh",
+  "t": "Break-Even Tower",
+  "c": "can:xu,loa"
+ },
+ "marketing-04-chan-doan": {
+  "k": "studio",
+  "t": "The CPL Clinic",
+  "c": "bang:kinh"
+ },
+ "marketing-05-ab-test": {
+  "k": "rap",
+  "t": "Two-Act Theater",
+  "c": "cua:2"
+ },
+ "marketing-06-incrementality": {
+  "k": "guong",
+  "t": "House of Honest Mirrors",
+  "c": "mang:mat"
+ },
+ "marketing-07-meta-ads": {
+  "k": "bien",
+  "t": "The Meta Billboard",
+  "c": "dt:loa"
+ },
+ "marketing-08-google-search": {
+  "k": "dai",
+  "t": "Intent Station",
+  "c": "dt:kinh"
+ },
+ "marketing-09-video-ngan": {
+  "k": "daugia",
+  "t": "Three-Second Studio",
+  "c": "dt:phim"
+ },
+ "marketing-10-toc-do-goi": {
+  "k": "xuong",
+  "t": "Five-Minute Callback Works",
+  "c": "goi:dongho"
+ },
+ "marketing-11-email-sms": {
+  "k": "buudien",
+  "t": "Right Person Post Office",
+  "c": "dt:thu"
+ },
+ "marketing-12-nhip-tuan": {
+  "k": "dongho",
+  "t": "Weekly Rhythm Tower",
+  "c": "lich:cot"
+ },
+ "marketing-13-hop-dong-agency": {
+  "k": "studio",
+  "t": "Who Holds the Keys Studio",
+  "c": "giay:but"
+ },
+ "taxes-01-bac-thue": {
+  "k": "thapbac",
+  "t": "Bracket Tower",
+  "c": "bac:xu"
+ },
+ "taxes-02-doc-to-khai": {
+  "k": "luutru",
+  "t": "The Return Reading Room",
+  "c": "giay:kinh"
+ },
+ "taxes-03-w4-va-tam-nop": {
+  "k": "congquan",
+  "t": "W-4 Weigh Station",
+  "c": "can:xu,giay"
+ },
+ "taxes-04-don-bay-truoc-thue": {
+  "k": "ketsat",
+  "t": "The Triple Vault",
+  "c": "tien:3"
+ },
+ "taxes-05-schedule-c": {
+  "k": "thapbut",
+  "t": "Schedule C Spire",
+  "c": "giay:but"
+ },
+ "taxes-06-s-corp-solo-401k": {
+  "k": "kinh",
+  "t": "S Corp Tower",
+  "c": "tien:2"
+ },
+ "taxes-07-lai-von": {
+  "k": "dongho",
+  "t": "The One-Year Clock",
+  "c": "lich:xu"
+ },
+ "taxes-08-salt-pte-khoan-tru-moi": {
+  "k": "nhapho",
+  "t": "Deduction Row",
+  "c": "can:nha,giay"
+ },
+ "taxes-09-transcript-va-thu-thue": {
+  "k": "buudien",
+  "t": "Tax Letter Post Office",
+  "c": "giay:thu"
+ },
+ "taxes-10-tra-loi-cp2000-va-xin-bo-phat": {
+  "k": "toaan",
+  "t": "The CP2000 Reply Hall",
+  "c": "giay:khien"
+ },
+ "taxes-11-lay-lai-tien": {
+  "k": "nganhang",
+  "t": "The Refund Bank",
+  "c": "lich:xu"
+ },
+ "taxes-12-khong-roi-vao-tron-thue": {
+  "k": "haidang",
+  "t": "Bright Line Lighthouse",
+  "c": "cua:2"
+ },
+ "taxes-13-pte-election": {
+  "k": "xuong",
+  "t": "The PTE Works",
+  "c": "tien:2"
+ },
+ "taxes-14-overtime-tips-xe-moi": {
+  "k": "kho",
+  "t": "The Overtime Warehouse",
+  "c": "giay:xe"
+ },
+ "social-01-liking-gap": {
+  "k": "caphe",
+  "t": "They-Liked-You Café",
+  "c": "dam:tim"
+ },
+ "social-02-mo-loi": {
+  "k": "congquan",
+  "t": "Three Openers Gate",
+  "c": "cua:3"
+ },
+ "social-03-keo-soi": {
+  "k": "cauvong",
+  "t": "Follow-the-Thread Bridge",
+  "c": "ban:hoi"
+ },
+ "social-04-noi-sau": {
+  "k": "congvien",
+  "t": "Deep Talk Fountain",
+  "c": "ban:tim"
+ },
+ "social-05-ket-dep": {
+  "k": "khinhkhi",
+  "t": "Leave-on-Time Balloon Field",
+  "c": "dam:dongho"
+ },
+ "social-06-truoc-cua": {
+  "k": "quan",
+  "t": "Before-the-Door Café",
+  "c": "cua:1"
+ },
+ "social-07-noi-ket-yeu": {
+  "k": "thuongquan",
+  "t": "The Weak Ties House",
+  "c": "mang:tim"
+ },
+ "social-08-tin-lanh": {
+  "k": "dai",
+  "t": "Cold Message Station",
+  "c": "dt:thu"
+ },
+ "social-09-am-va-gioi": {
+  "k": "nhahat",
+  "t": "The No-Bragging Theater",
+  "c": "dam:sao"
+ },
+ "social-10-gio-nguoc": {
+  "k": "coixay",
+  "t": "Headwind Mill",
+  "c": "dam:im"
+ },
+ "social-11-giai-ma": {
+  "k": "guong",
+  "t": "The Decoding House",
+  "c": "ban:mat"
+ },
+ "social-12-ke-chuyen": {
+  "k": "thuvien",
+  "t": "The Storytelling Library",
+  "c": "dam:mic"
+ }
+}

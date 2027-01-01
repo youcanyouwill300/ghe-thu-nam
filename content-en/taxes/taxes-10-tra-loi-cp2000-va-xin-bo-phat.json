@@ -1,0 +1,476 @@
+{
+ "id": "taxes-10-tra-loi-cp2000-va-xin-bo-phat",
+ "subject": "taxes",
+ "order": 12,
+ "module": "Dealing with the IRS and FTB",
+ "title": "Answering a CP2000 and getting penalties removed",
+ "minutes": 22,
+ "version": 5,
+ "verified": "2026-12-31",
+ "expires": "2027-12-31",
+ "hook": "What's a stock purchase confirmation buried in old email worth? In Khoi's sample case, the IRS proposes $6,820 more in tax plus a $1,364 penalty. Send that one page before the deadline and the number becomes $330, and the penalty loses its basis. Send it late, and the same page has a much longer road to travel.",
+ "outcome": "Write a one-page CP2000 response, know which doors stay open until when at the IRS and the FTB, and ask for penalty relief the right way.",
+ "idea": [
+  "A tax dispute is a series of doors, each with a deadline. CP2000: respond within **30 days**, and you can ask for more time. Stay silent and next comes a **Notice of Deficiency**: 90 days to file a petition with the U.S. Tax Court, and **nobody can extend it**, not even the IRS. Miss that door and the way that's left is slower and more expensive.",
+  "The FTB works differently. A **Notice of Proposed Assessment** gives you 60 days to protest. To stop interest from adding up while you dispute it, you can pay up front as a **Tax Deposit** without giving up your right to protest.",
+  "Responses that win are usually short. The person reading yours is checking line by line, so give them a table: what the IRS has, what's correct, which document proves it. If you agree with part of it, say so directly.",
+  "**Penalties can be removed.** Since summer 2026, the IRS automatically waives late-filing and late-payment penalties on returns for tax year 2025 and later if you were on time for the previous three years. It's called Automatic Exemption from Penalty (AEP). The FTB will cancel a penalty **once in your lifetime**, for tax years 2022 and later. If you have reasonable cause, use that first and save your one time."
+ ],
+ "visual": {
+  "type": "table",
+  "title": "Which door, which deadline",
+  "head": [
+   "Letter",
+   "Deadline",
+   "If you miss it"
+  ],
+  "rows": [
+   [
+    "IRS CP2000",
+    "30 days, can ask for more",
+    "Next is a Notice of Deficiency"
+   ],
+   [
+    "IRS Notice of Deficiency",
+    "90 days, no extensions",
+    "You lose your chance at Tax Court before paying"
+   ],
+   [
+    "FTB NPA",
+    "60 days, by the Protest By date",
+    "It becomes a balance due"
+   ],
+   [
+    "IRS change that raises your CA tax",
+    "6 months to tell the FTB",
+    "The FTB gets more time to assess the tax"
+   ]
+  ],
+  "note": "The date printed on your letter always beats the numbers in this table."
+ },
+ "example": {
+  "title": "Khoi's letter",
+  "body": [
+   "Say Khoi's 1099-B shows $31,000 in proceeds and no cost basis. The IRS figures 22% tax on the whole $31,000: $6,820. Because that's over $5,000, it also proposes a 20% penalty: $1,364.",
+   "Khoi paid $29,500 for those shares. His real gain is $1,500 and the tax is $330. The underpayment falls below $5,000, so the \"substantial understatement\" basis for the penalty is gone.",
+   "He checks the box for **partial disagreement**, puts together a three-column table, the purchase confirmation, and a completed Form 8949, and sends it all through the IRS's online upload tool on day 12."
+  ],
+  "script": [
+   {
+    "who": "IRS",
+    "say": "Your response doesn't match the amount on the notice."
+   },
+   {
+    "who": "You",
+    "say": "Correct. I agree I left the sale off. I disagree with the amount because the notice uses gross proceeds. My cost basis was $29,500, and the purchase confirmation is on page 2."
+   },
+   {
+    "who": "IRS",
+    "say": "Have you mailed that?"
+   },
+   {
+    "who": "You",
+    "say": "I uploaded it on March 12. Could you confirm it's attached to my case, and tell me the current response deadline?"
+   }
+  ]
+ },
+ "steps": [
+  "Write down the deadline. If you need more time on a CP2000, ask in writing **before** it passes.",
+  "Sort every line into three groups: right, wrong, missing information.",
+  "Make a three-column table: what the IRS has, the correct number, the exhibit number. Number every attachment.",
+  "Write a one-page letter: what you agree with, what you don't, why, and exactly what you're asking for.",
+  "Send it by upload or fax and save the confirmation. Keep your feelings out of the letter.",
+  "If the IRS change also raises your California tax, tell the FTB within 6 months. Then work on penalty relief."
+ ],
+ "twist": [
+  {
+   "when": "The IRS is completely right",
+   "do": "Sign the agreement and pay promptly to cut off interest. You don't need a 1040-X unless there's something else to report. Check whether other years have the same mistake."
+  },
+  {
+   "when": "You're waiting for a company to fix a wrong 1099",
+   "do": "Respond on time anyway: say you're waiting, and attach the email you sent them. Waiting quietly is a common way to lose a door."
+  },
+  {
+   "when": "You were late because of serious illness or a disaster",
+   "do": "Ask for penalty relief based on reasonable cause, with dated documents. Being short on cash, forgetting, or \"my tax preparer handled it\" generally isn't enough. The penalty for underpaying estimated tax doesn't go this route."
+  },
+  {
+   "when": "You have a Notice of Deficiency for a small amount",
+   "do": "Tax Court has a simplified procedure for cases of $50,000 or less per year. You can file online. The fee is $60, and you can ask to have it waived."
+  }
+ ],
+ "line": "Your response is a statement to the federal government: write only what you can prove. If you have a Notice of Deficiency for a large amount, or the IRS is asking about your intent, call a tax attorney before you answer.",
+ "evidence": {
+  "strength": "strong",
+  "finding": "The IRS says a CP2000 is a proposal and gives you 30 days, while the 90-day deadline on a Notice of Deficiency can't be extended. The FTB gives you 60 days to protest and accepts a Tax Deposit. AEP covers returns for tax year 2025 and later when the previous three years were on time.",
+  "limits": "Federal appeals courts don't agree on whether a late Tax Court petition can be saved, so treat 90 days as a hard deadline. Interest keeps running even when a penalty is waived.",
+  "sources": [
+   {
+    "title": "IRS: Understanding your CP2000 series notice",
+    "url": "https://www.irs.gov/individuals/understanding-your-cp2000-series-notice",
+    "year": 2026
+   },
+   {
+    "title": "IRS Topic 652: Notice of underreported income, CP2000",
+    "url": "https://www.irs.gov/taxtopics/tc652",
+    "year": 2026
+   },
+   {
+    "title": "IRS: Understanding your CP3219A notice",
+    "url": "https://www.irs.gov/individuals/understanding-your-cp3219a-notice",
+    "year": 2026
+   },
+   {
+    "title": "US Tax Court: Guidance for petitioners",
+    "url": "https://www.ustaxcourt.gov/petitioners-guidance/",
+    "year": 2026
+   },
+   {
+    "title": "26 U.S.C. § 7463: cases of $50,000 or less",
+    "url": "https://www.law.cornell.edu/uscode/text/26/7463",
+    "year": 2026
+   },
+   {
+    "title": "FTB 7275: Notice of Proposed Assessment information",
+    "url": "https://www.ftb.ca.gov/forms/misc/7275.html",
+    "year": 2017
+   },
+   {
+    "title": "IRS: Administrative penalty relief (FTA and AEP)",
+    "url": "https://www.irs.gov/payments/administrative-penalty-relief",
+    "year": 2026
+   },
+   {
+    "title": "IRS: Penalty relief for reasonable cause",
+    "url": "https://www.irs.gov/payments/penalty-relief-for-reasonable-cause",
+    "year": 2026
+   },
+   {
+    "title": "IRS: Accuracy-related penalty",
+    "url": "https://www.irs.gov/payments/accuracy-related-penalty",
+    "year": 2026
+   },
+   {
+    "title": "FTB: One-time penalty abatement",
+    "url": "https://www.ftb.ca.gov/pay/penalties-and-interest/one-time-penalty-abatement.html",
+    "year": 2026
+   },
+   {
+    "title": "FTB: IRS changed your federal tax return",
+    "url": "https://www.ftb.ca.gov/file/after-you-file/amend-a-return/irs-changed-your-federal-tax-return.html",
+    "year": 2025
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "id": "e1",
+   "type": "calc",
+   "title": "Refigure Khoi's letter",
+   "hint": "The 20% penalty only applies to a large understatement: more than $5,000 or 10% of the correct tax, whichever is greater.",
+   "q": "The IRS based its proposal on $31,000 in proceeds. The real cost basis is $29,500. Everything is in the 22% bracket. Assume 10% of Khoi's correct tax is less than $5,000.",
+   "data": [
+    [
+     "Proceeds on the 1099-B",
+     "$31,000"
+    ],
+    [
+     "Cost basis he can prove",
+     "$29,500"
+    ],
+    [
+     "Tax rate",
+     "22%"
+    ],
+    [
+     "Accuracy-related penalty",
+     "20% of the underpaid tax, if it's over $5,000"
+    ]
+   ],
+   "fields": [
+    {
+     "label": "Tax the IRS proposes",
+     "unit": "$",
+     "answer": 6820,
+     "tol": 1
+    },
+    {
+     "label": "Penalty the IRS proposes",
+     "unit": "$",
+     "answer": 1364,
+     "tol": 1
+    },
+    {
+     "label": "Additional tax he really owes",
+     "unit": "$",
+     "answer": 330,
+     "tol": 1
+    },
+    {
+     "label": "Penalty after the correction",
+     "unit": "$",
+     "answer": 0,
+     "tol": 1
+    },
+    {
+     "label": "Total saved by the response",
+     "unit": "$",
+     "answer": 7854,
+     "tol": 1
+    }
+   ],
+   "solution": [
+    "31,000 × 22% = $6,820.",
+    "6,820 is over 5,000, so the 20% penalty is $1,364.",
+    "(31,000 − 29,500) × 22% = $330.",
+    "330 is under $5,000, so it's no longer a substantial understatement.",
+    "6,820 + 1,364 − 330 = $7,854."
+   ],
+   "meaning": "Fix one number and the penalty falls with it. In your letter, ask for both by name: recompute the tax and remove the penalty."
+  },
+  {
+   "id": "e2",
+   "type": "order",
+   "title": "The doors from CP2000 to court",
+   "hint": "Cheapest to most expensive, from a letter to a judge.",
+   "q": "You disagree with a CP2000 and the IRS doesn't accept your explanation. Put the stages in order.",
+   "items": [
+    "Respond to the CP2000 with documents within 30 days",
+    "Send more facts or ask to talk to the person handling your case",
+    "Get a Notice of Deficiency and write down the last of the 90 days",
+    "File a petition with the Tax Court before that date",
+    "Negotiate a settlement before trial"
+   ],
+   "why": "Filing a petition protects your right to dispute the tax before you pay it. You can still talk to the IRS during the 90 days, but talking doesn't stop the clock."
+  },
+  {
+   "id": "e3",
+   "type": "write",
+   "title": "Write the CP2000 response",
+   "hint": "Say it in the first sentence: what you agree with and what you don't.",
+   "q": "Write Khoi's letter, under one page, for tax year 2025. He agrees he sold stock and forgot to report it, and disagrees with the amount because his cost basis is $29,500. Ask them to recompute the tax and remove the penalty, and list the attachments. Leave the taxpayer ID blank.",
+   "minWords": 70,
+   "rubric": [
+    {
+     "c": "States the tax year, the notice number, and his position in the first paragraph",
+     "pts": 2
+    },
+    {
+     "c": "Shows the math from proceeds and cost basis to the real $1,500 gain",
+     "pts": 3
+    },
+    {
+     "c": "Makes specific requests, with a reason: recompute the tax and remove the accuracy-related penalty",
+     "pts": 3
+    },
+    {
+     "c": "Numbers the attachments and stays calm, with no blame",
+     "pts": 2
+    }
+   ],
+   "model": "Re: Notice CP2000, tax year 2025, taxpayer ID ending ____. I partially agree with the proposed changes. I agree that I omitted a stock sale reported on Form 1099-B. I disagree with the amount, because the notice taxes the full proceeds of $31,000 and does not include my cost basis. I bought these shares for $29,500 (Exhibit 1, purchase confirmation). The correct gain is $31,000 minus $29,500, or $1,500 (Exhibit 2, completed Form 8949 and Schedule D). Please recompute the additional tax using a gain of $1,500. Please also remove the proposed accuracy-related penalty. With the correct gain, the understatement is about $330, well below the $5,000 threshold. My signed response form is enclosed. If you need anything else, please contact me before issuing further notices."
+  },
+  {
+   "id": "e4",
+   "type": "dialogue",
+   "title": "Calling the IRS about a CP2000",
+   "hint": "You're calling for three things: a confirmation, the new deadline, and the agent's name and ID number.",
+   "scene": "You uploaded your response 5 weeks ago and haven't heard back. The deadline on the letter passed 3 days ago. You call the number printed on the notice.",
+   "them": "Mr. Daniels, IRS",
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": "Automated Underreporter unit, Mr. Daniels, ID number 100-4471. How can I help you?",
+     "options": [
+      {
+       "t": "I responded five weeks ago and nobody has answered. The deadline passed 3 days ago. Who is responsible for this delay?",
+       "pts": 0,
+       "react": "The person who picked up isn't the one holding your case. You just spent your first 20 seconds putting him on the defensive.",
+       "next": "n2b"
+      },
+      {
+       "t": "Hi Mr. Daniels. I'm calling about a CP2000 for tax year 2025. I uploaded a response on March 12 and want to confirm it's in my file.",
+       "pts": 3,
+       "react": "Notice number, year, date, and something he can confirm with a yes or a no.",
+       "next": "n2a"
+      },
+      {
+       "t": "I got a letter saying I owe more, and I don't think it's right. I sent something back about 5 weeks ago, and I'm not sure what happens next.",
+       "pts": 1,
+       "react": "True, but vague. He has to ask three more questions before he gets to your problem.",
+       "next": "n2b"
+      }
+     ]
+    },
+    "n2a": {
+     "say": "I see it was received, but it hasn't been reviewed. The system could still issue the next notice.",
+     "options": [
+      {
+       "t": "Could you note that my response was timely and place a hold, or extend the response date, while it's reviewed?",
+       "pts": 3,
+       "react": "You asked for a specific action that he can take or pass along.",
+       "next": "n3"
+      },
+      {
+       "t": "Okay, I'll just wait then. If it's already in line for review, the next notice probably won't matter until someone reads my response.",
+       "pts": 0,
+       "react": "You just let the clock decide for you.",
+       "next": "n3"
+      },
+      {
+       "t": "You can see my response is there. Can you just cancel the notice today?",
+       "pts": 1,
+       "react": "He probably doesn't have that authority. A smaller request would work.",
+       "next": "n3"
+      }
+     ]
+    },
+    "n2b": {
+     "say": "I understand. Do you have the notice in front of you? What tax year is it?",
+     "options": [
+      {
+       "t": "Yes, it's a CP2000 for 2025. Can you confirm my March 12 upload was received and tell me the current deadline?",
+       "pts": 3,
+       "react": "Back on track. From here the call is useful.",
+       "next": "n3"
+      },
+      {
+       "t": "It's at home, and I'm calling from work. The year is 2025, I think. Can you look it up and tell me what it says?",
+       "pts": 0,
+       "react": "Without the letter in front of you, it's hard to verify anything or ask about the right line.",
+       "next": "n3"
+      },
+      {
+       "t": "2025. You're taxing me on money I never made. I can walk you through it line by line right now, it takes 10 minutes.",
+       "pts": 1,
+       "react": "You gave the year, but arguing the substance over the phone rarely takes the place of documents.",
+       "next": "n3"
+      }
+     ]
+    },
+    "n3": {
+     "say": "I've added a note to your account. Is there anything else?",
+     "options": [
+      {
+       "t": "No, that's everything. You have my March 12 response and the note, and that's all I needed. Thank you, have a good day.",
+       "pts": 1,
+       "react": "Polite, but you leave with nothing that proves the call happened.",
+       "next": "end"
+      },
+      {
+       "t": "I have March 12 as received and today for the note. I still need the new response date, then I'll send a short letter with your ID number on it.",
+       "pts": 3,
+       "react": "You summed up, pinned down the date, and left a trail. If the next notice comes anyway, you have a record.",
+       "next": "end"
+      },
+      {
+       "t": "One more thing. The note is on my account now, and my response has been there for weeks. Can you guarantee no new notice goes out?",
+       "pts": 0,
+       "react": "No one can promise that, and if a Notice of Deficiency does arrive, you still have to watch the 90 days.",
+       "next": "end"
+      }
+     ]
+    }
+   },
+   "debrief": "A good call leaves you with three lines of notes: what they've received, what the current deadline is, and who told you. A note on your account doesn't replace a petition once there's a Notice of Deficiency."
+  },
+  {
+   "id": "e5",
+   "type": "sort",
+   "title": "Which route to penalty relief?",
+   "hint": "AEP looks at your history, reasonable cause looks at your reason, and the FTB's one-time abatement can only be used once.",
+   "q": "Match each case to the route that fits best.",
+   "buckets": [
+    "IRS: automatic AEP",
+    "Reasonable cause, with documents",
+    "FTB one-time",
+    "Hard to get removed"
+   ],
+   "items": [
+    {
+     "t": "2026 federal return filed a month late, on time for the previous three years",
+     "b": 0,
+     "why": "AEP covers tax year 2025 and later. If you don't see the penalty waived, call and ask."
+    },
+    {
+     "t": "In the hospital all of April, and also filed late once last year",
+     "b": 1,
+     "why": "The history isn't clean, so AEP doesn't apply, but serious illness is a reason the IRS does consider."
+    },
+    {
+     "t": "2024 California return filed late because you forgot, never asked for relief before, all tax paid",
+     "b": 2,
+     "why": "Forgetting isn't reasonable cause. This is the time to use your one time."
+    },
+    {
+     "t": "Penalty for underpaying estimated tax all year because you didn't know you had to",
+     "b": 3,
+     "why": "The IRS doesn't remove the estimated tax penalty for reasonable cause."
+    },
+    {
+     "t": "Records destroyed in a wildfire, with a damage report",
+     "b": 1,
+     "why": "Disasters and being unable to get your records are both named as valid reasons."
+    },
+    {
+     "t": "Paid late because you ran out of money after redoing the kitchen",
+     "b": 3,
+     "why": "Lack of money generally isn't enough on its own. Ask for a payment plan to lower the penalty rate."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "c1",
+   "q": "How do the deadlines on a CP2000 and a Notice of Deficiency differ?",
+   "a": "CP2000: 30 days, and you can ask for more. Notice of Deficiency: 90 days to file a Tax Court petition, and the IRS can't extend it."
+  },
+  {
+   "id": "c2",
+   "q": "You're protesting an FTB NPA and worried about interest. What can you do?",
+   "a": "Pay the amount as a Tax Deposit: it stops the interest and you keep your right to protest."
+  },
+  {
+   "id": "c3",
+   "q": "You have hospital records from the very month your return was due. Use the FTB's one-time abatement right away?",
+   "a": "Not yet. Ask for reasonable cause first. You only get the one-time abatement once in your lifetime."
+  },
+  {
+   "id": "c4",
+   "q": "What table does a CP2000 response need?",
+   "a": "Three columns: what the IRS has, the correct number, and which exhibit proves it."
+  }
+ ],
+ "mission": {
+  "do": "Find an old tax notice, or download a sample CP2000 from IRS.gov. Take 5 minutes to mark it up: tax year, type of letter, deadline, and the line causing the difference.",
+  "report": "How many seconds did it take you to find the response deadline? Which line was hardest to understand?"
+ },
+ "changelog": [
+  {
+   "v": 1,
+   "date": "2026-12-31",
+   "note": "First version."
+  },
+  {
+   "date": "2026-12-31",
+   "note": "Rewrote the opening."
+  },
+  {
+   "v": 3,
+   "date": "2026-12-31",
+   "note": "Rewrote the weaker answers so they're as long and as reasonable as the best one, and length no longer gives it away."
+  },
+  {
+   "v": 4,
+   "date": "2026-12-31",
+   "note": "Rewrote the weak answers to sound like someone fairly knowledgeable, so form no longer gives the answer away."
+  },
+  {
+   "v": 5,
+   "date": "2026-12-31",
+   "note": "Made the terms consistent with the glossary."
+  }
+ ]
+}

@@ -1,0 +1,426 @@
+{
+ "id": "sales-03-neo-gia",
+ "subject": "sales",
+ "order": 3,
+ "module": "Building leverage",
+ "title": "Anchoring: a round number is a confession",
+ "minutes": 15,
+ "version": 4,
+ "verified": "2026-12-31",
+ "hook": "Two sellers list the same item on eBay. One asks $1,000, the other asks $1,040. The one with the round number gets noticeably lower offers, and neither of them has said a word to anyone. The number spoke for them: \"I just want this gone.\"",
+ "outcome": "Choose whether to name a number first or wait, state a number or a range with its reason in one sentence, and take apart someone else's anchor before you counter.",
+ "idea": [
+  "An **anchor** is the first serious number on the table. In three experiments by Galinsky and Mussweiler, whichever side made the first offer, buyer or seller, got the better outcome, and that opening number was a strong predictor of the final price.",
+  "**Precise or round?** On eBay, items listed at a multiple of $100 drew offers 8 to 12% lower but were 15 to 25% more likely to sell. A round number trades price for speed. Need it sold fast? Go round. Want to hold your price? Go precise.",
+  "But don't overdo it. With people who don't know the field, the more precise the number, the harder it anchors. With experts, too much precision **backfires**: they decide you don't know the business, unless you can give a reason. $1,540 with one line of explanation is enough. $1,537.25 is theater.",
+  "A **range** can anchor too, if it starts at the number you want and climbs in your favor. People take in both ends, and an offer far below a range suddenly feels a little rude.",
+  "When shouldn't you go first? When you **don't know the going rate**. If you anchor first and anchor too low, nobody is going to tell you."
+ ],
+ "visual": {
+  "type": "range",
+  "title": "You want $1,500. Three ways to say it",
+  "unit": "$",
+  "min": 1200,
+  "max": 1800,
+  "spans": [
+   {
+    "label": "Range going up: \"$1,500 to $1,650\"",
+    "from": 1500,
+    "to": 1650,
+    "tone": "a"
+   },
+   {
+    "label": "Range going down: \"$1,350 to $1,500\"",
+    "from": 1350,
+    "to": 1500,
+    "tone": "b"
+   }
+  ],
+  "marks": [
+   {
+    "label": "What you want",
+    "at": 1500
+   },
+   {
+    "label": "Precise, with a reason",
+    "at": 1640
+   }
+  ],
+  "note": "The range going down sounds friendly, and it tells them $1,350 is fine too."
+ },
+ "example": {
+  "title": "Quoting a bookkeeping cleanup for a nail salon",
+  "body": [
+   "Say Yen owns a nail salon and her books have been a mess for six months. You want $1,500. If you tell her \"somewhere around fifteen hundred,\" you've just negotiated against yourself with the word \"around.\"",
+   "Open with the math instead. Reason first, number second, then silence."
+  ],
+  "script": [
+   {
+    "who": "Yen",
+    "say": "So how much would you charge me?"
+   },
+   {
+    "who": "You",
+    "say": "Six months, about three and a half hours of reconciling for each one, plus a session to show you how to keep the books. That comes to $1,640."
+   },
+   {
+    "who": "Yen",
+    "say": "That's a lot. The other place only wants $1,200."
+   },
+   {
+    "who": "You",
+    "say": "Does the $1,200 include a training session?"
+   }
+  ]
+ },
+ "steps": [
+  "Check yourself: do you know the real price range? If not, ask three places first and don't open.",
+  "Pick your target, then set your anchor above it by an amount you can **explain**.",
+  "Be precise, within reason: down to the tens, not the cents.",
+  "Give the reason, then the number, then close your mouth. Whoever talks next usually talks the price down.",
+  "If they anchor you first: name the gap once, set their number aside, and give yours with a reason."
+ ],
+ "twist": [
+  {
+   "when": "A pro who knows prices better than you",
+   "do": "An overly precise number makes you look green. Use a moderate one and show how you got there: \"Based on the last three files this size.\""
+  },
+  {
+   "when": "Someone who has never bought this before",
+   "do": "They have no yardstick, so your anchor becomes theirs. Keep it close to the market price, because they'll be asking their family about it tonight."
+  },
+  {
+   "when": "A friend",
+   "do": "Give the friend price and say that's what it is: \"I charge other clients $400. For you it's $250.\" The $400 protects your price next time."
+  },
+  {
+   "when": "They want your number first and you don't know the going rate",
+   "do": "\"What range do you have budgeted?\" If that doesn't work, give a wide range and attach conditions."
+  }
+ ],
+ "line": "A high anchor with a reason is negotiating. Making up \"someone else already offered me $2,000\" is lying about a fact, and one phone call is all it takes to expose it.",
+ "evidence": {
+  "strength": "moderate",
+  "finding": "Galinsky and Mussweiler (2001): the side that made the first offer got a better outcome, but the advantage disappeared when the other side focused on the opponent's alternatives, the opponent's reservation price, or their own target. Loschelder (2016), 1,320 people: more precision kept helping with amateurs, but with experts the effect rose and then fell. Ames and Mason (2015): certain kinds of range offers got better terms without hurting the relationship.",
+  "limits": "Most of this comes from role-play exercises. The eBay data is from a real market, but for goods sold online, not services. Range offers stop working when the range is too wide or too extreme.",
+  "sources": [
+   {
+    "title": "Galinsky & Mussweiler: First offers as anchors",
+    "url": "https://europepmc.org/article/MED/11642352",
+    "year": 2001
+   },
+   {
+    "title": "Backus, Blake & Tadelis: Cheap-Talk Signaling, Journal of Political Economy",
+    "url": "https://faculty.haas.berkeley.edu/stadelis/round.pdf",
+    "year": 2019
+   },
+   {
+    "title": "Loschelder et al.: The Too-Much-Precision Effect",
+    "url": "https://europepmc.org/article/MED/27789792",
+    "year": 2016
+   },
+   {
+    "title": "Ames & Mason: Tandem anchoring",
+    "url": "https://europepmc.org/article/MED/25603375",
+    "year": 2015
+   },
+   {
+    "title": "Harvard PON: Grappling with anchors",
+    "url": "https://www.pon.harvard.edu/daily/dealmaking-daily/dealmaking-grappling-with-anchors-in-negotiation",
+    "year": 2026
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "id": "e1",
+   "type": "choice",
+   "title": "Choose your opening number",
+   "hint": "You're talking to a pro. What does a precise number need next to it?",
+   "passage": "You're quoting a referral fee to Dzung, who manages a file-processing company and has 15 years in the business. You want $350 per file. Two other companies are paying $320 and $345. Your files come in complete the first time.",
+   "q": "Which opening anchors best?",
+   "options": [
+    {
+     "t": "\"We charge $387.40 per file. I worked that number out very carefully. I'm not just pulling it out of the air.\"",
+     "ok": false,
+     "why": "Precise down to the cent, with no math to back it up. To someone with 15 years in the business, this is exactly the kind of number that makes you look like you don't know the field."
+    },
+    {
+     "t": "\"We're somewhere around $300 to $350, depending on what works for you.\"",
+     "ok": false,
+     "why": "A range going down. Dzung heard one number: $300. And \"what works for you\" handed him the pen."
+    },
+    {
+     "t": "\"I'd rather hear from you first, to keep it fair. What could you pay per file?\"",
+     "ok": false,
+     "why": "Reasonable if you didn't know the going rate. Here you already know $320 and $345, so you're giving away the first-offer advantage."
+    },
+    {
+     "t": "\"Our files come in complete the first time, so we charge $370 to $390.\"",
+     "ok": true,
+     "why": "The reason comes first, the range starts above your target, and the numbers are just precise enough. You can come down to $350 and still be where you wanted."
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "type": "sort",
+   "title": "Go first or wait?",
+   "hint": "Ask: who has the clearer picture of the price right now?",
+   "q": "Should you name a number first, or let them do it?",
+   "buckets": [
+    "Go first",
+    "Let them go first"
+   ],
+   "items": [
+    {
+     "t": "You're selling your used car and have looked up prices for ten just like it",
+     "b": 0,
+     "why": "You're holding the yardstick. Put it on the table first."
+    },
+    {
+     "t": "A company you've never heard of asks to buy your client list, and you have no idea what anyone pays",
+     "b": 1,
+     "why": "You don't know the going rate. (And before price: are you even allowed to sell that data?)"
+    },
+    {
+     "t": "You're interviewing for a job and know the pay range from three people who work there",
+     "b": 0,
+     "why": "When you know the range, anchor in the upper half of it and give a reason."
+    },
+    {
+     "t": "Someone wants to hire you to translate a contract, a kind of work you've never done",
+     "b": 1,
+     "why": "Ask about budget and workload first. Anchor too low here and you've signed up for a low rate all year."
+    },
+    {
+     "t": "You're renewing with a partner, and you know the file volume and what two other companies pay",
+     "b": 0,
+     "why": "You have the data. Whoever opens sets the number the whole conversation revolves around."
+    }
+   ]
+  },
+  {
+   "id": "e3",
+   "type": "calc",
+   "title": "The midpoint rule",
+   "hint": "It's the average of the two opening numbers. Run it backward to find your counter.",
+   "q": "Harvard's Program on Negotiation teaches a quick estimate: the final price often lands near the midpoint between the first reasonable offer and the counteroffer. You want to settle at $4,000. They open at $3,200.",
+   "data": [
+    [
+     "Their opening",
+     "$3,200"
+    ],
+    [
+     "Your target",
+     "$4,000"
+    ],
+    [
+     "The counter you'd give on reflex",
+     "$4,300"
+    ]
+   ],
+   "fields": [
+    {
+     "label": "If you counter at $4,300, the midpoint is",
+     "unit": "$",
+     "answer": 3750,
+     "tol": 1
+    },
+    {
+     "label": "To put the midpoint on your target, counter at",
+     "unit": "$",
+     "answer": 4800,
+     "tol": 1
+    },
+    {
+     "label": "The reflex counter leaves you short by",
+     "unit": "$",
+     "answer": 250,
+     "tol": 1
+    }
+   ],
+   "solution": [
+    "(3,200 + 4,300) / 2 = $3,750.",
+    "You need (3,200 + x) / 2 = 4,000, so x = 8,000 − 3,200 = $4,800.",
+    "4,000 − 3,750 = $250."
+   ],
+   "meaning": "The reflex is to counter close to your target, to be polite, and that politeness costs $250. If you can't explain $4,800, don't say it. Take the $3,200 anchor apart first, so it no longer counts as a reasonable opening."
+  },
+  {
+   "id": "e4",
+   "type": "dialogue",
+   "title": "Lowballed to your face",
+   "hint": "Don't argue with their number for more than one sentence. The longer you argue, the more real it gets.",
+   "scene": "An insurance office wants you to write a set of client materials in Vietnamese. Your target is $2,400. You figure it's about 30 hours of work.",
+   "them": "Quan, who owns the office and knows prices",
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": "I'm thinking $900 or so is about right for this. The other people I use get it done really fast.",
+     "options": [
+      {
+       "t": "$900 is a little low for 30 hours of work. I could do it for $1,800. Would that be okay with you?",
+       "pts": 1,
+       "react": "You came back $600 under your own target because $900 pulled you down. The anchor just did its job.",
+       "next": "n2b"
+      },
+      {
+       "t": "$900 and what I have in mind are two different things. What's included in theirs?",
+       "pts": 3,
+       "react": "You named the gap exactly once, then asked what the number is built on. Now $900 has to stand up by itself.",
+       "next": "n2a"
+      },
+      {
+       "t": "$900 over 30 hours is $30 an hour. Don't you think that's a bit insulting for this kind of work?",
+       "pts": 0,
+       "react": "Now you're arguing about pride. Quan will defend $900 to the end, and you'll both keep repeating it.",
+       "next": "n2b"
+      }
+     ]
+    },
+    "n2a": {
+     "say": "Well... they translate a few pages we already have. I don't think they write anything new.",
+     "options": [
+      {
+       "t": "Then let's do $2,400. I'm really careful with my work. Trust me on this, and you'll see it was worth it when it's done.",
+       "pts": 2,
+       "react": "The right number, with nothing around it. Someone who knows prices needs your math, not your word.",
+       "next": "n3"
+      },
+      {
+       "t": "Oh, if it's only translation, then $900 is reasonable. It's just that what I have in mind is a little different.",
+       "pts": 0,
+       "react": "You just complimented the other side's anchor. Now it's the standard price.",
+       "next": "n3"
+      },
+      {
+       "t": "Yours has to be written from scratch and checked against the regulations, about 30 hours. That's $2,680.",
+       "pts": 3,
+       "react": "The work, the math, then a number somewhat above your target. $900 drops off the table and nobody loses face.",
+       "next": "n3"
+      }
+     ]
+    },
+    "n2b": {
+     "say": "Honestly, that's all I have in the budget.",
+     "options": [
+      {
+       "t": "For $900, which part matters most to you? The full set is $2,680, about 30 hours.",
+       "pts": 3,
+       "react": "You're back in it. You kept the $900 but cut the scope, then set your own anchor beside it.",
+       "next": "n3"
+      },
+      {
+       "t": "Okay, $1,500 and I'll get started. It's our first project together, so call it a way to get to know each other for the long run.",
+       "pts": 0,
+       "react": "Your second concession in a row, and Quan hasn't moved a dollar. You're bidding against yourself.",
+       "next": "n3"
+      },
+      {
+       "t": "Is there any way you could stretch it a little for me? Anything extra would help, and I'd really appreciate it.",
+       "pts": 1,
+       "react": "A plea with no reason behind it. Quan will throw in another $100 to be nice.",
+       "next": "n3"
+      }
+     ]
+    },
+    "n3": {
+     "say": "$2,680? That's high. Can you do better?",
+     "options": [
+      {
+       "t": "If you can commit this week and pay half up front, I'll do it for $2,450.",
+       "pts": 3,
+       "react": "A concession with conditions. You're still above your target, and you get paid sooner.",
+       "next": "end"
+      },
+      {
+       "t": "Okay, let me round it down to $2,400. Does that work for you?",
+       "pts": 2,
+       "react": "You hit your target, but you dropped $280 in one breath and got nothing for it. Quan will wonder how much further it can fall.",
+       "next": "end"
+      },
+      {
+       "t": "$2,680 is final. I budgeted those 30 hours very tightly, so there's nothing left I can take off.",
+       "pts": 1,
+       "react": "You went rigid at the last minute with room still left. You could lose the job over $50 nobody needs.",
+       "next": "end"
+      }
+     ]
+    }
+   },
+   "debrief": "When you meet a bad anchor: one sentence to separate it from your work, one question about what it's built on, then your number with the math. And keep your own target in mind. In the experiments, that was one of the three things that canceled the other side's anchor."
+  },
+  {
+   "id": "e5",
+   "type": "write",
+   "title": "Write your own anchor",
+   "hint": "Reason first, number second, and no \"around.\"",
+   "q": "Pick a number you'll have to say out loud soon: a fee, a salary, a sale price, a rent. Write down your target, your anchor, and the exact words you'll use (two sentences at most). Then write what you'll say if they open first with a bad number.",
+   "voice": true,
+   "minWords": 45,
+   "rubric": [
+    {
+     "c": "The target and the anchor are two different numbers",
+     "pts": 2
+    },
+    {
+     "c": "The reason comes before the number",
+     "pts": 3
+    },
+    {
+     "c": "No \"around,\" \"maybe\" or \"whatever works for you\"",
+     "pts": 2
+    },
+    {
+     "c": "The reply to a bad anchor names the gap once, then asks what it's based on or gives a new number",
+     "pts": 3
+    }
+   ],
+   "model": "Target: $65 an hour for tutoring. Anchor: $78. What I'll say: \"I write lessons just for your daughter and send you notes every week, so it's $78 an hour.\" If they open at $40: \"$40 is the group-class rate, and this is one-on-one. Do you want me to keep writing lessons just for her, or should we price it like a group class?\""
+  }
+ ],
+ "cards": [
+  {
+   "id": "c1",
+   "q": "You need to sell a desk this week. List it at $300 or $312?",
+   "a": "$300. A round number draws lower offers but makes a sale more likely. You're buying speed."
+  },
+  {
+   "id": "c2",
+   "q": "They just opened with a terrible number. What three things do you do, in order?",
+   "a": "Name the gap once, ask what the number is based on, then give yours with a reason. Don't argue for long."
+  },
+  {
+   "id": "c3",
+   "q": "You want $5,000. Which range do you say: \"4,500 to 5,000\" or \"5,000 to 5,400\"?",
+   "a": "5,000 to 5,400. A range should start at the number you want. The other one tells them 4,500 is fine."
+  }
+ ],
+ "mission": {
+  "do": "Find something for sale online at a round price. Offer about 12% less and give one specific reason.",
+  "report": "Did they accept, counter or go quiet? Did they mention your reason?"
+ },
+ "changelog": [
+  {
+   "v": 1,
+   "date": "2026-12-31",
+   "note": "First version."
+  },
+  {
+   "v": 2,
+   "date": "2026-12-31",
+   "note": "Rewrote the wrong answers to be as long and as plausible as the best one, so length gives nothing away."
+  },
+  {
+   "v": 3,
+   "date": "2026-12-31",
+   "note": "Weak answers now sound like someone decent at the job, so form gives nothing away."
+  },
+  {
+   "v": 4,
+   "date": "2026-12-31",
+   "note": "Made terms consistent with the glossary."
+  }
+ ]
+}

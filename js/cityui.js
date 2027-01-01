@@ -1,5 +1,5 @@
 // Nơi thành phố hiện ra trong trang: khung nhỏ ở trang chính, lúc công trình mới mọc lên, và trang Thành phố toàn màn hình.
-import { $, $$, esc, fmt, viDate } from './util.js';
+import { $, $$, esc, fmt, viDate, ngayGiua } from './util.js';
 import { icon } from './icons.js';
 import { current } from './ui.js';
 import { QUAN, SU, cap } from './kingdom.js';
@@ -33,7 +33,7 @@ export function page(app, K, D) {
   const pick = b => {
     if (!b) return info('');
     if (b.p) { const n = D.next.find(x => x.s === b.s); return info(`<h3 class="${b.s}">${icon(b.s)}Khu đất kế tiếp, ${QUAN[b.s]}</h3><p>${esc(n.title)}</p>${n.href.startsWith('#hoc') ? `<a class="btn" href="${n.href}">Học bài này để xây</a>` : ''}`); }
-    info(`<h3 class="${b.s}">${icon(b.s)}${esc(b.ten)}</h3><p>${esc(b.bai)}</p><p class="note">${QUAN[b.s]}. ${CAP[cap(b.best)]}, cao nhất ${b.best} điểm, dựng ${viDate(b.day).toLowerCase()}.</p><a class="btn alt" href="#hoc-${b.id}">${cap(b.best) < 3 ? 'Luyện lại để nâng cấp' : 'Xem lại bài'}</a>`);
+    info(`<h3 class="${b.s}">${icon(b.s)}${esc(b.ten)}</h3><p>${esc(b.bai)}</p><p class="note">${QUAN[b.s]}. ${CAP[cap(b.best)]}, cao nhất ${b.best} điểm, dựng ${ngayGiua(b.day)}.</p><a class="btn alt" href="#hoc-${b.id}">${cap(b.best) < 3 ? 'Luyện lại để nâng cấp' : 'Xem lại bài'}</a>`);
   };
   const chuyen = () => { if (!su.length) return; const e = su[0]; info(`<h3 class="nguy">${icon('bao')}${SU[e.k][0]}</h3><p>${esc(SU[e.k][1](QUAN[e.khu]))}</p><p class="note">Bạn vắng ${e.gap} ngày.${su.length > 1 ? ` Còn ${su.length - 1} chuyện nữa sau chuyện này.` : ''} Làm một trong ba việc này là xử lý xong:</p><p class="row">${D.pick ? `<a class="btn" href="${D.pick}">Học một bài</a>` : ''}${D.due >= 5 ? '<a class="btn alt" href="#on">Ôn năm thẻ</a>' : ''}<a class="btn alt" href="#dau">Đấu một ván</a></p>`); };
   $$('.tpn button', app).forEach(b => (b.onclick = () => live && [a => a.zoom(.75), a => a.zoom(1.33), a => a.turn(.6), a => a.top(), a => a.home()][b.dataset.n](live)));

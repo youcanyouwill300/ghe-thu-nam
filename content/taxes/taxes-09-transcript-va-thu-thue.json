@@ -5,7 +5,7 @@
   "module": "Nói chuyện với IRS và FTB",
   "title": "Transcript và thư thuế: đọc trước khi lo",
   "minutes": 16,
-  "version": 2,
+  "version": 4,
   "verified": "2026-12-31",
   "expires": "2027-12-31",
   "hook": "Phong bì có dấu IRS, mở ra thấy một con số: $2,796 trong ca của bài này. Phản xạ đầu tiên của nhiều người là mở ví. Nhưng lá thư đó có thể chưa phải hoá đơn, và con số trong đó được tính khi IRS chưa biết bạn mua cổ phiếu giá bao nhiêu.",
@@ -47,7 +47,7 @@
     "title": "Lá thư của chị Thư",
     "body": [
       "Giả sử chị Thư nhận CP2000: thiếu $12,710 thu nhập, thêm $2,796 thuế. Chị mở wage and income transcript. Có hai thứ không nằm trên tờ khai: $310 lãi của một tài khoản cũ, và $12,400 tiền **bán** cổ phiếu.",
-      "Khoản lãi là chị quên thật. Nhưng cổ phiếu đó chị mua $11,900. Tờ 1099-B không báo giá vốn cho IRS, nên máy coi như giá vốn bằng 0.",
+      "Khoản lãi là chị quên thật. Nhưng cổ phiếu đó chị mua $11,900. Tờ 1099-B không báo giá gốc cho IRS, nên máy coi như giá gốc bằng 0.",
       "Thu nhập thiếu thật là $310 + $500 = $810, thuế khoảng $178. Chị không cần tranh cãi với lá thư, chị chỉ cần đưa phần dữ kiện mà máy chưa có."
     ]
   },
@@ -56,7 +56,7 @@
     "Giữa tháng 2: tải wage and income transcript, đánh dấu từng dòng đã có trong hồ sơ của mình.",
     "Sau khi khai: tải account transcript để xem tờ khai đã được xử lý và khoản trả đã ghi vào đúng năm chưa.",
     "Khi có thư: tra mã, ghi loại, ghi hạn. Chưa trả tiền và chưa gọi ai trước khi xong ba việc này.",
-    "Giữ giấy tờ 3 năm từ ngày khai. Giấy chứng minh giá vốn tài sản thì giữ tới hết hạn của năm bạn bán nó."
+    "Giữ giấy tờ 3 năm từ ngày khai. Giấy chứng minh giá gốc tài sản thì giữ tới hết hạn của năm bạn bán nó."
   ],
   "twist": [
     {
@@ -126,7 +126,7 @@
       "type": "calc",
       "title": "So transcript với tờ khai",
       "hint": "Tìm dòng có ở IRS mà không có trên tờ khai. Với cổ phiếu, tách tiền bán và lãi.",
-      "q": "Transcript 2025 của chị Thư: W-2 $84,000, lãi $240, lãi $310, 1099-B tiền bán $12,400 (không báo giá vốn), 1099-NEC $3,000. Tờ khai: W-2 $84,000, lãi $240, 1099-NEC $3,000. Chị có giấy mua cổ phiếu $11,900. Dùng thuế suất 22% cho mọi khoản, bỏ qua thuế bang.",
+      "q": "Transcript 2025 của chị Thư: W-2 $84,000, lãi $240, lãi $310, 1099-B tiền bán $12,400 (không báo giá gốc), 1099-NEC $3,000. Tờ khai: W-2 $84,000, lãi $240, 1099-NEC $3,000. Chị có giấy mua cổ phiếu $11,900. Dùng thuế suất 22% cho mọi khoản, bỏ qua thuế bang.",
       "data": [
         [
           "Thiếu theo máy",
@@ -134,7 +134,7 @@
         ],
         [
           "Thiếu thật",
-          "lãi + (tiền bán − giá vốn)"
+          "lãi + (tiền bán − giá gốc)"
         ],
         [
           "Thuế suất",
@@ -287,7 +287,7 @@
       "id": "e5",
       "type": "choice",
       "title": "Lá thư nào gấp nhất?",
-      "hint": "Lá nào có một quyền mất hẳn khi trễ?",
+      "hint": "Lá nào vừa nhiều tiền nhất, vừa có một quyền mất hẳn khi trễ?",
       "q": "Bạn mở thùng thư sau chuyến đi dài. Cả bốn lá đều thật, còn đúng 10 ngày tới hạn. Xử lý lá nào trước?",
       "options": [
         {
@@ -308,7 +308,7 @@
         {
           "t": "Thư IRS báo refund bị giảm $120 vì sai phép cộng",
           "ok": false,
-          "why": "Đọc, so lại, ghi vào hồ sơ. Chỉ cần trả lời nếu bạn không đồng ý."
+          "why": "Đồng ý thì không cần trả lời. Không đồng ý thì gọi trước ngày ghi trên thư: trễ là mất quyền đòi sửa lại và quyền ra Tax Court. Có điều lá này chỉ $120."
         }
       ]
     }
@@ -317,7 +317,7 @@
     {
       "id": "c1",
       "q": "CP2000 báo thiếu $12,400 từ bán cổ phiếu. Nghi ngờ điều gì đầu tiên?",
-      "a": "IRS chỉ thấy tiền bán, chưa có giá vốn. Tìm giấy mua, tính lại lãi thật."
+      "a": "IRS chỉ thấy tiền bán, chưa có giá gốc. Tìm giấy mua, tính lại lãi thật."
     },
     {
       "id": "c2",
@@ -332,7 +332,7 @@
   ],
   "mission": {
     "do": "Lập hoặc đăng nhập Individual Online Account trên IRS.gov. Tải wage and income transcript của năm thuế 2025, so với tờ khai của bạn.",
-    "report": "Có dòng nào IRS có mà bạn không khai không? Nếu có, nó là tiền thật hay chỉ thiếu giá vốn?"
+    "report": "Có dòng nào IRS có mà bạn không khai không? Nếu có, nó là tiền thật hay chỉ thiếu giá gốc?"
   },
   "changelog": [
     {
@@ -343,6 +343,16 @@
     {
       "date": "2026-12-31",
       "note": "Viết lại phần mở bài."
+    },
+    {
+      "v": 3,
+      "date": "2026-12-31",
+      "note": "Thống nhất tên gọi theo bảng thuật ngữ."
+    },
+    {
+      "v": 4,
+      "date": "2026-12-31",
+      "note": "Nói rõ thư báo sai phép tính (CP12) cũng có hạn, theo trang CP12 của IRS."
     }
   ]
 }

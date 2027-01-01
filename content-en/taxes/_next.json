@@ -1,0 +1,57 @@
+[
+ {
+  "title": "Buying your first home: tax before, during, and when you sell",
+  "why": "The biggest decision many families make at this age, including the gain you can exclude when you sell your main home",
+  "source": "IRS Topic 701, Publication 523"
+ },
+ {
+  "title": "Rental property: depreciation, passive losses, and depreciation recapture",
+  "why": "Learners often figure their rental profit and forget what they'll have to pay back when they sell",
+  "source": "IRS Publication 527, Publication 925"
+ },
+ {
+  "title": "Filing jointly or separately: when should a married couple split?",
+  "why": "The traps around student loans, uneven incomes, and California community property",
+  "source": "IRS Publication 501, Publication 555, FTB Publication 1051A"
+ },
+ {
+  "title": "Having kids: Child Tax Credit, dependent care, 529 plans, and Trump accounts",
+  "why": "A lot of these changed in 2026, and you need an order to use them in: a Child Tax Credit of $2,200 per child, a dependent care credit of up to 50% of qualifying expenses (both of these moved here from taxes-08)",
+  "source": "IRS Publication 503, Form 4547 page, Child and dependent care credit page"
+ },
+ {
+  "title": "Taking care of parents: claiming a dependent, medical expenses, gifts",
+  "why": "People aged 30 to 45 are often supporting two generations at once",
+  "source": "IRS Publication 501, 502, 559"
+ },
+ {
+  "title": "RSUs, ISOs, ESPPs: don't pay tax twice",
+  "why": "Cost basis errors on Form 1099-B are very common for employees of public companies",
+  "source": "IRS Publication 525, Form 8949 Instructions"
+ },
+ {
+  "title": "Payment plans, offers in compromise, and your rights before a levy",
+  "why": "The next step when the tax is right but you can't pay it yet",
+  "source": "IRS Publication 594, Payment plans page, FTB Collections"
+ },
+ {
+  "title": "Leaving California: residency, the year you move, and income that stays tied to the state",
+  "why": "The FTB looks hard at residency, and learners often hear the tip about moving to Nevada",
+  "source": "FTB Publication 1031"
+ },
+ {
+  "title": "Your first hire: W-2 or 1099 in California",
+  "why": "The state's ABC test doesn't look at it the way the IRS does, and getting it wrong is expensive",
+  "source": "EDD, IRS Publication 15-A"
+ },
+ {
+  "title": "Crypto and Form 1099-DA",
+  "why": "Cost basis often goes missing when coins move between exchanges, the same kind of trap as a CP2000",
+  "source": "IRS digital assets, Form 1099-DA Instructions"
+ },
+ {
+  "title": "Filing your 2026 return screen by screen with IRS Free File and CalFile",
+  "why": "A seasonal hands-on lesson, to be written once the 2026 Form 540 is out",
+  "source": "IRS Free File, FTB CalFile"
+ }
+]

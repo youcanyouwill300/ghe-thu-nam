@@ -1,0 +1,391 @@
+{
+ "id": "marketing-06-incrementality",
+ "subject": "marketing",
+ "order": 6,
+ "module": "Diagnosis and measurement",
+ "title": "Who gets the credit? Attribution isn't the same as impact",
+ "minutes": 15,
+ "version": 5,
+ "verified": "2026-12-31",
+ "expires": "2027-06-30",
+ "hook": "eBay used to pay for ads on the word \"eBay\" itself. Measured the usual way, the returns looked great. Then economists tried turning those ads off. In the short term, they couldn't measure any benefit from ads on the brand name. People were coming anyway.",
+ "outcome": "Use a holdout test to work out the cost of each INCREMENTAL customer (not each attributed one), and design a geo test that turns ads off by area for a small business.",
+ "idea": [
+  "**Attribution** answers: which ad did this person touch before buying? **Incrementality** answers: would they have bought without the ad? The second question is the one about your money.",
+  "The platforms aren't lying. They're answering the first question. Meta can take credit for an order placed within 7 days of a click, or within 1 day of someone just **seeing** the ad. Google assigns credit its own way too. Add the two reports together and you may have more customers than actually exist.",
+  "The better an ad targets people who are about to buy, the better its attributed number looks and the less it means. Retargeting and branded search ads are the two places most likely to mislead you.",
+  "To really know, **hold out a group that never sees the ads**, then compare. The holdout group shows you the world without your ads. If you don't have a big budget, turning ads off by area works too."
+ ],
+ "visual": {
+  "type": "bars",
+  "title": "Same $24,000, three answers to \"how many customers did we get?\"",
+  "unit": "customers",
+  "rows": [
+   {
+    "label": "Attributed by Meta",
+    "value": 400
+   },
+   {
+    "label": "Would have bought anyway (estimated from the holdout)",
+    "value": 640
+   },
+   {
+    "label": "INCREMENTAL customers from the ads",
+    "value": 160,
+    "hot": true
+   }
+  ],
+  "note": "Made-up numbers. Cost per customer: $60 by attribution, $150 per incremental customer."
+ },
+ "example": {
+  "title": "Turning off ads on your own name in half the map",
+  "body": [
+   "Say you run Google ads on your own brand name: $1,800 for 60 leads every 30 days, or $30 a lead. It's the cheapest channel in the account. You turn it off in the Sacramento area for 30 days and leave it on in San Diego.",
+   "Before the test, Sacramento had 200 leads and San Diego had 150. While the ads are off, San Diego comes in at 135 (down 10%, probably the season). If Sacramento had also dropped just 10%, it would be at 180. It's actually at 171.",
+   "So turning the ads off cost you about **9 leads** and saved $1,800. Each incremental lead really costs about **$200**, not $30. The 9 is still noisy because the sample is small, but it's so far from 60 that a second run is worth doing."
+  ]
+ },
+ "steps": [
+  "Pick the channel you trust least: retargeting, your brand name, or anywhere the ROAS looks too good to be true.",
+  "Choose how to hold out: the platform's lift test if you have access to it, or turning ads off by area or ZIP code.",
+  "Write down in advance which number in your CRM you'll use (not the platform's number), how long the test runs, and what result means keep or cut.",
+  "Use a control market to subtract the overall trend. Don't just compare before and after.",
+  "Work out the cost per incremental customer. Compare it with your break-even cost from lesson 3.",
+  "Move money gradually as results come in, and keep a record. Test again every year, because the market changes."
+ ],
+ "twist": [
+  {
+   "when": "The agency says, \"Retargeting is at 12x ROAS, let's put more in\"",
+   "do": "Ask: \"If we turned it off for 10% of people for two weeks, how many orders do you think we'd lose?\" A good one will want to run the test with you. Someone who dodges the question is selling you attributed numbers."
+  },
+  {
+   "when": "The business is too small to hold out a group",
+   "do": "Ask every new customer, \"What made you call us today?\" and write it down. It isn't precise, but when 70% say \"a friend told me about you,\" your attribution report deserves some doubt."
+  },
+  {
+   "when": "A competitor is buying ads on your brand name",
+   "do": "The eBay result may not apply. eBay is a household name, and you aren't yet. Try turning the ads off in one small area and see whether the competitor picks up your clicks."
+  }
+ ],
+ "line": "When you report to a client, say whether a number is \"attributed by the platform\" or \"measured in a test.\" If you know a number is inflated and still use it to ask for more budget, that's deception, even if every screenshot is real.",
+ "evidence": {
+  "strength": "strong",
+  "finding": "Large-scale experiments at eBay found that the returns from paid search were only a fraction of what non-experimental estimates showed, and that ads on brand keywords had no measurable short-term benefit. In a comparison of 15 experiments on Facebook, observational methods usually gave higher estimates than the experiments did, and sometimes lower ones. In half of the studies, the estimates were off by as much as three times.",
+  "limits": "Everyone knows eBay, so a small business may see something different. Measuring what ads do is very hard even with experiments: across 25 large experiments studied by Lewis and Rao, the median confidence interval for ROI was more than 100 percentage points wide. A small test gives you a direction, not a firm number.",
+  "sources": [
+   {
+    "title": "Blake, Nosko & Tadelis: Consumer Heterogeneity and Paid Search Effectiveness (NBER)",
+    "url": "https://www.nber.org/papers/w20171",
+    "year": 2014
+   },
+   {
+    "title": "Gordon, Zettelmeyer, Bhargava & Chapsky: A Comparison of Approaches to Advertising Measurement",
+    "url": "https://www.kellogg.northwestern.edu/faculty/gordon_b/files/fb_comparison.pdf",
+    "year": 2018
+   },
+   {
+    "title": "Lewis & Rao: The Unfavorable Economics of Measuring the Returns to Advertising",
+    "url": "https://ideas.repec.org/a/oup/qjecon/v130y2015i4p1941-1973.html",
+    "year": 2015
+   },
+   {
+    "title": "Meta Business Help: Attribution models and attribution settings",
+    "url": "https://www.facebook.com/business/help/460276478298895",
+    "year": 2026
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "id": "e2",
+   "type": "choice",
+   "title": "Everyone claims the same customers",
+   "hint": "Which channel sits closest to the purchase? Does being close mean it caused the purchase?",
+   "passage": "Your CRM has 100 new customers this month. Meta takes credit for 58, Google Search for 49, and email for 31. Of Google's 49, 40 came from people who typed in your company's name.",
+   "q": "Which conclusion can you be most sure of from this data?",
+   "options": [
+    {
+     "t": "Meta works best, because it gets credit for the most customers",
+     "ok": false,
+     "why": "Each platform has its own counting rules, and Meta counts people who only saw the ad. A bigger number may just mean looser rules."
+    },
+    {
+     "t": "Email should be cut first, because it gets credit for the fewest customers",
+     "ok": false,
+     "why": "Email is almost free and goes to people who already know you. A low attributed number says nothing about how many customers it adds."
+    },
+    {
+     "t": "Google ads on the company name brought in 40 new customers",
+     "ok": false,
+     "why": "Maybe. Or maybe those 40 people would have clicked the free result right below. This is exactly the eBay trap."
+    },
+    {
+     "t": "Channels are claiming the same customers. Only turning one off will tell",
+     "ok": true,
+     "why": "58 + 49 + 31 = 138, against 100 real customers. The only sure thing is double counting. Ads on your company name are the first place to test."
+    }
+   ]
+  },
+  {
+   "id": "e1",
+   "type": "calc",
+   "title": "Read a holdout test",
+   "hint": "Multiply the holdout group's purchase rate by the size of the group that saw the ads. That's how many would have bought anyway.",
+   "q": "A different test: 240,000 people are split at random. 180,000 see the ads, and 60,000 are held out and don't. Meta takes credit for 360 orders. The actual orders come from the CRM.",
+   "data": [
+    [
+     "Spend",
+     "$18,000"
+    ],
+    [
+     "Group that saw the ads",
+     "180,000 people, 900 orders"
+    ],
+    [
+     "Holdout group",
+     "60,000 people, 240 orders"
+    ],
+    [
+     "Attributed by Meta",
+     "360 orders"
+    ]
+   ],
+   "fields": [
+    {
+     "label": "Orders that would have happened anyway (group that saw the ads)",
+     "unit": "orders",
+     "answer": 720,
+     "tol": 2
+    },
+    {
+     "label": "INCREMENTAL orders from the ads",
+     "unit": "orders",
+     "answer": 180,
+     "tol": 2
+    },
+    {
+     "label": "Cost per order, according to Meta",
+     "unit": "$",
+     "answer": 50,
+     "tol": 0.5
+    },
+    {
+     "label": "Cost per incremental order",
+     "unit": "$",
+     "answer": 100,
+     "tol": 1
+    }
+   ],
+   "solution": [
+    "Holdout group's purchase rate: 240 / 60,000 = 0.4%.",
+    "Would have bought anyway: 180,000 × 0.4% = 720.",
+    "Incremental orders: 900 − 720 = 180. Lift = 180 / 720 = 25%.",
+    "According to Meta: 18,000 / 360 = $50. Per incremental order: 18,000 / 180 = $100."
+   ],
+   "meaning": "If your contribution margin is $80 an order, Meta says you make $30 on each one, when in fact you lose $20. The result is strong enough to believe the ads do something (z is about 3.1), but $100 is still an estimate, and the true number could be well above or below it."
+  },
+  {
+   "id": "e4",
+   "type": "dialogue",
+   "title": "The agency doesn't want to test",
+   "hint": "You don't need to win a debate about measurement. You need them to agree to one small test.",
+   "scene": "Say you hired an agency to run ads for your service. The report shows retargeting at 11x ROAS. You doubt that number. There are 4 months left on the contract.",
+   "them": "Ryan, account manager at the agency",
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": "Retargeting is crushing it, 11x ROAS. I'd recommend moving another $5K into it next month.",
+     "options": [
+      {
+       "t": "11x? That number is fake. Retargeting takes credit for sales it had nothing to do with. Everyone knows that, right?",
+       "pts": 0,
+       "react": "You may be right, but you just called him a liar. From now on he'll defend every number.",
+       "next": "n2b"
+      },
+      {
+       "t": "11x is great. How many of those buyers do you think would have bought anyway?",
+       "pts": 3,
+       "react": "A polite question that's hard to sidestep. Someone who's good at the job will be relieved to have a client who gets it.",
+       "next": "n2a"
+      },
+      {
+       "t": "OK, let's do it: $5K more next month. Can you send me the numbers every week, broken down by campaign?",
+       "pts": 0,
+       "react": "You'll get four nice-looking reports a month, all counted the same way, all with the same illusion.",
+       "next": "n2b"
+      }
+     ]
+    },
+    "n2a": {
+     "say": "Honestly, some of them. It's hard to say how many. Attribution isn't perfect.",
+     "options": [
+      {
+       "t": "So let's find out. Can we pause it in two metro areas for four weeks and watch total orders in our CRM?",
+       "pts": 3,
+       "react": "Specific, small, and time-limited. Most important, it's measured with your numbers, not theirs.",
+       "next": "n3"
+      },
+      {
+       "t": "If you can't prove it, we should cut it completely. I'd rather put that money somewhere else than keep guessing every month.",
+       "pts": 1,
+       "react": "Decisive, and just as blind. If you cut it all, you won't know what you lost either.",
+       "next": "n3"
+      },
+      {
+       "t": "Can you just switch the report to 1-day click only, then? That should take out most of the inflated numbers.",
+       "pts": 1,
+       "react": "A little less inflated, but it's still attribution. Nobody knows yet what happens when it's off.",
+       "next": "n3"
+      }
+     ]
+    },
+    "n2b": {
+     "say": "Look, this is the industry-standard way to report. All our clients see it this way.",
+     "options": [
+      {
+       "t": "I'm the one paying, so I'd like this done my way. Turn it off for 4 weeks, then tell me what happens.",
+       "pts": 0,
+       "react": "You have the right to say it, but it's the wrong way to get there. They'll run the test grudgingly, and carelessly.",
+       "next": "n3"
+      },
+      {
+       "t": "I trust the report as reported. I just need a second number: what happens to total orders when it's off.",
+       "pts": 3,
+       "react": "You're not attacking the report, you're asking for one more number. That's hard to turn down.",
+       "next": "n3"
+      },
+      {
+       "t": "Fair. Can you send me the full raw export? I want to see 2 things: every click and every order. I'll go through it myself this week.",
+       "pts": 2,
+       "react": "You should always have access to the account. But raw data is still attributed data, and it doesn't answer the question.",
+       "next": "n3"
+      }
+     ]
+    },
+    "n3": {
+     "say": "If we pause it and sales drop, my boss is going to ask why. Who owns that?",
+     "options": [
+      {
+       "t": "You do. You're the experts, and you brought me the 11x. So the results are yours either way.",
+       "pts": 0,
+       "react": "Then they'll never agree. You just turned the test into a trap.",
+       "next": "end"
+      },
+      {
+       "t": "Nobody, for now. Let's run it quietly for 4 weeks and tell your boss after. If it works, we share the good news together.",
+       "pts": 0,
+       "react": "Asking someone to hide things from their boss is the fastest way to lose an ally, and your own credibility with them.",
+       "next": "end"
+      },
+      {
+       "t": "I do. I'll put in writing that it's my call, two areas only, and we stop early if orders fall more than 15%.",
+       "pts": 3,
+       "react": "You take on the risk, set a stopping point, and put it in writing. He has no reason left to say no.",
+       "next": "end"
+      }
+     ]
+    }
+   },
+   "debrief": "People who resist a test usually aren't dishonest. They're afraid of being blamed. Take the risk off them, keep the test small, and measure it with your own books."
+  },
+  {
+   "id": "e3",
+   "type": "calc",
+   "title": "Turn it off by area",
+   "hint": "The control market tells you what percentage the numbers would have moved if you'd done nothing.",
+   "q": "Say the agency agrees to the test: retargeting goes off in two metro areas (together, area A) for 4 weeks and stays on in area B. Retargeting in area A normally costs $2,400 every 4 weeks, and the platform gives it credit for 80 orders.",
+   "data": [
+    [
+     "Area A, previous 4 weeks",
+     "400 orders"
+    ],
+    [
+     "Area A, while off",
+     "404 orders"
+    ],
+    [
+     "Area B, previous 4 weeks",
+     "300 orders"
+    ],
+    [
+     "Area B, same period",
+     "315 orders"
+    ]
+   ],
+   "fields": [
+    {
+     "label": "Orders expected in A if ads had stayed on",
+     "unit": "orders",
+     "answer": 420,
+     "tol": 1
+    },
+    {
+     "label": "Orders lost by turning it off",
+     "unit": "orders",
+     "answer": 16,
+     "tol": 1
+    },
+    {
+     "label": "Cost per incremental order",
+     "unit": "$",
+     "answer": 150,
+     "tol": 10
+    }
+   ],
+   "solution": [
+    "Area B: 315 / 300 = 1.05, up 5%.",
+    "Expected in A: 400 × 1.05 = 420.",
+    "Lost: 420 − 404 = 16 orders.",
+    "2,400 / 16 = $150 per incremental order, while the platform reports 2,400 / 80 = $30."
+   ],
+   "meaning": "If you looked only at area A before and after (400 → 404), you'd conclude retargeting is useless. It takes the control market to see that it was bringing in about 16 orders. So the true answer isn't as rosy as $30, and it isn't zero either. With only a few hundred orders, the margin of error is large: run it again with the two areas swapped before you cut it for good."
+  }
+ ],
+ "cards": [
+  {
+   "id": "c1",
+   "q": "Meta reports $40 per customer and Google reports $35. Together they claim 30% more customers than your CRM shows. What does that mean?",
+   "a": "Both are taking credit for the same customers. The true cost is higher than either number. Start with total spend / total customers in the CRM."
+  },
+  {
+   "id": "c2",
+   "q": "Why do retargeting and branded search ads always have such a good ROAS?",
+   "a": "They target people who were about to buy already. Being close to the purchase doesn't mean causing it."
+  },
+  {
+   "id": "c3",
+   "q": "You turn off ads in area A and orders fall 5%. Can you draw a conclusion yet?",
+   "a": "No. See how much area B changed over the same period, then take the difference."
+  }
+ ],
+ "mission": {
+  "do": "Google the name of a business you know (or your own). See whether they're paying for an ad right above their own free result, and whether any competitor has slipped in.",
+  "report": "If you owned it, would you try turning the ad off? Where would you test first?"
+ },
+ "changelog": [
+  {
+   "v": 1,
+   "date": "2026-12-31",
+   "note": "First version."
+  },
+  {
+   "date": "2026-12-31",
+   "note": "Changed the pace of the practice: opens with a different exercise type, fewer exercises on the same point."
+  },
+  {
+   "v": 3,
+   "date": "2026-12-31",
+   "note": "Rewrote the wrong choices to be as long and as reasonable as the best one, so length doesn't give it away."
+  },
+  {
+   "v": 4,
+   "date": "2026-12-31",
+   "note": "Added weak questions as wrong choices, so a question mark doesn't give the answer away."
+  },
+  {
+   "v": 5,
+   "date": "2026-12-31",
+   "note": "Weak choices now sound like someone who knows the job, so their form doesn't give the answer away."
+  }
+ ]
+}

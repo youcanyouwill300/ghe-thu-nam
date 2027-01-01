@@ -2,13 +2,13 @@
 import { San, T, tron, muot, kep, itChuyenDong } from './ba-d/nen.js';
 import { DienVien } from './ba-d/dienvien.js';
 import { CANH } from './ba-d/boi-canh.js';
-import { $, $$, esc, md } from './util.js';
+import { $, $$, esc, md, LANG } from './util.js';
 import { visual } from './visuals.js';
 const chu = s => (s || '').trim().split(/\s+/).filter(Boolean).length;
 export const lau = d => d.lau || (d.hoi ? 1.2 : Math.max(2.6, 1.1 + chu([d.loi, d.nghi, d.ke, d.so?.n].filter(Boolean).join(' ')) / 3.7 + (d.hinh ? 2.2 : 0)));
 export const tongGiay = P => Math.round(P.doan.reduce((a, d) => a + lau(d), 0));
 const IC = { chay: 'M8 5v14l11-7z', dung: 'M7 5h4v14H7zM13 5h4v14h-4z', truoc: 'M6 5h2.5v14H6zM19 5v14L9.5 12z', sau: 'M15.5 5H18v14h-2.5zM5 5v14l9.5-7z', to: 'M4 9V4h5v2H6v3zM15 4h5v5h-2V6h-3zM18 15h2v5h-5v-2h3zM6 15v3h3v2H4v-5z' }, ic = k => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${IC[k]}"/></svg>`;
-const giong = () => window.speechSynthesis?.getVoices().filter(v => /^vi/i.test(v.lang)) || [];
+const giong = () => window.speechSynthesis?.getVoices().filter(v => v.lang.toLowerCase().startsWith(LANG)) || [];
 export const banChu = P => P.doan.map(d => d.hoi ? `<p><b>Dừng lại đoán:</b> ${md(d.hoi.q)}</p>` : d.loi ? `<p><b>${esc(P.nguoi[d.noi]?.ten || '')}:</b> ${md(d.loi)}</p>` : d.nghi ? `<p><b>${esc(P.nguoi[d.noi]?.ten || '')} nghĩ:</b> ${md(d.nghi)}</p>` : d.ke ? `<p>${md(d.ke)}</p>` : d.so ? `<p><b>${esc(d.so.t)}</b> ${md(d.so.n)}</p>` : '').join('');
 
 export function mo(goc, P, { xong } = {}) {

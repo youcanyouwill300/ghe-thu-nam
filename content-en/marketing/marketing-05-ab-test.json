@@ -1,0 +1,270 @@
+{
+ "id": "marketing-05-ab-test",
+ "subject": "marketing",
+ "order": 5,
+ "module": "Diagnosis and measurement",
+ "title": "A/B tests: peeking is how you fool yourself",
+ "minutes": 16,
+ "version": 2,
+ "verified": "2026-12-31",
+ "hook": "Linh Số simulated 20,000 A/B tests on a computer. In every one, version A and version B were identical. Check the results every day and stop as soon as they look \"statistically significant,\" and 22% of the tests find a \"winner.\" Between two things that are exactly the same.",
+ "outcome": "Work out in one minute how many people and how many days a test needs, then decide whether it's worth running before you spend the money.",
+ "idea": [
+  "\"95% confidence\" holds only if you **look exactly once, at a sample size you set in advance**. Every extra look is another toss of the coin. Peek often enough and luck will dress up as a win.",
+  "The shortcut formula: each side needs about **n = 16 × p × (1 − p) ÷ δ²**. Here p is your current rate, and δ is the smallest absolute difference you want to be able to catch. With a 5% CVR, to detect a move to 6%: 16 × 0.05 × 0.95 ÷ 0.01² = 7,600 people per side.",
+  "What follows is something few people want to hear: **to see a difference half as big, you need four times as many people**. Testing button colors in a small account is a waste of time. Test things big enough to make a big difference: the offer, the audience, the hook, the length of the form.",
+  "One more trap: the winner of a small test almost always wins by **less** than the number you saw. Part of the reason you picked it is that it got lucky."
+ ],
+ "visual": {
+  "type": "bars",
+  "title": "A and B are identical: what % of tests still report a winner?",
+  "unit": "%",
+  "rows": [
+   {
+    "label": "Look once, on day 14",
+    "value": 5.4
+   },
+   {
+    "label": "Peek daily, stop at a win",
+    "value": 21.9,
+    "hot": true
+   }
+  ],
+  "note": "Simulation by Linh Số: 20,000 tests, a true CVR of 5% on both sides, 100 people per side per day, 14 days, 95% threshold."
+ },
+ "example": {
+  "title": "\"B is 30% better!\" Is it really?",
+  "body": [
+   "Say version A gets 800 visitors and 40 leads, or 5.0%. Version B gets 800 visitors and 52 leads, or 6.5%. That's 30% better, and everybody wants to go with B.",
+   "Now measure the gap. The pooled rate is 5.75%, and the standard error of the difference is about 1.16 points. A 1.5-point difference divided by 1.16 gives **z = 1.29**. You need 1.96 to pass the 95% mark. This result could easily be luck.",
+   "The right call: don't say \"B won.\" Say \"B looks promising, and with a gap this size we'd need about 3,800 people per side to know.\" If B costs nothing extra, go ahead and use it, but don't build next year's strategy on it."
+  ]
+ },
+ "steps": [
+  "Write the hypothesis: \"Because ___, changing ___ will raise ___ from p to p + δ.\"",
+  "Set δ at a level that would really make you act differently if you hit it.",
+  "Calculate n and divide by the number of people you get per day. If it comes to more than 4 weeks, test something bigger or measure higher up the funnel.",
+  "Split people at random. On Meta, use the A/B test tool. Don't switch two ad sets on and off by hand.",
+  "Put the end date on the calendar. Until then, check only for things that are broken, not for who's ahead.",
+  "Record the result in your test log, including the tests that lose. Especially the ones that lose."
+ ],
+ "twist": [
+  {
+   "when": "Only a few dozen leads a month",
+   "do": "Skip A/B testing. Make one really big change, compare before and after, and listen to 10 calls. Ten calls will teach you more than 60 leads split in half."
+  },
+  {
+   "when": "Your boss asks every day, \"So who's winning?\"",
+   "do": "Give a date, not a number: \"The test closes next Friday. Before then I'll only flag it if something breaks.\" Every early number you share invites him to stop early."
+  },
+  {
+   "when": "The new version is doing real harm",
+   "do": "You can stop early if you set a harm threshold in advance (say, leads down by more than half after 3 days). A rule written beforehand isn't peeking."
+  }
+ ],
+ "line": "Testing 20 things and showing off only the one that \"won\" is lying with real numbers. At a 95% threshold, on average one out of every 20 useless changes will look like it works. If you're going to show off a win, report how many you tested.",
+ "evidence": {
+  "strength": "strong",
+  "finding": "Evan Miller calculated that stopping a test the moment it looks significant can push the false positive rate to 26.1% in a near-worst case, and he gives the shortcut formula n = 16σ²/δ². Meta also advises against testing by switching ads on and off yourself, because the audiences may overlap and the results aren't reliable.",
+  "limits": "Miller's page explains the math. It isn't a field study, but the math here isn't in dispute. The shortcut formula assumes 95% confidence and about an 80% chance of catching a real difference. Sequential testing methods do let you look partway through, at the cost of needing more people.",
+  "sources": [
+   {
+    "title": "Evan Miller: How Not To Run an A/B Test",
+    "url": "https://www.evanmiller.org/how-not-to-run-an-ab-test.html",
+    "year": 2010
+   },
+   {
+    "title": "Meta Business Help: About A/B testing for Meta Ads",
+    "url": "https://www.facebook.com/business/help/1738164643098669",
+    "year": 2026
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "id": "e2",
+   "type": "write",
+   "title": "Day 5, and B is ahead",
+   "hint": "An accidental look doesn't ruin a test. Acting on it does, even if all you do is change the split to 80/20.",
+   "q": "A test is set to run 14 days. On day 5, with just over a third of the planned people in, the tool says B beats A with 96% confidence. The client sees the screen and texts you: \"It won! Move everything to B!\" Answer in 2 or 3 sentences: what you're deciding, why, and what day you'll make the call.",
+   "minWords": 20,
+   "rubric": [
+    {
+     "c": "A clear decision: keep running as planned, don't switch and don't change the split midway",
+     "pts": 3
+    },
+    {
+     "c": "Explains why 96% today isn't enough: it's an early look, short of the planned number of people",
+     "pts": 3
+    },
+    {
+     "c": "Gives a decision date, and warns that B may fall back",
+     "pts": 2
+    },
+    {
+     "c": "The client gets it right away, no statistics needed",
+     "pts": 2
+    }
+   ],
+   "model": "Let's not switch yet. The test closes on day 14 and we'll decide once, then. B is ahead, but we've only had a little over a third of the people. This early, even two identical versions will often have one pull ahead, so B may fall back. If B really is better, it'll still be better in 9 days."
+  },
+  {
+   "id": "e1",
+   "type": "calc",
+   "title": "How long would this test take?",
+   "hint": "n = 16 × p × (1 − p) ÷ δ². Turn the percentages into decimals first.",
+   "q": "A landing page has a 5% CVR and gets 400 visitors a day, split evenly between two versions. Find the people per side and the number of days for two goals: detecting a move to 7%, and detecting a move to 5.5%.",
+   "data": [
+    [
+     "Current CVR",
+     "5%"
+    ],
+    [
+     "Visitors per day (both versions)",
+     "400"
+    ],
+    [
+     "Goal 1",
+     "5% → 7%"
+    ],
+    [
+     "Goal 2",
+     "5% → 5.5%"
+    ]
+   ],
+   "fields": [
+    {
+     "label": "People per side, goal 1",
+     "unit": "people",
+     "answer": 1900,
+     "tol": 10
+    },
+    {
+     "label": "Days, goal 1",
+     "unit": "days",
+     "answer": 9.5,
+     "tol": 0.6
+    },
+    {
+     "label": "People per side, goal 2",
+     "unit": "people",
+     "answer": 30400,
+     "tol": 100
+    },
+    {
+     "label": "Days, goal 2",
+     "unit": "days",
+     "answer": 152,
+     "tol": 1
+    }
+   ],
+   "solution": [
+    "p(1 − p) = 0.05 × 0.95 = 0.0475. Times 16 = 0.76.",
+    "Goal 1: 0.76 / 0.02² = 0.76 / 0.0004 = 1,900. At 200 people per side per day, that's 9.5 days. Round up to 14 to cover two full weekends.",
+    "Goal 2: 0.76 / 0.005² = 0.76 / 0.000025 = 30,400. Divided by 200 = 152 days."
+   ],
+   "meaning": "The difference is 4 times smaller, and you need 16 times as many people. Five months to find out whether a tiny change works: don't run it. Find a bolder idea."
+  },
+  {
+   "id": "e4",
+   "type": "spot",
+   "title": "The agency's test report",
+   "hint": "Check three things: was the split random, when did they stop, and what did they measure?",
+   "q": "Find 4 things that make this result unreliable.",
+   "parts": [
+    {
+     "t": "We compared a new headline with the old one. "
+    },
+    {
+     "t": "The old headline ran the first week of the month, and the new one ran the last week. ",
+     "hit": true,
+     "why": "Those are two different time periods. It could be payday, not the headline."
+    },
+    {
+     "t": "The landing page stayed the same in both weeks. "
+    },
+    {
+     "t": "We checked every morning and stopped as soon as we hit 95%. ",
+     "hit": true,
+     "why": "Peeking every day and then stopping makes the false positive rate several times higher."
+    },
+    {
+     "t": "In total, 1,150 people viewed the page. "
+    },
+    {
+     "t": "Of the 12 metrics we tracked, time on page went up the most, so that's the one we're reporting. ",
+     "hit": true,
+     "why": "They picked the metric after seeing the results. Track 12 things and one of them is almost bound to go \"up.\""
+    },
+    {
+     "t": "The new headline uses a question instead of a statement. "
+    },
+    {
+     "t": "Rolled out for the full year, we project a 31% increase in revenue.",
+     "hit": true,
+     "why": "It jumps from time on page to revenue, and takes the number from one small test at face value. The real figure is usually much lower."
+    }
+   ],
+   "why": "Nothing here is made up. Each small decision just leaned toward \"we got a result.\" That's how honest people fool themselves."
+  },
+  {
+   "id": "e5",
+   "type": "write",
+   "title": "Design a test worth running",
+   "hint": "If δ is too small, change the idea, not the formula.",
+   "q": "Write the brief for a test on something you're working on (a page, an opening message, a video, how you call customers): a hypothesis with the word \"because,\" the metric, p and δ, people per side, the end date, and what you'll do if it wins or loses.",
+   "minWords": 50,
+   "rubric": [
+    {
+     "c": "The hypothesis gives a reason (\"because...\"), not just \"let's see what happens\"",
+     "pts": 2
+    },
+    {
+     "c": "Calculates n correctly from p and δ",
+     "pts": 3
+    },
+    {
+     "c": "The change is big enough for δ to be realistic",
+     "pts": 2
+    },
+    {
+     "c": "Has an action set in advance for either result",
+     "pts": 3
+    }
+   ],
+   "model": "The first text to a new lead. Because people are wary of being sold to, opening with a question about their situation will get more replies than opening with an introduction to the company. Metric: replies within 24 hours. It's 20% now, and I want to be able to detect 30%. n = 16 × 0.2 × 0.8 / 0.01 = 256 leads per side. I get 40 leads a day, so that's 13 days, closing on day 14. Even-numbered leads get the new version, odd-numbered leads get the old one. If it wins, I change every script the following week. If it loses, I keep the old one and test calling first, texting second."
+  }
+ ],
+ "cards": [
+  {
+   "id": "c1",
+   "q": "CVR is 10% and you want to be able to detect 12%. About how many people does each side need?",
+   "a": "16 × 0.1 × 0.9 / 0.02² = 1.44 / 0.0004 = 3,600."
+  },
+  {
+   "id": "c2",
+   "q": "Why is it wrong to check results every day and stop when you see 95%?",
+   "a": "Every look gives luck another chance. Two identical versions will still produce a \"winner\" about 1 time in 5."
+  },
+  {
+   "id": "c3",
+   "q": "What should a small account test?",
+   "a": "Big things: the offer, the audience, the length of the form. Small differences take too many people to see."
+  }
+ ],
+ "mission": {
+  "do": "Find a recent decision you (or your company) made because \"the numbers looked better.\" Use the formula to check whether there were enough people.",
+  "report": "How many did you need, and how many did you have? What would you decide today?"
+ },
+ "changelog": [
+  {
+   "v": 1,
+   "date": "2026-12-31",
+   "note": "First version."
+  },
+  {
+   "date": "2026-12-31",
+   "note": "Changed the pace of the practice: opens with a different exercise type, fewer exercises on the same point."
+  }
+ ]
+}

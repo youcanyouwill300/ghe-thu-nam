@@ -26,7 +26,7 @@
  },
  {
   "title": "RSU, ISO, ESPP: đừng đóng thuế hai lần",
-  "why": "Lỗi giá vốn trên 1099-B rất phổ biến với nhân viên công ty niêm yết",
+  "why": "Lỗi giá gốc trên 1099-B rất phổ biến với nhân viên công ty niêm yết",
   "source": "IRS Publication 525, Form 8949 Instructions"
  },
  {
@@ -46,7 +46,7 @@
  },
  {
   "title": "Crypto và Form 1099-DA",
-  "why": "Giá vốn chuyển sàn hay bị thiếu, giống bẫy CP2000",
+  "why": "Giá gốc chuyển sàn hay bị thiếu, giống bẫy CP2000",
   "source": "IRS digital assets, Form 1099-DA Instructions"
  },
  {

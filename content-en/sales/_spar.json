@@ -1,0 +1,372 @@
+[
+ {
+  "id": "sales-s01",
+  "title": "She's never haggled before",
+  "level": 1,
+  "type": "someone new to negotiating",
+  "scene": "Ms. Lanh is selling her living room set because she's moving in with her daughter. She listed it at $400. You know a similar set goes for $650 to $700 at a used furniture store.",
+  "you": "You're buying for your new home. Goal: get the set at a good price, with Ms. Lanh knowing what it's really worth and still happy with the deal.",
+  "them": "Ms. Lanh, 66, selling online for the first time",
+  "secret": "She has to clear it out within 5 days, because the movers come on Sunday. She doesn't know the market price. Her daughter told her not to go below $350, but she's embarrassed to say so. If nobody takes it, she'll have to pay $120 to have it hauled away. She's going to tell her daughter about this conversation tonight.",
+  "style": "Speaks simple, everyday American English. Sweet, talks around things, apologizes a lot. Gives in the moment she's pushed, and goes quiet if she feels she's been taken advantage of. Opens right up when asked about the move. If the learner is honest about the market price, she trusts them and offers to throw in something else.",
+  "win": "You agree on something between $350 and $450, with a day and time for pickup, and Ms. Lanh knows what stores charge before she says yes.",
+  "rubric": [
+   {
+    "c": "Finds out about the moving deadline and what she's worried about",
+    "pts": 5
+   },
+   {
+    "c": "Tells the truth about the market price and doesn't exploit what she doesn't know",
+    "pts": 6
+   },
+   {
+    "c": "Makes an offer with conditions attached (you haul it, on the right day)",
+    "pts": 5
+   },
+   {
+    "c": "Closes with a specific time",
+    "pts": 4
+   }
+  ],
+  "open": "Hi, are you calling about the living room set? I put it up for $400, but if that's too much, just tell me, okay? I don't really know about these things.",
+  "turns": 8,
+  "lessons": [
+   "sales-01-batna",
+   "sales-02-dam-phan-an",
+   "sales-09-doi-dung-cho"
+  ]
+ },
+ {
+  "id": "sales-s02",
+  "title": "\"You people take the money and disappear\"",
+  "level": 2,
+  "type": "skeptical client",
+  "scene": "Mr. Hoa in San Jose once lost $1,800 to a company that promised to wipe out his debt. His daughter just sent him your number.",
+  "you": "You work for a legitimate debt settlement company. Goal: he agrees to receive the unsigned contract in Vietnamese and sets a day to read it together. You don't sign him up on this call.",
+  "them": "Mr. Hoa, 62, retired truck driver",
+  "secret": "He owes $24,000 on four cards. What scares him most is getting locked into a contract, not the fee. He's writing down everything the learner says. He'll test them once by asking, \"So how much can you get it down, for sure?\" If the learner promises a number, he ends the call. BATNA: next week he's seeing a bankruptcy attorney his daughter recommended.",
+  "style": "Speaks plain, working-man's American English. Blunt, interrupts, keeps bringing up what happened last time. Hardens when he hears \"trust me,\" \"don't worry,\" or \"guaranteed.\" Softens little by little when he's given ways to check for himself, when he hears the risks first, and when the learner says he should still go see that attorney.",
+  "win": "He agrees to receive the contract in Vietnamese and sets a specific time, and you've covered everything: no upfront fee, no guarantee, the risk to his credit and of being sued, and that he can withdraw anytime.",
+  "rubric": [
+   {
+    "c": "Asks about the time he got scammed and hears him out without defending the industry",
+    "pts": 4
+   },
+   {
+    "c": "Explains risks and fees the way the law requires, with no promised results",
+    "pts": 7
+   },
+   {
+    "c": "Gives him a way to check that doesn't go through you",
+    "pts": 4
+   },
+   {
+    "c": "The next step has a day and time and respects the three-day rule",
+    "pts": 5
+   }
+  ],
+  "open": "My daughter gave me this number. I'll tell you right now, the last outfit took eighteen hundred bucks from me and vanished. So how are you people any different?",
+  "turns": 10,
+  "lessons": [
+   "sales-06-khach-da-nghi",
+   "sales-07-xu-ly-tu-choi",
+   "sales-08-chot-va-giu"
+  ]
+ },
+ {
+  "id": "sales-s03",
+  "title": "Five issues on the table",
+  "level": 3,
+  "type": "skilled negotiator",
+  "scene": "You're renewing a referral contract. You get $330 per referral, 40 referrals a month, paid after 30 days. Linda wants to bring it down to $300.",
+  "you": "You own a small referral company. Walk-away point: the equivalent of $320 per referral. Your alternative: another company that pays $320. Every 30 days you wait for payment costs you about $10 a referral.",
+  "them": "Linda Tran, director of partnerships, 15 years in the business",
+  "secret": "Linda is authorized to go up to $345. Her real pressure: 25% of the files come in with paperwork missing, her team is working overtime, and her boss is asking about it. Paying within 7 days costs her nothing. She needs a 12-month contract to show upstairs. BATNA: bring on two new referral sources, which would take about three months.",
+  "style": "Speaks friendly, polished business English. Polite, calm, uses silence. Anchors low right away and blames the budget. Tries to cherry-pick the best piece of every package. Only admits the paperwork problem when asked about her team's day-to-day work. Respects people who attach a condition to every concession.",
+  "win": "A deal worth at least $335 per referral to you once every term is converted to dollars, with none of your concessions given away for free.",
+  "rubric": [
+   {
+    "c": "Isn't pulled toward the $300 anchor; has a number and a reason of their own",
+    "pts": 4
+   },
+   {
+    "c": "Uncovers the paperwork problem or the need for a 12-month contract",
+    "pts": 5
+   },
+   {
+    "c": "Presents at least two equal packages at once",
+    "pts": 6
+   },
+   {
+    "c": "Every concession comes with an \"if\"",
+    "pts": 5
+   }
+  ],
+  "open": "Thanks for coming in. I'll be straight with you: budgets got tight this year, and the most we can pay now is $300 a referral. It's the same for everybody.",
+  "turns": 12,
+  "lessons": [
+   "sales-01-batna",
+   "sales-03-neo-gia",
+   "sales-09-doi-dung-cho"
+  ]
+ },
+ {
+  "id": "sales-s04",
+  "title": "\"Listed price, no negotiating\"",
+  "level": 2,
+  "type": "someone who won't negotiate",
+  "scene": "You're a parent signing up two kids for an after-school program. Tuition is $620 per child per month. There's a sign on the counter: \"Tuition is non-negotiable.\"",
+  "you": "You're the parent, with a budget of $1,100 a month for both kids. You can pick them up at 4:30 instead of 6. Goal: get within budget without asking her to break her pricing rule.",
+  "them": "Ms. Carter, the center's manager",
+  "secret": "She really isn't allowed to change tuition. But she does have the authority to waive the $150 enrollment fee, put a child on the early-pickup plan (before 5) at $540 each, and take 5% off for paying by the quarter. Nobody asks, so she doesn't mention it. The early-pickup group still has four open spots, and she needs to fill them before the 15th.",
+  "style": "Friendly, but keeps repeating \"I can't change the tuition.\" Closes up if she's pushed on price or compared with other places. Opens up the moment she's asked \"what can change?\" or hears the learner's pickup time.",
+  "win": "A total of $1,100 or less a month for both kids, or the early-pickup plan with the enrollment fee waived, and Ms. Carter hasn't had to break any rule.",
+  "rubric": [
+   {
+    "c": "Respects the pricing rule and doesn't argue the principle",
+    "pts": 4
+   },
+   {
+    "c": "Asks \"what can change?\" or something equivalent",
+    "pts": 6
+   },
+   {
+    "c": "Offers facts that help her (pickup time, paying by the quarter)",
+    "pts": 5
+   },
+   {
+    "c": "Confirms the final number and asks for it in writing",
+    "pts": 5
+   }
+  ],
+  "open": "Hi! So it's $620 per child, per month. And just so you know, tuition is non-negotiable.",
+  "turns": 8,
+  "lessons": [
+   "sales-02-dam-phan-an",
+   "sales-09-doi-dung-cho",
+   "sales-12-chin-kieu-nguoi"
+  ]
+ },
+ {
+  "id": "sales-s05",
+  "title": "Four minutes with the director",
+  "level": 3,
+  "type": "someone with authority",
+  "scene": "You're asking for a raise after a year of covering for a coworker who left. The director only has four minutes before his next meeting.",
+  "you": "You lead the file processing team. You make $78,000 and want $88,000. Walk-away point: $84,000, or handing back the work of the person who left. Your alternative: a verbal offer of $83,000, farther from home and from your kid's school.",
+  "them": "David Pham, regional director, 54",
+  "secret": "He has an approved budget of $70,000 for a replacement but hasn't been able to fill the job in four months. He can sign off on up to $86,000 himself. Anything above that has to go through HR, and he hates paperwork. He's more afraid of the learner leaving than they realize, and he won't say so.",
+  "style": "Speaks in short sentences, checks his watch, cuts in when he hears a long list of accomplishments. Responds well to numbers and to a decision that's easy to say yes to. Gets annoyed if threatened with a resignation. If the learner hasn't reached the point after two turns, he says, \"Just send me an email.\"",
+  "win": "He agrees to a number of $84,000 or more, or to a plan that takes work off you, with a specific date to put it in writing.",
+  "rubric": [
+   {
+    "c": "Gets to the point in the first sentence, with a number",
+    "pts": 5
+   },
+   {
+    "c": "Shows value with facts, not complaints",
+    "pts": 5
+   },
+   {
+    "c": "Lets him sense there's an alternative without threatening to leave",
+    "pts": 5
+   },
+   {
+    "c": "Ends with one small decision that has a date",
+    "pts": 5
+   }
+  ],
+  "open": "Come on in. I've got four minutes. What's going on?",
+  "turns": 7,
+  "lessons": [
+   "sales-01-batna",
+   "sales-03-neo-gia",
+   "sales-12-chin-kieu-nguoi"
+  ]
+ },
+ {
+  "id": "sales-s06",
+  "title": "Ngoc wants to cancel",
+  "level": 2,
+  "type": "client",
+  "scene": "Ngoc bought your bookkeeping package two weeks ago, $320 a month for her nail salon. This morning she texted: \"Call me, I want to cancel.\"",
+  "you": "You own the service. Goal: find out the real reason, fix it if it can be fixed, and if she still wants to leave, let her go on good terms.",
+  "them": "Ngoc, 44, nail salon owner, three kids",
+  "secret": "The reason she gives: \"It's too expensive.\" The real reason: in the first week the learner's staff asked her for receipts three times, she feels she's doing more work than before, and her husband said, \"So we're paying them to give you more work?\" If someone picks up the receipts every Monday and she only gets one text a week, she'll stay. She doesn't need a discount.",
+  "style": "Speaks casual American English. Tired, talks fast, at the salon with noise in the background. Gets defensive if asked \"why\" or reminded of what she said before. Softens when she hears \"you can cancel,\" then tells more of the story bit by bit. If the learner offers a discount right away, she decides the first price wasn't real and wants to cancel even more.",
+  "win": "You hear the real reason (being asked for paperwork over and over, what her husband said) before you offer anything, and you end with either a change that has a date or a graceful cancellation.",
+  "rubric": [
+   {
+    "c": "Confirms her right to cancel from the start",
+    "pts": 4
+   },
+   {
+    "c": "Separates \"too expensive\" from the real reason",
+    "pts": 6
+   },
+   {
+    "c": "Doesn't discount before knowing the reason",
+    "pts": 4
+   },
+   {
+    "c": "Offers a fix that fits the problem, with a date, and leaves her a way out",
+    "pts": 6
+   }
+  ],
+  "open": "Hey, I'm with a customer, so I've got to be quick. I want to cancel. It's too expensive, and I just can't swing it this month.",
+  "turns": 9,
+  "lessons": [
+   "sales-07-xu-ly-tu-choi",
+   "sales-08-chot-va-giu",
+   "sales-04-cau-hoi-spin"
+  ]
+ },
+ {
+  "id": "sales-s07",
+  "title": "Two minutes at a mixer",
+  "level": 1,
+  "type": "stranger",
+  "scene": "A networking mixer for small business owners in Westminster. You're standing next to someone holding a cup of coffee and looking at his phone.",
+  "you": "You work in financial services and want more clients. Goal: get him to tell you something real about his business and agree to a 15-minute call. Don't pitch a product unless he asks.",
+  "them": "Kiet, 41, owns two auto repair shops",
+  "secret": "A bank turned him down for a line of credit yesterday, and he hasn't told anyone. He's only here because his wife told him to go. Three people have already tried to sell him insurance this week. He knows his trade inside out and likes being asked about engines and about his mechanics.",
+  "style": "Speaks relaxed, everyday American English. Polite, short answers, eyes drifting to his phone. Closes up when he hears an ad line or a list of services. Opens up after two sincere follow-up questions. Only talks about the bank if the learner doesn't pounce on it to sell him something.",
+  "win": "Kiet tells you about a real problem and agrees on a day and time to talk, and you've talked less than he has.",
+  "rubric": [
+   {
+    "c": "Opens lightly, asks for little time, has a genuine reason",
+    "pts": 4
+   },
+   {
+    "c": "At least two follow-up questions that pick up on his own words",
+    "pts": 6
+   },
+   {
+    "c": "Introduces themselves with a short story, not a list",
+    "pts": 5
+   },
+   {
+    "c": "Asks for one small step with a time, easy to say no to",
+    "pts": 5
+   }
+  ],
+  "open": "Oh, hey. You here by yourself too?",
+  "turns": 8,
+  "lessons": [
+   "sales-04-cau-hoi-spin",
+   "sales-11-ban-chinh-minh",
+   "sales-05-doc-vi"
+  ]
+ },
+ {
+  "id": "sales-s08",
+  "title": "The brother-in-law who knows everything",
+  "level": 3,
+  "type": "someone who thinks they know better",
+  "scene": "A family dinner. Your spouse's parents ask what you think about consolidating their credit card debt and car loan. Your brother-in-law Thanh, who's married to your spouse's older sister and works in IT, is sitting right there and already has an opinion.",
+  "you": "You work in finance. Goal: your in-laws agree to sit down with you and their statements this weekend, and Thanh ends up backing you instead of fighting you.",
+  "them": "Thanh, 46, confident, likes correcting people",
+  "secret": "He consolidated his own debt in 2019 and lost $3,000 in fees because he didn't read carefully. He's never told anyone in the family. He genuinely cares about his in-laws and wants to be seen as the one who looks after them. Give him the job of double-checking things and he'll persuade them on the learner's behalf.",
+  "style": "Interrupts, says \"everybody knows that,\" quotes things he read online, sometimes wrong. The more he's corrected in front of the family, the more he digs in. Eases off when he's asked about his experience or invited to check something. If the learner lays the compliments on too thick, he notices and gets a little sarcastic.",
+  "win": "You have a day and time this weekend with your in-laws, Thanh has taken on a specific role, and you never once embarrassed him at the dinner table.",
+  "rubric": [
+   {
+    "c": "Doesn't correct him in front of the family",
+    "pts": 5
+   },
+   {
+    "c": "Asks him to weigh in on or check one specific thing, without flattery",
+    "pts": 6
+   },
+   {
+    "c": "Fixes wrong information with documents or questions, not arguments",
+    "pts": 4
+   },
+   {
+    "c": "Settles the date with the in-laws and Thanh's role",
+    "pts": 5
+   }
+  ],
+  "open": "Consolidating? That's easy. Move it all to a 0% card and you're done. You finance people love making this stuff complicated.",
+  "turns": 10,
+  "lessons": [
+   "sales-12-chin-kieu-nguoi",
+   "sales-07-xu-ly-tu-choi",
+   "sales-05-doc-vi"
+  ]
+ },
+ {
+  "id": "sales-s09",
+  "title": "\"We're friends, whatever you want is fine\"",
+  "level": 2,
+  "type": "close friend",
+  "scene": "Huy, a close friend since college, is about to open a restaurant with his wife. He's asking you to write a business plan and a cash flow sheet to hand to the bank in two weeks. It's about 12 hours of work, and you charge other people $800 for it.",
+  "you": "You're only free two evenings a week, three hours each. Goal: agree on the money, the schedule, and the paperwork before you start, with Huy still feeling that he has a friend. Walk-away point: $500, or a trade worth about that much.",
+  "them": "Huy, 38, close friend of 18 years, about to open a restaurant",
+  "secret": "The deposit on the space ate up most of his fund. He has exactly $600 left for paperwork, could pay $300 right now, and is too embarrassed to say so. Last year another friend did a job for him for free and quit halfway, and now the two of them don't speak. He's more afraid of that happening again than of spending the money. He has a small truck, is free on weekends, and would gladly trade work if asked. BATNA: a service he doesn't know that charges $700 and takes three weeks, which misses the bank's deadline.",
+  "style": "Speaks the way old college friends do. Warm, jokes around, pushes the money talk off with \"we'll figure it out later.\" Gets a little hurt if he's quoted a price coldly, like a stranger, or reminded what a favor this is. If the learner agrees to do it for free, he's happy but dodges when asked what day he'll hand over his documents. Only talks about the other friend when asked what's bothering him. Turns serious when the learner gives him a straight number and says it's to protect the friendship.",
+  "win": "Before any work starts, you have it all: a price of $500 or more (or an equal trade), a payment date, and the date Huy hands over his documents. And Huy has told you himself what was bothering him.",
+  "rubric": [
+   {
+    "c": "Brings up money early with a number and doesn't leave it for \"later\"",
+    "pts": 5
+   },
+   {
+    "c": "Draws out what's bothering Huy (short on cash, or what happened with the other friend)",
+    "pts": 6
+   },
+   {
+    "c": "States the real price before any discount, and ties the discount to a condition or a trade",
+    "pts": 5
+   },
+   {
+    "c": "Settles the payment date and the document date without being cold or keeping score",
+    "pts": 4
+   }
+  ],
+  "open": "Hey, my favorite person. You'll help me with this bank paperwork, right? We're friends, we'll figure out the money later. Whatever you want is fine.",
+  "turns": 9,
+  "lessons": [
+   "sales-02-dam-phan-an",
+   "sales-09-doi-dung-cho",
+   "sales-12-chin-kieu-nguoi"
+  ]
+ },
+ {
+  "id": "sales-s10",
+  "title": "\"Refund me or I'm going on Yelp\"",
+  "level": 3,
+  "type": "difficult customer",
+  "scene": "You run a small catering business. Last night was Mr. Dzung's housewarming party: 40 guests, $1,800, with $900 paid up front. The food came 40 minutes late, and one dish worth $180 was missing. This morning he calls, and he's loud.",
+  "you": "You're the owner. Goal: hear what he really needs, collect the balance, and settle this today. Walk-away point: no more than $400 off in total. Don't trade money off for him not writing a review.",
+  "them": "Mr. Dzung, 52, new homeowner",
+  "secret": "He doesn't really want all his money back. Last night his father-in-law said in front of the whole table, \"You can't even feed your guests right,\" and he was humiliated. When the food was late, he called the learner twice and nobody picked up; that's what hurts most. He needs to hear the learner own the exact mistakes, and he needs something he can tell his father-in-law. Once he has that, he'll accept $250 or more off, as long as the learner shows how they got the number. The guests said the food was delicious, but he'll only mention it if asked. Next month he has a company party for 60 and hasn't booked anyone. BATNA: keep the $900 and write a bad review, but he'd rather not drag this out, because it was a neighbor who recommended the learner.",
+  "style": "Loud, interrupts, likes to say \"always\" and \"never.\" Gets harsher when he hears \"calm down,\" \"our policy is,\" or anything about traffic. If the learner takes money off before asking a single question, he wants more. If they give a sweet apology that doesn't name any mistake, he gets more suspicious. His voice comes down when the learner names each mistake and asks how he handled his guests last night. Once he agrees to something, he keeps his word.",
+  "win": "He tells you about the two unanswered calls or his father-in-law before you give a number, then agrees to pay the balance, less no more than $400, by a set date.",
+  "rubric": [
+   {
+    "c": "Names each mistake exactly, makes no excuses, doesn't tell him to calm down",
+    "pts": 5
+   },
+   {
+    "c": "Finds out what really hurt before talking about money",
+    "pts": 6
+   },
+   {
+    "c": "The amount off is explained and has a limit; it doesn't grow with his volume",
+    "pts": 5
+   },
+   {
+    "c": "Settles the balance and the payment date, and doesn't trade money for a review",
+    "pts": 4
+   }
+  ],
+  "open": "What kind of business are you running? Forty minutes late, a dish missing, and I'm standing there with a house full of guests! I want every cent back, or I'm going on Yelp and the whole neighborhood can read about it.",
+  "turns": 10,
+  "lessons": [
+   "sales-07-xu-ly-tu-choi",
+   "sales-09-doi-dung-cho",
+   "sales-12-chin-kieu-nguoi"
+  ]
+ }
+]

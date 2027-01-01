@@ -1,0 +1,408 @@
+{
+ "id": "marketing-01-nut-that",
+ "subject": "marketing",
+ "order": 1,
+ "module": "Reading the money",
+ "title": "Your funnel has one bottleneck, and it's rarely the ads",
+ "minutes": 18,
+ "version": 6,
+ "verified": "2026-12-31",
+ "hook": "Say an office spends $6,000 a month on ads, gets 480 leads, and closes 21 customers. The team spends an hour arguing about button colors and ad images. Nobody mentions the number sitting in the middle of the report: 65% of the leads were never reached by phone.",
+ "outcome": "Look at any funnel, point to the step worth fixing first, and say how many dollars the fix would take off the cost of each customer.",
+ "idea": [
+  "A funnel is **multiplication**: impressions × CTR × CVR × contact rate × appointment rate × close rate. Few people notice what follows from that. Raise any one step by 10% (relative) and customers go up by exactly 10%. On paper, no step matters more than another.",
+  "So the step with the **lowest rate isn't automatically the bottleneck**. A 1.5% CTR looks terrible next to a 25% close rate. But 1.5% may already be close to its ceiling, while a 35% contact rate has a long way to climb.",
+  "The real bottleneck is the step with the **most room to improve per dollar and per week you put in**. Ask three questions: How high can this step realistically go? What would it cost? How soon would you see results?",
+  "There's one more way to get stuck: being **at capacity**. If two callers can only get through 200 leads a month, lead number 201 is money thrown away, no matter how good the ads are."
+ ],
+ "visual": {
+  "type": "funnel",
+  "title": "One month, $6,000: where does the money leak?",
+  "rows": [
+   {
+    "label": "Clicks",
+    "value": 6000
+   },
+   {
+    "label": "Leads",
+    "value": 480
+   },
+   {
+    "label": "Reached by phone",
+    "value": 168
+   },
+   {
+    "label": "Appointments",
+    "value": 84
+   },
+   {
+    "label": "Closed",
+    "value": 21
+   }
+  ],
+  "note": "That's 312 leads you paid for and never spoke to. At $12.50 each, $3,900 is sitting in a spreadsheet."
+ },
+ "example": {
+  "title": "Same $6,000, one step changed",
+  "body": [
+   "Say that office keeps the same ads and the same closer, and changes only how it calls: within the first few minutes, then again at different times of day. Contact rate goes from 35% to 60%.",
+   "480 × 60% = 288 people reached, 144 appointments, 36 customers. Cost per customer drops from $286 to $167, without another dollar in ads.",
+   "For the ads to do that on their own, CTR would have to jump from 1.5% to about 2.6% with no drop in lead quality. Which one looks easier to you?"
+  ]
+ },
+ "steps": [
+  "Write your funnel out in 5 or 6 lines, each with a real number from the last 30 days. If a step has no number, getting one is your first job.",
+  "Work out the conversion rate at each step, and what one unit costs you there.",
+  "Next to each rate, write a level you could realistically hit. Use your own best month, not a benchmark from the internet.",
+  "Do the math: if this step reached that level, how many more customers would you get, at what cost, and in how many weeks?",
+  "Pick ONE step. Fix it, wait for enough data, then redraw the funnel. The bottleneck will have moved, which is a sign you fixed the right thing."
+ ],
+ "twist": [
+  {
+   "when": "Your boss only looks at CPL",
+   "do": "Don't argue about CPL. Add one column right beside it: cost per closed customer. Anyone who likes numbers will see that a cheap lead who never picks up is expensive."
+  },
+  {
+   "when": "Sales says \"these leads are garbage\"",
+   "do": "Pull the last 20 \"garbage\" leads and compare the time they filled out the form with the time of the first call. If there's half a day in between, you can't blame the leads yet."
+  },
+  {
+   "when": "Small funnel, a few customers a month",
+   "do": "Closing 2 out of 9 versus 3 out of 9 is just luck. Diagnose at the steps that still have volume (clicks, leads, calls answered), not at the last one."
+  },
+  {
+   "when": "Older Vietnamese customers in the US",
+   "do": "They don't pick up for numbers they don't know. A text in Vietnamese first, with your name and the reason for the call (only to people who agreed to get texts), may open up this step faster than changing the ads."
+  }
+ ],
+ "line": "Making the numbers look better by redefining a step is lying to yourself: counting anyone at all as a \"lead,\" or counting a voicemail as \"reached.\" Once a client or your boss catches it, every report after that is suspect.",
+ "evidence": {
+  "strength": "moderate",
+  "finding": "A 2007 InsideSales/MIT study of more than 15,000 leads at 6 companies found that the odds of making contact fell by more than 10 times within the first hour. Meta's own guide to ad diagnostics also recommends bringing a low ranking up to average before trying to push an average one above average.",
+  "limits": "The 2007 study was co-run by a company that sells lead-calling software, and it used observational data, not an experiment. \"Odds\" also aren't the same thing as a percentage. The bottleneck method in this lesson comes from the math of a multiplying funnel, not from either of these sources.",
+  "sources": [
+   {
+    "title": "InsideSales.com/MIT Lead Response Management Study (summary)",
+    "url": "https://www.mortech.com/hs-fs/hub/25649/file-13535879-pdf/docs/mit_study.pdf",
+    "year": 2007
+   },
+   {
+    "title": "Meta Business Help: How to use ad relevance diagnostics",
+    "url": "https://www.facebook.com/business/help/436113280262012",
+    "year": 2026
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "id": "e4",
+   "type": "dialogue",
+   "title": "\"Just get me more leads\"",
+   "hint": "Don't say no. Let the number in the middle of the report say it for you.",
+   "scene": "Say you run ads for an insurance office. This month's funnel: 480 leads, 168 reached by phone, 21 customers. The owner wants to raise the budget from $6,000 to $9,000.",
+   "them": "Khang, owner of the insurance office",
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": "Only 21 customers this month. That's not enough. Take the budget up to $9,000. I need more leads.",
+     "options": [
+      {
+       "t": "Sure. Going from $6,000 to $9,000 takes us from 480 leads to about 720. I can raise it today if you give me the OK. Good with you?",
+       "pts": 0,
+       "react": "You just took responsibility for a result you don't control. At the end of the month, the 300 leads nobody got to will be your fault.",
+       "next": "n2b"
+      },
+      {
+       "t": "Of the 480 leads this month, how many did your team actually talk to?",
+       "pts": 3,
+       "react": "One question, and the person answering will point to the bottleneck himself. Nobody argues with a number that came out of his own mouth.",
+       "next": "n2a"
+      },
+      {
+       "t": "480 leads is plenty. Your sales team only talked to 168 of them. Why are they so slow to call people back?",
+       "pts": 1,
+       "react": "It may be true, but now the meeting is about whose fault it is. He'll defend his people.",
+       "next": "n2b"
+      }
+     ]
+    },
+    "n2a": {
+     "say": "I don't know, maybe a little over 150? The rest never pick up. Those leads are junk.",
+     "options": [
+      {
+       "t": "So we paid for 300-plus people we've never talked to. Let's pull 20 of them right now and check form time against call time.",
+       "pts": 3,
+       "react": "You turned \"junk leads\" into a 10-minute check. Whatever it shows, both of you come out ahead.",
+       "next": "n3"
+      },
+      {
+       "t": "They're not junk. I'm careful about who we target, and I go back through every audience every single week. Trust me, lead quality is my job. Let me worry about that.",
+       "pts": 0,
+       "react": "You argued with a promise. He has no reason to believe it.",
+       "next": "n3"
+      },
+      {
+       "t": "Well, 35% is low for this industry. Other insurance offices reach a lot more of their leads than we do.",
+       "pts": 1,
+       "react": "The point is right, but \"for this industry\" is a number he can't check and you'd have trouble sourcing. His own numbers are stronger.",
+       "next": "n3"
+      }
+     ]
+    },
+    "n2b": {
+     "say": "Look, I need more customers. You're the marketing person, so that's on you.",
+     "options": [
+      {
+       "t": "It is. I see two ways to get 15 more: over $4,000 in ads, or reaching 120 more of the leads we already have. Which one first?",
+       "pts": 3,
+       "react": "Good recovery. You're talking about what he cares about (customers), and you put two prices side by side.",
+       "next": "n3"
+      },
+      {
+       "t": "Then put the sales team under me too. I'd own both ends, from the first lead to the signature. After 3 months, you judge me on customers signed. Fair?",
+       "pts": 1,
+       "react": "Bold, but you're asking for authority before you've proven anything. One week for a small test is an easier yes.",
+       "next": "n3"
+      },
+      {
+       "t": "Got it, I'll keep optimizing. I'll go back over 3 things: copy, audience, budget. Next month will look better.",
+       "pts": 0,
+       "react": "That means nothing. Next month you'll be sitting in this same chair.",
+       "next": "n3"
+      }
+     ]
+    },
+    "n3": {
+     "say": "OK. So what do you want me to do?",
+     "options": [
+      {
+       "t": "Give me 2 more weeks to dig into it. I'll send you a full analysis in three parts: leads, calls, customers. Then we'll sit down again.",
+       "pts": 0,
+       "react": "He just opened the door and you asked to go home. The momentum is gone.",
+       "next": "end"
+      },
+      {
+       "t": "Let's redo the whole sales process first: scripts, shifts, how leads get assigned. Give it about 2 months. Then we can talk about the budget.",
+       "pts": 1,
+       "react": "Too big to say yes to. People turn down big projects. They don't turn down two weeks.",
+       "next": "end"
+      },
+      {
+       "t": "Two weeks. Every new lead gets a call within 5 minutes, and we stay at $6,000. If we're reaching over 50%, we raise it like you wanted.",
+       "pts": 3,
+       "react": "It has a deadline and a threshold, and at the end of it is exactly what he asked for in the first place.",
+       "next": "end"
+      }
+     ]
+    }
+   },
+   "debrief": "You don't win by proving someone wrong. You win by letting them read the number themselves, then offering a small test with a clear threshold."
+  },
+  {
+   "id": "e1",
+   "type": "calc",
+   "title": "Read a mortgage office's funnel",
+   "hint": "Divide each step by the one before it. For the last question, keep every other rate and the ad spend the same.",
+   "q": "Say these are the 30-day numbers for a mortgage office. Find the contact rate, the cost per customer, and the cost per customer if the contact rate rises to 60%.",
+   "data": [
+    [
+     "Ad spend",
+     "$4,500"
+    ],
+    [
+     "Clicks",
+     "3,600"
+    ],
+    [
+     "Leads",
+     "270"
+    ],
+    [
+     "Reached by phone",
+     "108"
+    ],
+    [
+     "Appointments",
+     "54"
+    ],
+    [
+     "Closed",
+     "9"
+    ]
+   ],
+   "fields": [
+    {
+     "label": "Current contact rate",
+     "unit": "%",
+     "answer": 40,
+     "tol": 0.5
+    },
+    {
+     "label": "Current cost per customer",
+     "unit": "$",
+     "answer": 500,
+     "tol": 1
+    },
+    {
+     "label": "Cost per customer at a 60% contact rate",
+     "unit": "$",
+     "answer": 333.33,
+     "tol": 2
+    }
+   ],
+   "solution": [
+    "Contact rate: 108 / 270 = 40%.",
+    "Cost per customer: 4,500 / 9 = $500.",
+    "A 60% contact rate is 1.5 times the current one, so customers go up 1.5 times too: 9 × 1.5 = 13.5.",
+    "4,500 / 13.5 ≈ $333."
+   ],
+   "meaning": "The shortcut to remember: because a funnel multiplies, you just divide the new rate by the old one. 60/40 = 1.5, so customers go up 50% and cost per customer is divided by 1.5. You can do that in your head in the middle of a meeting."
+  },
+  {
+   "id": "e2",
+   "type": "choice",
+   "title": "You have $800. Which step do you fix?",
+   "hint": "For each option, find the relative increase, then multiply it by 9 customers.",
+   "passage": "Same mortgage office you just worked on. This month there's at most $800 for improvements, on top of the $4,500 in ads. The two callers are already booked solid. The estimates below come from the office's own best month.",
+   "q": "Which one should come first?",
+   "options": [
+    {
+     "t": "Make a new set of ads for $800, taking CTR from 1.2% to 1.5%",
+     "ok": false,
+     "why": "That's a 25% increase, about 11 customers. Not bad, but it also pours more leads into a call team that's already overloaded, so the real number may be lower."
+    },
+    {
+     "t": "Put the $800 into the ads already running, since that channel is profitable",
+     "ok": false,
+     "why": "That's about 18% more budget, so at most 18% more leads, and the callers have no hours left. Adding leads to an overloaded step only makes them go cold faster."
+    },
+    {
+     "t": "Buy an $800 sales course, taking the close rate from 16.7% to 20%",
+     "ok": false,
+     "why": "That's a 20% increase, about 10.8 customers. This step also has the least data (9 out of 54), so it would be very hard to tell whether the course worked."
+    },
+    {
+     "t": "Hire a part-time caller for $600, taking contact rate from 40% to 60%",
+     "ok": true,
+     "why": "That's a 50% increase, about 13.5 customers, and it clears the capacity problem too. Even counting the $600, each customer costs about $378, still less than $500."
+    }
+   ]
+  },
+  {
+   "id": "e6",
+   "type": "tudo",
+   "title": "Three months, $800 a month",
+   "hint": "Find the gate that loses the most people and can still be improved. After each fix, look again, because the bottleneck moves.",
+   "q": "This funnel is yours for three months. Each month you have $800 to fix exactly one step. The more customers you bring in over the three months, the higher your score. The improvement on each button is hypothetical.",
+   "src": "nut-that.js",
+   "thay": "A funnel with 480 leads: 35% reached by phone, 50% book, 25% close, and the team can call 500 leads a month. Calling back fast takes the contact rate to 60% and customers from 21 to 36. After that, sending reminders takes it to 43, then rehearsing the consultation takes it to 48. Adding ads barely changes anything, because the callers are maxed out.",
+   "rut": "Fix the real bottleneck and it **moves**. Look at the funnel again every month. Don't keep fixing the same step because it worked last month.",
+   "key": [
+    {
+     "t": "Call back within 5 minutes, first of all",
+     "ok": true,
+     "why": "This gate loses 312 leads, and 35% to 60% is the biggest jump on the board. By itself it adds 15 customers a month."
+    },
+    {
+     "t": "Then send reminders, then rehearse the consultation",
+     "ok": true,
+     "why": "Once you reach 60% by phone, the last two gates are worth the money: 36 customers to 43, then 48. The three-month total is about 128."
+    },
+    {
+     "t": "Add to ads",
+     "ok": false,
+     "why": "You'd have 544 leads and a team that can only call 500. You're buying more leads to sit in a spreadsheet. Three months of this gets you only about 66 customers."
+    },
+    {
+     "t": "Fix the landing page first",
+     "ok": false,
+     "why": "It hits the same calling limit the ads do. It's only worth doing once the team can call more people."
+    },
+    {
+     "t": "Add a caller right after fixing speed",
+     "ok": false,
+     "why": "At that point you only have 480 leads, still under 500. You'd be paying for capacity you don't need yet."
+    }
+   ]
+  },
+  {
+   "id": "e5",
+   "type": "write",
+   "title": "Your own real funnel",
+   "hint": "If you don't have a number, write \"not measured.\" That's a useful answer too.",
+   "q": "Pick something you're selling or running (a service, a content channel, even a job search). Write out a funnel of 4 to 6 steps with real numbers or \"not measured,\" point to the bottleneck, and say what you'll fix in the next 7 days and the number you expect.",
+   "minWords": 50,
+   "rubric": [
+    {
+     "c": "The funnel has at least 4 steps, each with a number or marked not measured",
+     "pts": 3
+    },
+    {
+     "c": "Picks the bottleneck by room to improve, not because its rate is lowest",
+     "pts": 3
+    },
+    {
+     "c": "The fix is specific and doable in 7 days",
+     "pts": 2
+    },
+    {
+     "c": "Includes an expected number to check later",
+     "pts": 2
+    }
+   ],
+   "model": "My insurance consulting channel, last 30 days: 9,000 video views, 140 people went to my profile and messaged me, 60 of them got a reply the same day, 18 calls, 4 customers. Message to reply is 43%, because I only check messages at night. That's where the most room is: if I answered everyone it could reach 90%, which is about double the customers with no extra videos. Next 7 days: set up an auto-reply that offers a time to call, and block two 15-minute slots, at 12 and at 5, to answer messages. Expected: over 80% answered within 4 hours."
+  }
+ ],
+ "cards": [
+  {
+   "id": "c1",
+   "q": "CTR is 1.2%, close rate is 25%. A coworker says to fix CTR because it's the lowest. What's wrong with that?",
+   "a": "A funnel multiplies, so lowest doesn't mean stuck. Ask which step has the most relative room to improve per dollar and per week."
+  },
+  {
+   "id": "c2",
+   "q": "Contact rate goes from 30% to 45% and everything else stays the same. What happens to cost per customer?",
+   "a": "45/30 = 1.5. Customers go up 50%, and cost per customer is divided by 1.5, a drop of about a third."
+  },
+  {
+   "id": "c3",
+   "q": "When is raising the ad budget definitely a waste?",
+   "a": "When the next step is at capacity. For example, your callers can't get through the leads they already have."
+  }
+ ],
+ "mission": {
+  "do": "Today, take your last 10 leads (or messages from people asking to buy). Write down when each one contacted you and when they got their first reply. Find the median.",
+  "report": "What was the median, in minutes? Did anyone go quiet after you replied late?"
+ },
+ "changelog": [
+  {
+   "v": 1,
+   "date": "2026-12-31",
+   "note": "First version."
+  },
+  {
+   "date": "2026-12-31",
+   "note": "Changed the pace of the practice: opens with a different exercise type, fewer exercises on the same point."
+  },
+  {
+   "v": 3,
+   "date": "2026-12-31",
+   "note": "Rewrote the wrong choices to be as long and as reasonable as the best one, so length doesn't give it away."
+  },
+  {
+   "v": 4,
+   "date": "2026-12-31",
+   "note": "Added weak questions as wrong choices, so a question mark doesn't give the answer away."
+  },
+  {
+   "v": 5,
+   "date": "2026-12-31",
+   "note": "Weak choices now sound like someone who knows the job, so their form doesn't give the answer away."
+  },
+  {
+   "v": 6,
+   "date": "2026-12-31",
+   "note": "Added a hands-on exercise: a crowd moves through the funnel's three gates, and you fix one step a month for three months."
+  }
+ ]
+}

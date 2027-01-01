@@ -1,0 +1,434 @@
+{
+ "id": "sales-05-doc-vi",
+ "subject": "sales",
+ "order": 5,
+ "module": "Asking and reading people",
+ "title": "Reading people: you're right 54% of the time, a coin 50%",
+ "minutes": 16,
+ "version": 6,
+ "verified": "2026-12-31",
+ "hook": "In one large analysis, 24,483 people watched and listened to others talk, then guessed who was lying. They got it right 54% of the time. A coin gets 50%. Whoever taught you that \"a client who scratches his nose is lying\" is selling you those four percentage points.",
+ "outcome": "Turn an odd signal into a check question within 10 seconds, instead of a verdict you carry through the whole call.",
+ "idea": [
+  "Signs of lying are real, but they're **weak**. A meta-analysis of 158 cues found that a great many behaviors have nothing to do with lying, or only the faintest link to it. The trouble isn't that you haven't practiced enough. The signal is too faint.",
+  "A few things do a little better. Liars give **fewer details**, their stories are **less convincing**, and the stories are **too clean**, missing the ordinary slips and corrections. People also catch lies better by ear than by eye. That's good news if you sell over the phone.",
+  "So what is reading people? It's noticing **a change from how that same person normally is**, then asking. He's been talking fast and slows down at \"my wife.\" She's been full of questions and goes quiet after hearing the fee. The signal shows you where to ask. It doesn't give you the answer.",
+  "What about \"putting yourself in their shoes\"? A set of 25 experiments found no consistent evidence that it makes your guesses more accurate, and sometimes people were less accurate and more confident. What does help is **asking them directly**."
+ ],
+ "visual": {
+  "type": "bars",
+  "title": "How often do ordinary people tell lies from truths?",
+  "unit": "%",
+  "rows": [
+   {
+    "label": "Coin flip",
+    "value": 50
+   },
+   {
+    "label": "Overall average",
+    "value": 54,
+    "hot": true
+   },
+   {
+    "label": "Lies correctly caught",
+    "value": 47
+   },
+   {
+    "label": "Truths correctly recognized",
+    "value": 61
+   }
+  ],
+  "note": "Bond and DePaulo, 2006: 206 documents, 24,483 people judging. None of them had special tools or training."
+ },
+ "example": {
+  "title": "When Phuoc suddenly says \"okay, okay\"",
+  "body": [
+   "Say Phuoc has been asking careful questions for ten minutes. You get to the fee. He switches to \"Okay, okay, that's fine.\" A beginner hears \"he's in\" and sends the contract. Someone who took a cheap body-language course hears \"he's hiding something.\"",
+   "Both of them are guessing. You have exactly one fact: his rhythm changed right after the word \"fee.\" Ask about that exact spot, and give him a couple of answers to pick from so it's easy to say."
+  ],
+  "script": [
+   {
+    "who": "You",
+    "say": "You've asked a lot of good questions, and then on the fee it was a quick okay. Was I not clear, or did the number give you pause?"
+   },
+   {
+    "who": "Phuoc",
+    "say": "Uh... if my wife finds out that's the fee, I'm going to hear about it."
+   },
+   {
+    "who": "You",
+    "say": "Got it. If she were sitting here, what's the first thing she'd ask?"
+   }
+  ]
+ },
+ "steps": [
+  "First two minutes: listen for their normal rhythm. Fast or slow talker, lots of questions or few?",
+  "Mark the spot where the rhythm changes, and **the words right before it**.",
+  "Come up with at least two innocent explanations before you think about lying.",
+  "Ask a check question: describe what you noticed + offer two possible answers + silence.",
+  "Trust actions over mannerisms. Do they send the paperwork, ask about dates, invite their spouse to listen in?"
+ ],
+ "twist": [
+  {
+   "when": "Someone who's been quiet from the start",
+   "do": "Silence is their normal rhythm, not a signal. Pay attention when they ask something. One question from a quiet person weighs as much as ten from anyone else."
+  },
+  {
+   "when": "Older Vietnamese clients",
+   "do": "\"Let me think about it\" from an elder is often a no, phrased so that you don't lose face. Ask in a way that makes no easier to say: \"If it's not right for you, please just tell me. That way I won't keep bothering you.\""
+  },
+  {
+   "when": "A skilled negotiator",
+   "do": "They can put on a show. Ignore the face and track the item they come back to a second time."
+  },
+  {
+   "when": "A client who says, \"Sounds great!\"",
+   "do": "It may only be good manners. Ask for something concrete: \"Great. What would you want to check before Thursday?\""
+  }
+ ],
+ "line": "Use a signal to ask more. Use it to convict someone (\"I don't think you're being honest with me\") and most of the time you're insulting a person who told you the truth. The calculation below shows how often.",
+ "evidence": {
+  "strength": "strong",
+  "finding": "Bond and DePaulo (2006): people were right 54% of the time on average, correctly judging 47% of lies and 61% of truths, and they judged better by sound than by sight. DePaulo (2003), 158 cues: many behaviors had no link to lying, or only a weak one. Eyal, Steffel and Epley (2018), 25 experiments: taking someone else's perspective did not consistently make guesses more accurate; talking with them directly did.",
+  "limits": "Most of the judges were strangers watching short clips, with no evidence to check against. Knowing a person well and being able to verify documents is a different situation. Comparing someone to \"their normal rhythm\" is professional experience, and these sources didn't test it on its own.",
+  "sources": [
+   {
+    "title": "Bond & DePaulo: Accuracy of deception judgments",
+    "url": "https://europepmc.org/article/MED/16859438",
+    "year": 2006
+   },
+   {
+    "title": "DePaulo et al.: Cues to deception",
+    "url": "https://europepmc.org/article/MED/12555795",
+    "year": 2003
+   },
+   {
+    "title": "Eyal, Steffel & Epley: Perspective mistaking",
+    "url": "https://europepmc.org/article/MED/29620401",
+    "year": 2018
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "id": "e1",
+   "type": "spot",
+   "title": "Notes from a \"master at reading people\"",
+   "hint": "Look for a sentence that jumps from a signal straight to a conclusion without asking.",
+   "q": "A salesperson who's proud of reading people wrote these notes after a meeting. Find the mistakes.",
+   "parts": [
+    {
+     "t": "Female client, about 50, came in with her daughter. "
+    },
+    {
+     "t": "She kept her arms crossed the entire meeting, so she was definitely on the defensive. ",
+     "hit": true,
+     "why": "A cold room, a sore shoulder, a habit. Arms crossed \"the entire meeting\" isn't even a change. It's how she normally sits."
+    },
+    {
+     "t": "When she heard the 36-month term, she turned to look at her daughter. "
+    },
+    {
+     "t": "I asked, \"On the 36 months, what are the two of you thinking?\" "
+    },
+    {
+     "t": "She answered without looking me in the eye, so she wasn't telling me the truth yet. ",
+     "hit": true,
+     "why": "Avoiding eye contact is the most famous sign there is, and famous doesn't mean reliable. For many Vietnamese people it's also simple courtesy."
+    },
+    {
+     "t": "The daughter said her mother is about to retire and worries she can't keep up the payments. "
+    },
+    {
+     "t": "I knew right away the real reason was that she can't afford it, so I didn't ask anything else. ",
+     "hit": true,
+     "why": "New information had just opened up, and a verdict shut it again. \"Which month does she retire, and how will her income change?\" was the question to ask."
+    },
+    {
+     "t": "I said I'd send a shorter option on Thursday. "
+    }
+   ],
+   "why": "The writer got two things right: noticing the head turn right after \"36-month,\" and asking about it. Every mistake follows the same pattern: signal, equals sign, conclusion."
+  },
+  {
+   "id": "e3",
+   "type": "sort",
+   "title": "Worth asking about, or let it go?",
+   "hint": "A change from before is worth asking about. A habit isn't.",
+   "q": "During a call, which of these should make you stop and ask?",
+   "buckets": [
+    "Ask about it",
+    "Noise, let it go"
+   ],
+   "items": [
+    {
+     "t": "Asking question after question, then silent for four seconds after hearing \"24 months\"",
+     "b": 0,
+     "why": "The rhythm changed right after specific words. You know exactly what to ask about."
+    },
+    {
+     "t": "A shaky voice from the very first hello",
+     "b": 1,
+     "why": "You have nothing to compare it to. They could be cold or anxious, or that's how they sound."
+    },
+    {
+     "t": "Asks for the second time, \"But what if I cancel?\"",
+     "b": 0,
+     "why": "A question that comes back is a map of what worries them. Answer it fully, then ask what has them thinking about canceling."
+    },
+    {
+     "t": "Scratches his nose while talking about his income (on video)",
+     "b": 1,
+     "why": "A scratched nose is a scratched nose. If you want to know his income, look at a pay stub."
+    },
+    {
+     "t": "Says \"I make my own decisions,\" then mentions twice, \"We'll see what my husband says\"",
+     "b": 0,
+     "why": "Her own two statements contradict each other. Ask: \"Which part should your husband hear with you?\""
+    },
+    {
+     "t": "Speaks slowly, briefly and evenly from start to finish",
+     "b": 1,
+     "why": "That's their normal rhythm. Don't try to read anything into it."
+    }
+   ]
+  },
+  {
+   "id": "e4",
+   "type": "dialogue",
+   "title": "Hang goes quiet",
+   "hint": "Describe what you heard, offer two possible answers, then stop talking.",
+   "scene": "You're 12 minutes into a call. Hang has been chatting away. You just said, \"The program usually runs 30 to 40 months.\" She goes silent, and you hear a door close.",
+   "them": "Hang, 52",
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": "...Uh-huh. Then what?",
+     "options": [
+      {
+       "t": "You went quiet when I said 30 to 40 months. Is that too long, or did something come up on your end?",
+       "pts": 3,
+       "react": "You described exactly what you heard, and both answers are innocent. Either one is easy for her to pick.",
+       "next": "n2a"
+      },
+      {
+       "t": "Next is the paperwork, and it goes really fast. What's your email? I'll send it right over.",
+       "pts": 0,
+       "react": "You heard the silence and pretended you didn't. She'll give you her email and never open what you send.",
+       "next": "n2b"
+      },
+      {
+       "t": "I know 30 to 40 months sounds long. But if you leave things the way they are, it'll take even longer, won't it?",
+       "pts": 1,
+       "react": "You guessed, then answered your own guess. You may be right, but she hasn't had a chance to speak.",
+       "next": "n2b"
+      }
+     ]
+    },
+    "n2a": {
+     "say": "No, I just closed the door. My son got home, and I don't want him to hear.",
+     "options": [
+      {
+       "t": "Okay. Is he involved in this debt at all, or do you just not want him to worry?",
+       "pts": 3,
+       "react": "Two possibilities, no judgment. Her answer changes where this goes: either someone else is on the debt, or it's a matter of saving face.",
+       "next": "n3"
+      },
+      {
+       "t": "Let's keep our voices down, then. I'll go through the rest quickly so you can get back to him. Is that okay?",
+       "pts": 1,
+       "react": "Considerate, but you skated past the biggest fact of the call: someone in the house isn't supposed to know.",
+       "next": "n3"
+      },
+      {
+       "t": "Why not just tell him? Families should be honest with each other, and once he knows he might even be able to help you.",
+       "pts": 0,
+       "react": "She didn't call to be told how to raise her son. She's already closed one door, and now she'll close another.",
+       "next": "n3"
+      }
+     ]
+    },
+    "n2b": {
+     "say": "Yeah... just send me something to read.",
+     "options": [
+      {
+       "t": "I'll send it now. I'll call you back Thursday at 10. Will that give you enough time to read it?",
+       "pts": 2,
+       "react": "Setting a day is good. But you're setting it without knowing what worries her.",
+       "next": "n3"
+      },
+      {
+       "t": "Sure, I'll send it. You did go quiet when I got to 30 to 40 months, though. Did I say something that didn't sit right?",
+       "pts": 3,
+       "react": "Back to the exact turn in the road. \"Did I say something that didn't sit right?\" puts the fault on you, so it's easier for her to be honest.",
+       "next": "n3"
+      },
+      {
+       "t": "Sure. What's your email? I'll keep it to 2 pages. Five minutes of reading and it'll all make sense.",
+       "pts": 0,
+       "react": "An email, for a worry that doesn't have a name yet.",
+       "next": "n3"
+      }
+     ]
+    },
+    "n3": {
+     "say": "The truth is, my biggest card is a joint account with him. He thinks I paid it off.",
+     "options": [
+      {
+       "t": "So you lied to him. Both your names are on this card, and that's serious. Why did you let it go this long?",
+       "pts": 0,
+       "react": "The facts are right, and you've killed the call. She just handed you the hardest thing she had to say.",
+       "next": "end"
+      },
+      {
+       "t": "Don't worry about that. Let's do your part first and leave the joint card for later. We'll deal with it when he asks.",
+       "pts": 1,
+       "react": "You reassured her about the wrong thing. On a joint debt, her decision can affect her son. That has to be said.",
+       "next": "end"
+      },
+      {
+       "t": "Thank you for telling me. With a joint account, what you do can affect his credit. Let's start with how to tell him.",
+       "pts": 3,
+       "react": "You took in something hard, were honest about the consequence, and offered the smallest next step.",
+       "next": "end"
+      }
+     ]
+    }
+   },
+   "debrief": "A closing door could mean ten different things. A check question narrows it to exactly one, and that one decided the whole case."
+  },
+  {
+   "id": "e5",
+   "type": "write",
+   "title": "Your own three check questions",
+   "hint": "The formula: \"I heard/saw X right after we said Y. Is it A, or B?\"",
+   "q": "Think of the last three times you \"read\" someone. For each one, write down the signal, what you concluded, another explanation that's innocent, and the check question you should have asked.",
+   "voice": false,
+   "minWords": 55,
+   "rubric": [
+    {
+     "c": "The signal is something you could observe, not a personality trait",
+     "pts": 2
+    },
+    {
+     "c": "Each one has a plausible innocent explanation",
+     "pts": 3
+    },
+    {
+     "c": "The question describes what you noticed and offers two answers that accuse no one",
+     "pts": 3
+    },
+    {
+     "c": "Sounds natural out loud, each question under 30 words",
+     "pts": 2
+    }
+   ],
+   "model": "(1) My boss answered, \"K.\" I concluded he was mad. Innocent: he was driving. Ask: \"That was shorter than usual. Are you busy, or is something off with this draft?\" (2) A client's camera went off when I said the price. I concluded it was too expensive. Innocent: a bad connection. Ask: \"I lost your video right when I said the price. Did the connection drop, or do you need a minute to talk it over?\" (3) A close friend was late three times. I concluded I didn't matter. Innocent: a new shift at work. Ask: \"Is this a tough time of day for you lately, or should we meet somewhere closer?\""
+  },
+  {
+   "id": "e2",
+   "type": "calc",
+   "title": "You suspect 40 people. How many are innocent?",
+   "hint": "First work out how many people get suspected in each group.",
+   "q": "Say that out of 100 clients, 10 are telling you something false and 90 are telling the truth. You're exactly as good as average: you catch 47% of the lies and recognize 61% of the truths (meaning you wrongly suspect 39%).",
+   "data": [
+    [
+     "People lying",
+     "10"
+    ],
+    [
+     "People telling the truth",
+     "90"
+    ],
+    [
+     "Lies correctly caught",
+     "47%"
+    ],
+    [
+     "Truthful people wrongly suspected",
+     "39%"
+    ]
+   ],
+   "fields": [
+    {
+     "label": "Number of people you suspect",
+     "unit": "people",
+     "answer": 39.8,
+     "tol": 0.5
+    },
+    {
+     "label": "Of those, how many are innocent",
+     "unit": "people",
+     "answer": 35.1,
+     "tol": 0.5
+    },
+    {
+     "label": "When you suspect someone, the chance you're right",
+     "unit": "%",
+     "answer": 11.8,
+     "tol": 0.5
+    }
+   ],
+   "solution": [
+    "Correctly caught: 10 × 47% = 4.7 people.",
+    "Wrongly suspected: 90 × 39% = 35.1 people.",
+    "Total suspected: 4.7 + 35.1 = 39.8 people.",
+    "4.7 / 39.8 = 11.8%."
+   ],
+   "meaning": "Under these assumptions, when your gut shouts \"liar,\" it's wrong almost nine times out of ten. In the three stories you just wrote, when did you check before you believed yourself? A suspicion is only worth turning into a question, or into a document you need to see."
+  }
+ ],
+ "cards": [
+  {
+   "id": "c1",
+   "q": "A coworker says, \"If a client won't look you in the eye, they're lying.\" Answer in one sentence with a number.",
+   "a": "People judging who's lying are right only about 54% of the time. Avoiding eye contact is a place to ask more, not proof."
+  },
+  {
+   "id": "c2",
+   "q": "A chatty client suddenly goes quiet after the word \"fee.\" What do you say?",
+   "a": "\"You went quiet when I got to the fee. Was I not clear, or is it the number?\" Then stop talking."
+  },
+  {
+   "id": "c3",
+   "q": "Why isn't \"putting yourself in the client's shoes\" enough?",
+   "a": "You're still working with what's already in your own head. To understand better you need new information: ask them."
+  }
+ ],
+ "mission": {
+  "do": "Today, catch one moment when someone's rhythm changes mid-conversation, and say \"Is it A, or B?\" instead of guessing.",
+  "report": "What was your silent guess? What was the real answer? Did they match?"
+ },
+ "changelog": [
+  {
+   "v": 1,
+   "date": "2026-12-31",
+   "note": "First version."
+  },
+  {
+   "v": 2,
+   "date": "2026-12-31",
+   "note": "Moved the wrongly-suspected calculation to the end: you first recall three times you read someone, then see how often instinct is wrong."
+  },
+  {
+   "v": 3,
+   "date": "2026-12-31",
+   "note": "Rewrote the wrong answers to be as long and as plausible as the best one, so length gives nothing away."
+  },
+  {
+   "v": 4,
+   "date": "2026-12-31",
+   "note": "Added weak questions among the wrong answers, so a question mark gives nothing away."
+  },
+  {
+   "v": 5,
+   "date": "2026-12-31",
+   "note": "Weak answers now sound like someone decent at the job, so form gives nothing away."
+  },
+  {
+   "v": 6,
+   "date": "2026-12-31",
+   "note": "Made terms consistent with the glossary."
+  }
+ ]
+}

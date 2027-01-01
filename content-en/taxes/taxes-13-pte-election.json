@@ -1,0 +1,335 @@
+{
+ "id": "taxes-13-pte-election",
+ "subject": "taxes",
+ "module": "Legal ways to pay less",
+ "verified": "2026-12-31",
+ "expires": "2027-12-31",
+ "order": 9,
+ "title": "PTE: should your company pay your state tax for you?",
+ "minutes": 15,
+ "version": 1,
+ "hook": "Same $13,950 in California tax, same shop owner taking the standard deduction. Send it from the S corp's account before midnight on December 31 and that year's federal tax drops by about $2,678. Send it from a personal account and it drops by $0. In this sample case, the difference is whose name is on the payment.",
+ "outcome": "Decide whether to ask your CPA about a PTE election this year, based on a side-by-side of the two routes, and know the three dates you can't miss.",
+ "idea": [
+  "The **PTE election** is a yearly choice for an S corp or a company that files as a partnership. The company pays California 9.3% at the business level and deducts it as a business expense on its federal return, and the owner takes a credit on Form 540. Total California tax barely changes. The benefit shows up on the federal return.",
+  "This tax doesn't count toward your personal SALT cap, so it can help **even if you take the standard deduction**. A Schedule C business or a single-member LLC (one owner) taxed the default way can't make the election.",
+  "The deciding question: **is your state tax already being deducted on your federal return?** If you take the standard deduction, or you're already over the 2026 SALT cap of $40,400, it isn't: PTE is worth running the numbers on. If you itemize and you're still under the cap, it is: PTE may add nothing, and sometimes it's worse.",
+  "Three dates. **June 15**: pay the greater of $1,000 or 50% of last year's PTE tax. **December 31**: the IRS lets the company deduct the tax in the year it's paid. **The company's filing deadline**: the rest has to be paid by then, not counting extensions, and the election is made on an original return filed on time. Once made, it can't be undone for that year."
+ ],
+ "visual": {
+  "type": "table",
+  "title": "$13,950 in state tax: how much better is PTE than paying it yourself? (24% bracket, with QBI, 2026)",
+  "head": [
+   "Your situation",
+   "Saved paying it yourself",
+   "Saved through PTE",
+   "PTE advantage"
+  ],
+  "rows": [
+   [
+    "Standard deduction",
+    "$0",
+    "$2,678",
+    "+$2,678"
+   ],
+   [
+    "Itemizing, already over the SALT cap",
+    "$0",
+    "$2,678",
+    "+$2,678"
+   ],
+   [
+    "Itemizing, still under the cap",
+    "$3,348",
+    "$2,678",
+    "−$670"
+   ]
+  ],
+  "note": "Federal tax only, before the extra filing fee. PTE saves less than 24% because it also makes your QBI deduction smaller."
+ },
+ "example": {
+  "title": "Two couples, same sample company",
+  "body": [
+   "Say two S corps are exactly alike. Each makes $150,000 in 2026, and both couples are in the 24% federal bracket. The PTE tax on each is $13,950.",
+   "Oanh and her husband rent and take the standard deduction. If they pay the state tax themselves, their federal tax doesn't move by a dollar. Through PTE, it drops by **$2,678**. Even after the CPA's fee, it's worth it.",
+   "Bao and his wife have a big mortgage and $31,950 in total SALT, still under the cap. They were already deducting that $13,950 on Schedule A, which saves them $3,348. Switching to PTE moves the deduction to a different place and leaves them **$670 worse off**. Same strategy, two results."
+  ]
+ },
+ "steps": [
+  "Confirm what kind of company you have: an S corp, or an LLC or other company that files as a partnership. If it isn't one of those, stop here.",
+  "Look at last year's Form 1040: standard deduction or itemized, and did the SALT line hit the cap?",
+  "Have your CPA run it both ways, with and without PTE, including the QBI effect and the extra filing fee.",
+  "If you come out ahead, put **June 15** and **December 31** on your calendar, pay with the FTB's Web Pay, and choose PTE elective tax as the payment type."
+ ],
+ "twist": [
+  {
+   "when": "Your shop is a single-member LLC",
+   "do": "By default, you can't use PTE. Don't switch to an S corp just for PTE: put both into the worksheet from lesson 6, then decide."
+  },
+  {
+   "when": "You missed the June 15 payment in 2026 or later",
+   "do": "You can still make the election. The credit is reduced by 12.5% of the amount you were short on that payment. Before 2026, missing it cost you the election for the whole year."
+  },
+  {
+   "when": "The company has more than one owner",
+   "do": "Each owner decides whether to include their own share. An owner who itemizes under the cap may come to a different answer than one who takes the standard deduction."
+  },
+  {
+   "when": "Your state tax is smaller than the credit",
+   "do": "The credit isn't refundable. You can only carry it forward, for up to 5 years. Work out beforehand whether you'd use it all."
+  }
+ ],
+ "line": "PTE is a choice the law allows, and it takes real money paid from the company's account. Have a CPA handle it: you can't make the election on an amended return, and once you've made it you can't take it back for that year.",
+ "evidence": {
+  "strength": "strong",
+  "finding": "IRS Notice 2020-75 lets a pass-through company deduct state income tax paid at the business level, in the year it's paid, without counting it toward the owner's SALT cap. The FTB says PTE has been extended to tax years beginning before January 1, 2031, and that from 2026 on, a short June 15 payment only reduces the credit by 12.5% of the shortfall.",
+  "limits": "The comparison of standard deduction, under the cap, and over the cap is the professor's own math based on those rules, not figures published by the IRS or FTB. It assumes the state tax you'd pay yourself drops by exactly the amount of the credit. The Notice is guidance issued ahead of formal regulations; have a CPA confirm which year your company takes the deduction.",
+  "sources": [
+   {
+    "title": "FTB: Pass-through entity elective tax",
+    "url": "https://www.ftb.ca.gov/file/business/credits/pass-through-entity-elective-tax/index.html",
+    "year": 2026
+   },
+   {
+    "title": "IRS Notice 2020-75",
+    "url": "https://www.irs.gov/pub/irs-drop/n-20-75.pdf",
+    "year": 2020
+   },
+   {
+    "title": "26 U.S.C. § 164(b)(6)–(7), as published by Cornell LII",
+    "url": "https://www.law.cornell.edu/uscode/text/26/164",
+    "year": 2025
+   },
+   {
+    "title": "IRS Publication 505 (2026): Tax Withholding and Estimated Tax",
+    "url": "https://www.irs.gov/pub/irs-pdf/p505.pdf",
+    "year": 2026
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "id": "e1",
+   "type": "calc",
+   "title": "The PTE math for one S corp",
+   "hint": "The credit gives the California tax back. The real benefit is the drop in federal tax.",
+   "q": "Oanh and her husband own a California S corp and take the federal standard deduction. Qualified net income for 2026 is $150,000. They're in the 24% federal bracket, and assume they get the QBI deduction, so each dollar of deduction lowers taxable income by only 80 cents. Last year's PTE tax was $11,000. On June 15 the company paid only $2,000, and it pays the rest before December 31.",
+   "data": [
+    [
+     "PTE tax rate",
+     "9.3%"
+    ],
+    [
+     "Payment due June 15",
+     "the greater of $1,000 or 50% of last year's PTE tax"
+    ],
+    [
+     "Cost of a short June 15 payment (from 2026)",
+     "credit reduced by 12.5% of the shortfall"
+    ]
+   ],
+   "fields": [
+    {
+     "label": "PTE tax for the year",
+     "unit": "$",
+     "answer": 13950,
+     "tol": 1
+    },
+    {
+     "label": "What June 15 should have been",
+     "unit": "$",
+     "answer": 5500,
+     "tol": 1
+    },
+    {
+     "label": "Credit lost",
+     "unit": "$",
+     "answer": 437.5,
+     "tol": 1
+    },
+    {
+     "label": "Federal tax saved",
+     "unit": "$",
+     "answer": 2678,
+     "tol": 3
+    },
+    {
+     "label": "Net benefit after the lost credit",
+     "unit": "$",
+     "answer": 2241,
+     "tol": 4
+    }
+   ],
+   "solution": [
+    "150,000 × 9.3% = $13,950.",
+    "50% × 11,000 = 5,500, which is more than 1,000.",
+    "Short by 5,500 − 2,000 = 3,500. × 12.5% = $437.50.",
+    "13,950 × 80% × 24% ≈ $2,678.",
+    "2,678 − 437.50 ≈ $2,241."
+   ],
+   "meaning": "The short payment costs $437.50, but it no longer kills the whole election the way it did before 2026. The real benefit is $2,678, not $13,950: the rest is just California tax being paid from a different place."
+  },
+  {
+   "id": "e2",
+   "type": "calc",
+   "title": "Same company, different owners",
+   "hint": "Pay it yourself and the full amount is deducted on Schedule A. Through PTE, only 80% does any work, because the QBI deduction gets smaller.",
+   "q": "Bao and his wife have an identical S corp, with a PTE tax of $13,950. They itemize for 2026, their MAGI is under $505,000, and they'd still itemize in the 24% bracket either way. If they pay it themselves, that $13,950 goes on Schedule A along with $18,000 of other SALT.",
+   "data": [
+    [
+     "2026 SALT cap",
+     "$40,400"
+    ],
+    [
+     "Other SALT",
+     "$18,000"
+    ],
+    [
+     "State tax on the company's income",
+     "$13,950"
+    ],
+    [
+     "Federal bracket",
+     "24%"
+    ],
+    [
+     "Share of the PTE deduction that counts, with QBI",
+     "80%"
+    ]
+   ],
+   "fields": [
+    {
+     "label": "Total SALT if they pay it themselves",
+     "unit": "$",
+     "answer": 31950,
+     "tol": 1
+    },
+    {
+     "label": "Federal tax saved if they pay it themselves",
+     "unit": "$",
+     "answer": 3348,
+     "tol": 2
+    },
+    {
+     "label": "Federal tax saved through PTE",
+     "unit": "$",
+     "answer": 2678,
+     "tol": 3
+    },
+    {
+     "label": "How much worse PTE is",
+     "unit": "$",
+     "answer": 670,
+     "tol": 3
+    }
+   ],
+   "solution": [
+    "18,000 + 13,950 = $31,950, under the 40,400 cap, so the full $13,950 is deductible.",
+    "13,950 × 24% = $3,348.",
+    "13,950 × 80% × 24% ≈ $2,678.",
+    "3,348 − 2,678 = $670."
+   ],
+   "meaning": "When the SALT cap was $10,000, PTE almost always won for owners with a good income. With the cap at $40,400, the answer depends on the person. Run it again every year."
+  },
+  {
+   "id": "e3",
+   "type": "choice",
+   "title": "Who is PTE right for?",
+   "hint": "Look at the type of company first, then the dollar amount.",
+   "q": "Four people in California ask about a PTE election for 2027. Who can make it and is likely to benefit?",
+   "options": [
+    {
+     "t": "Van, single-member LLC, files Schedule C, $180,000 net profit",
+     "ok": false,
+     "why": "For tax purposes the LLC is treated as if it doesn't exist separately, so it can't make the PTE election on its own."
+    },
+    {
+     "t": "Loc and his brother, LLC that files as a partnership, $240,000 net profit",
+     "ok": true,
+     "why": "A partnership can make the election, the owners are individuals, and there's enough profit for the federal deduction to outweigh the paperwork costs."
+    },
+    {
+     "t": "Ngoc, $240,000 in W-2 wages, with a big mortgage",
+     "ok": false,
+     "why": "With W-2 income there's no company to pay the tax for her. What Ngoc can use is itemizing."
+    },
+    {
+     "t": "Duy, S corp owner, company lost money this year and he took nothing out",
+     "ok": false,
+     "why": "Right type of company, but with no qualified net income there's nothing to deduct."
+    }
+   ]
+  },
+  {
+   "id": "e4",
+   "type": "order",
+   "title": "A PTE year, in the right order",
+   "hint": "Money first, paperwork after. The owner only gets the credit once the company has filed.",
+   "q": "Your S corp, tax year 2027. Put the tasks in order.",
+   "items": [
+    "Run the numbers both ways, with and without PTE, on your estimates for the year",
+    "Make the first payment: the greater of $1,000 or 50% of last year's PTE tax",
+    "Pay the rest before December 31, if you want the deduction in that federal year",
+    "File the company's return on time with form FTB 3804 to elect PTE",
+    "File the owner's Form 540 with form FTB 3804-CR to claim the credit"
+   ],
+   "why": "Decide before June 15 so the first payment is large enough. Pay before December 31 because the federal deduction comes in the year of payment. The election can only be made on the company's original, on-time return, and the owner's credit depends on that return."
+  },
+  {
+   "id": "e5",
+   "type": "write",
+   "title": "An email to your CPA",
+   "hint": "Your CPA needs to know whether you itemize, and that what you want back is a comparison.",
+   "q": "Write a short email to your CPA asking about a PTE election for 2027. Say what kind of company you have and whether you take the standard deduction or itemize, and ask for a specific comparison.",
+   "voice": false,
+   "minWords": 40,
+   "rubric": [
+    {
+     "c": "Names the type of company and the tax year",
+     "pts": 2
+    },
+    {
+     "c": "Says clearly whether it's the standard deduction or itemizing, and whether SALT has hit the cap",
+     "pts": 3
+    },
+    {
+     "c": "Asks for a comparison with and without PTE, including QBI and fees",
+     "pts": 3
+    },
+    {
+     "c": "Asks for the June 15 amount, or the date to pay by to get the deduction that year",
+     "pts": 2
+    }
+   ],
+   "model": "Hi Dana,\n\nCould you run the California PTE election for our S corp for tax year 2027? We took the federal standard deduction last year, so our state income tax isn't giving us any federal benefit right now.\n\nPlease compare our total federal and California tax with and without the election, including the effect on our QBI deduction and your added fee. If it makes sense, tell me the exact June 15 payment and what we should pay by December 31 to deduct it in 2027.\n\nThank you."
+  }
+ ],
+ "cards": [
+  {
+   "id": "c1",
+   "q": "Can PTE help someone who takes the standard deduction? Why?",
+   "a": "Yes. The company deducts the tax before the profit ever reaches your Form 1040, so you don't need to itemize."
+  },
+  {
+   "id": "c2",
+   "q": "When can PTE be worse than paying the state tax yourself?",
+   "a": "When you itemize and your SALT is still under the cap ($40,400 for 2026). You were already deducting that tax, and PTE also makes your QBI deduction smaller."
+  },
+  {
+   "id": "c3",
+   "q": "What's the most important date of the year for PTE?",
+   "a": "June 15: pay the greater of $1,000 or 50% of last year's PTE tax. Come up short and the credit is reduced by 12.5% of the shortfall."
+  }
+ ],
+ "mission": {
+  "do": "Open your most recent Form 1040. Find two things: standard deduction or itemized, and whether SALT hit the cap. If you have an S corp or partnership, put June 15 on your calendar. No company? Ask someone you know who owns a business those two questions.",
+  "report": "Which row of the table are you (or the person you asked) in? Is PTE worth raising with a CPA?"
+ },
+ "changelog": [
+  {
+   "v": 1,
+   "date": "2026-12-31",
+   "note": "Split off from taxes-08. Added the case of itemizing under the SALT cap, and the December 31 date."
+  }
+ ]
+}

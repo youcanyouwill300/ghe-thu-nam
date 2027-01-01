@@ -5,7 +5,7 @@
   "module": "Đòn bẩy hợp pháp",
   "title": "Lãi vốn: ngày bán và người bán quyết định thuế",
   "minutes": 18,
-  "version": 2,
+  "version": 4,
   "verified": "2026-12-31",
   "expires": "2027-12-31",
   "hook": "Hình dung mẹ gọi tối Chủ nhật: 'Cổ phiếu mẹ mua $20,000, giờ được $120,000 rồi, để mẹ sang tên cho con luôn cho gọn.' Tấm lòng đó có thể kèm một hoá đơn thuế trên $100,000 tiền lãi. Cũng số cổ phiếu ấy, để lại theo thừa kế, phần lãi đó có thể biến mất khỏi tờ khai.",
@@ -13,8 +13,8 @@
   "idea": [
     "**Hơn một năm** là vạch đáng tiền nhất. Bán đúng một năm hoặc sớm hơn thì lãi chịu bậc thường. Lâu hơn thì liên bang chỉ lấy 0%, 15% hoặc 20%. California không có ưu đãi nào: lãi vốn chịu bậc như lương.",
     "**Lỗ là tài sản.** Lỗ xoá lãi trước, còn dư thì trừ tối đa $3,000 vào thu nhập thường mỗi năm, phần còn lại mang sang năm sau. Đó là tax-loss harvesting. Bẫy đi kèm là **wash sale**: mua lại chứng khoán gần như y hệt trong 30 ngày trước hoặc sau khi bán lỗ thì khoản lỗ bị treo.",
-    "Lỗ bị treo thường được cộng vào giá vốn mới, nên chỉ là hoãn. Riêng khi bạn mua lại trong **IRA hoặc Roth IRA**, khoản lỗ mất hẳn.",
-    "Tầng trên cùng là **step-up**: tài sản thừa kế lấy giá vốn mới theo giá trị ngày người để lại qua đời. Người nhiều tài sản ghép nó thành buy, borrow, die: giữ tài sản, vay để tiêu vì tiền vay không phải thu nhập, rồi để lại. Với gia đình bình thường, phần dùng được là chữ cuối: đừng vội sang tên."
+    "Lỗ bị treo thường được cộng vào giá gốc mới, nên chỉ là hoãn. Riêng khi bạn mua lại trong **IRA hoặc Roth IRA**, khoản lỗ mất hẳn.",
+    "Tầng trên cùng là **step-up**: tài sản thừa kế lấy giá gốc mới theo giá trị ngày người để lại qua đời. Người nhiều tài sản ghép nó thành buy, borrow, die: giữ tài sản, vay để tiêu vì tiền vay không phải thu nhập, rồi để lại. Với gia đình bình thường, phần dùng được là chữ cuối: đừng vội sang tên."
   ],
   "visual": {
     "type": "table",
@@ -56,7 +56,7 @@
     "Tháng 11: cộng lãi và lỗ đã chốt trong năm. Tìm vị trí lỗ mà bạn không còn muốn giữ, hoặc thay được.",
     "Trước khi bán lỗ: kiểm 30 ngày trước và sau ở mọi tài khoản, gồm IRA, tài khoản của vợ hoặc chồng, và lệnh mua tự động.",
     "Năm thu nhập thấp: tính phần trống tới trần 0% và chốt lãi vào đó. Lãi thì mua lại ngay được, wash sale chỉ áp cho lỗ.",
-    "Trước khi nhận tài sản bố mẹ tặng: hỏi giá vốn của họ là bao nhiêu."
+    "Trước khi nhận tài sản bố mẹ tặng: hỏi giá gốc của họ là bao nhiêu."
   ],
   "twist": [
     {
@@ -68,7 +68,7 @@
       "do": "Với community property, khi một người qua đời, cả hai nửa có thể được step-up, không chỉ một nửa. Cách đứng tên tài sản vì vậy rất đáng hỏi luật sư di sản."
     },
     {
-      "when": "Thu nhập trên $200,000 (độc thân) hoặc $250,000 (vợ chồng)",
+      "when": "MAGI trên $200,000 (độc thân) hoặc $250,000 (vợ chồng khai chung)",
       "do": "Cộng thêm 3.8% net investment income tax vào phép tính."
     },
     {
@@ -79,7 +79,7 @@
   "line": "Đổi sang quỹ khác để giữ thị trường là bình thường. Bán cho người nhà rồi mua lại, hoặc giấu lô mua ở tài khoản khác, là dựng giao dịch để khai lỗ. Tài sản lớn hoặc có nhà đất: hỏi luật sư di sản trước khi sang tên.",
   "evidence": {
     "strength": "strong",
-    "finding": "Topic 409 đặt mốc hơn một năm và trần trừ lỗ $3,000. Publication 550 nói wash sale gồm cả mua trong IRA hoặc của vợ/chồng. Publication 551 cho tài sản thừa kế lấy giá trị thị trường ngày mất, còn quà tặng thường mang theo giá vốn của người tặng.",
+    "finding": "Topic 409 đặt mốc hơn một năm và trần trừ lỗ $3,000. Publication 550 nói wash sale gồm cả mua trong IRA hoặc của vợ/chồng. Publication 551 cho tài sản thừa kế lấy giá trị thị trường ngày mất, còn quà tặng thường mang theo giá gốc của người tặng.",
     "limits": "IRS không cho danh sách quỹ nào là 'gần như y hệt', phải xét từng trường hợp. Step-up không áp cho tài khoản hưu, và có ngoại lệ khi quà vừa tặng trong vòng một năm lại được để lại cho chính người tặng.",
     "sources": [
       {
@@ -220,7 +220,7 @@
         "Trừ được $3,000, dư $2,000 mang sang.",
         "(8,000 + 3,000) × 31.3% = $3,443."
       ],
-      "meaning": "Khoản này phần lớn là hoãn: quỹ mới có giá vốn thấp hơn, sau này lãi nhiều hơn. Giá trị thật là đổi thuế bậc thường hôm nay lấy thuế dài hạn mai sau."
+      "meaning": "Khoản này phần lớn là hoãn: quỹ mới có giá gốc thấp hơn, sau này lãi nhiều hơn. Giá trị thật là đổi thuế bậc thường hôm nay lấy thuế dài hạn mai sau."
     },
     {
       "id": "e3",
@@ -237,7 +237,7 @@
         {
           "t": "Ngày 28/12 mua lại quỹ A trong Roth IRA",
           "b": 0,
-          "why": "Dính, và đây là dạng tệ nhất: khoản lỗ không được cộng vào giá vốn."
+          "why": "Dính, và đây là dạng tệ nhất: khoản lỗ không được cộng vào giá gốc."
         },
         {
           "t": "Ngày 20/12 chồng bạn mua quỹ A ở tài khoản riêng của anh",
@@ -275,14 +275,14 @@
       "id": "e4",
       "type": "choice",
       "title": "Bố mẹ muốn cho cổ phiếu",
-      "hint": "Giá vốn đi theo quà tặng, nhưng được làm mới khi thừa kế.",
-      "passage": "Bố mẹ bạn 74 tuổi, giá vốn cổ phiếu $20,000, giá hiện tại $120,000. Ông bà sống ổn, taxable income 2026 chỉ khoảng $40,000 (khai chung). Bạn ở mức 15% lãi vốn. Bạn không cần tiền gấp.",
+      "hint": "Giá gốc đi theo quà tặng, nhưng được làm mới khi thừa kế.",
+      "passage": "Bố mẹ bạn 74 tuổi, giá gốc cổ phiếu $20,000, giá hiện tại $120,000. Ông bà sống ổn, taxable income 2026 chỉ khoảng $40,000 (khai chung). Bạn ở mức 15% lãi vốn. Bạn không cần tiền gấp.",
       "q": "Hướng nào thường tệ nhất về thuế liên bang?",
       "options": [
         {
           "t": "Bố mẹ giữ nguyên và để lại theo di chúc",
           "ok": false,
-          "why": "Thường là tốt nhất: giá vốn lên $120,000 nếu giá không đổi."
+          "why": "Thường là tốt nhất: giá gốc lên $120,000 nếu giá không đổi."
         },
         {
           "t": "Bố mẹ tự bán dần trong vùng 0% của ông bà",
@@ -297,7 +297,7 @@
         {
           "t": "Bố mẹ sang tên cho bạn, rồi bạn bán ngay",
           "ok": true,
-          "why": "Bạn nhận giá vốn $20,000 và đóng 15% trên $100,000 lãi: khoảng $15,000 mà ba cách kia tránh được phần lớn."
+          "why": "Bạn nhận giá gốc $20,000 và đóng 15% trên $100,000 lãi: khoảng $15,000 mà ba cách kia tránh được phần lớn."
         }
       ]
     },
@@ -305,7 +305,7 @@
       "id": "e5",
       "type": "write",
       "title": "Tin nhắn cho bố mẹ",
-      "hint": "Bắt đầu bằng lời cảm ơn, rồi một câu hỏi về giá vốn.",
+      "hint": "Bắt đầu bằng lời cảm ơn, rồi một câu hỏi về giá gốc.",
       "q": "Bố mẹ vừa nhắn: 'Cuối tuần này ra ngân hàng sang tên cổ phiếu cho con nhé.' Viết tin trả lời ấm áp, giải thích vì sao nên khoan lại, và đề nghị một bước tiếp theo.",
       "voice": true,
       "minWords": 45,
@@ -315,7 +315,7 @@
           "pts": 2
         },
         {
-          "c": "Giải thích đúng: quà tặng mang theo giá vốn cũ, thừa kế thì được làm mới",
+          "c": "Giải thích đúng: quà tặng mang theo giá gốc cũ, thừa kế thì được làm mới",
           "pts": 3
         },
         {
@@ -323,7 +323,7 @@
           "pts": 2
         },
         {
-          "c": "Đề nghị bước cụ thể: tìm giá vốn, hẹn luật sư di sản hoặc CPA",
+          "c": "Đề nghị bước cụ thể: tìm giá gốc, hẹn luật sư di sản hoặc CPA",
           "pts": 3
         }
       ],
@@ -339,12 +339,12 @@
     {
       "id": "c2",
       "q": "Bán lỗ rồi mua lại cùng quỹ trong Roth IRA sau 10 ngày thì sao?",
-      "a": "Wash sale, và khoản lỗ mất hẳn vì không được cộng vào giá vốn trong IRA."
+      "a": "Wash sale, và khoản lỗ mất hẳn vì không được cộng vào giá gốc trong IRA."
     },
     {
       "id": "c3",
-      "q": "Quà tặng và thừa kế khác nhau thế nào về giá vốn?",
-      "a": "Quà tặng thường mang theo giá vốn của người tặng. Thừa kế lấy giá trị thị trường ngày qua đời."
+      "q": "Quà tặng và thừa kế khác nhau thế nào về giá gốc?",
+      "a": "Quà tặng thường mang theo giá gốc của người tặng. Thừa kế lấy giá trị thị trường ngày qua đời."
     },
     {
       "id": "c4",
@@ -365,6 +365,16 @@
     {
       "date": "2026-12-31",
       "note": "Viết lại phần mở bài."
+    },
+    {
+      "v": 3,
+      "date": "2026-12-31",
+      "note": "Thống nhất tên gọi theo bảng thuật ngữ."
+    },
+    {
+      "v": 4,
+      "date": "2026-12-31",
+      "note": "Ghi đúng tên ngưỡng của net investment income tax: tính theo MAGI."
     }
   ]
 }

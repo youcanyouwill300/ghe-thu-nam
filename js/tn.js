@@ -1,13 +1,13 @@
 // Trải nghiệm trong bài học: phim, mô phỏng, video, âm thanh, hoặc bất cứ thứ gì giáo sư viết. Chỉ tải khi người học bấm.
 // Mục: { id, type, title, truoc, thay, src|yt, ... }. Xem docs/HINH-THUC.md.
-import { $, esc, md, getJSON } from './util.js';
+import { $, esc, md, getJSON, KHO } from './util.js';
 import { canh } from './scenes.js';
 export const TEN = { phim: 'Phim ngắn', tay: 'Thử tay', youtube: 'Video', video: 'Video', audio: 'Nghe' };
-const duong = (L, f) => `content/${L.subject}/_tn/${f}`;
+const duong = (L, f, kho = 'content/') => `${kho}${L.subject}/_tn/${f}`;
 if (!document.getElementById('tncss')) { const l = document.createElement('link'); l.id = 'tncss'; l.rel = 'stylesheet'; l.href = new URL('../tn.css', import.meta.url).href; document.head.append(l); }
 const mmss = s => `${Math.floor(s / 60)}:${String(Math.round(s % 60)).padStart(2, '0')}`;
 // Mô-đun: export function mo(el, { L, it, xong }) → { dong?, tu? }.  xong(điểm 0–100, { html, answer })
-export async function chay(box, it, L, xong) { const m = await import(new URL('../' + duong(L, it.src), import.meta.url)); const h = await m.mo(box, { L, it, xong: xong || (() => { }) }); box.tn = h || {}; return box.tn; }
+export async function chay(box, it, L, xong) { const m = await import(new URL('../' + duong(L, it.src, KHO), import.meta.url)); const h = await m.mo(box, { L, it, xong: xong || (() => { }) }); box.tn = h || {}; return box.tn; }
 const loi = (box, it, e) => { console.error(e); box.innerHTML = `<div class="tn-thay"><p><b>Phần này không chạy được trên máy của bạn.</b> Nội dung của nó đây:</p><p>${md(it.thay)}</p></div>`; };
 export function ve(box, it, L, canhNen, bat) {
   box.className = `trai tn-${it.type}`; box.dataset.kotn = ''; const phu = it.type === 'phim' ? 'Có lời thoại, dừng lại cho bạn đoán' : it.type === 'tay' ? 'Tự tay nghịch, không chấm điểm' : it.type === 'youtube' ? `Từ kênh ${it.kenh || 'YouTube'}` : '';

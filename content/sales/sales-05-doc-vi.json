@@ -5,12 +5,12 @@
   "module": "Hỏi và đọc người",
   "title": "Đọc vị: bạn đúng 54%, đồng xu đúng 50%",
   "minutes": 16,
-  "version": 5,
+  "version": 6,
   "verified": "2026-12-31",
   "hook": "24,483 người được cho nghe và nhìn người khác nói, rồi đoán ai nói dối. Họ đúng 54%. Đồng xu đúng 50%. Người dạy bạn \"khách gãi mũi là nói xạo\" đang bán cho bạn đúng bốn điểm phần trăm đó.",
   "outcome": "Sau bài này bạn làm được: biến một dấu hiệu lạ thành một câu hỏi kiểm chứng trong 10 giây, thay vì một phán đoán bạn mang theo cả cuộc gọi.",
   "idea": [
-    "Dấu hiệu nói dối có thật nhưng **yếu**. Một tổng hợp 158 dấu hiệu cho thấy rất nhiều hành vi không dính gì tới nói dối, hoặc chỉ dính chút xíu. Vấn đề không phải bạn chưa luyện đủ. Là tín hiệu quá mờ.",
+    "Dấu hiệu nói dối có thật nhưng **yếu**. Một phân tích gộp 158 dấu hiệu cho thấy rất nhiều hành vi không dính gì tới nói dối, hoặc chỉ dính chút xíu. Vấn đề không phải bạn chưa luyện đủ. Là tín hiệu quá mờ.",
     "Vài thứ nhích hơn: người nói dối kể **ít chi tiết hơn**, chuyện **nghe ít thuyết phục hơn**, và **sạch quá**, thiếu những chỗ quên, sửa lời bình thường. Người ta cũng bắt lời nói dối qua tai tốt hơn qua mắt. Tin vui cho ai bán hàng qua điện thoại.",
     "Vậy đọc vị là gì? Là thấy **chỗ thay đổi so với lúc bình thường của chính người đó**, rồi hỏi. Đang nói nhanh mà chậm lại ở chữ \"vợ anh\". Đang hỏi nhiều mà im sau khi nghe phí. Dấu hiệu chỉ cho bạn chỗ hỏi, không cho bạn câu trả lời.",
     "Còn \"đặt mình vào vị trí họ\"? 25 thí nghiệm không tìm ra bằng chứng nhất quán là nó giúp đoán đúng hơn, có khi còn sai hơn mà tự tin hơn. Thứ giúp được là **hỏi thẳng họ**."
@@ -424,6 +424,11 @@
       "v": 5,
       "date": "2026-12-31",
       "note": "Câu dở viết như lời người khá nghề, để không đoán được theo hình thức."
+    },
+    {
+      "v": 6,
+      "date": "2026-12-31",
+      "note": "Thống nhất tên gọi theo bảng thuật ngữ."
     }
   ]
 }

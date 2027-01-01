@@ -1,0 +1,452 @@
+{
+ "id": "sales-02-dam-phan-an",
+ "subject": "sales",
+ "order": 2,
+ "module": "Building leverage",
+ "title": "You just negotiated four times and didn't notice",
+ "minutes": 17,
+ "version": 5,
+ "verified": "2026-12-31",
+ "hook": "\"Can you get this to me by 5?\" You type \"ok.\" That negotiation lasted four seconds, and only one side knew it was happening. The other person just got your afternoon and paid nothing for it.",
+ "outcome": "Hear an ordinary sentence, point to what's being bargained over in it, and answer with an ask or a trade within 10 seconds.",
+ "idea": [
+  "Negotiation doesn't start with a number. It starts when **two people want different things and one of them has already said how it's going to go**. \"This is how we've always done it\" is an offer. \"Let's do 30 minutes\" is an offer. Stay silent and you've signed.",
+  "There are four signals to catch: **a deadline with no reason**, **\"that's our policy,\"** **\"same as usual,\"** and **\"it'll only take a minute.\"** They cost you time, work and choices, so it doesn't sting the way losing money does.",
+  "Why do we let them go by? Because we assume the answer will be no. In the first three of Flynn and Lake's studies, people asking for help **underestimated by as much as 50%** how likely others were to agree. The reason: we think about how much trouble the favor is and forget how uncomfortable it is to say no to someone's face.",
+  "So here's the twist: don't \"negotiate\" at all. Just **ask**. When an ask is light, specific and comes with a reason, nobody feels pushed. The other person may never know a negotiation took place. You will."
+ ],
+ "visual": {
+  "type": "table",
+  "title": "What they say, and what it takes from you",
+  "head": [
+   "They say",
+   "What they're taking",
+   "You say"
+  ],
+  "rows": [
+   [
+    "\"Get it to me by 5\"",
+    "Your afternoon",
+    "\"Which part do you need by 5?\""
+   ],
+   [
+    "\"That's our policy\"",
+    "Your right to keep asking",
+    "\"Who can approve an exception?\""
+   ],
+   [
+    "\"Same as usual, right?\"",
+    "Your right to change the terms",
+    "\"One change this time\""
+   ],
+   [
+    "\"It's quick, 5 minutes\"",
+    "Your work",
+    "\"Sure, and could you help me with...\""
+   ]
+  ],
+  "note": "All four replies are polite. None of them contains the word \"negotiate.\""
+ },
+ "example": {
+  "title": "The $39 late fee",
+  "body": [
+   "Say you paid your credit card exactly one day late and got hit with a $39 fee. There it is on the screen, as if it were a law of physics. Most people pay it and stay annoyed all evening.",
+   "You call customer service. You don't argue and you don't tell a sad story. You make one request with a reason, then stop talking. Notice the words \"one-time\": you're giving the agent an exception that's easy to log."
+  ],
+  "script": [
+   {
+    "who": "You",
+    "say": "Hi, I've paid on time for two years and I missed this one by a day. Could you waive the late fee as a one-time courtesy?"
+   },
+   {
+    "who": "Agent",
+    "say": "Let me see... That's normally our policy, sir."
+   },
+   {
+    "who": "You",
+    "say": "I understand. Is there someone who can approve a one-time exception?"
+   },
+   {
+    "who": "Agent",
+    "say": "I can do it this time."
+   }
+  ]
+ },
+ "steps": [
+  "Catch it. When you hear a deadline, \"policy,\" \"same as usual\" or \"it's quick,\" pause a beat before you type \"ok.\"",
+  "Name what's being taken: money, time, work, or the right to decide?",
+  "Decide in three seconds: let it go, ask, or trade. Not everything is worth it.",
+  "If you ask: one specific request, one reason, then silence.",
+  "If you give: say out loud that you're giving. \"I'll take care of it this time. Next week, could you move my files to the top?\""
+ ],
+ "twist": [
+  {
+   "when": "Friends and family",
+   "do": "Count by the month, not by the favor. Speak up only when the same kind of request has come up three times, and talk about the routine: \"Let's rework who does school pickup.\""
+  },
+  {
+   "when": "Someone with authority over you",
+   "do": "Don't ask for less work. Ask them to rank it: \"I can get two of these three done by Friday. Which two do you want?\""
+  },
+  {
+   "when": "A stranger you'll meet exactly once",
+   "do": "This is a free practice room. A no costs you nothing, so ask for something that makes you slightly uncomfortable."
+  },
+  {
+   "when": "Someone who has no idea they're negotiating",
+   "do": "Point out what's in it for them. Take everything from someone who doesn't know the game is on, and they'll tell everyone about it later."
+  }
+ ],
+ "line": "Seeing a negotiation the other person can't see is an advantage. But if they ask you straight out, \"Are you working an angle here?\" and you deny it, you lose more than you just gained.",
+ "evidence": {
+  "strength": "moderate",
+  "finding": "Flynn and Lake (2008), six studies: in the first three, people asking for help underestimated by as much as 50% how likely others were to agree to a direct request. Small et al. (2007): the gap between men and women in starting a negotiation disappeared when the situation was framed as a chance to \"ask\" instead of a chance to \"negotiate.\"",
+  "limits": "Flynn and Lake measured requests for help, not requests for a discount, and \"as much as 50%\" is the top of the range, not the average. The four signals in this lesson come from professional experience and haven't been tested on their own.",
+  "sources": [
+   {
+    "title": "Flynn & Lake: If you need help, just ask",
+    "url": "https://europepmc.org/article/MED/18605856",
+    "year": 2008
+   },
+   {
+    "title": "Small et al.: Who goes to the bargaining table?",
+    "url": "https://europepmc.org/article/MED/17892334",
+    "year": 2007
+   },
+   {
+    "title": "California Civil Code 1788.302 (used in exercise 1)",
+    "url": "https://california.public.law/codes/ca_civ_code_section_1788.302",
+    "year": 2022
+   },
+   {
+    "title": "California Penal Code 632 (used in exercise 1)",
+    "url": "https://codes.findlaw.com/ca/penal-code/pen-sect-632/",
+    "year": 2026
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "id": "e1",
+   "type": "sort",
+   "title": "A real wall or a painted-on one?",
+   "hint": "Ask: if the person in front of you wanted to say yes, would they be allowed to?",
+   "q": "Drag each sentence into the right group. A real wall is the law. A painted-on wall is a habit someone can waive. Push on a real one and you waste time; believe in a painted one and you waste money.",
+   "buckets": [
+    "Real wall (law)",
+    "Painted-on wall (habit, policy)"
+   ],
+   "items": [
+    {
+     "t": "\"Hotel checkout is at 11\"",
+     "b": 1,
+     "why": "The front desk can often stretch it if nobody's checking in to that room yet. Just ask."
+    },
+    {
+     "t": "\"In California, a debt settlement client has to receive the unsigned contract at least 3 days before signing\"",
+     "b": 0,
+     "why": "Civil Code 1788.302 says three calendar days. Nobody at the company has the authority to waive that."
+    },
+    {
+     "t": "\"We pay commissions on the 30th, same for everybody\"",
+     "b": 1,
+     "why": "\"Same for everybody\" is an accounting habit. The pay date is a term you can discuss."
+    },
+    {
+     "t": "\"Recording a confidential conversation in California requires consent from everyone in it\"",
+     "b": 0,
+     "why": "Penal Code 632. It carries a fine and possible jail time."
+    },
+    {
+     "t": "\"The $75 application fee is nonrefundable\"",
+     "b": 1,
+     "why": "It may not come back as a refund, but it might be credited to your first month or waived up front if you ask."
+    },
+    {
+     "t": "\"This quote is only good today\"",
+     "b": 1,
+     "why": "Ask: \"If I call tomorrow morning, what changes?\" The answer tells you what the wall is made of."
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "type": "spot",
+   "title": "Three concessions in one chat",
+   "hint": "Look for where \"you\" accept a condition and nobody pays for it.",
+   "q": "Read this chat between you and a partner. Tap the places where you gave something up and got nothing back.",
+   "parts": [
+    {
+     "t": "Partner: Can you send me 12 files this week? "
+    },
+    {
+     "t": "You: Sure, whenever you need them, I'll make it work. ",
+     "hit": true,
+     "why": "You just handed over the right to set the deadline. Better: \"How many do you need first, and can the rest wait until Monday?\""
+    },
+    {
+     "t": "Partner: And check the paperwork for me too, like last time. "
+    },
+    {
+     "t": "You: Sure, I'll check it. ",
+     "hit": true,
+     "why": "\"Like last time\" turns a one-time favor into a standing duty. This is work, and work has a price."
+    },
+    {
+     "t": "Partner: We'll keep the fee where it is, okay? "
+    },
+    {
+     "t": "You: Can I ask how many files you're expecting this quarter? "
+    },
+    {
+     "t": "Partner: Probably double last quarter. "
+    },
+    {
+     "t": "You: Okay, the same fee is fine. ",
+     "hit": true,
+     "why": "You had just dug up the most valuable fact in the chat (volume is doubling) and left it lying there. More volume is the best reason there is to reopen the fee or the payment date."
+    },
+    {
+     "t": "Partner: Thank you! You're the best. "
+    }
+   ],
+   "why": "The question about volume is the one thing you did right. But a good question whose answer you don't use is the same as no question. Notice the compliment at the end, too. Sometimes \"you're the best\" is a receipt from someone who just got something for free."
+  },
+  {
+   "id": "e5",
+   "type": "write",
+   "title": "Dig through yesterday",
+   "hint": "Start with your messages. Look for an \"ok\" you sent.",
+   "q": "Open yesterday's messages. Find two places where you accepted someone else's terms without noticing. For each one, write what they said, what you gave up, and what you'd say if you could do it over. Then pick one that really was worth letting go, and say why.",
+   "voice": false,
+   "minWords": 50,
+   "rubric": [
+    {
+     "c": "Quotes two real messages, not generic examples",
+     "pts": 2
+    },
+    {
+     "c": "Correctly names what was taken: money, time, work, or the right to decide",
+     "pts": 3
+    },
+    {
+     "c": "The reply is something you could say right now, under 20 words, with a reason or a trade",
+     "pts": 3
+    },
+    {
+     "c": "Picks one to let go and gives a sensible reason",
+     "pts": 2
+    }
+   ],
+   "model": "(1) A client texted, \"Call me at 9:30 tonight.\" I typed \"ok.\" I gave up my evening. Do-over: \"I'm putting my kid to bed at 9:30. Is 7 tonight or noon tomorrow better?\" (2) A partner wrote, \"Can you redo the old form for me?\" I gave up 40 minutes of work. Do-over: \"I can do that. Could you approve my 3 pending files first?\" The one to let go: my sister asked me to pick up some milk. The store was on my way, and she'd watched my kid on Sunday."
+  },
+  {
+   "id": "e3",
+   "type": "dialogue",
+   "title": "\"It's quick, five minutes\"",
+   "hint": "You don't have to say no. You need it to have a price.",
+   "scene": "It's 4 p.m. on Friday and you still have your own work to finish. Next Wednesday you're taking your mom to a follow-up appointment, and you need Long to cover your morning shift.",
+   "them": "Long, a coworker at your level",
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": "Hey, can you look over this report for me? It's quick, five minutes.",
+     "options": [
+      {
+       "t": "I'm buried right now. And your five minutes always turns into half an hour, you know that.",
+       "pts": 1,
+       "react": "Saying you're busy invites him to answer, \"It's only five minutes.\" You're arguing about how long it takes and haven't touched what it costs.",
+       "next": "n2b"
+      },
+      {
+       "t": "Are you checking the numbers or the wording? And when is it due?",
+       "pts": 3,
+       "react": "Two questions turn \"five minutes\" into a real piece of work. He'll see for himself that it isn't small.",
+       "next": "n2a"
+      },
+      {
+       "t": "Sure, send it over. I'll put my own stuff aside. Can I get it back to you in half an hour?",
+       "pts": 0,
+       "react": "He gets used to free help. Next time it'll be 4 p.m. on a Friday again.",
+       "next": "n2b"
+      }
+     ]
+    },
+    "n2a": {
+     "say": "Uh... the numbers. The boss wants it tonight. So it's more like... thirty minutes.",
+     "options": [
+      {
+       "t": "First it was five minutes, now it's thirty. What's next, an hour? Fine, just send it and I'll get it over with.",
+       "pts": 1,
+       "react": "You won the point and you're still working for free. Sarcasm with no ask attached is the most expensive way to concede.",
+       "next": "n3"
+      },
+      {
+       "t": "I can do thirty minutes. I'm taking my mom to the doctor next Wednesday. Can you cover my morning shift?",
+       "pts": 3,
+       "react": "A straight trade, about the same size, with a day attached. And you said it while he needs you, not after you're done.",
+       "next": "n3"
+      },
+      {
+       "t": "I don't have thirty minutes today, sorry. Why don't you go through it yourself and ask me if you get stuck?",
+       "pts": 1,
+       "react": "You kept your time but missed a very good trade. That Wednesday shift is worth more than 30 minutes.",
+       "next": "n3"
+      }
+     ]
+    },
+    "n2b": {
+     "say": "Come on, help me out. I only feel good about it when you've checked it.",
+     "options": [
+      {
+       "t": "All right, just this once. But tell me earlier next time, okay? It's been like this every single Friday.",
+       "pts": 0,
+       "react": "By the fourth \"just this once,\" nobody believes it.",
+       "next": "n3"
+      },
+      {
+       "t": "I'll check the numbers and you check the wording. Split it like that and we're both done by 5.",
+       "pts": 2,
+       "react": "Shrinking the job is a good counter. What's missing is the thing you need: Wednesday's shift.",
+       "next": "n3"
+      },
+      {
+       "t": "Okay. I need something from you too: Wednesday morning's shift. I'm taking my mom to the doctor.",
+       "pts": 3,
+       "react": "A clean recovery. His compliment doesn't count as payment.",
+       "next": "n3"
+      }
+     ]
+    },
+    "n3": {
+     "say": "Wednesday's shift, huh... let me check my schedule and get back to you.",
+     "options": [
+      {
+       "t": "Pull it up now while I open the file. We'll do both at once.",
+       "pts": 3,
+       "react": "Both sides deliver at the same time. No threat, and no favor left hanging.",
+       "next": "end"
+      },
+      {
+       "t": "Sure, just let me know once you've checked. I'll start on the report now so you don't miss the boss's deadline.",
+       "pts": 1,
+       "react": "Once the report is done, his motivation is close to zero. \"Let me check\" will stretch until Tuesday.",
+       "next": "end"
+      },
+      {
+       "t": "If you won't cover my shift, I'm not opening the file.",
+       "pts": 1,
+       "react": "Right force, wrong tone. With a coworker you see every day, this line gets you Wednesday and costs you more than that.",
+       "next": "end"
+      }
+     ]
+    }
+   },
+   "debrief": "The moment they need you most is the moment your request costs them least. Get clear on how big the job is, put a trade of the same size next to it, and deliver at the same time."
+  },
+  {
+   "id": "e4",
+   "type": "calc",
+   "title": "What does one ask pay per hour?",
+   "hint": "Work out the total gain for the year, then divide by the total hours you put in.",
+   "q": "Say you ask for something three times a week: a lower fee, an extra day, free delivery. Four out of ten work. Each one that works is worth $12 on average. Each ask takes 2 minutes. Calculate for 50 weeks.",
+   "data": [
+    [
+     "Asks per week",
+     "3"
+    ],
+    [
+     "Success rate",
+     "40%"
+    ],
+    [
+     "Value of each success",
+     "$12"
+    ],
+    [
+     "Time per ask",
+     "2 minutes"
+    ],
+    [
+     "Weeks",
+     "50"
+    ]
+   ],
+   "fields": [
+    {
+     "label": "Total value in a year",
+     "unit": "$",
+     "answer": 720,
+     "tol": 1
+    },
+    {
+     "label": "Total time",
+     "unit": "hours",
+     "answer": 5,
+     "tol": 0.05
+    },
+    {
+     "label": "Value per hour",
+     "unit": "$",
+     "answer": 144,
+     "tol": 1
+    }
+   ],
+   "solution": [
+    "Number of asks: 3 × 50 = 150. Successes: 150 × 40% = 60.",
+    "Value: 60 × 12 = $720.",
+    "Time: 150 × 2 = 300 minutes = 5 hours.",
+    "720 / 5 = $144 an hour."
+   ],
+   "meaning": "The 90 times you hear no are already inside that $144. Turned down 60% of the time, it may still be the best-paid work you do all week. And the real payoff is the reflex of speaking up, ready for the conversations worth $5,000."
+  }
+ ],
+ "cards": [
+  {
+   "id": "c1",
+   "q": "A partner says, \"That's our policy.\" What do you ask to find out whether the wall is real or painted on?",
+   "a": "\"Who can approve an exception?\" If you get a person's name, it's painted on. If you get the number of a law, it's real."
+  },
+  {
+   "id": "c2",
+   "q": "You're about to skip asking because \"they'll just say no.\" What number should you remember?",
+   "a": "People asking for help underestimated their odds of a yes by as much as 50%. The \"probably not\" in your head is skewed."
+  },
+  {
+   "id": "c3",
+   "q": "When should you bring up what you want in return: before, during or after you help?",
+   "a": "Before you start, while they need you. Once the work is done, their motivation is close to zero."
+  }
+ ],
+ "mission": {
+  "do": "Today, ask for one small thing you'd normally let go: a lower fee, a different time, an extra day. One sentence, one reason, then 3 seconds of silence.",
+  "report": "Before you asked, what chance did you give it? What happened?"
+ },
+ "changelog": [
+  {
+   "v": 1,
+   "date": "2026-12-31",
+   "note": "First version."
+  },
+  {
+   "v": 2,
+   "date": "2026-12-31",
+   "note": "Changed the pacing: you write before the conversation, and it ends with what one ask is worth."
+  },
+  {
+   "v": 3,
+   "date": "2026-12-31",
+   "note": "Rewrote the wrong answers to be as long and as plausible as the best one, so length gives nothing away."
+  },
+  {
+   "v": 4,
+   "date": "2026-12-31",
+   "note": "Added weak questions among the wrong answers, so a question mark gives nothing away."
+  },
+  {
+   "v": 5,
+   "date": "2026-12-31",
+   "note": "Weak answers now sound like someone decent at the job, so form gives nothing away."
+  }
+ ]
+}

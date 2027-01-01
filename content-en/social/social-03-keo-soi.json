@@ -1,0 +1,396 @@
+{
+ "id": "social-03-keo-soi",
+ "subject": "social",
+ "order": 3,
+ "module": "Open the door",
+ "title": "Pull the thread: the second question is the one that counts",
+ "minutes": 14,
+ "version": 7,
+ "verified": "2026-12-31",
+ "hook": "\"How was your weekend?\" \"Fine, I guess.\" \"Mine was amazing, I just got back from Cabo!\" This move has a name in a scientific journal: boomerasking. The question never lands. It flies straight back to whoever threw it, and the listener can tell.",
+ "outcome": "Take anything someone says, find three threads to pull, and keep a conversation going for ten minutes without a list of topics.",
+ "idea": [
+  "Running out of things to say usually isn't about running out of topics. You're busy working on **your** next line, so you miss the three next lines sitting right there in theirs.",
+  "Everything people say has three kinds of thread in it. **Facts**: where, what. **People**: who, and who they are to the person talking. **The charged word**: \"kind of crazy,\" \"finally,\" \"luckily.\" The charged word is the thickest thread, because they put it there themselves.",
+  "The question that pays off most is the **follow-up question**: one you couldn't ask if you hadn't heard what came before it. It proves you're here.",
+  "But question after question turns into an interrogation. A rhythm that works: **ask two, share one**. Pull their thread twice, then set a bit of your own next to it. When it runs dry, go back to an old thread: \"Wait, earlier you said you almost quit. What happened?\" People remember the person who remembers what they said."
+ ],
+ "visual": {
+  "type": "table",
+  "title": "Taking a line apart: \"I just moved here from Houston. Kind of crazy, but fun.\"",
+  "head": [
+   "Thread",
+   "Words they used",
+   "How to pull it"
+  ],
+  "rows": [
+   [
+    "Facts",
+    "moved here from Houston",
+    "Did you drive the whole way?"
+   ],
+   [
+    "People",
+    "I (alone?)",
+    "Did anyone come with you, or did you go first?"
+   ],
+   [
+    "Charged word",
+    "kind of crazy",
+    "What was the craziest part?"
+   ]
+  ],
+  "note": "When you're stuck, pull the charged word. It almost always has a story attached."
+ },
+ "example": {
+  "title": "Same line, two outcomes",
+  "body": [
+   "Say Khoa, a coworker from another floor, says in the elevator, \"Finally done with that audit.\" Most people say, \"Nice, congrats.\" And that's it. Silence down to the lobby.",
+   "The charged word is \"finally.\" It tells you there was a very long stretch before this."
+  ],
+  "script": [
+   {
+    "who": "Khoa",
+    "say": "Finally done with that audit."
+   },
+   {
+    "who": "You",
+    "say": "\"Finally\" as in how many weeks?"
+   },
+   {
+    "who": "Khoa",
+    "say": "Six. My wife thought I'd moved into the office."
+   },
+   {
+    "who": "You",
+    "say": "When I was doing year-end close, my mom asked if I still remembered where home was. So how are you making it up to your wife this week?"
+   }
+  ]
+ },
+ "steps": [
+  "Let them finish. Catch one charged word, or someone's name.",
+  "Use that exact word in your question: \"Kind of crazy? How crazy are we talking?\"",
+  "After two pulls, share a bit of your own, shorter than what they told you.",
+  "When it runs dry, go back to an old thread: \"Earlier you said...\"",
+  "Before you ask, check yourself: do I actually want to hear the answer, or am I waiting for my turn?"
+ ],
+ "twist": [
+  {
+   "when": "They give short answers",
+   "do": "Ask less, give more. Share something small, then guess: \"I bet no two days look the same in your job.\" Private people will often correct a wrong guess before they'll answer a question."
+  },
+  {
+   "when": "They never stop talking",
+   "do": "You don't need to pull anymore, you need to steer. Sum it up in one line, then switch: \"So you won in the end. Hey, what's going on with the house?\""
+  },
+  {
+   "when": "They're senior and short on time",
+   "do": "Pull on decisions, not on their private life: \"What made you go in this direction?\""
+  },
+  {
+   "when": "They just told you something sad",
+   "do": "Don't pull for details. Ask which way they want to go: \"Do you want to talk about it, or would it help to talk about something else?\""
+  }
+ ],
+ "line": "Pull a thread to understand someone and they open up. Pull it to dig, like fishing for their salary or somebody else's family business, and you only get to do it once. Then they'll tell other people how it felt.",
+ "evidence": {
+  "strength": "moderate",
+  "finding": "Across three studies of live conversations, Huang and colleagues (2017) found that people who asked more questions, especially follow-up questions, were liked more by the person they were talking to. Research on boomerasking (2025) found that people who ask a question and then answer it themselves come across as insincere, and that listeners liked it better when people just came out and talked about themselves.",
+  "limits": "Another research group challenged the speed-dating data, and the authors responded. One co-author of the 2017 paper is Francesca Gino, who Harvard concluded had falsified data in at least four studies (she denies it). An independent audit published in 2025 found only minor errors and left the conclusions unchanged. The \"ask two, share one\" rhythm comes from experience. It isn't a number from an experiment.",
+  "sources": [
+   {
+    "title": "Huang et al.: It doesn't hurt to ask: question-asking increases liking",
+    "url": "https://europepmc.org/article/MED/28447835",
+    "year": 2017
+   },
+   {
+    "title": "Correction published after the independent audit",
+    "url": "https://europepmc.org/article/MED/40111841",
+    "year": 2025
+   },
+   {
+    "title": "Boomerasking: Answering your own questions",
+    "url": "https://europepmc.org/article/MED/39786839",
+    "year": 2025
+   },
+   {
+    "title": "GBH News: Harvard revokes Francesca Gino's tenure (she denies wrongdoing)",
+    "url": "https://www.wgbh.org/news/education-news/2025-05-25/in-extremely-rare-move-harvard-revokes-tenure-and-cuts-ties-with-star-business-professor",
+    "year": 2025
+   },
+   {
+    "title": "It Helps to Ask (reply to the critique), Harvard Kennedy School",
+    "url": "https://www.hks.harvard.edu/publications/it-helps-ask-cumulative-benefits-asking-follow-questions",
+    "year": 2019
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "id": "e1",
+   "type": "choice",
+   "title": "Which thread do you pull?",
+   "hint": "Look for the words the person didn't have to add, but did.",
+   "passage": "Ngan, a regular at the café, says, \"I sold my nail salon. Twelve years. Now I wake up in the morning and don't know what to do with myself. It's so weird.\"",
+   "q": "Which follow-up question opens up the most?",
+   "options": [
+    {
+     "t": "Did you get a good price? I hear salons around there go for a lot now. You must have walked away with something nice.",
+     "ok": false,
+     "why": "Money is the thread you're curious about, not the one she put on the table. She's talking about an empty space, and you're asking about the cash."
+    },
+    {
+     "t": "Congratulations! You've worked hard enough. Now you can travel all you want. I'm so jealous.",
+     "ok": false,
+     "why": "Kind, but you just told her she's supposed to be happy. She'll smile and stop there."
+    },
+    {
+     "t": "I read somewhere that retiring early can leave you feeling lost. Maybe look for a hobby or a class, so you've got somewhere to be.",
+     "ok": false,
+     "why": "You heard what she meant, then jumped straight to advice. She didn't ask for a cure. She only told you the symptom."
+    },
+    {
+     "t": "Twelve years of having somewhere to be every morning. That first day you didn't have to open the salon, what did you do?",
+     "ok": true,
+     "why": "You picked up both \"twelve years\" and \"wake up in the morning,\" then asked about one specific scene. All she has to do is remember, and the story comes on its own."
+    }
+   ]
+  },
+  {
+   "id": "e4",
+   "type": "write",
+   "title": "Three lines, three pulls",
+   "hint": "Repeat one of their words in each question.",
+   "q": "For EACH line below, write a follow-up question that grabs the charged word, in under 15 words. (a) \"I've been off Facebook for three months. Such a relief.\" (b) \"I almost didn't come tonight.\" (c) \"My dad finally agreed to see a doctor.\" Then pick one and write a bit of your own to set next to it.",
+   "voice": false,
+   "minWords": 35,
+   "rubric": [
+    {
+     "c": "All three follow-up questions reuse the charged word or idea from the original line",
+     "pts": 3
+    },
+    {
+     "c": "None of them can be answered with a yes or no and nothing else",
+     "pts": 2
+    },
+    {
+     "c": "None of them is advice or a verdict dressed up as a question",
+     "pts": 3
+    },
+    {
+     "c": "Your own bit is shorter than what they told you and in the same tone",
+     "pts": 2
+    }
+   ],
+   "model": "(a) \"A relief from what, mostly?\" (b) \"What tipped it, in the end?\" (c) \"Finally? Who talked him into it?\" My own bit for (c): \"Same with my dad. My mom had to say they were going out for phở, then drove him straight to the clinic.\""
+  },
+  {
+   "id": "e3",
+   "type": "dialogue",
+   "title": "Checking in with a past client",
+   "hint": "Listen for \"I swear\" and \"thank goodness.\" They're not there by accident.",
+   "scene": "You're calling Cô Ly, a client from last year, just to check in. Nothing to sell today. (Cô is what you call a Vietnamese woman around your parents' age.) She can't see your face, so all you have is your voice and your follow-up questions.",
+   "them": "Cô Ly, 58, Westminster",
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": "Oh, I'm fine. Just finished redoing the kitchen. Three months, I swear.",
+     "options": [
+      {
+       "t": "Three whole months? Which part made you want to fire the contractor?",
+       "pts": 3,
+       "react": "You caught \"I swear\" and \"three months,\" then invited her to tell the exact part she's dying to tell.",
+       "next": "n2a"
+      },
+      {
+       "t": "I bet it's beautiful. We're thinking about redoing ours too, but wow, three months. Now I'm dreading it.",
+       "pts": 1,
+       "react": "Warm, and you share something, but you hop right over her frustration and end up back at your own house.",
+       "next": "n2b"
+      },
+      {
+       "t": "Oh, good. I realized it's been a while since I called. How's work going for you these days?",
+       "pts": 0,
+       "react": "She can hear you reading down a check-in list. She just handed you a story, and you turned the page.",
+       "next": "n2b"
+      }
+     ]
+    },
+    "n2a": {
+     "say": "Oh my God, the guy says Monday and shows up Thursday! Thank goodness my youngest son came home to help.",
+     "options": [
+      {
+       "t": "Good contractors are so hard to find now. Everybody's complaining. A friend of mine waited a whole month for someone to show up.",
+       "pts": 1,
+       "react": "You agree with her, but you fold her into \"everybody.\" Her own story just became everyone's story.",
+       "next": "n3"
+      },
+      {
+       "t": "That's not OK. Next time, put a late penalty in writing and take money off for every day he's late. Why didn't you do that?",
+       "pts": 0,
+       "react": "Good advice, three months too late, and she didn't ask for it.",
+       "next": "n3"
+      },
+      {
+       "t": "He came all the way back to help? Last year you told me he was living pretty far away.",
+       "pts": 3,
+       "react": "The people thread, plus a detail you remembered from last year. To her, that's worth more than any \"take care.\"",
+       "next": "n3"
+      }
+     ]
+    },
+    "n2b": {
+     "say": "Oh... you know, same as always. But that contractor was late every single time. Thank goodness my youngest son came home to help.",
+     "options": [
+      {
+       "t": "That sounds exhausting. I'll let you get some rest. Can I call you again another day to see how you're doing?",
+       "pts": 0,
+       "react": "It felt a little stiff, so you backed out. But she just offered more on her own. She still wants to talk.",
+       "next": "n3"
+      },
+      {
+       "t": "Oh, thank goodness. Is he back for good, or just visiting?",
+       "pts": 3,
+       "react": "She gave you a second chance and you caught it. A \"thank goodness\" always leads to a person.",
+       "next": "n3"
+      },
+      {
+       "t": "Where did you find that guy? Did you check his reviews first? You have to be so careful with contractors now.",
+       "pts": 0,
+       "react": "It's the second time she's brought it up, and the second time you hear the problem and miss the person.",
+       "next": "n3"
+      }
+     ]
+    },
+    "n3": {
+     "say": "He moved back for good. I'm happy, but I'm worried too. He just walked away from his job over there.",
+     "options": [
+      {
+       "t": "Happy and worried, that makes sense. If you could take one worry off the list first, which one would it be?",
+       "pts": 3,
+       "react": "You name both feelings, then let her point the way. This is where people start to trust a voice on the phone.",
+       "next": "end"
+      },
+      {
+       "t": "Oh, he'll be fine! He's still young. He'll find another job in no time, so why wear yourself out worrying about it?",
+       "pts": 1,
+       "react": "You want to lift her spirits, but it sounds like you're telling her to stop worrying. She'll say \"mm-hmm\" and change the subject.",
+       "next": "end"
+      },
+      {
+       "t": "Is money tight at home with all this going on? We have a few programs that could help. Can I walk you through them?",
+       "pts": 0,
+       "react": "You said you were just checking in. This line changes what the whole call meant: so it was bait all along.",
+       "next": "end"
+      }
+     ]
+    }
+   },
+   "debrief": "Nobody ever asked Cô Ly \"So what's new?\", and in three turns she told you about the kitchen, her son and her worry. You didn't come up with a single topic. You just picked up what she dropped."
+  },
+  {
+   "id": "e2",
+   "type": "spot",
+   "title": "Three dropped threads",
+   "hint": "After each of Tu's messages, check whether Ha's answers get longer or shorter.",
+   "q": "Tu asks, listens, and means well. Tap the 3 places where he still breaks the thread in this chat with Ha, a new friend.",
+   "parts": [
+    {
+     "t": "Tu: Do anything fun this weekend? "
+    },
+    {
+     "t": "Ha: Drove up to Fresno to see my grandma. She just had eye surgery and can suddenly read signs again, so everywhere we go she reads them out loud. "
+    },
+    {
+     "t": "Tu: That's adorable. Is she begging to go to the market yet? Mine went right after her knee replacement, all five of us chasing her down the aisles, and she still haggled over a box of mangoes and won! ",
+     "hit": true,
+     "why": "A boomerask disguised as a follow-up question. Tu asks about Ha's grandma, then answers with his own, at greater length than anything Ha just told him."
+    },
+    {
+     "t": "Ha: Lol, your grandma's tough. "
+    },
+    {
+     "t": "Tu: Wait, she reads the signs out loud? Which one do you remember best? "
+    },
+    {
+     "t": "Ha: \"Mattress blowout, final day.\" She read it three times. She was so scared before the surgery, though. I held her hand the whole time. "
+    },
+    {
+     "t": "Tu: Eye surgery's so quick now, there's nothing to be scared of. ",
+     "hit": true,
+     "why": "It may be true, but it argues with her grandma's fear and brushes past \"held her hand the whole time.\" That's the thickest thread in the whole chat."
+    },
+    {
+     "t": "Ha: Yeah, well, she's getting old. "
+    },
+    {
+     "t": "Tu: How old is she? Who does she live with? Is she close to the hospital? ",
+     "hit": true,
+     "why": "Three fact questions at once. He does care, but it reads like an intake form. Pick one, and make it about the charged word."
+    },
+    {
+     "t": "Ha: 81. Anyway, I'm gonna go eat."
+    }
+   ],
+   "why": "The question about the signs isn't a mistake: Tu goes back to an old thread, and Ha opens right up. After \"held her hand the whole time,\" one question is enough: \"The whole time? What was the first thing she said when she opened her eyes?\" Now open one of your own chats from this week and find where the other person's answers started getting shorter."
+  }
+ ],
+ "cards": [
+  {
+   "id": "c1",
+   "q": "\"I've only been here six months, still not used to the cold, but thank goodness for my neighbor.\" Which thread do you pull?",
+   "a": "\"Thank goodness for my neighbor\": there's a person in it, and a charge. \"What did your neighbor do that helped so much?\""
+  },
+  {
+   "id": "c2",
+   "q": "You're dying to talk about your trip. Is it OK to ask \"How was your weekend?\" first, to be polite?",
+   "a": "No. That's a boomerask, and it sounds fake. Just say it: \"I have to tell you about this.\" People like that better."
+  },
+  {
+   "id": "c3",
+   "q": "The conversation dries up and it's quiet for a few seconds. What do you do instead of hunting for a new topic?",
+   "a": "Go back to an old thread: \"Earlier you said you almost quit. What happened?\" It gets things moving again and proves you were listening."
+  }
+ ],
+ "mission": {
+  "do": "Today, in any conversation, pull the same thread twice in a row before you say anything about yourself.",
+  "report": "What charged word did you catch? What did the second pull open up that the first one didn't?"
+ },
+ "changelog": [
+  {
+   "v": 1,
+   "date": "2026-12-31",
+   "note": "First version."
+  },
+  {
+   "v": 2,
+   "date": "2026-12-31",
+   "note": "Changed the pacing: write your own follow-up questions first, then call Cô Ly, then finish by catching mistakes in a chat. The chat was rewritten to be harder, because the old mistakes were too close to the example at the start of the lesson."
+  },
+  {
+   "v": 3,
+   "date": "2026-12-31",
+   "note": "Rewrote the wrong answers to be as long and as plausible as the best one, so length gives nothing away."
+  },
+  {
+   "v": 4,
+   "date": "2026-12-31",
+   "note": "Added weak questions among the wrong answers, so a question mark gives nothing away."
+  },
+  {
+   "v": 5,
+   "date": "2026-12-31",
+   "note": "Weak answers now sound like someone who is good with people, so form gives nothing away."
+  },
+  {
+   "v": 6,
+   "date": "2026-12-31",
+   "note": "Weak answers now sound like someone who is good with people, so form gives nothing away."
+  },
+  {
+   "v": 7,
+   "date": "2026-12-31",
+   "note": "Made terms consistent with the glossary."
+  }
+ ]
+}

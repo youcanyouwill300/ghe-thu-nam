@@ -1,0 +1,340 @@
+{
+ "id": "social-05-ket-dep",
+ "subject": "social",
+ "order": 5,
+ "module": "Go deeper, leave well",
+ "title": "Leave while it's still good, and be remembered",
+ "minutes": 13,
+ "version": 5,
+ "verified": "2026-12-31",
+ "hook": "Researchers sat 126 pairs of strangers down to talk and let them stop whenever they wanted. The number of pairs that stopped when both people wanted to: two. Two pairs. In the rest, somebody was toughing it out or somebody got cut off while they were still into it, and almost nobody knew what the other person wanted.",
+ "outcome": "End any conversation in 15 seconds with three beats, Callback, Reason and Next step, and leave the other person feeling good instead of ditched.",
+ "idea": [
+  "Nobody ends on time because both people are **hiding** the same information. You're afraid of being rude, so you don't say you want to go. Neither do they. And we're terrible at guessing, in both directions: sometimes you rush off while they still wanted to talk.",
+  "So whoever dares to end it first is doing both of you a favor, as long as it ends well. A good ending has **three beats**. **Callback**: one detail they told you. **Reason**: true and short, one sentence. **Next step**: what you'll do next, or a wish that's meant only for them.",
+  "The ending is worth the effort, because when people look back on an experience, they lean heavily on **its peak and its end**. Stretching it out adds almost nothing. Ten good minutes and then leaving is usually more memorable than forty minutes that drag.",
+  "If you want to be remembered, don't worry about saying something impressive. **Remember them.** Being forgotten makes people feel they don't matter. Being remembered does the opposite. One line in your phone's notes beats any clever remark."
+ ],
+ "visual": {
+  "type": "bars",
+  "title": "Do conversations end on time? (126 pairs of strangers)",
+  "unit": "%",
+  "rows": [
+   {
+    "label": "When both people wanted",
+    "value": 1.6,
+    "hot": true
+   },
+   {
+    "label": "When at least one person wanted",
+    "value": 29.4
+   }
+  ],
+  "note": "Mastroianni et al. 2021, Study 2, leaving out 57 pairs who talked for the full 45 minutes allowed. Average gap between the actual length and the length people wanted: almost half the conversation."
+ },
+ "example": {
+  "title": "Leaving without the bathroom excuse",
+  "body": [
+   "Say you're at a block party talking with Nancy, who lives at the end of your street. It's been twelve minutes, it's fun, and it's starting to repeat itself. Everyone sees through the bathroom excuse, especially when you're standing at the drinks table five minutes later.",
+   "With three beats, there's nothing to sneak away from. And the Callback is why Nancy will remember you as the one who listened."
+  ],
+  "script": [
+   {
+    "who": "You",
+    "say": "Nancy, I'm trying your coffee-grounds trick on my lemon tree tonight. (Callback)"
+   },
+   {
+    "who": "You",
+    "say": "I promised to bring ice back ten minutes ago, so I'm in trouble. (Reason)"
+   },
+   {
+    "who": "You",
+    "say": "I'll knock next Sunday and tell you if the tree survived. (Next step)"
+   },
+   {
+    "who": "Nancy",
+    "say": "If it does, you owe me a lemon."
+   }
+  ]
+ },
+ "steps": [
+  "Leave while it's still good: right after a big laugh or a finished thought. Don't wait for the silence.",
+  "Call back one detail of theirs, the smaller the better.",
+  "Give your real reason in one sentence. Apologize once at most.",
+  "Name the next step: one thing you'll do within 24 hours, or a wish that fits only them.",
+  "Back at the car, put it in your phone: their name, one detail, one thing you promised."
+ ],
+ "twist": [
+  {
+   "when": "They never stop talking",
+   "do": "Don't wait for a pause. There won't be one. Break in by agreeing: \"You are so right about that,\" then go straight to your Reason. Turn your body, take half a step."
+  },
+  {
+   "when": "A phone or video call",
+   "do": "Give the time up front: \"I've got until 3:50.\" Then ending the call isn't a rejection. It's the clock."
+  },
+  {
+   "when": "Texting",
+   "do": "You don't always need an ending. But if you're in the middle of something heavy: \"I have to get to sleep. I'm going to reread this tomorrow.\" Then actually reread it."
+  },
+  {
+   "when": "You only want to leave because you're afraid of running out of things to say",
+   "do": "Research finds that people expect a conversation to get duller as it goes, when in fact the enjoyment holds steady or goes up. If you're still having fun, stay five more minutes and pull an old thread."
+  }
+ ],
+ "line": "The Next step is a promise. Say \"Let's get coffee sometime\" to ten people and text none of them, and ten people have learned that your words don't mean anything.",
+ "evidence": {
+  "strength": "moderate",
+  "finding": "Mastroianni and colleagues (2021) analyzed 932 conversations. They almost never ended when both people wanted, they were off by about half the conversation's length on average, and people were very bad at guessing what the other person wanted. A meta-analysis of 174 effect sizes on the peak-end rule (2022) found that the peak and the end strongly affect how people rate an experience later, while its length matters almost not at all.",
+  "limits": "The peak-end rule has been measured across many kinds of experiences. Applying it to conversation is my own inference. The study with strangers used a young sample from around Harvard. Callback, Reason and Next step come from professional experience.",
+  "sources": [
+   {
+    "title": "Mastroianni et al.: Do conversations end when people want them to?",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7958231",
+    "year": 2021
+   },
+   {
+    "title": "Alaybek et al.: A meta-analysis of the peak-end rule and duration neglect",
+    "url": "https://ideas.repec.org/a/eee/jobhdp/v170y2022ics0749597822000334.html",
+    "year": 2022
+   },
+   {
+    "title": "On being forgotten: Memory and forgetting serve as signals of interpersonal importance",
+    "url": "https://europepmc.org/article/MED/30113192",
+    "year": 2019
+   },
+   {
+    "title": "Keep talking: (Mis)understanding the hedonic trajectory of conversation",
+    "url": "https://europepmc.org/article/MED/34941334",
+    "year": 2022
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "id": "e1",
+   "type": "choice",
+   "title": "When do you go?",
+   "hint": "The ending carries a lot of weight. Which scene do you want it to be?",
+   "passage": "A birthday party in Tustin. You've been talking with Kim for 15 minutes. She just finished the story about her cat stealing the salmon, and you're both laughing so hard you're crying. You still want to say hi to a few other people.",
+   "q": "What do you do?",
+   "options": [
+    {
+     "t": "Stay another ten minutes or so, because walking off right after her story would look rude, then find an excuse to go get a drink.",
+     "ok": false,
+     "why": "You're trading a great ending for a flat one plus an excuse. Ten more minutes doesn't earn you anything."
+    },
+    {
+     "t": "Go quiet for a bit and let the conversation settle, so Kim can be the one to leave if she wants to.",
+     "ok": false,
+     "why": "Considerate, but Kim is waiting for you in exactly the same way. That's how two people get stuck."
+    },
+    {
+     "t": "Laugh it out, say you'll never forget that cat, go greet the host, and promise to send Kim a photo of yours.",
+     "ok": true,
+     "why": "You leave right after the peak, with all three beats. Kim will remember you along with that laugh."
+    },
+    {
+     "t": "Say, \"This was so fun, I'm going to go make the rounds,\" and move on to another group.",
+     "ok": false,
+     "why": "Right moment, polite enough, but nothing in it belongs to Kim. You could say it to anyone, so she has nothing to hold on to."
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "type": "order",
+   "title": "The last fifteen seconds",
+   "hint": "People need to feel heard before they find out you're leaving.",
+   "q": "Put your goodbye in order. You're talking to Hien, who just spent 20 minutes giving you advice at a conference.",
+   "items": [
+    "Hold on, \"Don't ask for a job, ask for a problem.\" I have to write that down.",
+    "I've got to run to the 3:00 session. I'm the timekeeper in that room.",
+    "Tonight I'm going to rewrite my email the way you showed me.",
+    "Tomorrow I'll send you one line on how it went. No need to reply.",
+    "And I hope Bon's soccer team wins on Saturday."
+   ],
+   "why": "Callback first, so she knows those 20 minutes were worth something. Then the reason, so your leaving isn't a mystery. The next step covers what you'll do, how you'll report back, and last, a wish only she could get. Lead with the reason and everything after it sounds like you're making up for leaving."
+  },
+  {
+   "id": "e3",
+   "type": "dialogue",
+   "title": "Greg and story number four",
+   "hint": "Don't wait for a pause. Break in with a well-placed compliment.",
+   "scene": "A mixer in Newport Beach. Greg is likable, talks a lot, and is on his fourth story about his old sales team. It's been 25 minutes. You still want to meet the speaker before she leaves, about ten minutes from now.",
+   "them": "Greg, former sales director",
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": "...and that's when I told the whole team, no more slides! Oh, that reminds me of Phoenix, 2019...",
+     "options": [
+      {
+       "t": "Ha, that's great. I'm not in a hurry, and you tell these stories so well. So what happened in Phoenix in 2019?",
+       "pts": 0,
+       "react": "Kind to Greg, not to you. After Phoenix comes Dallas.",
+       "next": "n2b"
+      },
+      {
+       "t": "Hold Phoenix for one second. 'No more slides', did people actually stop? And how did the team take it, relieved or mad?",
+       "pts": 2,
+       "react": "You got in, and you did it by being interested. But you just opened a new thread when you need to close one.",
+       "next": "n2b"
+      },
+      {
+       "t": "Greg, 'no more slides' is going straight into my Monday meeting. I have to catch the speaker before she leaves.",
+       "pts": 3,
+       "react": "Callback, then Reason, in one breath. He gets complimented on his favorite line.",
+       "next": "n2a"
+      }
+     ]
+    },
+    "n2a": {
+     "say": "Ha, use it! Oh, the speaker? I know her actually, we worked together back in...",
+     "options": [
+      {
+       "t": "You two worked together? Small world. How did you meet her?",
+       "pts": 1,
+       "react": "You really are curious, but she'll be in her car in five minutes. You just reopened the door.",
+       "next": "n3"
+      },
+      {
+       "t": "Then you're the best person to walk me over. Can you introduce us?",
+       "pts": 3,
+       "react": "You turn the thing that's holding you back into the thing that gets you there. Greg feels good because he's useful, and you arrive with an introduction.",
+       "next": "n3"
+      },
+      {
+       "t": "Sorry, I really have to go. Sorry, it's not you. So sorry, can we finish this later?",
+       "pts": 1,
+       "react": "It gets you out, but three sorrys turn a good ending into an escape.",
+       "next": "n3"
+      }
+     ]
+    },
+    "n2b": {
+     "say": "So Phoenix. 110 degrees, the AC dies, and the client walks in...",
+     "options": [
+      {
+       "t": "I need the end of Phoenix, so let me grab your card. I have to catch the speaker in five minutes.",
+       "pts": 3,
+       "react": "The unfinished story becomes a reason to talk again. Nobody's embarrassed.",
+       "next": "n3"
+      },
+      {
+       "t": "Mm-hmm. Wow. (checks watch)",
+       "pts": 0,
+       "react": "A silent signal. Greg misses it, the person next to him doesn't, and you're still standing there.",
+       "next": "n3"
+      },
+      {
+       "t": "Sorry to cut you off, I just need the restroom real quick. Hold that thought, I'll be right back and you can finish.",
+       "pts": 1,
+       "react": "You're free, until he sees you laughing with the speaker a few minutes later. One small excuse stains 25 good minutes.",
+       "next": "n3"
+      }
+     ]
+    },
+    "n3": {
+     "say": "Sure, sure, go! Hey, it was great talking to you.",
+     "options": [
+      {
+       "t": "You too, Greg. I had such a great time. We should totally grab coffee sometime, don't you think?",
+       "pts": 1,
+       "react": "The line the whole room is telling each other tonight. \"Sometime\" is another word for never.",
+       "next": "end"
+      },
+      {
+       "t": "You too, Greg. I'll text you Tuesday to hear how Phoenix ends.",
+       "pts": 3,
+       "react": "There's a day, a story, and a reason to smile. Now you actually have to text him.",
+       "next": "end"
+      },
+      {
+       "t": "OK, I really have to run. She's leaving in 5 minutes. Enjoy the rest of the party, bye.",
+       "pts": 1,
+       "react": "Fast, clean, and empty at the end. Greg just gave you something kind to respond to.",
+       "next": "end"
+      }
+     ]
+    }
+   },
+   "debrief": "People who talk a lot usually know it, and they're used to others slipping away. The one who leaves with a callback and a promise they keep is the one they remember."
+  },
+  {
+   "id": "e4",
+   "type": "write",
+   "title": "Three exits, out loud",
+   "hint": "Start with \"Hold on\" or their name, then go to their detail.",
+   "q": "Write three endings with all three beats, Callback, Reason and Next step, and say them out loud: (a) a distant aunt who's been asking when you'll get married for 20 minutes at a wedding, (b) someone interesting at a mixer, (c) an old friend you've been on the phone with for an hour. About 15 seconds each.",
+   "voice": true,
+   "minWords": 60,
+   "rubric": [
+    {
+     "c": "All three call back a specific detail from the other person",
+     "pts": 3
+    },
+    {
+     "c": "The reason is real, one sentence, with one apology at most",
+     "pts": 2
+    },
+    {
+     "c": "The Next step is a specific thing or day you can really deliver",
+     "pts": 3
+    },
+    {
+     "c": "Ending (a) is still respectful to an elder",
+     "pts": 2
+    }
+   ],
+   "model": "(a) \"Auntie, what you said about early or late, just marry the right person? I'm going to remember that. I need to go help my dad with the other table. I'll bring you some dessert in a little bit.\" (b) \"I'm going to be thinking about that zero-meeting Friday idea. I want to say hi to the host before she's swamped. I'll email you the article tomorrow morning.\" (c) \"You quit a director job to learn pottery. I'm telling my whole family. I've got to go pick up my kid. I'll call you next Sunday, and you'd better show me that first bowl.\""
+  }
+ ],
+ "cards": [
+  {
+   "id": "c1",
+   "q": "The conversation is at its best. Stay or go?",
+   "a": "If you'll have to leave at some point anyway, leave right after the peak, with all three beats: Callback, Reason, Next step. The ending weighs more than the length."
+  },
+  {
+   "id": "c2",
+   "q": "You think the other person \"probably wants to go.\" How much can you trust that?",
+   "a": "Very little. People are bad at guessing this, and they're wrong in both directions. Offer an exit and let them choose: \"Do you still have time?\""
+  },
+  {
+   "id": "c3",
+   "q": "You just got back to your car after a get-together. What three things do you write down?",
+   "a": "Their name, one detail about them, one thing you promised. Being remembered makes people feel they matter."
+  }
+ ],
+ "mission": {
+  "do": "Today, end a conversation or a call before it cools off, with all three beats. If you promise something, do it within 24 hours.",
+  "report": "What was your Callback? How did their face or voice change when you said it?"
+ },
+ "changelog": [
+  {
+   "v": 1,
+   "date": "2026-12-31",
+   "note": "First version."
+  },
+  {
+   "v": 2,
+   "date": "2026-12-31",
+   "note": "Rewrote the wrong answers to be as long and as plausible as the best one, so length gives nothing away."
+  },
+  {
+   "v": 3,
+   "date": "2026-12-31",
+   "note": "Weak answers now sound like someone who is good with people, so form gives nothing away."
+  },
+  {
+   "v": 4,
+   "date": "2026-12-31",
+   "note": "Weak answers now sound like someone who is good with people, so form gives nothing away."
+  },
+  {
+   "v": 5,
+   "date": "2026-12-31",
+   "note": "Made terms consistent with the glossary."
+  }
+ ]
+}

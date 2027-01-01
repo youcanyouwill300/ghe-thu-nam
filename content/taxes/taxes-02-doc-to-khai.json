@@ -5,7 +5,7 @@
  "module": "Bản đồ tiền thuế",
  "title": "Đọc 1040 và 540 như đọc bản đồ",
  "minutes": 18,
- "version": 1,
+ "version": 2,
  "verified": "2026-12-31",
  "expires": "2027-12-31",
  "hook": "Hai đồng nghiệp cùng khoe được refund $1,200. Một người đóng thuế cả năm $6,000, người kia $19,000. Refund không nói gì về việc ai khôn hơn. Con số đáng khoe nằm ở dòng 24a, và gần như không ai nhìn tới nó.",
@@ -299,7 +299,7 @@
     {
      "t": "Schedule SE để trống vì công ty đã trừ FICA rồi. ",
      "hit": true,
-     "why": "FICA ở công ty chỉ phủ phần lương. Lợi nhuận 1099 từ $400 trở lên phải tính SE tax riêng."
+     "why": "FICA ở công ty chỉ phủ phần lương. Lời ròng 1099 từ khoảng $433 trở lên phải tính SE tax riêng."
     },
     {
      "t": "HSA $3,000 trừ ở Schedule 1 liên bang. "
@@ -320,7 +320,7 @@
    "type": "choice",
    "title": "Ai đang làm tốt hơn?",
    "hint": "Refund = đã đóng trừ đi phải đóng.",
-   "q": "Hai người cùng lương $90,000, cùng độc thân. Ai có tình hình thuế tốt hơn trong năm 2026?",
+   "q": "Bốn người cùng lương $90,000, cùng độc thân. Ai có tình hình thuế tốt hơn trong năm 2026?",
    "options": [
     {
      "t": "Bảo: refund $4,000, dòng 24a là $10,970",
@@ -371,6 +371,11 @@
    "v": 1,
    "date": "2026-12-31",
    "note": "Bản đầu"
+  },
+  {
+   "v": 2,
+   "date": "2026-12-31",
+   "note": "Sửa số người trong đề cho khớp bốn lựa chọn."
   }
  ]
 }

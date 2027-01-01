@@ -5,12 +5,12 @@
   "module": "Mạng lưới và vị thế",
   "title": "Mạng lưới: sức mạnh ở người quen vừa vừa",
   "minutes": 14,
-  "version": 6,
+  "version": 7,
   "verified": "2026-12-31",
   "hook": "Suốt năm năm, LinkedIn thay đổi gợi ý kết nối của hơn 20 triệu người theo kiểu ngẫu nhiên, đủ để thấy ai đưa việc mới cho ai. Mối thân nhất giúp ít nhất. Người quen vừa vừa, chung chừng mười mối, lại giúp nhiều hơn hẳn.",
   "outcome": "Sau bài này bạn làm được: có một danh sách ba tầng, một nhịp liên lạc khoảng 40 phút mỗi tuần, và một kiểu tin nhắn khiến người ta vui vì bạn nhắn.",
   "idea": [
-    "Bạn thân biết những thứ bạn đã biết. Người quen vừa vừa sống ở một vòng khác, nghe tin khác, quen người khác. Đó là **mối yếu**. Nhưng yếu quá cũng không được: thí nghiệm cho thấy đường cong hình chữ U ngược, đỉnh ở khoảng mười mối chung.",
+    "Bạn thân biết những thứ bạn đã biết. Người quen vừa vừa sống ở một vòng khác, nghe tin khác, quen người khác. Đó là **mối liên hệ yếu**. Nhưng yếu quá cũng không được: thí nghiệm cho thấy đường cong hình chữ U ngược, đỉnh ở khoảng mười mối chung.",
     "Mối thân thì đắt. Một nghiên cứu ước chừng 50 giờ để từ quen biết thành bạn xã giao, hơn 200 giờ để thành bạn thân. Có việc, có gia đình, không ai có 200 giờ cho 60 người. Vậy đừng đối xử với mọi người như nhau: **chia tầng**.",
     "Thứ giết mạng lưới là im lặng rồi chỉ nhắn khi cần. Cách chữa là **chạm có giá trị**: một tin ngắn về **họ**, không cần hồi âm. Một bài viết đúng chuyện họ lo, lời báo rằng lời khuyên của họ đã ra kết quả, lời giới thiệu hai người nên quen nhau.",
     "Với bạn cũ lâu năm, thứ cản bạn là cảm giác họ đã thành người lạ. Trong một nghiên cứu, người ta muốn nhắn, có số, có sẵn giờ để soạn, mà chưa tới một phần ba bấm gửi. Bấm được là bạn đã hơn đa số."
@@ -85,17 +85,17 @@
     },
     {
       "when": "Phụ huynh cùng trường, hàng xóm",
-      "do": "Đây là mối yếu bạn gặp mỗi tuần mà ít ai coi là mạng lưới. Mỗi lần gặp hỏi tiếp đúng một chuyện lần trước: 'Cái mái nhà anh sửa xong chưa?' Nhịp tự có sẵn, bạn chỉ cần nhớ."
+      "do": "Đây là mối liên hệ yếu bạn gặp mỗi tuần mà ít ai coi là mạng lưới. Mỗi lần gặp hỏi tiếp đúng một chuyện lần trước: 'Cái mái nhà anh sửa xong chưa?' Nhịp tự có sẵn, bạn chỉ cần nhớ."
     },
     {
       "when": "Nghề của bạn ít dùng công nghệ",
-      "do": "Nghiên cứu LinkedIn thấy ở ngành ít số hoá, mối mạnh lại có ích hơn. Xây dựng, nhà hàng, dịch vụ địa phương: dồn thêm giờ cho tầng ấm."
+      "do": "Nghiên cứu LinkedIn thấy ở ngành ít số hoá, mối liên hệ mạnh lại có ích hơn. Xây dựng, nhà hàng, dịch vụ địa phương: dồn thêm giờ cho tầng ấm."
     }
   ],
   "line": "Có hệ thống không có nghĩa là giả. Nó giả khi bạn ghi tên con người ta để dùng chứ không phải để nhớ. Phép thử: nếu danh sách này lộ ra, người trong đó thấy được quý hay thấy bị tính?",
   "evidence": {
     "strength": "strong",
-    "finding": "Rajkumar và cộng sự (Science, 2022) phân tích các thí nghiệm ngẫu nhiên trên hơn 20 triệu người dùng LinkedIn: mối yếu vừa phải (tính theo số bạn chung) giúp chuyển việc nhiều nhất, mối mạnh nhất giúp ít nhất. Aknin và Sandstrom (2024) thấy chưa tới một phần ba người tham gia gửi tin cho bạn cũ dù muốn và được cho giờ để gửi.",
+    "finding": "Rajkumar và cộng sự (Science, 2022) phân tích các thí nghiệm ngẫu nhiên trên hơn 20 triệu người dùng LinkedIn: mối liên hệ yếu vừa phải (tính theo số bạn chung) giúp chuyển việc nhiều nhất, mối liên hệ mạnh nhất giúp ít nhất. Aknin và Sandstrom (2024) thấy chưa tới một phần ba người tham gia gửi tin cho bạn cũ dù muốn và được cho giờ để gửi.",
     "limits": "Kết quả LinkedIn nói về đổi việc, không phải về hạnh phúc hay lòng tốt, và ngành ít số hoá thì ngược lại. Số giờ kết bạn là ước tính từ lời tự khai của người mới chuyển nhà và sinh viên năm nhất. Ba tầng, 5/15/40 và nhịp liên lạc là con số nghề của tôi.",
     "sources": [
       {
@@ -142,7 +142,7 @@
         {
           "t": "Người chị họ quen rất rộng, chuyên ngành nhà hàng ở Garden Grove.",
           "ok": false,
-          "why": "Mối mạnh, vòng rộng, nhưng khác vòng bạn cần. Đáng hỏi 'chị có biết ai...' ở lượt sau."
+          "why": "Mối liên hệ mạnh, vòng rộng, nhưng khác vòng bạn cần. Đáng hỏi 'chị có biết ai...' ở lượt sau."
         },
         {
           "t": "Mei, từng học chung một khoá, giờ làm product ở fintech, có tám bạn chung.",
@@ -253,7 +253,7 @@
           ]
         }
       },
-      "debrief": "Một mối yếu chưa nợ bạn điều gì, nên hãy xin thứ rẻ và chỉ họ có: góc nhìn. Rồi quay lại báo kết quả. Chính lượt báo kết quả mới biến quen vừa vừa thành ấm."
+      "debrief": "Một mối liên hệ yếu chưa nợ bạn điều gì, nên hãy xin thứ rẻ và chỉ họ có: góc nhìn. Rồi quay lại báo kết quả. Chính lượt báo kết quả mới biến quen vừa vừa thành ấm."
     },
     {
       "id": "e2",
@@ -348,7 +348,7 @@
     {
       "id": "c1",
       "q": "Tìm việc ở ngành khác: hỏi bạn thân nhất hay người học chung khoá có vài bạn chung?",
-      "a": "Người học chung. Mối yếu vừa phải, quanh mười mối chung, giúp chuyển việc nhiều nhất. Bạn thân nghe cùng nguồn tin với bạn."
+      "a": "Người học chung. Mối liên hệ yếu vừa phải, quanh mười mối chung, giúp chuyển việc nhiều nhất. Bạn thân nghe cùng nguồn tin với bạn."
     },
     {
       "id": "c2",
@@ -395,6 +395,11 @@
       "v": 6,
       "date": "2026-12-31",
       "note": "Câu dở viết như lời người khéo, để không đoán được theo hình thức."
+    },
+    {
+      "v": 7,
+      "date": "2026-12-31",
+      "note": "Thống nhất tên gọi theo bảng thuật ngữ."
     }
   ]
 }

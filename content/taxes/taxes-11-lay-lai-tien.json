@@ -5,7 +5,7 @@
   "module": "Nói chuyện với IRS và FTB",
   "title": "Lấy lại tiền: 1040-X và hạn chót",
   "minutes": 18,
-  "version": 1,
+  "version": 2,
   "verified": "2026-12-31",
   "expires": "2027-12-31",
   "hook": "Nếu bạn khai thuế năm 2023 đúng hạn, tờ khai đó có một ngày hết hạn: 15/4/2027. Tìm thấy khoản trừ bị quên vào ngày 14, IRS trả lại tiền. Tìm thấy vào ngày 16, vẫn đúng từng con số, và gần như chắc chắn không lấy lại được đồng nào.",
@@ -58,7 +58,7 @@
   },
   "steps": [
     "Tải account transcript cho các năm 2023, 2024, 2025. Ghi ngày nộp và ngày trả.",
-    "Quét danh sách quên phổ biến: chi phí 1099, giá vốn cổ phiếu, basis Form 8606, HSA tự góp, credit cho con, withholding trên 1099.",
+    "Quét danh sách quên phổ biến: chi phí 1099, giá gốc cổ phiếu, basis Form 8606, HSA tự góp, credit cho con, withholding trên 1099.",
     "Tính thử số tiền lấy lại. Dưới $100 thì cân nhắc thời gian của bạn. Trên đó, làm.",
     "Nộp 1040-X cho từng năm riêng. Phần Explanation of Changes viết: đổi dòng nào, vì sao, giấy gì.",
     "Nộp bản sửa California kèm Schedule X. IRS không tự làm việc này giúp bạn.",
@@ -343,6 +343,11 @@
       "v": 1,
       "date": "2026-12-31",
       "note": "Bản đầu."
+    },
+    {
+      "v": 2,
+      "date": "2026-12-31",
+      "note": "Thống nhất tên gọi theo bảng thuật ngữ."
     }
   ]
 }

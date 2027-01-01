@@ -1,0 +1,380 @@
+{
+ "id": "taxes-07-lai-von",
+ "subject": "taxes",
+ "order": 7,
+ "module": "Legal ways to pay less",
+ "title": "Capital gains: when you sell and who sells decide the tax",
+ "minutes": 18,
+ "version": 4,
+ "verified": "2026-12-31",
+ "expires": "2027-12-31",
+ "hook": "Picture your mom calling on a Sunday night: \"That stock I bought for $20,000 is worth $120,000 now. Let me just put it in your name and keep it simple.\" That kindness can come with a tax bill on a $100,000 gain. Leave the same shares as an inheritance, and that gain may never appear on a tax return.",
+ "outcome": "Before you sell, gift, or take a loss on an investment, answer three questions: has it been more than a year, who should sell, and what's happening in the 30 days on either side.",
+ "idea": [
+  "**More than one year** is the line worth the most money. Sell at exactly one year or sooner and the gain is taxed at ordinary rates. Hold longer and federal takes only 0%, 15%, or 20%. California gives no break: capital gains go through the same brackets as wages.",
+  "**A loss is an asset.** Losses wipe out gains first. If any are left, up to $3,000 a year comes off your ordinary income, and the rest carries forward. That's tax-loss harvesting. The trap that comes with it is the **wash sale**: buy a substantially identical security within 30 days before or after you sell at a loss, and the loss is put on hold.",
+  "A loss on hold usually gets added to your new cost basis, so it's only postponed. But if you buy back in an **IRA or Roth IRA**, the loss is gone for good.",
+  "The top level is the **step-up in basis**: inherited assets get a new cost basis equal to their value on the day the owner died. People with a lot of assets turn it into \"buy, borrow, die\": hold the assets, borrow to spend because a loan isn't income, then leave them behind. For an ordinary family, the useful part is the last word: don't rush to transfer the title."
+ ],
+ "visual": {
+  "type": "table",
+  "title": "A $10,000 gain on top of 22% bracket income (single, CA, 2026)",
+  "head": [
+   "How you sell",
+   "Federal",
+   "California"
+  ],
+  "rows": [
+   [
+    "Sell at 1 year or sooner",
+    "$2,200",
+    "$930"
+   ],
+   [
+    "Sell after more than 1 year",
+    "$1,500",
+    "$930"
+   ],
+   [
+    "Taxable income under $49,450, held more than 1 year",
+    "$0",
+    "Ordinary brackets still apply"
+   ]
+  ],
+  "note": "Top of the 0% range for 2026: $49,450 single, $98,900 married filing jointly. For 2027: $51,050 and $102,100."
+ },
+ "example": {
+  "title": "A December evening at Han's house",
+  "body": [
+   "Say Han has already realized $8,000 of short-term gains in 2026. She also has a fund that's down $13,000, held for more than a year. She sells it on December 10.",
+   "The loss wipes out the full $8,000 of gains, takes another $3,000 off her wages, and carries $2,000 into 2027. At a combined rate of 31.3%, her tax drops by about **$3,443**.",
+   "To stay in the market, she buys a fund that tracks a different index. Then she turns off dividend reinvestment for the old fund in her husband's account, because a purchase in a spouse's account counts as a wash sale too."
+  ]
+ },
+ "steps": [
+  "Open your tax lot history and see which lots are about to pass one year. Start counting the day after you bought.",
+  "In November: add up the gains and losses you've realized this year. Look for losing positions you no longer want, or could replace.",
+  "Before you sell at a loss: check the 30 days before and after in every account, including IRAs, your spouse's accounts, and automatic purchases.",
+  "In a low-income year: figure how much room you have up to the top of the 0% range and realize gains to fill it. You can buy back right away after a gain. Wash sales only apply to losses.",
+  "Before you accept an asset from your parents as a gift: ask what their cost basis is."
+ ],
+ "twist": [
+  {
+   "when": "Your parents are retired with low income",
+   "do": "It may work out better for them to sell a little each year inside the 0% range than to transfer it to a child in the 15% range. Check first, because capital gains can make part of their Social Security taxable."
+  },
+  {
+   "when": "You're married in California and own community property",
+   "do": "With community property, when one spouse dies, both halves may get the step-up, not just one. That makes how you hold title well worth asking an estate attorney about."
+  },
+  {
+   "when": "MAGI over $200,000 (single) or $250,000 (married filing jointly)",
+   "do": "Add the 3.8% net investment income tax to your math."
+  },
+  {
+   "when": "The investment is slowly getting worse",
+   "do": "Don't hold on just to get past one year. Exercise 1 shows that if you lose a little more than 9% of the gain, the tax advantage is gone."
+  }
+ ],
+ "line": "Switching to another fund to stay in the market is normal. Selling to a relative and buying it back, or hiding a purchase in another account, is staging a transaction to claim a loss. If the assets are large or include real estate, ask an estate attorney before you transfer anything.",
+ "evidence": {
+  "strength": "strong",
+  "finding": "Topic 409 sets the more-than-one-year line and the $3,000 limit on deducting losses. Publication 550 says wash sales include purchases in an IRA or by your spouse. Publication 551 gives inherited property its fair market value on the date of death, while a gift generally carries over the giver's cost basis.",
+  "limits": "The IRS doesn't publish a list of which funds are \"substantially identical\"; it's judged case by case. The step-up doesn't apply to retirement accounts, and there's an exception when property given within the past year is left back to the person who gave it.",
+  "sources": [
+   {
+    "title": "IRS Topic 409: Capital gains and losses",
+    "url": "https://www.irs.gov/taxtopics/tc409",
+    "year": 2026
+   },
+   {
+    "title": "IRS Publication 550: Investment income (wash sale)",
+    "url": "https://www.irs.gov/pub/irs-pdf/p550.pdf",
+    "year": 2025
+   },
+   {
+    "title": "IRS Publication 551: Basis of assets",
+    "url": "https://www.irs.gov/pub/irs-pdf/p551.pdf",
+    "year": 2025
+   },
+   {
+    "title": "IRS Rev. Proc. 2025-32: figures for tax year 2026",
+    "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+    "year": 2025
+   },
+   {
+    "title": "IRS Rev. Proc. 2026-35: figures for tax year 2027",
+    "url": "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf",
+    "year": 2026
+   },
+   {
+    "title": "FTB: Capital gains and losses",
+    "url": "https://www.ftb.ca.gov/file/personal/income-types/capital-gains-and-losses.html",
+    "year": 2026
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "id": "e1",
+   "type": "calc",
+   "title": "What is waiting 15 days worth?",
+   "hint": "Figure what you'd keep after tax if you sold today, then find the long-term gain that gives the same result.",
+   "q": "You bought stock on January 20, 2026, and you're up $10,000. Today is January 6, 2027. Your rates: 22% federal (ordinary), 15% (long-term), 9.3% California.",
+   "data": [
+    [
+     "Sell today",
+     "short-term: 22% + 9.3%"
+    ],
+    [
+     "Sell on or after January 21, 2027",
+     "long-term: 15% + 9.3%"
+    ],
+    [
+     "Gain right now",
+     "$10,000"
+    ]
+   ],
+   "fields": [
+    {
+     "label": "What you keep if you sell today",
+     "unit": "$",
+     "answer": 6870,
+     "tol": 1
+    },
+    {
+     "label": "What you keep if the price holds and you wait until January 21",
+     "unit": "$",
+     "answer": 7570,
+     "tol": 1
+    },
+    {
+     "label": "Long-term gain that just breaks even with selling today",
+     "unit": "$",
+     "answer": 9075,
+     "tol": 3
+    },
+    {
+     "label": "How much the gain can shrink and still break even",
+     "unit": "$",
+     "answer": 925,
+     "tol": 3
+    }
+   ],
+   "solution": [
+    "10,000 × (1 − 0.313) = $6,870.",
+    "10,000 × (1 − 0.243) = $7,570.",
+    "6,870 / 0.757 ≈ $9,075.",
+    "10,000 − 9,075 = $925."
+   ],
+   "meaning": "Waiting pays $700, in exchange for the risk that the price drops. If you think the gain could shrink by more than $925 over the next 15 days, tax isn't a reason to hold."
+  },
+  {
+   "id": "e2",
+   "type": "calc",
+   "title": "Han's year-end loss",
+   "hint": "Losses wipe out gains first, then up to $3,000 of ordinary income.",
+   "q": "For 2026: $8,000 of realized short-term gains and a $13,000 long-term loss. A combined marginal rate of 31.3% applies to both the short-term gains and her wages.",
+   "data": [
+    [
+     "Short-term gains",
+     "$8,000"
+    ],
+    [
+     "Long-term loss",
+     "$13,000"
+    ],
+    [
+     "Limit against ordinary income",
+     "$3,000"
+    ]
+   ],
+   "fields": [
+    {
+     "label": "Net loss after wiping out the gains",
+     "unit": "$",
+     "answer": 5000,
+     "tol": 1
+    },
+    {
+     "label": "Deducted from 2026 income",
+     "unit": "$",
+     "answer": 3000,
+     "tol": 1
+    },
+    {
+     "label": "Carried into 2027",
+     "unit": "$",
+     "answer": 2000,
+     "tol": 1
+    },
+    {
+     "label": "Tax saved for 2026",
+     "unit": "$",
+     "answer": 3443,
+     "tol": 2
+    }
+   ],
+   "solution": [
+    "13,000 − 8,000 = $5,000.",
+    "$3,000 is deductible, and the other $2,000 carries forward.",
+    "(8,000 + 3,000) × 31.3% = $3,443."
+   ],
+   "meaning": "Most of this is a postponement: the new fund has a lower cost basis, so there's a bigger gain later. The real value is trading today's ordinary-rate tax for long-term rates down the road."
+  },
+  {
+   "id": "e3",
+   "type": "sort",
+   "title": "Is it a wash sale?",
+   "hint": "Three questions: a loss or a gain, within 30 days or not, substantially identical or not.",
+   "q": "You sell Fund A at a loss on December 10, unless it says otherwise. Sort each move.",
+   "buckets": [
+    "Wash sale",
+    "Not a wash sale",
+    "Gray area"
+   ],
+   "items": [
+    {
+     "t": "On December 28, you buy Fund A back in your Roth IRA",
+     "b": 0,
+     "why": "A wash sale, and the worst kind: the loss doesn't get added to your cost basis."
+    },
+    {
+     "t": "On December 20, your husband buys Fund A in his own account",
+     "b": 0,
+     "why": "A purchase by your spouse counts too."
+    },
+    {
+     "t": "On January 15, you buy Fund A back",
+     "b": 1,
+     "why": "That's more than 30 days after the sale."
+    },
+    {
+     "t": "You sell Fund B at a GAIN and buy Fund B back that same afternoon",
+     "b": 1,
+     "why": "The rule only blocks losses. Taking a gain and buying back is allowed."
+    },
+    {
+     "t": "Fund A's dividend automatically buys 2 more shares on December 18",
+     "b": 0,
+     "why": "It's a wash sale only for the number of shares bought back. You can still use the rest of the loss."
+    },
+    {
+     "t": "You immediately buy another company's fund that tracks the very same index",
+     "b": 2,
+     "why": "The IRS says to look at all the facts and gives no answer for this case. Choosing a different index is safer."
+    },
+    {
+     "t": "You sell one automaker's stock at a loss and buy a different automaker's",
+     "b": 1,
+     "why": "Stocks of two different companies generally aren't considered substantially identical."
+    }
+   ]
+  },
+  {
+   "id": "e4",
+   "type": "choice",
+   "title": "Your parents want to give you stock",
+   "hint": "Cost basis travels with a gift but resets with an inheritance.",
+   "passage": "Your parents are 74. Their cost basis in the stock is $20,000, and it's worth $120,000 today. They're comfortable, and their 2026 taxable income is only about $40,000 (filing jointly). You're in the 15% capital gains range. You don't need the money right away.",
+   "q": "Which path is usually the worst for federal tax?",
+   "options": [
+    {
+     "t": "Your parents keep it and leave it to you in their will",
+     "ok": false,
+     "why": "Usually the best: the cost basis goes up to $120,000 if the price doesn't change."
+    },
+    {
+     "t": "Your parents sell it gradually, inside their own 0% range",
+     "ok": false,
+     "why": "Good. They have about $58,900 of room in 2026 before they reach 15%."
+    },
+    {
+     "t": "Your parents sell half this year and hold on to the other half",
+     "ok": false,
+     "why": "Reasonable: the $50,000 gain still fits in the 0% range, and the rest can wait."
+    },
+    {
+     "t": "Your parents transfer it to you, and you sell it right away",
+     "ok": true,
+     "why": "You take over the $20,000 cost basis and pay 15% on a $100,000 gain: about $15,000 that the other three mostly avoid."
+    }
+   ]
+  },
+  {
+   "id": "e5",
+   "type": "write",
+   "title": "A text to your parents",
+   "hint": "Start with a thank-you, then ask about the cost basis.",
+   "q": "Your parents just texted: \"Let's go to the bank this weekend and put the stock in your name.\" Write a warm reply that explains why it's worth holding off, and suggest a next step.",
+   "voice": true,
+   "minWords": 45,
+   "rubric": [
+    {
+     "c": "Acknowledges the kindness before talking about tax",
+     "pts": 2
+    },
+    {
+     "c": "Explains it correctly: a gift carries the old cost basis, an inheritance resets it",
+     "pts": 3
+    },
+    {
+     "c": "Includes one estimated number",
+     "pts": 2
+    },
+    {
+     "c": "Suggests a specific step: find the cost basis, or set up a meeting with an estate attorney or CPA",
+     "pts": 3
+    }
+   ],
+   "model": "Thank you both, that means so much to me. Can we hold off on the transfer this weekend, though? I ran some numbers. If you put it in my name, I also take on the price you originally paid, so when I sell I'd owe tax on a gain of around $100,000, roughly $15,000 for federal. If you keep it, or sell a little each year while your income is low, that number gets a lot smaller. I'll come by Sunday night and we can look for the purchase records. Then I'll set up a time with an estate attorney so it's done the way you two want."
+  }
+ ],
+ "cards": [
+  {
+   "id": "c1",
+   "q": "You bought on January 20, 2026. What's the earliest day you can sell and have it count as long-term?",
+   "a": "January 21, 2027. You have to hold for more than one year, counting from the day after you bought."
+  },
+  {
+   "id": "c2",
+   "q": "You sell a fund at a loss and buy the same one in your Roth IRA 10 days later. What happens?",
+   "a": "It's a wash sale, and the loss is gone for good because it isn't added to your cost basis in the IRA."
+  },
+  {
+   "id": "c3",
+   "q": "How do gifts and inheritances differ on cost basis?",
+   "a": "A gift generally carries over the giver's cost basis. An inheritance takes the fair market value on the date of death."
+  },
+  {
+   "id": "c4",
+   "q": "What break does California give long-term capital gains?",
+   "a": "None. Capital gains go through the same brackets as wages."
+  }
+ ],
+ "mission": {
+  "do": "Open your investment account and turn on the tax lot view. Find one lot that's about to pass one year and one that's at a loss.",
+  "report": "What day does that lot become long-term? Is the losing lot worth selling, and are there any automatic purchases in the 30 days around it?"
+ },
+ "changelog": [
+  {
+   "v": 1,
+   "date": "2026-12-31",
+   "note": "First version."
+  },
+  {
+   "date": "2026-12-31",
+   "note": "Rewrote the opening."
+  },
+  {
+   "v": 3,
+   "date": "2026-12-31",
+   "note": "Made the terms consistent with the glossary."
+  },
+  {
+   "v": 4,
+   "date": "2026-12-31",
+   "note": "Named the net investment income tax threshold correctly: it is based on MAGI."
+  }
+ ]
+}

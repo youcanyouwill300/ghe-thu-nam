@@ -1,4 +1,6 @@
 // Tiện ích chung: DOM, ngày giờ, chữ.
+export const LANG = 'vi';   // bản dựng app/js-en đổi thành 'en' (scripts/dich-js.mjs)
+export const KHO = LANG === 'en' ? 'content-en/' : 'content/';
 export const web = () => !window.claude?.use;   // true = web riêng, ai mở cũng được; false = trang nằm trong claude.ai
 export const $ = (s, r = document) => r.querySelector(s);
 export const $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -12,13 +14,17 @@ export const dayDate = k => { const [y, m, d] = k.split('-').map(Number); return
 export const addDays = (k, n) => { const d = dayDate(k); d.setDate(d.getDate() + n); return dayKey(d); };
 export const daysBetween = (a, b) => Math.round((dayDate(b) - dayDate(a)) / 864e5);
 export const viDate = k => { const d = dayDate(k); return `${['Chủ nhật', 'Thứ hai', 'Thứ ba', 'Thứ tư', 'Thứ năm', 'Thứ sáu', 'Thứ bảy'][d.getDay()]}, ${d.getDate()}/${d.getMonth() + 1}`; };
+// ngày đứng giữa câu: tiếng Việt viết thường, tiếng Anh giữ chữ hoa
+export const giua = s => (LANG === 'en' ? s : s.toLowerCase());
+export const ngayGiua = k => giua(viDate(k));
 export const fmt = (n, digits = 0) => Number(n).toLocaleString('en-US', { maximumFractionDigits: digits, minimumFractionDigits: 0 });
 export const money = n => (n < 0 ? '−$' : '$') + fmt(Math.abs(n));
 export const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
 export const clamp = (n, a, b) => Math.min(b, Math.max(a, n));
 export const words = s => (s.trim().match(/\S+/g) || []).length;
 export const shuffle = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
-export const getJSON = async p => { const r = await fetch(p); if (!r.ok) throw new Error(`${p}: ${r.status}`); return r.json(); };
+// bản tiếng Anh chưa có tệp nào thì dùng tạm tệp tiếng Việt
+export const getJSON = async p => { let r = await fetch(p.replace(/^content\//, KHO)); if (!r.ok && LANG === 'en') r = await fetch(p); if (!r.ok) throw new Error(`${p}: ${r.status}`); return r.json(); };
 
 let toastTimer;
 export function toast(t) {

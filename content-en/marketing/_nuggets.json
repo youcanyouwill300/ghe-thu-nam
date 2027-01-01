@@ -1,0 +1,122 @@
+[
+ {
+  "id": "marketing-n01",
+  "title": "Negative keywords don't know plurals",
+  "body": "In Google Ads, blocking \"job\" doesn't block \"jobs.\" Google handles capitalization and misspellings for negative keywords, but it doesn't add synonyms or singular and plural forms.",
+  "use": "Try today: open your negative keyword list and add the missing forms for the 5 words that cost you the most.",
+  "source": {
+   "title": "Google Ads Help: About negative keywords",
+   "url": "https://support.google.com/google-ads/answer/2453972?hl=en"
+  }
+ },
+ {
+  "id": "marketing-n02",
+  "title": "A daily budget isn't a daily cap",
+  "body": "Meta can spend up to 75% over your daily budget on a day with more opportunities, then spend less on another day. Over a week, it won't go past 7 times the daily budget. One day of heavy spending isn't an error yet.",
+  "use": "Try today: replace the \"spent yesterday\" column in your report with \"7-day spend / 7-day budget.\"",
+  "source": {
+   "title": "Meta Business Help: Understand fluctuations in ad performance",
+   "url": "https://www.facebook.com/business/help/1364841787225722"
+  }
+ },
+ {
+  "id": "marketing-n03",
+  "title": "Two identical versions can still have a \"winner\"",
+  "body": "Evan Miller calculated that if you stop an A/B test the first time it looks \"significant,\" the false positive rate can reach 26.1% instead of 5% in a near-worst case. The discipline to pick your reading date in advance matters more than the tool you use.",
+  "use": "Try today: for a test that's running now, put the reading date on your calendar and don't open it before then.",
+  "source": {
+   "title": "Evan Miller: How Not To Run an A/B Test",
+   "url": "https://www.evanmiller.org/how-not-to-run-an-ab-test.html"
+  }
+ },
+ {
+  "id": "marketing-n04",
+  "title": "They turned off ads on their own name and lost almost nothing",
+  "body": "Large experiments at eBay found that ads on its brand keywords had no measurable short-term benefit. Everybody knows eBay's name, so a small business may be different. The lesson is the method: turn them off in one place and measure.",
+  "use": "Try today: check your account for the percentage of conversions that come from people who had already typed your business name.",
+  "source": {
+   "title": "Blake, Nosko & Tadelis (NBER w20171)",
+   "url": "https://www.nber.org/papers/w20171"
+  }
+ },
+ {
+  "id": "marketing-n05",
+  "title": "Big budgets, real experiments, and still hard to measure",
+  "body": "Lewis and Rao analyzed 25 large ad experiments with US retailers and brokerages. The median confidence interval on ROI was more than 100 percentage points wide. Anyone who reports ROI to two decimal places should get a few more questions.",
+  "use": "Try today: round every ROAS in your report to one decimal place and put the number of conversions next to it.",
+  "source": {
+   "title": "Lewis & Rao, Quarterly Journal of Economics 2015",
+   "url": "https://ideas.repec.org/a/oup/qjecon/v130y2015i4p1941-1973.html"
+  }
+ },
+ {
+  "id": "marketing-n06",
+  "title": "Quality Score isn't part of the auction",
+  "body": "Google says it plainly: Quality Score is a diagnostic tool, not an input in the ad auction, and it shouldn't be used as a goal. It tells you whether to look at the ad, the landing page, or the keyword.",
+  "use": "Try today: open the three components of the score for your most expensive keyword and fix the one marked \"Below average.\"",
+  "source": {
+   "title": "Google Ads Help: About Quality Score",
+   "url": "https://support.google.com/google-ads/answer/6167118?hl=en"
+  }
+ },
+ {
+  "id": "marketing-n07",
+  "title": "Vietnamese diacritics can triple the cost of a text",
+  "body": "An SMS normally holds 160 characters. One character outside the basic set, such as most Vietnamese diacritics or an emoji, switches the whole message to UCS-2, and it holds 70. A long message is cut into segments of 67 characters, each billed separately.",
+  "use": "Try today: if your business texts in Vietnamese, rewrite the automatic message to under 70 characters and keep the diacritics. If it texts in English, check it for emoji.",
+  "source": {
+   "title": "Twilio: SMS character limit",
+   "url": "https://www.twilio.com/docs/glossary/what-sms-character-limit"
+  }
+ },
+ {
+  "id": "marketing-n08",
+  "title": "One name added to an email subject line",
+  "body": "In a randomized experiment by Sahni, Wheeler, and Chintagunta, adding the recipient's name to the subject line raised the open rate from 9.05% to 10.80% and leads from 0.39% to 0.51%, and unsubscribes fell from 1.2% to 1.0%. The name says nothing about the product, but it seems to make people read more closely.",
+  "use": "Try today: check the name field in your email list. A wrong name is worse than no name.",
+  "source": {
+   "title": "Sahni, Wheeler & Chintagunta, Marketing Science 2018",
+   "url": "https://ideas.repec.org/a/inm/ormksc/v37y2018i2p236-258.html"
+  }
+ },
+ {
+  "id": "marketing-n09",
+  "title": "Taking a break from posting doesn't get your channel penalized",
+  "body": "YouTube looked at thousands of channels that had taken breaks and found no correlation between the length of the break and the change in views. Growth in views didn't correlate with the time between uploads either.",
+  "use": "Try today: change your plan from \"post three videos a week\" to \"one video good enough to send to a specific customer.\"",
+  "source": {
+   "title": "YouTube Help: Performance FAQ",
+   "url": "https://support.google.com/youtube/answer/141805?hl=en"
+  }
+ },
+ {
+  "id": "marketing-n10",
+  "title": "Meta defines ad fatigue in dollars",
+  "body": "When people have seen an ad too many times, Ads Manager may show \"Creative limited\" if the cost per result is higher than your past ads, and \"Creative fatigue\" when it's at least double. Meta also suggests letting the old ad keep running next to the new one instead of turning it off right away.",
+  "use": "Try today: check the Delivery column for ads that have been running for more than 30 days.",
+  "source": {
+   "title": "Meta Business Help: Creative fatigue",
+   "url": "https://www.facebook.com/business/help/1346816142327858"
+  }
+ },
+ {
+  "id": "marketing-n11",
+  "title": "The \"paid partnership\" label may not be enough",
+  "body": "The FTC says the responsibility for disclosing a paid relationship falls on the creator and the brand, not the platform. The disclosure has to be in the same language as the content, and many people won't see one at the end of a video.",
+  "use": "Try today: add a disclosure line to your creator brief. Say that it goes in the first 5 seconds and what language it's in.",
+  "source": {
+   "title": "FTC's Endorsement Guides: What People Are Asking",
+   "url": "https://www.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking"
+  }
+ },
+ {
+  "id": "marketing-n12",
+  "title": "An LTV:CAC of 3 isn't a law",
+  "body": "The 3:1 benchmark started as advice for SaaS companies. The forEntrepreneurs post that made it popular notes that the ratio is there to be used, not believed, and that decisions should come from the marginal number. For a young company, the payback period tells you more.",
+  "use": "Try today: work out the payback period, in months, for your newest group of customers.",
+  "source": {
+   "title": "forEntrepreneurs: LTV/CAC",
+   "url": "https://www.forentrepreneurs.com/ltv-cac/"
+  }
+ }
+]

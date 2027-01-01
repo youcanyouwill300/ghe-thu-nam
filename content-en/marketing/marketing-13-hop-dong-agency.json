@@ -1,0 +1,492 @@
+{
+ "id": "marketing-13-hop-dong-agency",
+ "subject": "marketing",
+ "order": 13,
+ "module": "Follow-up and operations",
+ "title": "Agency contracts: who really holds the keys",
+ "minutes": 16,
+ "version": 3,
+ "verified": "2026-12-31",
+ "added": "2026-12-31",
+ "expires": "2027-06-30",
+ "hook": "Say you're switching agencies. The contract clearly says the ad accounts are yours. The old agency is friendly about it and promises to transfer everything that day. Then they call back: it can't be transferred. They created the Meta account in their own portfolio, and Meta doesn't allow moving it to another business's portfolio. You have a signature, they have good intentions, and your three years of data are still sitting with them.",
+ "outcome": "Read an agency contract in 10 minutes, point to the clauses that would cost you your accounts, data, or creative, and ask for changes without hurting the relationship.",
+ "idea": [
+  "\"Yours\" means three different things. **Accounts** follow the platform's rules. **Data** follows where it's stored. **Creative** follows copyright law. One line saying \"Client owns everything\" doesn't settle all three by itself.",
+  "**Accounts: who created it matters more than who paid.** On Meta, create the account in your own business portfolio, then invite the agency in as a partner. Google is more forgiving: if the agency creates the account, their manager account automatically becomes the owner, but the client account keeps its data and can remove them, as long as someone on your side has admin access.",
+  "**Creative: paying for it doesn't mean you bought the copyright.** The agency isn't your employee, so the copyright usually stays with them until there's a written, signed assignment.",
+  "The trap is in the line that sounds the safest: **work made for hire**. For outsiders, it only works for nine types of work. Video may fit. Still images and ad copy usually don't. In California, the phrase can also turn the creator into the hiring party's employee under state law, which brings insurance and payroll taxes with it. What you usually need is a **copyright assignment** clause."
+ ],
+ "visual": {
+  "type": "compare",
+  "title": "Same agency, two setups",
+  "left": {
+   "head": "You find out at the breakup",
+   "items": [
+    "Meta account created in the agency's portfolio",
+    "Google Ads: nobody on your side has admin access",
+    "Creative: the contract is silent on copyright",
+    "Handover: \"will assist as needed\""
+   ]
+  },
+  "right": {
+   "head": "Settled the day you sign",
+   "items": [
+    "Meta account in your portfolio, agency as partner",
+    "Google Ads: two of your people are admins, agency links in",
+    "Creative: an assignment clause, signed",
+    "Handover: a number of days and a checklist"
+   ]
+  },
+  "note": "The right side costs nothing extra in ad spend. It's only cheap if you do it up front."
+ },
+ "example": {
+  "title": "Paid nearly $56,000, still didn't own it",
+  "body": [
+   "Director Larry Cohen hired a company called Effects Associates to shoot special effects footage for his horror film The Stuff. Neither side said anything about copyright. He didn't like the factory explosion shot, paid less than agreed, and used the footage in the film anyway. The company sued.",
+   "In 1990 the Ninth Circuit, the federal appeals court that covers California, ruled on two points. Cohen **could use** the footage in that film, because the company had made it at his request and handed it over. But the copyright **still belonged to the company**, which was free to sell or license the remaining rights to others.",
+   "Bring that over to advertising: if the contract is silent, you can probably keep running the ads you ordered, but it's hard to stop the agency from reselling them. What does a full transfer take? The court wrote: \"a one-line pro forma statement will do.\" One line, signed."
+  ]
+ },
+ "steps": [
+  "Open Meta Business Suite and go to Settings: is the ad account inside a portfolio in your business's name?",
+  "Open Google Ads: Admin, Access and security, Managers. Read the Owner column, then make sure at least two people on your side have admin access.",
+  "Look for four things in the contract: where accounts are created, who holds the copyright, whether the agency's freelancers have signed over their rights, and how many days the handover takes.",
+  "If one is missing, ask for it before you sign, while everyone's still happy. Have a lawyer read the copyright part.",
+  "Before you give notice: export reports, download the source files, and check the conversion tags. Tags shared from the agency's manager account stop recording clicks once you unlink."
+ ],
+ "twist": [
+  {
+   "when": "Your Meta account is already on the agency's side",
+   "do": "Don't wait for the breakup. Ask for partner access and export reports now, create a new account in your own portfolio, then move the budget over gradually. Meta has a way to export ads from one account and import them into another."
+  },
+  {
+   "when": "The agency says all its clients share one Google Ads account",
+   "do": "Show them Google's policy: each advertiser must have its own account. You aren't asking for an exception. You're asking them to follow the rules."
+  },
+  {
+   "when": "You hired a freelancer over text, with no contract",
+   "do": "Send one page: list the files, state that the copyright is assigned to you, have them sign it, and tie it to the final payment. This is easiest when they've just delivered and everyone's happy."
+  }
+ ],
+ "line": "Grabbing admin access and kicking the agency out while you still owe fees trades an account problem for a lawsuit. This lesson helps you know what to ask. It doesn't replace a lawyer: have one in your state read a real contract before you sign.",
+ "evidence": {
+  "strength": "strong",
+  "finding": "US copyright law requires a written document signed by the rights owner for a transfer to be valid, except for transfers by operation of law. For people who aren't employees, work made for hire applies only to nine types of work and needs a written agreement signed by the parties. Meta says an ad account created in one portfolio can't be moved to another business's portfolio. Google says a client account still owns its data and can remove a manager account that is its owner.",
+  "limits": "This isn't legal advice. The Stuff case was about film footage, not ads; applying it to ad creative is this lesson's own reasoning. For an existing Meta account that was added to a portfolio, a different Meta page only says it \"may\" not be transferable, so ask Meta support about your case. The California law is about creators who are commissioned; how far it reaches when the other party is an agency is a question for a lawyer. Platform policies change without notice.",
+  "sources": [
+   {
+    "title": "U.S. Copyright Office: Circular 30, Works Made for Hire",
+    "url": "https://www.copyright.gov/circs/circ30.pdf",
+    "year": 2024
+   },
+   {
+    "title": "17 U.S. Code § 204: copyright transfers must be in writing",
+    "url": "https://www.law.cornell.edu/uscode/text/17/204",
+    "year": 2026
+   },
+   {
+    "title": "Effects Associates v. Cohen, 908 F.2d 555 (9th Cir.), full text",
+    "url": "https://www.bitlaw.com/source/cases/copyright/effects_associates.html",
+    "year": 1990
+   },
+   {
+    "title": "Meta Business Help: Share access to legal entity (accounts can't change portfolios)",
+    "url": "https://www.facebook.com/business/help/323709732376703",
+    "year": 2026
+   },
+   {
+    "title": "Meta Business Help: Add an ad account to your business portfolio",
+    "url": "https://www.facebook.com/business/help/910137316041095",
+    "year": 2026
+   },
+   {
+    "title": "Meta Business Help: Give a partner access to business assets",
+    "url": "https://www.facebook.com/business/help/1717412048538897",
+    "year": 2026
+   },
+   {
+    "title": "Meta Business Help: Copy an ad from one account to another",
+    "url": "https://www.facebook.com/business/help/1419087678312537",
+    "year": 2026
+   },
+   {
+    "title": "Google Ads Help: About ownership of client accounts",
+    "url": "https://support.google.com/google-ads/answer/7456532?hl=en",
+    "year": 2026
+   },
+   {
+    "title": "Google Ads Help: About unlinking accounts from your manager account",
+    "url": "https://support.google.com/google-ads/answer/7458428?hl=en",
+    "year": 2026
+   },
+   {
+    "title": "Google: Third-party policy (one account per advertiser)",
+    "url": "https://support.google.com/adspolicy/answer/6086450?hl=en",
+    "year": 2026
+   },
+   {
+    "title": "California Labor Code § 3351.5",
+    "url": "https://california.public.law/codes/labor_code_section_3351.5",
+    "year": 2026
+   },
+   {
+    "title": "EDD: Statutory Employees, DE 231SE",
+    "url": "https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231se.pdf",
+    "year": 2017
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "id": "e1",
+   "type": "choice",
+   "title": "Your images show up at another office",
+   "hint": "Separate two questions: who may use them, and who may stop others from using them.",
+   "passage": "Your office paid an agency the full $3,000 to design 20 ad images. The contract lists the fee and the delivery date and says nothing about copyright. The agency's employees made the images. Six months later, you see three of them, with a different logo, in ads for another office in the same city.",
+   "q": "Which reading is closest to the law?",
+   "options": [
+    {
+     "t": "We paid in full, so the copyright is ours and we can make them take the images down",
+     "ok": false,
+     "why": "Payment doesn't transfer copyright. The law requires a document signed by the rights owner, and this contract has no such line."
+    },
+    {
+     "t": "The images were made to order, so they're a work made for hire that belongs to us",
+     "ok": false,
+     "why": "Ordering isn't enough. There has to be a document that calls it that, signed by the parties, and the work has to be one of the nine types. The very first piece is missing here."
+    },
+    {
+     "t": "The agency most likely still owns the copyright, and we have the right to use them",
+     "ok": true,
+     "why": "Same as The Stuff: ordering and receiving the work can create an implied license, but not an exclusive one. If you want exclusive rights, you need paper."
+    },
+    {
+     "t": "With nothing in writing, we have to stop running the whole set of images today too",
+     "ok": false,
+     "why": "That goes too far. The court recognized an implied license when the maker handed over the work for the buyer to use. The urgent job is getting it in writing, not turning off the ads."
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "type": "sort",
+   "title": "Moving day",
+   "hint": "Ask about each item: whose house is it in, and who has signed what about it?",
+   "q": "You're leaving your agency next month. Sort these seven items by what has to happen.",
+   "buckets": [
+    "Comes with you",
+    "Needs a signature",
+    "Has to be rebuilt"
+   ],
+   "items": [
+    {
+     "t": "Campaign history in your Google Ads account, currently linked to the agency's manager account",
+     "b": 0,
+     "why": "Google says an account unlinked from a manager account keeps its campaign history. You just need someone on your side with admin access to unlink it."
+    },
+    {
+     "t": "A Meta ad account the agency created in its own portfolio",
+     "b": 2,
+     "why": "Meta doesn't allow moving it to another business's portfolio. Ask for partner access so you can see the old numbers, and build a new account on your side."
+    },
+    {
+     "t": "A set of still images, paid for, with a contract that never mentions copyright",
+     "b": 1,
+     "why": "You may be allowed to use them, but you don't own them. Ask for a written assignment that lists each file."
+    },
+    {
+     "t": "A remarketing list shared from the agency's manager account",
+     "b": 2,
+     "why": "Once you unlink, you lose the shared list, and any ad group targeting it stops running. Build a list in your own account first."
+    },
+    {
+     "t": "A Facebook Page in your portfolio, with the agency in as a partner",
+     "b": 0,
+     "why": "You're the owner and they're the guest. Someone with full control of the portfolio removes the partner, and that's it."
+    },
+    {
+     "t": "A video shot by the agency's freelancer, with no paperwork between the two of them",
+     "b": 1,
+     "why": "The agency can't give you something it doesn't have. You need the signature of the person who shot it, whatever the agency promised."
+    },
+    {
+     "t": "Conversion tracking that runs on a shared tag from the agency's manager account",
+     "b": 2,
+     "why": "That tag stops recording clicks made after you unlink. Install your own account's tag and run both side by side before you leave."
+    }
+   ]
+  },
+  {
+   "id": "e3",
+   "type": "spot",
+   "title": "Four clauses in a one-page contract",
+   "hint": "For each clause, ask: if I left tomorrow, what would this leave in their hands?",
+   "q": "This is an excerpt from an agency contract (written for this lesson). Find 4 clauses to change before you sign.",
+   "parts": [
+    {
+     "t": "1. Services. Agency will plan, create and manage advertising for Client on Meta and Google. ",
+     "why": "The scope is clear and names the platforms."
+    },
+    {
+     "t": "2. Accounts. Agency will open the ad accounts in Agency's business portfolio and give Client reporting access. ",
+     "hit": true,
+     "why": "A Meta account created there can't be moved to your portfolio later, and \"reporting access\" only lets you look. Fix: open it in Client's portfolio, with Agency in as a partner."
+    },
+    {
+     "t": "3. Fees. Client pays ad spend directly to each platform, plus a monthly fee of $2,500. ",
+     "why": "Paying the platforms directly is a good sign: you see the real spend, separate from the service fee."
+    },
+    {
+     "t": "4. Creative. All images and ad copy are works made for hire owned by Client. ",
+     "hit": true,
+     "why": "It sounds solid, but still images and ad copy usually aren't among the nine types, and there's no backup assignment. In California it can also bring an employer's obligations with it. Ask to replace it with a copyright assignment clause, and check with a lawyer."
+    },
+    {
+     "t": "5. Subcontractors. Agency may hire freelance designers. Any rights they keep are between them and Client. ",
+     "hit": true,
+     "why": "The risk gets pushed onto you: a designer you've never met may still own the copyright. Fix: Agency must get a written assignment from its freelancers before delivery."
+    },
+    {
+     "t": "6. Reporting. Agency will send a written report every Monday. ",
+     "why": "It has a schedule and it's in writing. Fine."
+    },
+    {
+     "t": "7. Term. Either party may end this agreement with 30 days' written notice. ",
+     "why": "Both sides have the same right, and the notice period is reasonable. This isn't what locks you in."
+    },
+    {
+     "t": "8. Handover. After final payment, Agency will return data and access at its discretion.",
+     "hit": true,
+     "why": "\"At its discretion\" means it's up to them. Waiting for final payment is fair, but there has to be a number of days and a list: accounts, source files, reports, tracking tags."
+    }
+   ],
+   "why": "Clause 2 costs you the account, clauses 4 and 5 cost you the creative, and clause 8 costs you the data. Fees and term, where people bargain hardest, turn out to be fine."
+  },
+  {
+   "id": "e4",
+   "type": "calc",
+   "title": "$150 off a month, in exchange for what?",
+   "hint": "Leads per week is budget divided by CPL. Work it out twice, at the normal CPL and at the rebuild CPL, then take the difference.",
+   "q": "The agency will take $150 a month off its fee if the Meta account stays in its portfolio. If you switch agencies during the year, assume you'll have to rebuild the account and live with a higher CPL for 6 weeks. Is the discount worth it?",
+   "data": [
+    [
+     "Discount",
+     "$150 a month, 12 months"
+    ],
+    [
+     "Ad budget",
+     "$2,000 a week"
+    ],
+    [
+     "Normal CPL",
+     "$40"
+    ],
+    [
+     "CPL during the 6-week rebuild (assumed)",
+     "$50"
+    ],
+    [
+     "Expected contribution margin per lead",
+     "$45"
+    ],
+    [
+     "Labor to rebuild (assumed)",
+     "$1,800"
+    ]
+   ],
+   "fields": [
+    {
+     "label": "Leads lost over 6 weeks",
+     "unit": "leads",
+     "answer": 60,
+     "tol": 0.5
+    },
+    {
+     "label": "Total cost if you have to switch",
+     "unit": "$",
+     "answer": 4500,
+     "tol": 10
+    },
+    {
+     "label": "Chance of switching at which the discount just breaks even",
+     "unit": "%",
+     "answer": 40,
+     "tol": 0.5
+    }
+   ],
+   "solution": [
+    "Leads per week: 2,000 / 40 = 50. During the rebuild: 2,000 / 50 = 40. That's 10 fewer a week, or 60 leads over 6 weeks.",
+    "Cost: 60 × 45 = $2,700, plus $1,800 in rebuild labor, is $4,500.",
+    "Discount for the year: 150 × 12 = $1,800.",
+    "Break-even: 1,800 / 4,500 = 40%."
+   ],
+   "meaning": "If the chance you'll switch agencies this year is above 40%, the discount loses money. Below 40% it still may not pay: the math leaves out the most expensive part, which is that the agency knows you can't easily leave when it's time to renegotiate the fee. The decision: ask for a discount in exchange for something else, such as a 6-month commitment, and keep the account on your side."
+  },
+  {
+   "id": "e5",
+   "type": "dialogue",
+   "title": "Ask for changes and still be liked",
+   "hint": "Ask for one thing at a time, and say right away what the other side gets to keep.",
+   "scene": "You run marketing for an 8-person insurance office in San Jose with a budget of $8,000 a month. You like this agency and want to sign this week. Three things still aren't right: the account, the copyright, and the handover.",
+   "them": "Thao, agency director",
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": "We'll run everything in our own account. It's faster, and it's all set up already. You just read the report every Monday.",
+     "options": [
+      {
+       "t": "That's easier for me too, honestly. As long as I can see the full numbers every week, let's do it your way.",
+       "pts": 0,
+       "react": "Seeing the numbers isn't the same as keeping them. You just agreed to the hardest term in the contract to undo.",
+       "next": "n2b"
+      },
+      {
+       "t": "I want it fast too. I'll open an account on our side today and invite you in as a partner, so you can start building.",
+       "pts": 3,
+       "react": "You kept the thing she needs, which is speed, and only changed where the account lives. Nobody has to lose for you to win.",
+       "next": "n2a"
+      },
+      {
+       "t": "That's not going to work for us. The account has to be in our name. That's how any legitimate agency does it, so I'd expect the same here.",
+       "pts": 1,
+       "react": "Right goal, wrong tone. What she hears is \"you're not legitimate,\" and she starts getting defensive.",
+       "next": "n2b"
+      }
+     ]
+    },
+    "n2a": {
+     "say": "Fine. But how we build campaigns is our craft. I don't want the next agency walking in and copying all of it.",
+     "options": [
+      {
+       "t": "That's fair. Your internal process is yours. We keep the account, the data, and the creative we've paid for.",
+       "pts": 3,
+       "react": "You drew the line she needed: the craft stays with her, the assets stay with you.",
+       "next": "n3"
+      },
+      {
+       "t": "If we're paying for it, we should get to keep all of it, including how you do it. Otherwise, what exactly are we paying for?",
+       "pts": 1,
+       "react": "You're demanding something you don't need. An agency's general method is how it makes a living. They'll charge more for it or walk away.",
+       "next": "n3"
+      },
+      {
+       "t": "Then keep the setup private. I won't ask about it. All I need is customers calling us every week, and the rest is up to you.",
+       "pts": 0,
+       "react": "You just gave back what you'd won. Whoever takes over later will open the account and not understand any of it.",
+       "next": "n3"
+      }
+     ]
+    },
+    "n2b": {
+     "say": "We do it this way for every client. If you ever switch, I'll just transfer the account to you. It's no big deal.",
+     "options": [
+      {
+       "t": "That's good to hear. I'd rather work on trust anyway. If we ever get to that point, I'll just send you a text, okay?",
+       "pts": 0,
+       "react": "She may well mean it. The problem is that Meta won't let her keep that promise.",
+       "next": "n3"
+      },
+      {
+       "t": "Could you put 1 line in the contract for me, then? \"Agency will transfer the account at termination.\" I'd feel better with that signed.",
+       "pts": 1,
+       "react": "On paper beats not on paper. But a signature can't make a platform do something it doesn't support. This is exactly the scene that opened the lesson.",
+       "next": "n3"
+      },
+      {
+       "t": "I trust you. The catch is that Meta won't move it to another portfolio. Can we open it on our side from day one?",
+       "pts": 3,
+       "react": "You made it about Meta's rules, not about trust. She can say yes without losing face.",
+       "next": "n3"
+      }
+     ]
+    },
+    "n3": {
+     "say": "And don't worry about the images and copy. The contract says work made for hire, so it's all yours.",
+     "options": [
+      {
+       "t": "Great, that's what I was hoping to see. Could you also send the source files for each ad? I'll keep 2 folders, one for images and one for copy.",
+       "pts": 1,
+       "react": "Asking for source files is a good move. But holding the files isn't holding the copyright, and that clause is as weak as before.",
+       "next": "n4"
+      },
+      {
+       "t": "That clause may not cover still images. Could we use a copyright assignment instead, and have my lawyer check the wording?",
+       "pts": 3,
+       "react": "She loses nothing, because she meant to give you everything anyway. You only asked for the clause that actually does it, and left the wording to a lawyer.",
+       "next": "n4"
+      },
+      {
+       "t": "I've heard that's the strongest copyright language there is. Then we're ready to sign this week. Can you stop by on Friday?",
+       "pts": 0,
+       "react": "It's strong for the right type of work. For still images and copy, you may be signing a clause that does nothing.",
+       "next": "n4"
+      }
+     ]
+    },
+    "n4": {
+     "say": "You're thorough. All right, I'll change it. But let's deal with the breakup when we get there. This is a first date and you're asking for a prenup.",
+     "options": [
+      {
+       "t": "You're right, it does feel a little strange to bring that up now. If something ever goes wrong, we'll sit down together and work it out then.",
+       "pts": 0,
+       "react": "When something goes wrong, nobody wants to sit down anymore. Exit terms are only easy to write while you still like each other.",
+       "next": "end"
+      },
+      {
+       "t": "Then how about a penalty for each day the handover runs late? That way neither of us ever has to argue about it later on.",
+       "pts": 1,
+       "react": "Right topic, but you opened with a punishment. She'll call her lawyer, and you won't be signing this week.",
+       "next": "end"
+      },
+      {
+       "t": "Now's when it's easy to write. Ten business days, with a checklist. In return, we pay your fee in full through the last day.",
+       "pts": 3,
+       "react": "A number of days, a checklist, and something for her. Agencies worry about clients leaving without paying, and you just took that worry away.",
+       "next": "end"
+      }
+     ]
+    }
+   },
+   "debrief": "You asked for three things, and each time you let Thao keep one: her speed, her methods, her fee. Good agencies usually don't mind you owning your own assets. What they mind is feeling accused."
+  }
+ ],
+ "cards": [
+  {
+   "id": "c1",
+   "q": "The agency promises, \"If you leave, I'll transfer the Meta account to you.\" What's the catch?",
+   "a": "Meta says an account created in one portfolio can't be moved to another business's portfolio. Open it in your own from the start and invite the agency in as a partner."
+  },
+  {
+   "id": "c2",
+   "q": "The contract calls your ad images \"work made for hire.\" Why isn't that enough?",
+   "a": "For outsiders, that phrase only works for nine types of work, and still images usually aren't one. You need a signed copyright assignment."
+  },
+  {
+   "id": "c3",
+   "q": "What three things do you check before unlinking the agency's manager account from Google Ads?",
+   "a": "Someone on your side has admin access, the conversion tag belongs to your own account, and your remarketing lists aren't borrowed from the agency."
+  }
+ ],
+ "mission": {
+  "do": "Open Google Ads or Meta Business Suite for your business, or for someone you know who uses an agency. Write down who the owner is and how many people on your side have the highest level of access.",
+  "report": "If the agency disappeared tomorrow morning, what could you still get into? What do you need to ask for this week?"
+ },
+ "changelog": [
+  {
+   "v": 1,
+   "date": "2026-12-31",
+   "note": "First version."
+  },
+  {
+   "v": 2,
+   "date": "2026-12-31",
+   "note": "Added weak questions as wrong choices, so a question mark doesn't give the answer away."
+  },
+  {
+   "v": 3,
+   "date": "2026-12-31",
+   "note": "Weak choices now sound like someone who knows the job, so their form doesn't give the answer away."
+  }
+ ]
+}

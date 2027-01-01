@@ -5,7 +5,7 @@
   "module": "Nói chuyện với IRS và FTB",
   "title": "Trả lời CP2000 và xin bỏ phạt",
   "minutes": 22,
-  "version": 4,
+  "version": 5,
   "verified": "2026-12-31",
   "expires": "2027-12-31",
   "hook": "Một tờ giấy mua cổ phiếu nằm quên trong email cũ đáng giá bao nhiêu? Trong hồ sơ minh hoạ của anh Khôi, IRS đề nghị đóng thêm $6,820, kèm $1,364 tiền phạt. Gửi tờ giấy đó trước hạn, con số thành $330, và khoản phạt tự mất căn cứ. Gửi trễ, cùng tờ giấy ấy phải đi đường dài hơn nhiều.",
@@ -51,7 +51,7 @@
   "example": {
     "title": "Thư của anh Khôi",
     "body": [
-      "Giả sử 1099-B của anh Khôi ghi bán $31,000, không có giá vốn. IRS tính thuế 22% trên cả $31,000: $6,820. Vì vượt $5,000, họ đề nghị thêm phạt 20%: $1,364.",
+      "Giả sử 1099-B của anh Khôi ghi bán $31,000, không có giá gốc. IRS tính thuế 22% trên cả $31,000: $6,820. Vì vượt $5,000, họ đề nghị thêm phạt 20%: $1,364.",
       "Anh mua số cổ phiếu đó $29,500. Lãi thật $1,500, thuế $330. Phần thuế thiếu tụt xuống dưới $5,000, nên căn cứ 'substantial understatement' không còn.",
       "Anh đánh dấu **không đồng ý một phần**, gửi bảng ba cột, giấy mua, Form 8949 đã điền, và tải tất cả lên cổng upload của IRS trong ngày thứ 12."
     ],
@@ -169,14 +169,14 @@
       "type": "calc",
       "title": "Tính lại lá thư của anh Khôi",
       "hint": "Phạt 20% chỉ áp cho thiếu nhiều: hơn $5,000 hoặc 10% số thuế đúng, lấy số lớn hơn.",
-      "q": "IRS đề xuất dựa trên tiền bán $31,000. Giá vốn thật $29,500. Tất cả ở bậc 22%. Giả sử 10% thuế đúng của anh nhỏ hơn $5,000.",
+      "q": "IRS đề xuất dựa trên tiền bán $31,000. Giá gốc thật $29,500. Tất cả ở bậc 22%. Giả sử 10% thuế đúng của anh nhỏ hơn $5,000.",
       "data": [
         [
           "Tiền bán trên 1099-B",
           "$31,000"
         ],
         [
-          "Giá vốn có giấy",
+          "Giá gốc có giấy",
           "$29,500"
         ],
         [
@@ -249,7 +249,7 @@
       "type": "write",
       "title": "Viết thư phản hồi CP2000",
       "hint": "Câu đầu nói ngay: đồng ý gì, không đồng ý gì.",
-      "q": "Viết thư tiếng Anh dưới một trang cho anh Khôi: năm thuế 2025, đồng ý có bán cổ phiếu mà quên khai, không đồng ý số tiền vì giá vốn $29,500, xin tính lại thuế và bỏ phạt, liệt kê giấy đính kèm. Để trống số nhận dạng.",
+      "q": "Viết thư tiếng Anh dưới một trang cho anh Khôi: năm thuế 2025, đồng ý có bán cổ phiếu mà quên khai, không đồng ý số tiền vì giá gốc $29,500, xin tính lại thuế và bỏ phạt, liệt kê giấy đính kèm. Để trống số nhận dạng.",
       "minWords": 70,
       "rubric": [
         {
@@ -257,7 +257,7 @@
           "pts": 2
         },
         {
-          "c": "Có phép tính từ tiền bán, giá vốn tới lãi thật $1,500",
+          "c": "Có phép tính từ tiền bán, giá gốc tới lãi thật $1,500",
           "pts": 3
         },
         {
@@ -466,6 +466,11 @@
       "v": 4,
       "date": "2026-12-31",
       "note": "Câu dở viết như lời người khá rành, để không đoán được theo hình thức."
+    },
+    {
+      "v": 5,
+      "date": "2026-12-31",
+      "note": "Thống nhất tên gọi theo bảng thuật ngữ."
     }
   ]
 }

@@ -1,0 +1,405 @@
+{
+ "id": "social-07-noi-ket-yeu",
+ "subject": "social",
+ "order": 7,
+ "module": "Network and standing",
+ "title": "Your network: the power of people you sort of know",
+ "minutes": 14,
+ "version": 7,
+ "verified": "2026-12-31",
+ "hook": "For five years, LinkedIn randomly varied the connection suggestions it showed more than 20 million people, enough to see who leads whom to a new job. The closest ties helped least. People you sort of know, with around ten mutual connections, helped far more.",
+ "outcome": "Keep a three-tier list, stay in touch in about 40 minutes a week, and send the kind of message people are glad to get.",
+ "idea": [
+  "Your close friends know what you already know. People you sort of know live in a different circle, hear different news, know different people. Those are your **weak ties**. But a tie can be too weak: the experiments show an upside-down U, with the peak at around ten mutual connections.",
+  "Close ties are expensive. One study estimated about 50 hours to go from acquaintance to casual friend, and more than 200 to become close friends. With a job and a family, nobody has 200 hours for 60 people. So don't treat everyone the same: **sort them into tiers**.",
+  "What kills a network is going quiet, then writing only when you need something. The cure is **a no-ask check-in**: a short note about **them** that needs no reply. An article on the exact thing they worry about, word that their advice worked, an introduction between two people who should meet.",
+  "With an old friend, what stops you is the feeling that they've become a stranger. In one study, people wanted to reach out, had the contact info and were given time to write the message, and fewer than a third hit send. Send it, and you've done more than most."
+ ],
+ "visual": {
+  "type": "table",
+  "title": "Three tiers, three rhythms (sample numbers, adjust to your energy)",
+  "head": [
+   "Tier",
+   "People",
+   "How often",
+   "What it looks like"
+  ],
+  "rows": [
+   [
+    "Close",
+    "5",
+    "Every 2 weeks",
+    "A call, a meal, no reason needed"
+   ],
+   [
+    "Warm",
+    "15",
+    "Every month",
+    "A voice message, picking up where you left off"
+   ],
+   [
+    "Casual",
+    "40",
+    "Every quarter",
+    "The right article, a specific congrats, an intro"
+   ]
+  ],
+  "note": "Add it up: 5 × 26 + 15 × 12 + 40 × 4 = 470 check-ins a year, about 9 a week. At 4 minutes each, that's about 36 minutes. Tier three is where opportunities tend to pass through. Tier one is where you live. Don't take tier one's hours to feed tier three."
+ },
+ "example": {
+  "title": "One message a quarter, 40 seconds",
+  "body": [
+   "Say you worked on a project with Rachel two years ago, and she now runs billing for a hospital in Long Beach. You don't need anything. You just read an article about the exact kind of billing-code error she used to complain about.",
+   "You add \"No need to reply.\" Three months later, when you really do have a question, it won't be coming from a stranger."
+  ],
+  "script": [
+   {
+    "who": "You",
+    "say": "Rachel, this made me think of your war with billing codes. Page 3 is basically you. No need to reply. Hope the new place is treating you well."
+   },
+   {
+    "who": "Rachel",
+    "say": "Page 3 IS me. I'm forwarding this to my whole team. How are you?"
+   },
+   {
+    "who": "You",
+    "say": "Good. Still arguing with spreadsheets. What's the best thing about the new team?"
+   }
+  ]
+ },
+ "steps": [
+  "Open your contacts and write down 60 names. Don't ask \"who's useful?\" Ask \"who do I still want to know five years from now?\"",
+  "Sort them into three tiers. Close holds 5 people at most, including family you don't live with.",
+  "One line per name: what was left unfinished last time, and one thing they care about right now.",
+  "Block 40 minutes a week, same time. Go down the list and reach out to about nine people.",
+  "Before you ask for something, look at what it costs them. A question about their work: ask right away, even after a long silence. An introduction, or anything that spends their reputation: wait until you've reported back with a result at least once."
+ ],
+ "twist": [
+  {
+   "when": "An old friend you lost touch with years ago",
+   "do": "Don't explain five years of silence. One shared memory plus one small question: \"I just drove by our late-night taco place. It's a dentist's office now. Are you still in San Jose?\""
+  },
+  {
+   "when": "You need a job or clients right now",
+   "do": "Say so, and skip the fake catching up: \"I know it's been forever, and I'm writing because I need a favor. Totally fine to say no.\" Honesty is less embarrassing than a warm-up act."
+  },
+  {
+   "when": "School parents, neighbors",
+   "do": "These are weak ties you see every week, and few people count them as a network. Each time, follow up on one thing from last time: \"Did you ever get that roof fixed?\" The rhythm is already there. All you have to do is remember."
+  },
+  {
+   "when": "Your field doesn't run on tech",
+   "do": "The LinkedIn study found that in less digital industries, strong ties helped more. Construction, restaurants, local services: put more of your hours into the Warm tier."
+  }
+ ],
+ "line": "Having a system doesn't make you fake. It turns fake when you write people down to use them, not to remember them. The test: if this list leaked, would the people on it feel valued or priced?",
+ "evidence": {
+  "strength": "strong",
+  "finding": "Rajkumar and colleagues (Science, 2022) analyzed randomized experiments on more than 20 million LinkedIn users: moderately weak ties (measured by mutual connections) helped people change jobs the most, and the strongest ties helped the least. Aknin and Sandstrom (2024) found that fewer than a third of participants sent a message to an old friend, even though they wanted to and were given time to do it.",
+  "limits": "The LinkedIn result is about changing jobs, not about happiness or kindness, and it reverses in less digital industries. The friendship hours are estimates from what recent movers and first-year college students reported about themselves. The three tiers, the 5/15/40 split and the rhythm are my own working numbers.",
+  "sources": [
+   {
+    "title": "Rajkumar et al.: A causal test of the strength of weak ties",
+    "url": "https://europepmc.org/article/MED/36107999",
+    "year": 2022
+   },
+   {
+    "title": "MIT News: ten mutual connections as the inflection point",
+    "url": "https://news.mit.edu/2022/weak-ties-linkedin-employment-0915",
+    "year": 2022
+   },
+   {
+    "title": "Aknin & Sandstrom: People are surprisingly hesitant to reach out to old friends",
+    "url": "https://europepmc.org/article/MED/39242759",
+    "year": 2024
+   },
+   {
+    "title": "University of Kansas: How many hours to make a friend (Hall)",
+    "url": "https://news.ku.edu/news/article/2018/03/06/study-reveals-number-hours-it-takes-make-friend",
+    "year": 2018
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "id": "e3",
+   "type": "choice",
+   "title": "Who do you message first?",
+   "hint": "Ask: who hears things you've never heard?",
+   "passage": "You want to move from lending to a fintech company in San Diego. Tonight you only have time for one careful message.",
+   "q": "Who is most likely to open a door?",
+   "options": [
+    {
+     "t": "Quan, your best friend of ten years, also in lending, who promised to keep an eye out.",
+     "ok": false,
+     "why": "He cares about you the most, but he hears the same news you do. Text Quan for moral support."
+    },
+    {
+     "t": "A well-known fintech director you've never met, with no mutual connections.",
+     "ok": false,
+     "why": "Too weak. The curve drops at this end: nobody to vouch for you, nothing to remember you by."
+    },
+    {
+     "t": "Your cousin, who knows everyone in the restaurant business in Garden Grove.",
+     "ok": false,
+     "why": "A strong tie with a wide circle, but not the circle you need. Worth a \"do you know anyone who...\" in the next round."
+    },
+    {
+     "t": "Mei, from a class you took, now a fintech product manager, eight mutual connections.",
+     "ok": true,
+     "why": "You sort of know each other, she lives in the right other circle, and there are enough mutual connections for her to trust you. This is the top of the curve."
+    }
+   ]
+  },
+  {
+   "id": "e4",
+   "type": "dialogue",
+   "title": "Messaging Dana again on LinkedIn",
+   "hint": "If you have an ask, say you have an ask. Then give her a way out.",
+   "scene": "LinkedIn messages. Dana is a former coworker you haven't talked to in two years. You want to ask her about moving into health care software.",
+   "them": "Dana, former coworker",
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": "(an empty chat; the last message is \"Good luck at the new job!\" from two years ago)",
+     "options": [
+      {
+       "t": "Hi Dana, long time no talk. It's been 2 years already. How have you been, and how's the family?",
+       "pts": 1,
+       "react": "Friendly, and she can feel right away that something is coming. She'll write \"Good! You?\" and wait.",
+       "next": "n2b"
+      },
+      {
+       "t": "Dana, two years of silence and I'm back with a question, so feel free to ignore me. You moved into health software, and I'm thinking about it.",
+       "pts": 3,
+       "react": "A light joke about the silence, the truth that you have a question, and a way out. She knows exactly what she's reading.",
+       "next": "n2a"
+      },
+      {
+       "t": "Hi Dana, hope you're well. My resume is attached. Could you refer me for a role at your company?",
+       "pts": 0,
+       "react": "You asked for the most expensive thing in the first line. A referral puts her reputation on the table for someone she hasn't seen in two years.",
+       "next": "n2b"
+      }
+     ]
+    },
+    "n2a": {
+     "say": "Ha, no ignoring! It was a big jump. What do you want to know?",
+     "options": [
+      {
+       "t": "Everything, honestly. I have a list of 20 questions. Could we do an hour on Zoom this week?",
+       "pts": 1,
+       "react": "Eager, but \"everything\" is an essay and an hour is a meeting. Ask something she can answer on her phone right now.",
+       "next": "n3"
+      },
+      {
+       "t": "Honestly, anything helps. I don't want to take your time. Only if it's not too much trouble, and no rush at all, OK?",
+       "pts": 1,
+       "react": "So much padding that she can't tell what question to answer.",
+       "next": "n3"
+      },
+      {
+       "t": "I'd love to know what you believed about the industry that turned out wrong in your first three months.",
+       "pts": 3,
+       "react": "One question, only an insider can answer it, and it's kind of fun to answer. She'll type more than you expect.",
+       "next": "n3"
+      }
+     ]
+    },
+    "n2b": {
+     "say": "Hey! All good here, busy. What's up?",
+     "options": [
+      {
+       "t": "I should have led with this. I have a career question, and you made the jump I'm thinking about. One quick question, if that's OK.",
+       "pts": 3,
+       "react": "You fixed the warm-up act with honesty. A clean restart.",
+       "next": "n3"
+      },
+      {
+       "t": "Nothing much. Just wanted to say hi. It's been 2 years, how are you doing?",
+       "pts": 0,
+       "react": "You were afraid of bothering her, so you lied. When you come back next week with a favor, this message is the evidence.",
+       "next": "n3"
+      },
+      {
+       "t": "So I'm thinking of switching industries, and I've been here 4 years, and lately the market has been strange, so I keep going back and forth...",
+       "pts": 1,
+       "react": "Right topic, no question yet. A busy person reads as far as the second comma.",
+       "next": "n3"
+      }
+     ]
+    },
+    "n3": {
+     "say": "I thought it'd be all tech people. It's mostly nurses who learned software. Happy to talk more sometime.",
+     "options": [
+      {
+       "t": "That's great, thank you. This was super helpful. I really appreciate it, have a great week.",
+       "pts": 1,
+       "react": "Polite, and a dead end. She just opened a door with \"talk more,\" and you thanked her and stayed outside.",
+       "next": "end"
+      },
+      {
+       "t": "Nurses who learned software, that changes my whole plan. I'll talk to two of them and tell you what I find. 15 minutes after that?",
+       "pts": 3,
+       "react": "You repeat her exact point, promise to do your part, then ask for 15 minutes once you have something to tell her.",
+       "next": "end"
+      },
+      {
+       "t": "That's good to know. I'm ready to move now. Do you know 2 or 3 hiring managers you could intro me to?",
+       "pts": 1,
+       "react": "Not wrong, just two messages too early. Report back with a result first, and next time she may well offer on her own.",
+       "next": "end"
+      }
+     ]
+    }
+   },
+   "debrief": "A weak tie doesn't owe you anything yet, so ask for something cheap that only they have: their point of view. Then come back with the result. That report back is what turns someone you sort of know into someone warm."
+  },
+  {
+   "id": "e2",
+   "type": "sort",
+   "title": "Three kinds of messages",
+   "hint": "After reading it, does the other person have one more thing, or one more chore?",
+   "q": "You're messaging six people you haven't talked to in three months. Sort each message.",
+   "buckets": [
+    "No-ask check-in",
+    "Empty check-in",
+    "An ask dressed up as hello"
+   ],
+   "items": [
+    {
+     "t": "Hey! Long time. How's everything?",
+     "b": 1,
+     "why": "No harm meant, but it hands them the job of summing up three months. Most people save it for later and forget."
+    },
+    {
+     "t": "Tam, I used your trick for asking about price and got $400 off. Thank you.",
+     "b": 0,
+     "why": "Reporting back is a gift few people send. It makes Tam's afternoon, and he doesn't have to do a thing."
+    },
+    {
+     "t": "Hey, how have you been? Oh, by the way, are you still at that bank?",
+     "b": 2,
+     "why": "\"Oh, by the way\" gives the whole thing away. If you need a favor, just ask. It's easier on the other person too."
+    },
+    {
+     "t": "Linh, a friend of mine is looking for an art teacher for her kid. OK if I give her your name?",
+     "b": 0,
+     "why": "An introduction, with permission asked first. Linh gets the opportunity and the right to say no."
+    },
+    {
+     "t": "Happy holidays to you and your family!",
+     "b": 1,
+     "why": "Anyone could send this to anyone. Add one detail that's only about them and it moves to the first bucket."
+    },
+    {
+     "t": "Saw your post, so inspiring! We should catch up, I have an exciting opportunity to share.",
+     "b": 2,
+     "why": "\"Exciting opportunity\" is the phrase that makes people lock their phone. The compliment in front of it turns into gift wrap."
+    }
+   ]
+  },
+  {
+   "id": "e5",
+   "type": "write",
+   "title": "This week's nine names",
+   "hint": "Start with the three people who came to mind on their own while you were reading.",
+   "q": "Write down two Close names, three Warm names and four Casual names, each with one unfinished thread (initials are fine). Then write one complete no-ask check-in to someone in the Casual tier, asking for nothing at all.",
+   "voice": false,
+   "minWords": 60,
+   "rubric": [
+    {
+     "c": "All nine people across three tiers, each with a specific unfinished thread",
+     "pts": 3
+    },
+    {
+     "c": "The message is about them, not about you",
+     "pts": 3
+    },
+    {
+     "c": "No ask anywhere, including one hiding behind \"by the way\"",
+     "pts": 2
+    },
+    {
+     "c": "Takes 10 seconds to read, no reply required",
+     "pts": 2
+    }
+   ],
+   "model": "Close: Mom (waiting on blood test results), T. (changing jobs). Warm: K. (new baby), H. (citizenship test in January), N. (just opened a clinic). Casual: Mei (product launch), P. (marathon), L. (selling her house), Greg (the Phoenix thing). Message to P.: \"Hey P., Long Beach just posted the new marathon course, and it looks like they cut the hill you hate. Thought of you right away. Have a great run, no need to reply.\""
+  },
+  {
+   "id": "e6",
+   "type": "order",
+   "title": "From one message to a big ask",
+   "hint": "Price each step for Mei: a few minutes, or her reputation? And what does she need to see before you ask for more?",
+   "q": "Build a plan with Mei, the classmate who's now a fintech product manager. You want into that industry, and you can do the first step tonight. Put the six steps in order.",
+   "items": [
+    "Message Mei, say up front that you have an ask, and include exactly one question about the work.",
+    "Try what Mei suggests: read job postings from three companies and mark the words that keep coming up.",
+    "Tell Mei which words those three postings share. Say thanks, ask for nothing more yet.",
+    "Ask for a 15-minute call about the exact spot where you think your resume is weak.",
+    "Ask Mei if she'd be comfortable introducing you to the hiring manager, and tell her no is fine.",
+    "Send three lines about yourself that Mei can simply forward to the hiring manager."
+   ],
+   "why": "The price climbs: two minutes of Mei's time, then fifteen, then her reputation. The report back comes before the second ask, so Mei sees that her help did some good. The three lines come after she says yes, because sending them first assumes she already has. Whether you get the job or not, tell Mei. This order comes from experience on the job; no experiment has tested the whole sequence. Now swap Mei for one of the nine names you just wrote: you can send the first step tonight."
+  }
+ ],
+ "cards": [
+  {
+   "id": "c1",
+   "q": "Job hunting in a new industry: ask your best friend, or someone from a class who shares a few mutual connections?",
+   "a": "The classmate. Moderately weak ties, around ten mutual connections, help most with changing jobs. Your best friend hears the same news you do."
+  },
+  {
+   "id": "c2",
+   "q": "You haven't written in ages, and now you need a favor. How do you open without cringing?",
+   "a": "Say up front that you have a favor to ask, and give them a way to say no. Don't fake a catch-up and slide into \"oh, by the way.\""
+  },
+  {
+   "id": "c3",
+   "q": "Three kinds of no-ask check-in that cost no money?",
+   "a": "Report back on their advice, send something on the exact thing they worry about, introduce two people who should meet (ask permission first)."
+  }
+ ],
+ "mission": {
+  "do": "Today, message someone you sort of know and haven't talked to in more than three months: one thing about them, plus \"no need to reply.\"",
+  "report": "Who did you pick, what did you write, and did they reply even though you said they didn't have to?"
+ },
+ "changelog": [
+  {
+   "v": 1,
+   "date": "2026-12-31",
+   "note": "First version"
+  },
+  {
+   "v": 2,
+   "date": "2026-12-31",
+   "note": "Changed the practice order: start by choosing a person, then try the message, and end with a plan from first message to big ask. Dropped the time-math exercise because the reading already gave the answer; the math now sits under the three-tier table."
+  },
+  {
+   "v": 3,
+   "date": "2026-12-31",
+   "note": "Spelled out when you can ask right away and when to wait. The old version told you to ask directly and also to log three check-ins first."
+  },
+  {
+   "v": 4,
+   "date": "2026-12-31",
+   "note": "Rewrote the weaker options to be as long and as reasonable as the best one, so length doesn't give it away."
+  },
+  {
+   "v": 5,
+   "date": "2026-12-31",
+   "note": "Added weak questions as options, so a question mark doesn't give the answer away."
+  },
+  {
+   "v": 6,
+   "date": "2026-12-31",
+   "note": "Weaker options now sound like a skilled speaker, so form doesn't give the answer away."
+  },
+  {
+   "v": 7,
+   "date": "2026-12-31",
+   "note": "Made terms consistent with the glossary."
+  }
+ ]
+}

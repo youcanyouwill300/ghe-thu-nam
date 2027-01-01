@@ -5,7 +5,7 @@
   "module": "Thế trận nâng cao",
   "title": "Bán chính mình: ấm trước, giỏi sau",
   "minutes": 15,
-  "version": 5,
+  "version": 6,
   "verified": "2026-12-31",
   "hook": "\"Tell me about yourself.\" Bạn đọc lại tờ résumé bằng miệng. Người nghe gật, ghi chữ \"OK\", và quên bạn trước giờ ăn trưa. Họ không hỏi bạn đã làm những gì. Họ đang hỏi hai câu khác mà không ai nói ra.",
   "outcome": "Sau bài này bạn làm được: giới thiệu mình trong 45 giây bằng một câu chuyện có người thật, việc thật, kết quả kiểm được, và đổi câu mở theo người nghe.",
@@ -90,8 +90,8 @@
   "line": "Chọn chuyện đẹp nhất để kể là bán hàng. Thêm con số không có, hoặc kể công của đồng đội thành của mình là nói dối, và một cú gọi tham chiếu là đủ lộ. Đừng nêu tên hay chi tiết riêng tư của khách.",
   "evidence": {
     "strength": "moderate",
-    "finding": "Fiske, Cuddy và Glick (2007): người ta phán nhau trên hai trục ấm và giỏi, và phải xác định ý tốt hay xấu trước rồi mới tới năng lực. Barrick và cộng sự (2009), tổng hợp: phỏng vấn không có cấu trúc chịu ảnh hưởng nhiều nhất của cách tự trình bày, và điều thấy ở phỏng vấn có thể không phải điều nhận được khi đi làm. Tormala (2012): tiềm năng có thể được ưa hơn thành tích.",
-    "limits": "Fiske là bài tổng quan. Tormala là của một nhóm, tôi chưa tìm thấy tổng hợp độc lập xác nhận. Khung 45 giây là thông lệ nghề. Đừng kỳ vọng phép màu từ kể chuyện: một tổng hợp về truyền thông sức khoẻ thấy ngôi thứ nhất chỉ nhỉnh hơn ngôi thứ ba khoảng d = 0.10.",
+    "finding": "Fiske, Cuddy và Glick (2007): người ta phán nhau trên hai trục ấm và giỏi, và phải xác định ý tốt hay xấu trước rồi mới tới năng lực. Barrick và cộng sự (2009), phân tích gộp: phỏng vấn không có cấu trúc chịu ảnh hưởng nhiều nhất của cách tự trình bày, và điều thấy ở phỏng vấn có thể không phải điều nhận được khi đi làm. Tormala (2012): tiềm năng có thể được ưa hơn thành tích.",
+    "limits": "Fiske là bài tổng quan. Tormala là của một nhóm, tôi chưa tìm thấy phân tích gộp độc lập xác nhận. Khung 45 giây là thông lệ nghề. Đừng kỳ vọng phép màu từ kể chuyện: một phân tích gộp về truyền thông sức khoẻ thấy ngôi thứ nhất chỉ nhỉnh hơn ngôi thứ ba khoảng d = 0.10.",
     "sources": [
       {
         "title": "Fiske, Cuddy & Glick: Universal dimensions of social cognition",
@@ -109,7 +109,7 @@
         "year": 2012
       },
       {
-        "title": "Tổng hợp về ngôi kể trong truyền thông sức khoẻ",
+        "title": "Phân tích gộp về ngôi kể trong truyền thông sức khoẻ",
         "url": "https://europepmc.org/article/MED/33678078",
         "year": 2022
       }
@@ -382,6 +382,11 @@
       "v": 5,
       "date": "2026-12-31",
       "note": "Câu dở viết như lời người khá nghề, để không đoán được theo hình thức."
+    },
+    {
+      "v": 6,
+      "date": "2026-12-31",
+      "note": "Thống nhất tên gọi theo bảng thuật ngữ."
     }
   ]
 }

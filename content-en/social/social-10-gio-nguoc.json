@@ -1,0 +1,380 @@
+{
+ "id": "social-10-gio-nguoc",
+ "subject": "social",
+ "order": 10,
+ "module": "Armor and voice",
+ "title": "Headwinds: silence, envy, being left out",
+ "minutes": 15,
+ "version": 5,
+ "verified": "2026-12-31",
+ "hook": "You tell everyone you just got promoted. The dinner table goes quiet for two seconds. Then someone says, \"Huh. Must be easy to move up over there these days.\" Everyone looks down at their plate. Your next ten words will decide this dinner, and maybe the next few holidays too.",
+ "outcome": "Name three kinds of headwind and answer each one with a single line, without swallowing your anger or breaking the relationship.",
+ "idea": [
+  "**Silence.** Between strangers, a gap of more than two seconds feels awkward. Between friends, it often comes with real laughter and moments of feeling closer. Same three seconds, different person across the table. Don't rush to fill it. Look at who you're sitting with.",
+  "**Envy** comes in two kinds: wanting to **level up** to where you are, and wanting to **pull you down**. The second kind eases when people also see the times you failed. Showing only the trophies pours fuel on it.",
+  "**Being left out** hurts faster than you can think. Across 120 studies using a computer ball-tossing game, simply not getting the ball was enough to make people feel clearly worse. So **the pain isn't proof**. It arrives before you know whether it was on purpose or an oversight.",
+  "All three call for the same reflex: slow down one beat, say what you **see**, then ask a question or make a request. For something heavy, switch from text to voice: when people disagree, hearing someone explain makes them seem more thoughtful than reading the same words. As for those ten words at the dinner table, you'll pick them yourself in the first exercise."
+ ],
+ "visual": {
+  "type": "table",
+  "title": "Three headwinds, three lines you can use",
+  "head": [
+   "Headwind",
+   "The reflex that hurts us",
+   "A line that works"
+  ],
+  "rows": [
+   [
+    "Silence",
+    "Say anything to fill it",
+    "\"I'm thinking about what you just said.\""
+   ],
+   [
+    "A dig",
+    "Laugh it off, or dig back",
+    "\"Huh, how do you mean?\""
+   ],
+   [
+    "Left out",
+    "Go quiet, then drift away",
+    "\"I saw the photo and was a little bummed. Count me in next time.\""
+   ]
+  ],
+  "note": "The middle line only works in a tone of real curiosity. Say it coldly and it becomes a second dig."
+ },
+ "example": {
+  "title": "The group photo without you in it",
+  "body": [
+   "Say you open your phone and see five parents from your kid's class out at breakfast together, including Diem, a friend you care about. Nobody texted you. The movie in your head: \"They don't like me.\" What a camera would catch: one photo.",
+   "You let the morning pass, then send a voice message to exactly one person. Not to the group."
+  ],
+  "script": [
+   {
+    "who": "You",
+    "say": "Hey Diem, I saw the picture from this morning, it looked like fun. Honestly, I was a little bummed. Next time you all go, count me in, OK?"
+   },
+   {
+    "who": "Diem",
+    "say": "Oh no, we just ran into each other in the parking lot and went. I thought you worked Friday mornings."
+   },
+   {
+    "who": "You",
+    "say": "I work from home on Fridays. So next Friday I'll get us a table. Eight thirty."
+   }
+  ]
+ },
+ "steps": [
+  "Name the wind: silence, a dig, or being left out.",
+  "Breathe out once. Separate what a camera would catch from the movie in your head, as in Lesson 1.",
+  "A dig: don't accept it, and don't hit back. Ask about it in a curious voice, once, then listen for what's inside.",
+  "Left out by accident: talk to one person privately. One line about how you felt, one specific request.",
+  "Three times with the same person is a pattern. Share less with them. No need to declare war."
+ ],
+ "twist": [
+  {
+   "when": "The dig comes from an older relative",
+   "do": "Don't question them in front of everyone. Smile, accept the half that's true, and change direction: \"Sure, some of it was luck. What was it like when you first made shift lead?\" If you want to be direct, do it in private, after the meal."
+  },
+  {
+   "when": "The envious person is a close friend",
+   "do": "Move closer, don't dodge: \"I've noticed we both get kind of stiff when work comes up. Have I been talking about it too much?\" When someone close to you is envious, they're often worried about being left behind."
+  },
+  {
+   "when": "Silence in a client meeting",
+   "do": "After a number or a hard question, silence usually means they're thinking. Count to four in your head. People who rush to fill the gap tend to say more than they meant to, and sometimes talk their own price down."
+  },
+  {
+   "when": "You're the one who's envious",
+   "do": "Envy is a map: it points at exactly what you want. Ask them a level-up question: \"What was the first step you took?\" You go home with a step to take, not a knot in your stomach."
+  }
+ ],
+ "line": "Some people use \"I'm just kidding\" to put you down again and again in front of others, or use the silent treatment until you apologize. That's no longer wind. That's how they control you. You don't need to be smoother, you need more distance.",
+ "evidence": {
+  "strength": "strong",
+  "finding": "Templeton and colleagues (2023): gaps of more than 2 seconds signaled distance between strangers, but between friends they went along with moments of greater connection. A meta-analysis of 120 Cyberball studies (nearly 12,000 people): the average effect of being excluded is large. Brooks and colleagues (2019): telling people about failures as well as successes reduced malicious envy, compared with sharing successes alone.",
+  "limits": "Cyberball is a few-minute game with strangers, and real life is more complicated. The real-world part of the envy research offers only suggestive evidence. None of these studies tested the lines in this lesson: the curious question, the \"a little bummed\" line and the count of three come from experience on the job.",
+  "sources": [
+   {
+    "title": "Templeton et al.: Long gaps between turns are awkward for strangers but not for friends",
+    "url": "https://europepmc.org/article/MED/36871595",
+    "year": 2023
+   },
+   {
+    "title": "The Ordinal Effects of Ostracism: a meta-analysis of 120 Cyberball studies",
+    "url": "https://europepmc.org/article/MED/26023925",
+    "year": 2015
+   },
+   {
+    "title": "Brooks et al.: Mitigating malicious envy",
+    "url": "https://europepmc.org/article/MED/30829524",
+    "year": 2019
+   },
+   {
+    "title": "van de Ven et al.: The experiences of benign and malicious envy",
+    "url": "https://europepmc.org/article/MED/19485619",
+    "year": 2009
+   },
+   {
+    "title": "Schroeder, Kardas & Epley: The Humanizing Voice",
+    "url": "https://europepmc.org/article/MED/29068763",
+    "year": 2017
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "id": "e3",
+   "type": "dialogue",
+   "title": "Quan at the family dinner",
+   "hint": "The first dig usually isn't the real story. Look for the real one.",
+   "scene": "Your grandfather's death anniversary dinner (giỗ), fourteen people. You just made manager. Quan, a cousin your age, got laid off this year. You two were close as kids.",
+   "them": "Quan, your cousin",
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": "So you made manager, huh? Must be easy to move up over there these days.",
+     "options": [
+      {
+       "t": "Yeah, I probably just got lucky. They were short on people and it happened to be my turn. It's not like I'm better than anyone.",
+       "pts": 1,
+       "react": "It keeps the table calm, and agrees that you didn't earn it. Twelve other people just heard you confirm it.",
+       "next": "n2b"
+      },
+      {
+       "t": "Easy? Then why don't you apply? Want me to send you the link?",
+       "pts": 0,
+       "react": "You hit the sorest spot, in front of the whole family. You win this line and lose your cousin.",
+       "next": "n2b"
+      },
+      {
+       "t": "Not that easy. I got turned down for this same job two years ago, and it hurt. How have you been, Quan?",
+       "pts": 3,
+       "react": "You don't accept the word \"easy,\" and you don't hit back either. You put a failure of your own on the table, right where Quan can sit down next to it.",
+       "next": "n2a"
+      }
+     ]
+    },
+    "n2a": {
+     "say": "...Turned down? Nobody ever told me that. Well... I've been applying all over the place too.",
+     "options": [
+      {
+       "t": "I was embarrassed, so I kept it quiet. Let's go sit out back in a bit. I want to hear where you're applying.",
+       "pts": 3,
+       "react": "You get why Quan's voice dropped: the whole table is listening. A different place to sit is the best gift you can give right now.",
+       "next": "n3"
+      },
+      {
+       "t": "All over the place won't work, you have to pick an industry first. Where's your resume? Want me to fix it for you?",
+       "pts": 0,
+       "react": "Correct, and you just took back the \"successful one\" chair you'd stepped down from.",
+       "next": "n3"
+      },
+      {
+       "t": "Let me ask around at my company. I can put in a word for you, it should help. Which department do you want?",
+       "pts": 1,
+       "react": "Kind, but said across the dinner table it becomes charity in front of the relatives. Save this one for out back.",
+       "next": "n3"
+      }
+     ]
+    },
+    "n2b": {
+     "say": "(half a laugh) Some people have all the luck. Me, I'm home this year, guarding the house.",
+     "options": [
+      {
+       "t": "Come on, Quan. It's Grandpa's day, and we hardly ever get everyone together. Can you cheer up a little?",
+       "pts": 0,
+       "react": "You just told someone who's hurting not to spoil the mood.",
+       "next": "n3"
+      },
+      {
+       "t": "I hear you. When I got turned down two years ago, I sat at home for three weeks. Come out back with me later.",
+       "pts": 3,
+       "react": "There was one true word in that joke, \"home,\" and you heard it. That makes up for the first slip.",
+       "next": "n3"
+      },
+      {
+       "t": "It'll pass. You're so good at what you do, why worry? Take a little break, and you'll have something new in a few months, right?",
+       "pts": 1,
+       "react": "You mean to lift him up, but \"why worry\" puts the lid back on the worry. Quan will nod and reach for more food.",
+       "next": "n3"
+      }
+     ]
+    },
+    "n3": {
+     "say": "(out back) Honestly, when I heard you got promoted, I was... annoyed. I feel like such a jerk.",
+     "options": [
+      {
+       "t": "You're not a jerk. Getting laid off isn't your fault. Why do you think about it so much?",
+       "pts": 1,
+       "react": "You want him to feel better, but this argues with the hardest thing he's ever told you.",
+       "next": "end"
+      },
+      {
+       "t": "It takes guts to say that. I felt the same about whoever got the job over me. You want someone to listen or someone to fix your resume? I can do both.",
+       "pts": 3,
+       "react": "You take the confession as a gift, say you've been there, then let Quan choose the kind of help. From here on, you're family again.",
+       "next": "end"
+      },
+      {
+       "t": "Yeah, I could tell at the table. I'm not mad. Next time, could you not take shots at me in front of everybody?",
+       "pts": 1,
+       "react": "A fair request at the wrong moment. Bring it up another day, when Quan isn't showing you the wound.",
+       "next": "end"
+      }
+     ]
+    }
+   },
+   "debrief": "The dig is the wrapper. Inside is \"I feel left behind.\" You don't have to put up with a dig, you just don't have to answer the wrapper. When you hear envy, tell them about a real failure of yours, then ask about them."
+  },
+  {
+   "id": "e1",
+   "type": "sort",
+   "title": "Level up, pull down, or not enough to go on?",
+   "hint": "Notice where the line pulls: toward what they'll do next, or toward why you don't deserve it.",
+   "q": "You just bought a house. Six people react. Sort them.",
+   "buckets": [
+    "Wants to level up",
+    "Wants to pull you down",
+    "Not enough to go on"
+   ],
+   "items": [
+    {
+     "t": "Honestly, I'm jealous. How many years did it take you to save up?",
+     "b": 0,
+     "why": "Someone who can say \"I'm jealous\" and then ask how you did it is a friend worth keeping."
+    },
+    {
+     "t": "That neighborhood? I heard prices are about to drop. Anyway, congrats.",
+     "b": 1,
+     "why": "The congratulations come after a cut. Once, let it go. Regularly, it's a pattern."
+    },
+    {
+     "t": "Oh. Well, congrats.",
+     "b": 2,
+     "why": "Short, but they could be tired, driving, or just turned down for a loan. Don't write a whole script from three words."
+    },
+    {
+     "t": "Your parents must have given you a lot of help to afford that.",
+     "b": 1,
+     "why": "It crosses your work out of the story. Answer with a fact, in a normal voice: \"We saved for six years.\""
+    },
+    {
+     "t": "Could I get the name of whoever did your mortgage?",
+     "b": 0,
+     "why": "You can't know what they feel inside, but the direction is up. Give them a careful answer."
+    },
+    {
+     "t": "(read, no reply)",
+     "b": 2,
+     "why": "There's nothing here to read into. Most \"read\" messages mean someone is standing in a line somewhere."
+    }
+   ]
+  },
+  {
+   "id": "e4",
+   "type": "write",
+   "title": "A voice message to someone who overlooked you",
+   "hint": "One line on what you saw, one on how you felt, one request. No \"always,\" no \"everybody.\"",
+   "q": "Think of a recent time you were left out or took a dig. Write, then say out loud, a voice message under 30 seconds to exactly one person, meant to keep the relationship, not to win.",
+   "voice": true,
+   "minWords": 35,
+   "rubric": [
+    {
+     "c": "States what happened without guessing the other person's motives",
+     "pts": 3
+    },
+    {
+     "c": "Names the feeling in light, honest words, with no accusation",
+     "pts": 3
+    },
+    {
+     "c": "Has one specific request the person can actually do",
+     "pts": 2
+    },
+    {
+     "c": "Out loud, it sounds like you want to get closer, not like a write-up from HR",
+     "pts": 2
+    }
+   ],
+   "model": "Hey Khoi, it's me. In Tuesday's meeting you said, \"Let's have someone with experience take this one,\" and passed the client's question to somebody else. I know things were moving fast. It threw me a little, though, because I've been on that file for three months. Next time, could you give me a minute to answer first, and add whatever I miss? Thanks, I appreciate it."
+  },
+  {
+   "id": "e2",
+   "type": "choice",
+   "title": "Four seconds, then something true",
+   "hint": "Name her headwind first. Then look at which line leaves her room and which one takes it away.",
+   "passage": "Dinner with a new client, Ms. Whitman. You ask, \"What made you leave your last firm?\" She sets down her fork. Four seconds, and you manage to wait. Then she says quietly, \"I didn't leave. They cut my position.\" She goes quiet again, turning her water glass.",
+   "q": "The next line decides the rest of the dinner. What do you say?",
+   "options": [
+    {
+     "t": "I got passed over for a promotion two years ago, so I know that feeling.",
+     "ok": false,
+     "why": "This line works with Quan, not here. Telling a failure story calms someone who envies you, and she's someone who got pushed out. She'll ask about it to be polite, and the rest of dinner will be about your company."
+    },
+    {
+     "t": "That's happening everywhere these days. Honestly, it sounds like their loss.",
+     "ok": false,
+     "why": "Kind, and it closes the lid: her story turns into something that happens to everybody. She says \"thank you,\" picks up her fork, and the two of you discuss the fish."
+    },
+    {
+     "t": "Thank you for telling me. Happy to hear more, or we can leave it there.",
+     "ok": true,
+     "why": "You accept the hardest thing she's said, then hand the choice back to her. Go on or change the subject, she keeps her dignity either way. Then be quiet once more: she's the one choosing."
+    },
+    {
+     "t": "Did they give you a reason? Was it the whole team, or only your position?",
+     "ok": false,
+     "why": "Real curiosity, but it's two factual questions placed right on the sore spot. She'll answer briefly, in a meeting voice, and keep everything at resume level from then on."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "c1",
+   "q": "Someone takes a dig at you at a party. One line you can use right away?",
+   "a": "\"Huh, how do you mean?\" in a truly curious voice, once. They'll either take it back or tell you the real story."
+  },
+  {
+   "id": "c2",
+   "q": "You have good news and you know your friend is struggling. How do you share it without pouring fuel on it?",
+   "a": "Include a time you failed along the way, then ask about them. Seeing the failures too lowers malicious envy."
+  },
+  {
+   "id": "c3",
+   "q": "You see a photo of your friends out without you, and your chest tightens. What does that pain prove?",
+   "a": "Only that you're human. Being left out of a computer ball-tossing game hurts too. Ask one person privately before you conclude anything."
+  }
+ ],
+ "mission": {
+  "do": "Today, in one conversation, let a silence of at least three seconds stand after you ask a real question.",
+  "report": "Who spoke first? How was what they said after the silence different from what came before it?"
+ },
+ "changelog": [
+  {
+   "v": 1,
+   "date": "2026-12-31",
+   "note": "First version"
+  },
+  {
+   "v": 2,
+   "date": "2026-12-31",
+   "note": "Changed the practice order: you now answer the dig from the opening in the very first exercise. The last exercise is a harder silence than before, because waiting alone isn't enough."
+  },
+  {
+   "v": 3,
+   "date": "2026-12-31",
+   "note": "Rewrote the weaker options to be as long and as reasonable as the best one, so length doesn't give it away."
+  },
+  {
+   "v": 4,
+   "date": "2026-12-31",
+   "note": "Weaker options now sound like a skilled speaker, so form doesn't give the answer away."
+  },
+  {
+   "v": 5,
+   "date": "2026-12-31",
+   "note": "Weaker options now sound like a skilled speaker, so form doesn't give the answer away."
+  }
+ ]
+}

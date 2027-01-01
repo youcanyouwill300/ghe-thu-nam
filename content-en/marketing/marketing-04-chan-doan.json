@@ -1,0 +1,322 @@
+{
+ "id": "marketing-04-chan-doan",
+ "subject": "marketing",
+ "order": 4,
+ "module": "Diagnosis and measurement",
+ "title": "CPL just doubled: diagnose first, prescribe second",
+ "minutes": 15,
+ "version": 2,
+ "verified": "2026-12-31",
+ "expires": "2027-06-30",
+ "hook": "On Monday, CPL jumps from $12 to $23. Within an hour, the person running the ads has changed the images, changed the audience, and cut the budget. On Wednesday they find out someone edited the form over the weekend and broke the submit button on iPhones. Three treatments, none for what was actually wrong, and now nobody can tell what caused what.",
+ "outcome": "Read two weeks of numbers, name which of four problems you have (tracking, ad fatigue, the landing page, or the offer/lead quality), and fix only that one thing.",
+ "idea": [
+  "Each problem leaves **its own pattern in the numbers**. Ad fatigue: frequency rises, CTR falls, CVR holds. Broken landing page: CTR holds and CVR drops, often in a single day. Bad leads: CPL looks great while the appointment rate or close rate drops. Tracking problem: conversions drop but real revenue doesn't.",
+  "So there's an **order to the diagnosis**. One, is the tracking right (check it against the CRM)? Two, is it just noise (a full 7 days, enough volume)? Three, which link broke? Four, what was just changed (open the change history before you guess)?",
+  "Meta has a definition for **creative fatigue**: the same people have seen the same creative too many times. Ads Manager shows \"Creative limited\" when your cost per result is higher than on your past ads, and \"Creative fatigue\" when it's double or more.",
+  "Fix one thing at a time. On Meta, changing the ad or the audience also restarts the learning phase, so \"let's try everything to be safe\" is the most expensive way to learn nothing."
+ ],
+ "visual": {
+  "type": "table",
+  "title": "Four problems, four fingerprints",
+  "head": [
+   "Problem",
+   "CTR",
+   "CVR",
+   "Telltale sign"
+  ],
+  "rows": [
+   [
+    "Ad fatigue",
+    "slow decline",
+    "flat",
+    "Frequency rising"
+   ],
+   [
+    "Landing page",
+    "flat",
+    "drops",
+    "Sudden drop, one device"
+   ],
+   [
+    "Bad leads",
+    "flat/up",
+    "flat/up",
+    "Appointments, closes drop"
+   ],
+   [
+    "Tracking",
+    "flat",
+    "drops",
+    "CRM doesn't drop"
+   ]
+  ],
+  "note": "These are common patterns that help you narrow it down, not final proof."
+ },
+ "example": {
+  "title": "CPL is up in two accounts, for two different reasons",
+  "body": [
+   "Say in account one, frequency goes from 1.8 to 4.1 over two weeks, CTR falls from 1.4% to 0.8%, and CVR stays around 7%. The people who click are as interested as ever. There are just fewer people who still want to click. It needs a genuinely new concept, not a new background color.",
+   "In account two, CTR holds at 1.5% while CVR goes from 8% to 3% starting Saturday. Split by device: desktop is still at 8%, mobile is down to 1.8%. The change history shows \"form update\" on Friday afternoon. The problem is in one line of code."
+  ]
+ },
+ "steps": [
+  "Compare the platform's conversion count with your CRM or your actual books. If the gap is bigger than usual, fix the tracking first.",
+  "Take two equal 7-day periods. With fewer than about 30 conversions on either side, call it \"don't know yet,\" not \"down.\"",
+  "Break it down link by link (lesson 2) and find where it broke.",
+  "Split that one link by day and by device. A slow slide is fatigue. A cliff means somebody changed something.",
+  "Open the change history for the ad platform, the website, and the form.",
+  "Write one sentence: \"I think the problem is X because of Y, and if I'm right, fixing Z will move number W within N days.\" Then touch something."
+ ],
+ "twist": [
+  {
+   "when": "The client is panicking and wants something done now",
+   "do": "Give them something real: \"Within 2 hours I'll send you what I find on the form and the tracking.\" Diagnosing the problem counts as doing something."
+  },
+  {
+   "when": "Too little data to conclude anything",
+   "do": "Move up the funnel to where there's more volume (clicks, page views). Or call your 5 most recent leads and ask. They'll tell you things a dashboard can't."
+  },
+  {
+   "when": "Everything gets a little worse at once",
+   "do": "Think outside the account: peak season, a new competitor, the news. Compare with the same period last year if you have it."
+  }
+ ],
+ "line": "When it's your mistake (your team edited the form and broke it), say so the same day, with an estimate of what it cost. Hide it and let the client find it, and you lose the contract, not just a week.",
+ "evidence": {
+  "strength": "practice",
+  "finding": "Meta describes creative fatigue as people seeing the same creative too many times, and labels it based on recent exposure and cost per result compared with your past ads. Google lists recent settings changes, conversion tracking, and limited budgets among the reasons performance fluctuates.",
+  "limits": "The patterns in the table come from working experience plus arithmetic. No experiment has tested them. The 30-conversion mark is a practical cutoff, not a statistical threshold. Meta's fatigue label only appears for certain types of ad sets.",
+  "sources": [
+   {
+    "title": "Meta Business Help: About creative fatigue recommendations",
+    "url": "https://www.facebook.com/business/help/1346816142327858",
+    "year": 2026
+   },
+   {
+    "title": "Meta Business Help: Significant edits and the learning phase",
+    "url": "https://www.facebook.com/business/help/316478108955072",
+    "year": 2026
+   },
+   {
+    "title": "Google Ads Help: Troubleshoot performance fluctuations in Search campaigns",
+    "url": "https://support.google.com/google-ads/answer/12266223?hl=en",
+    "year": 2026
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "id": "e4",
+   "type": "order",
+   "title": "What to check first",
+   "hint": "First comes whatever is cheap, quick, and would make every later step pointless if it's wrong.",
+   "q": "CPL is up 60% from last week. Put these in the order you should do them.",
+   "items": [
+    "Compare the platform's lead count with the CRM",
+    "Check that the two periods are the same length and have enough data",
+    "Split CPL into CPM, CTR, and CVR to find the broken link",
+    "Split that link by day and device, and check it against the change history",
+    "Write a hypothesis with the number that will move if you're right",
+    "Fix exactly one thing and log the date"
+   ],
+   "why": "If the tracking is wrong, every step after it is guesswork. If it's noise, there's nothing to treat. And the hypothesis has to come before the fix, or you'll rewrite the story to match the result."
+  },
+  {
+   "id": "e2",
+   "type": "choice",
+   "title": "What happened on Saturday?",
+   "hint": "A cliff, on one device, in one day. Who touched what?",
+   "passage": "CTR held at 1.4% for two weeks. Mobile CVR: Thursday 7.8%, Friday 8.1%, Saturday 1.9%, Sunday 1.7%. Desktop CVR is still around 8%. Frequency is 2.1. The CRM also shows new leads down by more than half.",
+   "q": "What do you do first?",
+   "options": [
+    {
+     "t": "Switch to a new set of ads, since mobile viewers are tired of these",
+     "ok": false,
+     "why": "If they were tired, CTR would fall first, and slowly. Here they're still clicking at the same rate."
+    },
+    {
+     "t": "Move the whole budget to desktop until things settle back down",
+     "ok": false,
+     "why": "It can stop the bleeding for now. But if you do it before you've diagnosed anything, you give up most of your customers and the problem is still there."
+    },
+    {
+     "t": "Fill out the form on your phone, then see who edited the page Friday",
+     "ok": true,
+     "why": "You'll know in three minutes. A sudden drop on one device is almost always technical, and the CRM fell too, so it isn't a tracking problem."
+    },
+    {
+     "t": "Wait another 7 days until there's enough data to be statistically significant",
+     "ok": false,
+     "why": "Patience in the wrong place. Going from 8% to 2% overnight isn't noise, and every day you wait costs a day of ad money."
+    }
+   ]
+  },
+  {
+   "id": "e3",
+   "type": "sort",
+   "title": "Six cases, four causes",
+   "hint": "Look for the number that didn't move. It rules problems out.",
+   "q": "Match each case to its most likely problem.",
+   "buckets": [
+    "Tracking",
+    "Ad fatigue",
+    "Landing page",
+    "Bad leads / offer"
+   ],
+   "items": [
+    {
+     "t": "Ads Manager says leads are down 70%, but the CRM is getting as many as any other week",
+     "b": 0,
+     "why": "The real money hasn't changed. The Pixel or an event is broken. Don't turn off any ads."
+    },
+    {
+     "t": "Frequency 1.9 → 4.2, CTR 1.8% → 1.0%, CVR unchanged",
+     "b": 1,
+     "why": "The textbook pattern."
+    },
+    {
+     "t": "CPL drops from $20 to $9, appointment rate drops from 30% to 8%",
+     "b": 3,
+     "why": "Cheaper, and worse: each appointment went from $67 to more than $112. Usually it's a giveaway or a form that's too easy."
+    },
+    {
+     "t": "The page got a new 6MB image at the top, mobile CVR dropped, CTR is flat",
+     "b": 2,
+     "why": "People click, wait, and leave."
+    },
+    {
+     "t": "Conversions suddenly exactly double, revenue doesn't change",
+     "b": 0,
+     "why": "Good news needs checking too. Exactly double usually means an event is firing twice."
+    },
+    {
+     "t": "People show up to appointments, but they all thought the whole service was free",
+     "b": 3,
+     "why": "The ad promises one thing and the service is another. Fix the offer, not the closer."
+    }
+   ]
+  },
+  {
+   "id": "e1",
+   "type": "calc",
+   "title": "Diagnose the account: this week",
+   "hint": "Frequency = impressions / reach. Last week's CPL was $12.50.",
+   "q": "Last week: CPM $15, CTR 1.5%, frequency 2.0, CVR 8%, CPL $12.50. Work out this week's numbers from the raw data.",
+   "data": [
+    [
+     "Spend",
+     "$2,160"
+    ],
+    [
+     "Impressions",
+     "135,000"
+    ],
+    [
+     "Reach (people)",
+     "37,500"
+    ],
+    [
+     "Link clicks",
+     "1,215"
+    ],
+    [
+     "Leads",
+     "96"
+    ]
+   ],
+   "fields": [
+    {
+     "label": "Frequency",
+     "unit": "times",
+     "answer": 3.6,
+     "tol": 0.05
+    },
+    {
+     "label": "CTR",
+     "unit": "%",
+     "answer": 0.9,
+     "tol": 0.02
+    },
+    {
+     "label": "CVR",
+     "unit": "%",
+     "answer": 7.9,
+     "tol": 0.15
+    },
+    {
+     "label": "CPL",
+     "unit": "$",
+     "answer": 22.5,
+     "tol": 0.2
+    }
+   ],
+   "solution": [
+    "Frequency: 135,000 / 37,500 = 3.6.",
+    "CTR: 1,215 / 135,000 = 0.9%.",
+    "CVR: 96 / 1,215 ≈ 7.9%.",
+    "CPL: 2,160 / 96 = $22.50, 1.8 times last week's."
+   ],
+   "meaning": "CVR barely moved, CTR lost 40%, and frequency nearly doubled: the fingerprint of ad fatigue. What you need is new creative with a different idea behind it. And according to Meta, leaving the old ad running may work better than turning it off."
+  },
+  {
+   "id": "e5",
+   "type": "write",
+   "title": "A text to a panicking client",
+   "hint": "What the problem is, the evidence, what you'll do, and when you'll know if you were right.",
+   "q": "Say Thu, who owns a dental office, texts you: \"CPL doubled. Shut it all off!\" It's the account you just worked on, and the problem is ad fatigue. Write a reply in under 100 words.",
+   "minWords": 35,
+   "rubric": [
+    {
+     "c": "The first line states the situation plainly, with no stalling or empty reassurance",
+     "pts": 2
+    },
+    {
+     "c": "Gives evidence with 1 or 2 numbers she can follow, no jargon",
+     "pts": 3
+    },
+    {
+     "c": "Says clearly what you will do and what you will NOT do",
+     "pts": 3
+    },
+    {
+     "c": "Has a date and a threshold that show whether it's getting better",
+     "pts": 2
+    }
+   ],
+   "model": "Hi Thu, you're right, each lead went from $12.50 to $22.50. The reason: the same people have now seen this ad 3.6 times on average, so fewer of them click. The ones who do click still fill out the form like before, so the page is fine. I'm not shutting it off, because that would leave next week's schedule empty. Wednesday I'll launch two new ads, one with the dentist and one in the waiting room. If we're not under $16 by the Wednesday after, let's talk about cutting the budget."
+  }
+ ],
+ "cards": [
+  {
+   "id": "c1",
+   "q": "CTR is flat, CVR fell by half overnight, and the CRM is down too. What do you suspect first?",
+   "a": "Someone just changed the landing page or the form. Fill it out on your own phone and open the change history."
+  },
+  {
+   "id": "c2",
+   "q": "What tells a tracking problem apart from a real drop?",
+   "a": "The CRM or actual revenue. If the platform is down and your books aren't, it's tracking."
+  },
+  {
+   "id": "c3",
+   "q": "CPL just fell by half. Before you celebrate, which number do you check?",
+   "a": "The appointment rate and close rate for that same group of leads. Cheap leads can make each customer cost more."
+  }
+ ],
+ "mission": {
+  "do": "Today, use your phone to fill out your own form or send your own business a message as a buyer (or do it for someone you know who runs one). Time it from the tap on the ad or link until somebody answers.",
+  "report": "Where did you get stuck? How long did it take?"
+ },
+ "changelog": [
+  {
+   "v": 1,
+   "date": "2026-12-31",
+   "note": "First version."
+  },
+  {
+   "date": "2026-12-31",
+   "note": "Changed the pace of the practice: opens with a different exercise type, fewer exercises on the same point."
+  }
+ ]
+}
