@@ -36,6 +36,8 @@ export function build(INDEX, today = dayKey(), ngay) {
       last = k; const e = { k, khu, day: addDays(from, NGHI + 1 + i * 7), on, id: from + ':' + i, seed: h, gap }; cho.push(e); log.push({ t: 'su', day: e.day, e });
     }
   };
+  // việc ngoài đời của từng bài: đã kể lại thì tầng ba của nhà đó sáng đèn
+  const viec = {}; for (const d of days) for (const [id, m] of Object.entries(d.missions || {})) if (!viec[id]?.xong) viec[id] = { day: d.day, lam: m.do, hoi: m.report, xong: !!m.done && !m.skip, ke: m.note, ngay: m.doneDay || d.day };
   for (const d of days) {
     if (!active(d)) continue;
     if (prev && Object.keys(nha).length) xay(prev, daysBetween(prev, d.day) - 1, d.day);
@@ -43,7 +45,7 @@ export function build(INDEX, today = dayKey(), ngay) {
     while (c-- > 0 && cho.length) { const e = cho.shift(); e.xong = d.day; log.push({ t: 'sua', day: d.day, e }); }
     for (const [id, l] of Object.entries(d.lessons || {}).sort((a, b) => a[1].end - b[1].end)) {
       if (!info[id]) continue;
-      if (!nha[id]) { slot[l.subject] = (slot[l.subject] ?? -1) + 1; nha[id] = { id, s: l.subject, o: slot[l.subject], best: l.best ?? l.score, day: d.day, k: info[id].city?.[0], ten: info[id].city?.[1] || info[id].title, bai: info[id].title }; log.push({ t: 'xay', day: d.day, id }); }
+      if (!nha[id]) { slot[l.subject] = (slot[l.subject] ?? -1) + 1; nha[id] = { id, s: l.subject, o: slot[l.subject], best: l.best ?? l.score, day: d.day, k: info[id].city?.[0], ten: info[id].city?.[1] || info[id].title, bai: info[id].title, y: info[id].outcome, viec: viec[id] }; log.push({ t: 'xay', day: d.day, id }); }
       else { const cu = cap(nha[id].best); nha[id].best = Math.max(nha[id].best, l.best ?? l.score); if (cap(nha[id].best) > cu) log.push({ t: 'nang', day: d.day, id }); }
     }
     the += d.review?.n || 0; tau += Object.values(d.missions || {}).filter(m => m.done && !m.skip).length; tuong += Object.values(d.spar || {}).filter(x => x.score >= 70).length;

@@ -107,10 +107,11 @@ function home() {
   };
   city.mount(app, D.K);
 }
+function ghiViec(m, t) { save(Promise.all([store.patch('day_' + m.day, { missions: { [m.id]: { done: true, note: t.slice(0, 1200), doneDay: dayKey() } } }), store.patchDay({ told: { [m.id]: 1 } })])); toast('Saved. Your harbor has one more boat.'); }
 function missionDialog(m) {
   dialog(`<h2>How did it go in real life?</h2><p>${esc(m.do)}</p><label for="mn"><b>${esc(m.report)}</b></label><textarea id="mn" rows="4"></textarea><p class="row"><button class="main luu">Save to journal</button><button class="ghost no">Later</button></p>`, (d, close) => {
     $('.no', d).onclick = close;
-    $('.luu', d).onclick = () => { const t = $('#mn', d).value.trim(); if (words(t) < 3) return $('#mn', d).focus(); save(Promise.all([store.patch('day_' + m.day, { missions: { [m.id]: { done: true, note: t.slice(0, 1200), doneDay: dayKey() } } }), store.patchDay({ told: { [m.id]: 1 } })])); close(); toast('Saved. Your harbor has one more boat.'); };
+    $('.luu', d).onclick = () => { const t = $('#mn', d).value.trim(); if (words(t) < 3) return $('#mn', d).focus(); ghiViec(m, t); close(); };
   });
 }
 
@@ -473,7 +474,7 @@ async function route() {
   const con = () => view === h, P1 = may.phien();
   if ((/^quan-tri/.test(h) && !may.laAdmin()) || (['xep-hang', 'tai-khoan'].includes(h) && !P1)) return go('ban');
   const v = P1 && h === 'xep-hang' ? () => tk.xepHang(app, con) : P1 && h === 'tai-khoan' ? () => tk.taiKhoan(app) : may.laAdmin() && h === 'quan-tri' ? () => qt.danhSach(app, con) : may.laAdmin() && h.startsWith('quan-tri-') ? () => qt.hoSo(app, h.slice(9), INDEX, con) : h.startsWith('hoc-') ? () => learn(h.slice(4)) : h.startsWith('dau-') ? () => (h === 'dau-that' ? prep(app, P, sc => { view = 'dau-that'; spar('that', sc); scrollTo(0, 0); }) : spar(h.slice(4))) : SUBJ.includes(h) ? () => subject(h) : TABS.some(t => t[0] === h) ? () => diary(h) : {
-    on: () => review(), 'nam-phut': () => review(5), 'khoi-dong': () => review(1, true), dau: sparHome, nghi: rest, 'thuat-ngu': () => terms.page(app, P, metTerms(), INDEX.length), 'thanh-pho': async () => { waiting(); await store.ready; if (view !== h) return; const D = data(); city.page(app, D.K, D); },
+    on: () => review(), 'nam-phut': () => review(5), 'khoi-dong': () => review(1, true), dau: sparHome, nghi: rest, 'thuat-ngu': () => terms.page(app, P, metTerms(), INDEX.length), 'thanh-pho': async () => { waiting(); await store.ready; if (view !== h) return; const D = data(); city.page(app, D.K, { ...D, ke: ghiViec }); },
     'huong-dan': async () => { guide(app, P, live.status.ai, store.state.mode, Math.round(INDEX.reduce((x, l) => x + l.minutes, 0) / INDEX.length)); await store.ready; if (view === h) city.mount(app, kingdom()); }, 'giao-dien': () => ui.picker(app, p => { save(p); p.then(() => { marks('giao-dien'); $$('.gd', app).forEach(b => { b.removeAttribute('aria-busy'); b.setAttribute('aria-pressed', b.dataset.ui === ui.current()); }); toast('Theme changed.'); }, () => {}); }) }[h] || home;
   marks(h); scrollTo(0, 0);
   if (h === 'viec') { view = 'ban'; await v(); return $('#viec')?.scrollIntoView(); }

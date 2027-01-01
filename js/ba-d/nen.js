@@ -75,10 +75,12 @@ export class San {
   }
   co() {
     const w = this.el.clientWidth || 640, h = this.el.clientHeight || 400, d = Math.min(devicePixelRatio || 1, [.8, 1, 1.5][this.muc]) * (this.muc === 2 && w * h > 1.6e6 ? .8 : 1); this.w = w; this.h = h;
-    this.r.setPixelRatio(1); const W = Math.max(2, Math.round(w * d)), H = Math.max(2, Math.round(h * d)); if (W === this.W && H === this.H) return; this.W = W; this.H = H; this.r.setSize(W, H, false); this.c.aspect = w / h; this.c.fov = w / h < .8 ? this.o.fov * 1.35 : this.o.fov; this.c.updateProjectionMatrix();
+    this.r.setPixelRatio(1); const W = Math.max(2, Math.round(w * d)), H = Math.max(2, Math.round(h * d)); if (W === this.W && H === this.H) return; this.W = W; this.H = H; this.r.setSize(W, H, false); this.c.aspect = w / h; this.ongkinh();
     this.rt?.forEach(x => { x.depthTexture?.dispose(); x.dispose(); }); const O = { type: T.HalfFloatType, depthBuffer: false, minFilter: T.LinearFilter, magFilter: T.LinearFilter }, X = (k, q = {}) => new T.WebGLRenderTarget(Math.max(1, W >> k), Math.max(1, H >> k), { ...O, ...q });
     const z = new T.DepthTexture(W, H, T.UnsignedIntType); this.a = X(0, { samples: this.muc ? 4 : 0, depthBuffer: true, depthTexture: z }); this.ra = X(1, { type: T.UnsignedByteType }); this.xs = [1, 2, 3, 4, 5].map(k => X(k)); this.ls = [1, 2, 3, 4].map(k => X(k)); this.nh = [X(1), X(2), X(2)]; this.rt = [this.a, this.ra, ...this.xs, ...this.ls, ...this.nh]; this.ban = true;
   }
+  // góc nhìn theo khung; le: phần khung bị bảng che hai bên, dời tâm cảnh vào giữa vùng trống
+  ongkinh() { const { w, h, c, o } = this; c.fov = w / h < .8 ? o.fov * 1.35 : o.fov; const l = o.le?.(w, h); l && (l[0] || l[1] || l[2]) ? c.setViewOffset(w, h, (l[1] - l[0]) / 2, (l[2] || 0) / 2, w, h) : c.view && c.clearViewOffset(); c.updateProjectionMatrix(); }
   ve(m, rt) { this.q.material = m; this.r.setRenderTarget(rt); this.r.render(this.qs, this.qc); }
   gio(g) { // 0..24
     this.g = g; const a = (g - 6) / 12 * Math.PI, cao = Math.sin(a), h = this.ut; let i = MOC.findLastIndex(m => cao >= m[0]); i = kep(i, 0, MOC.length - 2); const A = MOC[i], B = MOC[i + 1], t = kep((cao - A[0]) / (B[0] - A[0])), C = k => new T.Color(A[k]).lerp(new T.Color(B[k]), t);
@@ -100,9 +102,9 @@ export class San {
   nhanDan(html, vt, lop = '') { const e = document.createElement('div'); e.className = 'nh ' + lop; e.innerHTML = html; this.el.append(e); const n = { e, v: vt }; this.nhan.push(n); return { e, bo: () => { e.remove(); this.nhan = this.nhan.filter(x => x !== n); }, v: vt }; }
   chay() { if (!this.dc && !this.het) { this.dc = true; this.tg = performance.now(); requestAnimationFrame(this.lap); } }
   lap(now) {
-    this.dc = false; if (this.het || !this.thay) return; if (!this.el.isConnected) return this.dong2(); this.dc = true; requestAnimationFrame(this.lap); let dt = Math.min(.05, Math.max(.001, (now - this.tg) / 1000)); const tho = now - this.tg; this.tg = now; U.t.value += dt;
+    this.dc = false; if (this.het || !this.thay) return; if (!this.el.isConnected) return this.dong2(); this.dc = true; requestAnimationFrame(this.lap); if (this.o.nhip && now - this.tg < this.o.nhip) return; let dt = Math.min(.05, Math.max(.001, (now - this.tg) / 1000)); const tho = now - this.tg; this.tg = now; U.t.value += dt;
     // đo tốc độ thật, máy không theo kịp thì hạ một nấc
-    if (tho < 400) { this.kt = (this.kt || 0) + tho; this.kn = (this.kn || 0) + 1; if (this.kn >= 50) { const tb = this.kt / this.kn; this.tb = tb; this.kt = this.kn = 0; if (tb > 27 && this.muc > 0 && !this.o.khoaMuc && document.hasFocus()) { this.muc--; this.W = 0; if (!this.muc) this.nang.shadow.mapSize.set(1024, 1024), this.nang.shadow.map?.dispose(), this.nang.shadow.map = null; this.co(); } } }
+    if (tho < 400) { this.kt = (this.kt || 0) + tho; this.kn = (this.kn || 0) + 1; if (this.kn >= 50) { const tb = this.kt / this.kn; this.tb = tb; this.kt = this.kn = 0; if (tb > (this.o.nhip ? 52 : 27) && this.muc > 0 && !this.o.khoaMuc && document.hasFocus()) { this.muc--; this.W = 0; if (!this.muc) this.nang.shadow.mapSize.set(1024, 1024), this.nang.shadow.map?.dispose(), this.nang.shadow.map = null; this.co(); } } }
     const b = this.bay; if (b) { b.t = Math.min(1, b.t + dt / b.lau); const k = muot(b.t); this.k.target.lerpVectors(b.a, b.b, k); this.c.position.setFromSphericalCoords(tron(b.r[0], b.r[1], k) * (1 + Math.sin(k * Math.PI) * .06), tron(b.c[0], b.c[1], k), tron(b.g[0], b.g[1], k)).add(this.k.target); if (b.t >= 1) this.bay = null; }
     for (const f of this.moi) f(dt, U.t.value); if (this.theo) { const v = this.theo(); if (v) { const d = v.clone().sub(this.k.target).multiplyScalar(Math.min(1, dt * 4)); this.k.target.add(d); this.c.position.add(d); } } if (this.k.enabled !== false) this.k.update();
     this.velai(now);
@@ -118,5 +120,5 @@ export class San {
     Object.entries({ t: this.a.texture, tA: this.ra.texture, tB: this.ls[0].texture, tN: this.nh[0].texture, tN2: this.nh[2].texture, tZ: Z, uLoe: o.loe * .18, uPhoi: this.phoi, uNet: c.position.distanceTo(this.k.target), uDof: this.muc ? o.dof : 0, uSat: o.sat, uVi: o.vi, uT: U.t.value % 10, uAm: o.am ?? .6 }).forEach(([k, v]) => { m[k].value = v; }); m.uPa.value.set(1 / this.ra.width, 1 / this.ra.height); m.uPI.value.copy(c.projectionMatrixInverse); this.ve(this.mC, null);
     const v = new T.Vector3(); for (const n of this.nhan) { const p = typeof n.v === 'function' ? n.v() : n.v; if (!p) { n.e.style.visibility = 'hidden'; continue; } v.copy(p).project(c); const an = v.z > 1 || Math.abs(v.x) > 1.1 || Math.abs(v.y) > 1.1; n.e.style.visibility = an ? 'hidden' : 'visible'; if (!an) n.e.style.transform = `translate(-50%,-100%) translate(${((v.x + 1) / 2 * this.w).toFixed(1)}px,${((1 - v.y) / 2 * this.h).toFixed(1)}px)`; }
   }
-  dong2() { this.het = true; this.ro.disconnect(); this.io.disconnect(); this.k.dispose?.(); this.s.traverse(o => { o.geometry?.dispose(); }); this.rt.forEach(x => x.dispose()); this.env?.dispose(); this.pm.dispose(); this.r.dispose(); this.r.forceContextLoss?.(); this.el.replaceChildren(); }
+  dong2() { this.het = true; this.ro.disconnect(); this.io.disconnect(); this.k.dispose?.(); this.s.traverse(o => { o.geometry?.dispose(); }); this.rt.forEach(x => x.dispose()); this.env?.dispose(); this.pm.dispose(); this.r.dispose(); this.r.forceContextLoss?.(); this.o.giu ? (this.cs.remove(), this.nhan.forEach(n => n.e.remove())) : this.el.replaceChildren(); }
 }
