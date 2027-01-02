@@ -3,7 +3,7 @@
  "nguoi": {
   "tu": {
    "ten": "Tú",
-   "ao": "#3e6d6a",
+   "ao": "#3e6d6a", "khan": "#d9a441",
    "quan": "#2b2f38",
    "kieu": "ngan",
    "kinh": 1,

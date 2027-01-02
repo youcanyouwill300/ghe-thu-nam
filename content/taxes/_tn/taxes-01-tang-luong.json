@@ -1,0 +1,307 @@
+{
+ "ten": "Minh suýt từ chối tăng lương",
+ "gio": 15,
+ "nguoi": {
+  "minh": {
+   "ten": "Minh",
+   "ao": "#54586e",
+   "quan": "#2b2f38",
+   "khan": "#d9a441",
+   "da": "#e6b48c"
+  },
+  "loan": {
+   "ten": "Chị Loan, sếp",
+   "nu": 1,
+   "ao": "#7d5a82",
+   "quan": "#33323c",
+   "kieu": "bui",
+   "kinh": 1,
+   "da": "#efc3a0"
+  }
+ },
+ "doan": [
+  {
+   "canh": "vanphong",
+   "ai": {
+    "loan": {
+     "o": "ban",
+     "nhin": "minh"
+    },
+    "minh": {
+     "o": "khach",
+     "nhin": "loan"
+    }
+   },
+   "may": {
+    "k": "toan",
+    "v": "minh",
+    "lech": 0.6
+   },
+   "ke": "Giả sử bạn là Minh: độc thân, lương $66,000, vừa được sếp gọi vào."
+  },
+  {
+   "ai": {
+    "loan": {
+     "mat": "vui"
+    }
+   },
+   "may": {
+    "k": "vai",
+    "v": "loan",
+    "qua": "minh",
+    "ben": 1
+   },
+   "noi": "loan",
+   "loi": "Chị muốn tăng em thêm $2,000 một năm."
+  },
+  {
+   "ai": {
+    "minh": {
+     "mat": "lo"
+    }
+   },
+   "may": {
+    "k": "can",
+    "v": "minh",
+    "lech": -0.3
+   },
+   "noi": "minh",
+   "nghi": "Lên bậc 22% thì mất còn nhiều hơn phần tăng."
+  },
+  {
+   "ai": {
+    "minh": {
+     "mat": "buon",
+     "cui": 1
+    },
+    "loan": {
+     "mat": "ngo"
+    }
+   },
+   "may": {
+    "k": "trung",
+    "v": "minh",
+    "lech": 0.4
+   },
+   "noi": "minh",
+   "loi": "Dạ... cho em suy nghĩ thêm."
+  },
+  {
+   "canh": "nhabep",
+   "ai": {
+    "minh": {
+     "o": "a",
+     "dang": "camgiay",
+     "mat": "lo",
+     "cui": 1,
+     "cam": "giay"
+    }
+   },
+   "may": {
+    "k": "toan",
+    "v": "minh",
+    "lech": -0.5
+   },
+   "ke": "Tối đó anh lấy 22% nhân với cả lương. Càng nhân càng sợ.",
+   "tieng": "giay"
+  },
+  {
+   "canh": "bacthang",
+   "may": {
+    "tu": [
+     -5.0,
+     3.4,
+     9.2
+    ],
+    "den": [
+     -3.0,
+     2.9,
+     7.6
+    ],
+    "nhin": [
+     -0.4,
+     1.7,
+     -0.4
+    ]
+   },
+   "ke": "Nhưng thuế không tính kiểu đó. Nó đổ tiền theo bậc.",
+   "tieng": "xu"
+  },
+  {
+   "may": {
+    "tu": [
+     -2.6,
+     1.9,
+     4.6
+    ],
+    "den": [
+     1.6,
+     2.7,
+     4.6
+    ],
+    "nhin": [
+     -1.6,
+     0.9,
+     -0.4
+    ],
+    "nhin2": [
+     1.5,
+     2.0,
+     -0.4
+    ]
+   },
+   "ke": "Thùng 10% đầy mới tràn qua thùng 12%. Thùng 12% đầy mới tới thùng 22%.",
+   "tieng": "xu"
+  },
+  {
+   "may": {
+    "tu": [
+     0,
+     2.7,
+     7.5
+    ],
+    "den": [
+     0,
+     2.7,
+     7.5
+    ],
+    "nhin": [
+     0,
+     1.3,
+     -0.4
+    ]
+   },
+   "hoi": {
+    "q": "Minh nhận thêm $2,000. Phần nào chịu 22%?",
+    "chon": [
+     {
+      "t": "Cả $68,000, vì giờ anh đã ở bậc 22%.",
+      "why": "Đây là điều Minh sợ. Phần tiền nằm dưới vạch vẫn giữ mức cũ, không tính lại."
+     },
+     {
+      "t": "Cả $2,000 mới, vì nó là phần tăng thêm.",
+      "why": "Gần đúng. Nhưng $500 đầu còn nằm dưới vạch nên vẫn chịu 12%."
+     },
+     {
+      "t": "Chỉ $1,500 nằm trên vạch.",
+      "ok": 1,
+      "why": "Năm thuế 2026, trừ $16,100 xong thì vạch 22% nằm ở $50,400. $500 đầu chịu 12%, $1,500 sau mới chịu 22%."
+     }
+    ]
+   }
+  },
+  {
+   "may": {
+    "tu": [
+     2.6,
+     2.9,
+     3.4
+    ],
+    "den": [
+     2.2,
+     2.6,
+     2.5
+    ],
+    "nhin": [
+     1.9,
+     2.2,
+     -0.4
+    ]
+   },
+   "so": {
+    "t": "$390",
+    "n": "là thuế liên bang trên $2,000 đó. Thuế trên phần lương cũ không đổi."
+   }
+  },
+  {
+   "canh": "nhabep",
+   "ai": {
+    "minh": {
+     "o": "a",
+     "dang": "chom",
+     "mat": "ngo",
+     "cam": "giay"
+    }
+   },
+   "may": {
+    "k": "trung",
+    "v": "minh",
+    "lech": 0.45
+   },
+   "ke": "Cộng thêm California, FICA và SDI, tổng cộng là $729."
+  },
+  {
+   "ai": {
+    "minh": {
+     "mat": "vui"
+    }
+   },
+   "may": {
+    "k": "can",
+    "v": "minh",
+    "lech": -0.3
+   },
+   "so": {
+    "t": "$1,271",
+    "n": "mỗi năm vẫn về túi Minh."
+   },
+   "tieng": "xu"
+  },
+  {
+   "canh": "vanphong",
+   "ai": {
+    "loan": {
+     "o": "ban",
+     "nhin": "minh",
+     "mat": "thuong"
+    },
+    "minh": {
+     "o": "khach",
+     "nhin": "loan",
+     "mat": "vui"
+    }
+   },
+   "may": {
+    "k": "vai",
+    "v": "minh",
+    "qua": "loan"
+   },
+   "noi": "minh",
+   "loi": "Chị ơi, em nhận. Em tính lại rồi."
+  },
+  {
+   "ai": {
+    "loan": {
+     "mat": "cuoi"
+    }
+   },
+   "may": {
+    "k": "can",
+    "v": "loan",
+    "lech": 0.3
+   },
+   "noi": "loan",
+   "loi": "Tăng lương mà em cũng phải tính hả?"
+  },
+  {
+   "may": {
+    "tu": [
+     2.3,
+     1.6,
+     1.9
+    ],
+    "den": [
+     1.9,
+     1.5,
+     1.5
+    ],
+    "nhin": [
+     -0.3,
+     0.95,
+     -0.6
+    ]
+   },
+   "ke": "Lên bậc chỉ đổi thuế trên đồng mới. Tiền cũ vẫn nằm yên ở bậc của nó."
+  }
+ ]
+}

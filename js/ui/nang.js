@@ -1,12 +1,12 @@
 // NẮNG: ô bo tròn nhiều màu, học như đang nói chuyện. Thầy cô nói, bạn đáp, cuộn lên là xem lại được hết.
-import { icon, esc, plan, cta, news, miss, notes, event, link, pct, them, muc, han, ngu } from '../ui.js';
+import { icon, esc, plan, cta, news, miss, notes, event, link, pct, them, muc, han } from '../ui.js';
 import { face, canh, dung } from '../scenes.js';
 import { fmt } from '../util.js';
 
 const AI = { sales: 'co-Vuong', marketing: 'Linh9', taxes: 'bac-Tam', social: 'Duyen2', boss: 'quan-thanh' };
 export default {
   feed: true, feedTop: 96,
-  shell: N => `<nav class="noi" aria-label="Chính"><a class="brand" href="#ban">Ghế Thứ Năm</a><div>${N.slice(0, 5).map(n => link(n)).join('')}</div><div class="le">${N.slice(5).map(n => link(n)).join('')}${ngu()}</div></nav>${them(N)}`,
+  shell: N => `<nav class="noi" aria-label="Chính"><a class="brand" href="#ban">Ghế Thứ Năm</a><div>${N.slice(0, 5).map(n => link(n)).join('')}</div><div class="le">${N.slice(5).map(n => link(n)).join('')}</div></nav>${them(N)}`,
   avatar: (k, c) => face(AI[k], 2, 'mask ' + c),
   hero: k => dung(AI[k]),
   home: D => { const L = D.next.find(x => x.lead) || D.next[0]; return `<div class="n">

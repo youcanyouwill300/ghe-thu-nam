@@ -207,7 +207,7 @@ export const dump = () => JSON.stringify({ app: 'ghe-thu-nam', at: new Date().to
 export async function restore(text) {
   const j = JSON.parse(text);
   if (j.app !== 'ghe-thu-nam' || !isObj(j.docs)) throw new Error('Không phải bản sao lưu của app này');
-  const list = Object.entries(j.docs).filter(([id, d]) => /^((day|mem)_[\w-]+|cfg|nhap)$/.test(id) && isObj(d));
+  const list = Object.entries(j.docs).filter(([id, d]) => /^((day|mem)_[\w-]+|cfg|nhap|tp)$/.test(id) && isObj(d));
   for (const [id, d] of list) await patch(id, d);
   return list.length;
 }

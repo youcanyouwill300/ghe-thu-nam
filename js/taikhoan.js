@@ -5,9 +5,8 @@ import * as may from './dongbo.js';
 import * as store from './store.js';
 import * as kingdom from './kingdom.js';
 import * as city from './cityui.js';
-import { ngu } from './ui.js';
 
-const LOI = { sai_mk: 'Tên đăng nhập hoặc mật khẩu chưa đúng.', da_co: 'Tên đăng nhập này đã có người dùng. Chọn tên khác.', sai_dang: 'Xem lại tên đăng nhập và tên hiển thị.', cho_chut: 'Sai quá nhiều lần. Chờ 15 phút rồi thử lại, hoặc nhờ quản trị viên đặt lại mật khẩu.', qua_tai: 'Kho đang bận hoặc hôm nay đã đủ người mới. Thử lại sau ít phút.', het_phien: 'Phiên đăng nhập đã hết. Đăng nhập lại giúp mình.', chan_luu: 'Trình duyệt này đang chặn việc lưu. Mở ở cửa sổ thường, không phải ẩn danh.', khong_duoc: 'Bạn không có quyền làm việc này.' };
+const LOI = { sai_mk: 'Tên đăng nhập hoặc mật khẩu chưa đúng.', da_co: 'Tên đăng nhập này đã có người dùng. Chọn tên khác.', sai_dang: 'Xem lại tên đăng nhập và tên hiển thị.', cho_chut: 'Sai quá nhiều lần. Chờ 15 phút rồi thử lại, hoặc nhờ quản trị viên đặt lại mật khẩu.', qua_tai: 'Kho đang bận hoặc hôm nay đã đủ người mới. Thử lại sau ít phút.', het_phien: 'Phiên đăng nhập đã hết. Đăng nhập lại giúp mình.', chan_luu: 'Trình duyệt này đang chặn việc lưu. Mở ở cửa sổ thường, không phải ẩn danh.', khong_duoc: 'Bạn không có quyền làm việc này.', sai_ma: 'Mã khôi phục không đúng, đã dùng rồi hoặc đã hết hạn.', sai_viec: 'Kho chưa cập nhật phần này. Thử lại sau.' };
 export const loi = e => { if (!e?.code) console.error(e); return LOI[e?.code] || 'Chưa nối được với kho. Kiểm tra mạng rồi thử lại.'; };
 const o = (id, nhan, them, goi = '') => `<label for="${id}">${nhan}<input id="${id}" ${them}>${goi ? `<small>${goi}</small>` : ''}</label>`;
 const MK = 8;
@@ -19,10 +18,33 @@ function mau(INDEX, n = 26) {
   return kingdom.build(INDEX, t, ngay);
 }
 
+// Quên mật khẩu: tên đăng nhập, mã khôi phục, mật khẩu mới. Link lấy từ máy quản trị mở thẳng vào đây với mã điền sẵn
+let kpSan = null;
+export const nhanKp = (id, ma) => { kpSan = { id, ma }; };
+export const coKp = () => !!kpSan;
+const chia = m => m.replace(/(.{4})(?=.)/g, '$1-');
+function quen(app, id, ve) {
+  const s = kpSan, f = $('.vao-f', app);
+  f.innerHTML = `<h2>Đặt mật khẩu mới</h2><p>${s ? 'Link này dùng được một lần. Chọn mật khẩu mới rồi vào học.' : 'Dùng mã khôi phục bạn đã cất khi còn đăng nhập. Mỗi mã dùng được một lần.'}</p>
+    ${o('k-id', 'Tên đăng nhập', `type="text" name="username" autocomplete="username" autocapitalize="none" spellcheck="false" maxlength="24" value="${esc(s?.id || id)}"`)}
+    ${o('k-ma', 'Mã khôi phục', `type="text" autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="40" value="${esc(s ? chia(s.ma) : '')}"`)}
+    ${o('k-mk', 'Mật khẩu mới', 'type="password" autocomplete="new-password"', `Từ ${MK} ký tự.`)}${o('k-mk2', 'Gõ lại mật khẩu mới', 'type="password" autocomplete="new-password"')}
+    <p class="vao-loi" id="v-loi" role="alert" hidden></p><button class="main" type="submit">Đổi và đăng nhập</button><p class="vao-d"><button type="button" class="lnk" id="k-ve">Quay lại đăng nhập</button></p>
+    <details><summary>Không có mã khôi phục?</summary><p>Người học: nhắn quản trị viên đặt lại giúp, mất một phút.</p><p>Quản trị viên: nhắn Claude trên máy có khoá quản trị câu "lấy link đặt lại mật khẩu quản trị". Link dùng một lần, hết hạn sau 30 phút.</p></details>`;
+  const bao = (t, i) => { const e = $('#v-loi'); e.textContent = t; e.hidden = false; if (i) $(i).focus(); };
+  $('#k-ve').onclick = () => { kpSan = null; ve(); }; $(s ? '#k-mk' : id ? '#k-ma' : '#k-id').focus();
+  f.onsubmit = async ev => {
+    ev.preventDefault(); const i = $('#k-id').value.trim().toLowerCase(), ma = $('#k-ma').value.toLowerCase().replace(/[^0-9a-f]/g, ''), mk = $('#k-mk').value, b = $('[type=submit]', f);
+    if (!i) return bao('Bạn chưa gõ tên đăng nhập.', '#k-id'); if (ma.length !== 24) return bao('Mã khôi phục gồm 24 ký tự, chia thành sáu nhóm.', '#k-ma');
+    if (mk.length < MK) return bao(`Mật khẩu cần từ ${MK} ký tự.`, '#k-mk'); if (mk !== $('#k-mk2').value) return bao('Hai lần gõ mật khẩu chưa giống nhau.', '#k-mk2');
+    b.disabled = true; try { const r = await may.goi('khoiphuc', { id: i, ma, moi: await may.bamMk(i, mk) }); kpSan = null; store.nhanPhien(r, false); try { sessionStorage.setItem('ghe5:kp-het', '1'); } catch { /* bỏ qua */ } location.hash = 'tai-khoan'; location.reload(); } catch (e) { b.disabled = false; bao(loi(e)); }
+  };
+}
+
 export function cua(app, INDEX) {
   const co = store.coSan(), het = store.state.hetPhien; let moi = false;
   const ve = () => {
-    app.innerHTML = `<section class="vao"><div class="vao-c" data-city="vao" data-xa="104" aria-hidden="true"></div><div class="vao-l"><p class="vao-t">Ghế Thứ Năm${ngu()}</p><h1>Mỗi ngày mười lăm phút, một thành phố lớn dần</h1><p>Đàm phán, digital marketing, thuế Mỹ và California, giao tiếp. Học xong một bài thì dựng được một công trình.</p></div>
+    app.innerHTML = `<section class="vao"><div class="vao-c" data-city="vao" data-xa="104" aria-hidden="true"></div><div class="vao-l"><p class="vao-t">Ghế Thứ Năm</p><h1>Mỗi ngày mười lăm phút, một thành phố lớn dần</h1><p>Đàm phán, digital marketing, thuế Mỹ và California, giao tiếp. Học xong một bài thì dựng được một công trình.</p></div>
     <form class="vao-f" novalidate><h2>${moi ? 'Tạo tài khoản' : 'Đăng nhập'}</h2>${het ? '<p class="lim">Bạn đã bị đăng xuất trên máy này. Đăng nhập lại để học tiếp, bài đã làm vẫn được giữ.</p>' : ''}
       ${o('v-id', 'Tên đăng nhập', 'type="text" name="username" autocomplete="username" autocapitalize="none" spellcheck="false" maxlength="24" required', moi ? 'Từ 3 chữ cái không dấu hoặc số. Không cần email.' : '')}
       ${moi ? o('v-ten', 'Tên hiển thị', 'type="text" name="name" autocomplete="nickname" maxlength="40" required', 'Người khác thấy tên này trên bảng xếp hạng. Dùng biệt danh cũng được.') : ''}
@@ -30,8 +52,8 @@ export function cua(app, INDEX) {
       ${moi ? o('v-mk2', 'Gõ lại mật khẩu', 'type="password" name="password2" autocomplete="new-password" required') : ''}
       ${co ? `<label class="chon"><input type="checkbox" id="v-giu" checked><span>Đưa ${co} ngày đã học trên trình duyệt này vào tài khoản</span></label>` : ''}
       <p class="vao-loi" id="v-loi" role="alert" hidden></p><button class="main" type="submit">${moi ? 'Tạo và bắt đầu học' : 'Đăng nhập'}</button>
-      <p class="vao-d">${moi ? 'Đã có tài khoản?' : 'Mới tới lần đầu?'} <button type="button" class="lnk" id="v-doi">${moi ? 'Đăng nhập' : 'Tạo tài khoản'}</button></p>
-      <p class="note">${moi ? 'Người quản lý app xem được bài bạn học, điểm, giờ học, góp ý và thành phố. Mọi thứ bạn gõ được cất trong Google Sheet của người đó, nên đừng ghi bí mật hay thông tin của khách. Tài khoản không vào trong 90 ngày sẽ tự xoá.' : 'Quên mật khẩu thì nhắn người gửi link này cho bạn để đặt lại.'}</p></form></section>`;
+      <p class="vao-d">${moi ? 'Đã có tài khoản?' : 'Mới tới lần đầu?'} <button type="button" class="lnk" id="v-doi">${moi ? 'Đăng nhập' : 'Tạo tài khoản'}</button>${moi ? '' : ' <button type="button" class="lnk" id="v-quen">Quên mật khẩu</button>'}</p>
+      <p class="note">${moi ? 'Người quản lý app xem được bài bạn học, điểm, giờ học, góp ý và thành phố. Mọi thứ bạn gõ được cất trong Google Sheet của người đó, nên đừng ghi bí mật hay thông tin của khách. Tài khoản không vào trong 90 ngày sẽ tự xoá.' : 'Có mã khôi phục hoặc là quản trị viên: bấm <b>Quên mật khẩu</b>. Không có mã thì nhắn người gửi link này để đặt lại.'}</p></form></section>`;
     const bao = (t, i) => { const e = $('#v-loi'); e.textContent = t; e.hidden = false; if (i) $(i).focus(); };
     $('#v-doi').onclick = () => { const id = $('#v-id').value; moi = !moi; ve(); $('#v-id').value = id; $('#v-id').focus(); };
     $('.vao-f').onsubmit = async ev => {
@@ -47,7 +69,8 @@ export function cua(app, INDEX) {
         store.nhanPhien(r, !!$('#v-giu')?.checked); location.hash = 'ban'; location.reload();
       } catch (e) { b.disabled = false; b.textContent = chu; bao(loi(e)); }
     };
-    if (getComputedStyle($('.vao-c')).display !== 'none') city.mount(app, mau(INDEX));
+    const q = $('#v-quen'); if (q) q.onclick = () => quen(app, $('#v-id').value.trim().toLowerCase(), ve); if (kpSan) quen(app, '', ve);
+    if (getComputedStyle($('.vao-c')).display !== 'none') city.mount(app, mau(INDEX), { V: null });
   };
   ve();
 }
@@ -70,10 +93,17 @@ export function taiKhoan(app) {
   app.innerHTML = `<section class="wrap top hep"><h1>Tài khoản</h1><p>Bạn đang vào bằng <b>${esc(p.id)}</b>. ${b.cho ? `${b.cho} mục đang chờ gửi lên kho.` : 'Tiến độ đã lên kho, đăng nhập ở máy nào cũng học tiếp đúng chỗ.'}</p>
     <h2>Hồ sơ</h2><form class="form" id="f-hs">${o('h-ten', 'Tên hiển thị', `type="text" maxlength="40" value="${esc(p.ten)}"`)}<label class="chon"><input type="checkbox" id="h-an" ${p.an ? 'checked' : ''}><span>Không hiện tôi trên bảng xếp hạng</span></label><p class="row"><button class="main" type="submit">Lưu hồ sơ</button></p></form>
     <h2>Mật khẩu</h2>${formMk()}
+    <h2 id="kp">Mã khôi phục</h2><p>${p.kp ? 'Bạn đang có một mã còn dùng được. Tạo mã mới thì mã cũ hết tác dụng.' : 'Quên mật khẩu thì dùng mã này để tự đặt lại ngay ở trang đăng nhập. Tạo một mã rồi cất ở chỗ riêng, như trình quản lý mật khẩu.'}</p><form class="form" id="f-kp" novalidate>${o('kp-mk', 'Mật khẩu hiện tại', 'type="password" autocomplete="current-password"')}<p class="vao-loi" id="kp-l" role="alert" hidden></p><p class="row"><button class="ghost" type="submit">${p.kp ? 'Tạo mã khác' : 'Tạo mã khôi phục'}</button></p></form>
     <h2>Đăng xuất</h2><p>Dữ liệu học được dọn khỏi trình duyệt này, bản trên kho vẫn còn. Nên làm khi dùng chung máy.</p><p class="row"><button class="ghost" id="ra">Đăng xuất</button></p>
     <p class="lim">Người quản lý app xem được bài bạn học, điểm, giờ học, góp ý và thành phố. Tài khoản không vào trong 90 ngày sẽ tự xoá cùng tiến độ.</p></section>`;
   $('#f-hs').onsubmit = async ev => { ev.preventDefault(); const n = $('#f-hs [type=submit]'); n.disabled = true; try { const r = await may.goi('hoso', { ten: $('#h-ten').value.trim(), an: $('#h-an').checked ? 1 : 0 }); may.capNhat(r.toi); $('#h-ten').value = r.toi.ten; toast('Đã lưu hồ sơ.'); } catch (e) { toast(loi(e)); } n.disabled = false; };
   noiMk(() => taiKhoan(app));
+  $('#f-kp').onsubmit = async ev => {
+    ev.preventDefault(); const b = $('#f-kp [type=submit]'), v = $('#kp-mk').value, bao = t => { const e = $('#kp-l'); e.textContent = t; e.hidden = false; }; if (!v) return bao('Gõ mật khẩu hiện tại để xác nhận là bạn.'); b.disabled = true;
+    try { const r = await may.goi('taoma', { kh: await may.bamMk(p.id, v) }), m = chia(r.ma); may.capNhat(r.toi); dialog(`<h2>Mã khôi phục của bạn</h2><p>Cất ngay vào chỗ riêng. Đóng khung này là không xem lại được, và mã chỉ dùng được một lần.</p><p class="mahoc">${m}</p><p class="row"><button class="main" id="kp-c">Chép</button><button class="ghost" id="kp-x">Đã cất, đóng</button></p>`, (d, dong) => { d.dataset.hard = 1; $('#kp-c', d).onclick = () => navigator.clipboard.writeText(m).then(() => toast('Đã chép.'), () => toast('Trình duyệt không cho chép.')); $('#kp-x', d).onclick = () => { dong(); taiKhoan(app); }; }); }
+    catch (e) { b.disabled = false; bao(e.code === 'sai_mk' ? 'Mật khẩu hiện tại chưa đúng.' : loi(e)); }
+  };
+  try { if (sessionStorage.getItem('ghe5:kp-het')) { sessionStorage.removeItem('ghe5:kp-het'); toast('Đã đổi mật khẩu. Mã vừa dùng đã hết, nên tạo mã mới.'); $('#kp').scrollIntoView({ block: 'center' }); } } catch { /* bỏ qua */ }
   const ra = async luon => { $('#ra').disabled = true; const n = await store.dangXuat(luon); if (!n) { location.hash = 'ban'; return location.reload(); } $('#ra').disabled = false; dialog(`<h2>Còn ${n} mục chưa lên kho</h2><p>Mạng hoặc kho đang trục trặc. Đăng xuất lúc này thì các mục đó chờ trên máy này tới khi bạn đăng nhập lại.</p><p class="row"><button class="main" data-x="">Để tôi thử lại sau</button><button class="ghost" data-x="1">Vẫn đăng xuất</button></p>`, (d, dong) => $$('[data-x]', d).forEach(x => (x.onclick = () => { dong(); if (x.dataset.x) ra(true); }))); };
   $('#ra').onclick = () => ra();
 }

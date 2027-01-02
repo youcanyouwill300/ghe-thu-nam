@@ -4,7 +4,7 @@ import * as live from './live.js';
 import { W } from './words.js';
 import { exArt, face } from './scenes.js';
 import { icon } from './icons.js';
-import { baiTap } from './tn.js';
+import { baiTap, tap } from './tn.js';
 
 const HINT_COST = 15;
 const VI = ['Mất thế', 'Hơi yếu', 'Ổn', 'Nắm thế'], li = (ok, t, why, tag = '') => `<li class="${ok ? 'y' : 'n'}"><b>${tag || (ok ? 'Đúng' : 'Sai')}</b><div><p>${md(t)}</p>${why ? `<small>${md(why)}</small>` : ''}</div></li>`;
@@ -32,10 +32,10 @@ export function mount(el, ex, ctx, done) {
   const canSpeak = ex.type === 'write' && ex.voice;
   el.innerHTML = `<article class="ex x-${ex.type}"><header>${exArt(ex.type)}<div><span class="tag">${canSpeak ? 'Tập nói' : TYPE[ex.type]}</span><h2>${esc(ex.title)}</h2></div></header>
     <p class="nudge">${NUDGE[(ctx.i || 0) % NUDGE.length]}</p>
-    ${ex.passage ? `<blockquote>${md(ex.passage)}</blockquote>` : ''}${ex.q ? `<p class="q">${md(ex.q)}</p>` : ''}
+    <div data-tap></div>${ex.passage ? `<blockquote>${md(ex.passage)}</blockquote>` : ''}${ex.q ? `<p class="q">${md(ex.q)}</p>` : ''}
     <div class="body"></div><div class="fb" aria-live="polite"></div>
     <footer><button class="ghost hint">Xin gợi ý (−${HINT_COST} điểm)</button><span></span><button class="go main">Trả lời</button></footer></article>`;
-  const body = $('.body', el), fb = $('.fb', el), go = $('.go', el), hb = $('.hint', el);
+  const body = $('.body', el), fb = $('.fb', el), go = $('.go', el), hb = $('.hint', el), phim = ctx.lesson ? tap($('[data-tap]', el), ex, ctx.lesson, ctx.canh) : null;
   hb.onclick = () => { hinted = true; hb.outerHTML = `<p class="hinted">Gợi ý: ${md(ex.hint)}</p>`; };
   const finish = (raw, detail = {}) => {
     if (over) return; over = true;
@@ -46,7 +46,7 @@ export function mount(el, ex, ctx, done) {
     go.onclick = () => done({ score, hinted, ...detail });
     fb.scrollIntoView({ block: 'nearest', behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' });
   };
-  T[ex.type]({ ex, ctx, el, body, fb, go, finish });
+  T[ex.type]({ ex, ctx, el, body, fb, go, finish, phim });
 }
 
 // Con số đầu tiên bạn điền đặt cạnh đáp số, cùng một thước
@@ -101,7 +101,7 @@ const T = {
     };
   },
 
-  dialogue({ ex, body, fb, go, finish }) {
+  dialogue({ ex, body, fb, go, finish, phim }) {
     let pts = 0, best = 0; go.hidden = true;
     let the = 0; body.innerHTML = `<p class="scene">${md(ex.scene)}</p><div class="doi"><span class="ai" data-kotn>${face('Bạn', 2)}<small>Bạn</small></span><div class="the" role="img" aria-label="Thế trận"><i style="--t:0"></i></div><span class="ai kia" data-kotn>${face(ex.them, 1)}<small>${esc(ex.them.split(',')[0])}</small></span></div><div class="chat"></div><div class="says"></div>`;
     const chat = $('.chat', body), says = $('.says', body);
@@ -114,7 +114,7 @@ const T = {
         const b = e.target.closest('button'); if (!b) return;
         const o = opts[b.dataset.i]; pts += o.pts; the = clamp(the + (o.pts - 1.5) * .3, -1, 1); $('.the i', body).style.setProperty('--t', the); $('.ai.kia svg', body).outerHTML = face(ex.them, o.pts); $('.ai svg', body).outerHTML = face('Bạn', o.pts > 1 ? 3 : 0);
         chat.insertAdjacentHTML('beforeend', `<div class="b me">${md(o.t)}</div><p class="react p${o.pts}"><b>${VI[o.pts] || ''}</b> ${md(o.react)}</p>`);
-        if (o.next === 'end') { says.remove(); fb.innerHTML = `<div class="sol"><h3>Rút ra</h3><p>${md(ex.debrief)}</p></div><details class="keyb" open><summary>Mọi câu bạn có thể nói, và người kia sẽ phản ứng ra sao</summary>${key(ex)}</details>`; go.hidden = false; finish(best ? 100 * pts / best : 0); } else step(o.next);
+        if (o.next === 'end') { says.remove(); fb.innerHTML = `<div class="sol"><h3>Rút ra</h3><p>${md(ex.debrief)}</p></div><details class="keyb" open><summary>Mọi câu bạn có thể nói, và người kia sẽ phản ứng ra sao</summary>${key(ex)}</details>`; go.hidden = false; finish(best ? 100 * pts / best : 0); } else { step(o.next); phim?.noi(o.next, o.pts); }
       };
     };
     step(ex.start);

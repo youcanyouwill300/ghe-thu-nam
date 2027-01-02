@@ -1,5 +1,5 @@
 // Công trình. Một đơn vị = một mét. Mỗi bài học là một toà nhà trong khu đất 20 x 20, mặt chính quay về +z.
-import { T, U, R, bam } from './nen.js';
+import { T, U, R, bam, tron } from './nen.js';
 import { Khoi, bangChu, VL } from './do.js';
 
 const DA = ['#d9cdb8', '#e6ddcc', '#c9b79c', '#d4c4ae', '#bfb3a2'], GACH = ['#9b5a42', '#8a4a38', '#a9694c', '#7d4b3d', '#b47a58'], VOI = ['#efe6d6', '#e9d3b0', '#d9b48c', '#cfd8cf', '#e3c3b0', '#f1ede4', '#c8d3da', '#e8d9a8'], NGOI = ['#a4523a', '#8c4433', '#b5654a', '#5a4a48', '#4d5a62'], KINH = ['#4d7f96', '#5b8f9b', '#3f6a8c', '#6a8fa8', '#4c8a84', '#7f8f9c'];
@@ -15,7 +15,7 @@ export const nho = {
   den(K, x, z, r = 0, cao = 6.4) { K.trong(k => { k.tru(0, 0, 0, .14, .1, .5, '#2c3238', 'kim', 8); k.tru(0, .5, 0, .07, .05, cao - .5, '#2c3238', 'kim', 8); k.thanh([0, cao, 0], [0, cao + .35, 1.5], .045, '#2c3238'); k.bo(0, cao + .26, 1.75, .3, .1, .75, '#2c3238', .04, 'kim'); k.hop(0, cao + .23, 1.75, .22, .04, .6, '#ffe2b0', { vl: 'sang' }); }, x, 0, z, r); },
   denCo(K, x, z, cao = 3.6) { K.tru(x, 0, z, .16, .1, .6, '#23302c', 'kim', 8); K.tru(x, .6, z, .06, .05, cao - .6, '#23302c', 'kim', 8); K.tru(x, cao, z, .13, .22, .5, '#ffd9a0', 'sang', 6); K.gan(new T.ConeGeometry(.3, .28, 6), '#23302c', 'kim', x, cao + .64, z); },
   may(K, x, y, z, s) { K.bo(x, y, z, 1.8, 1.1, 1.3, '#b9bec2', .06); K.tru(x, y + 1.1, z, .45, .45, .08, '#4d5357', 'dac', 12); if (s % 2) { K.bo(x + 2.4, y, z - .4, 1.2, .8, 1.2, '#a8adb0', .05); } },
-  lancan(K, x, y, z, w, d, mau = '#2c3238') { for (const [a, b] of [[[-1, 1], [1, 1]], [[1, 1], [1, -1]], [[1, -1], [-1, -1]], [[-1, -1], [-1, 1]]]) K.thanh([x + a[0] * w / 2, y + 1, z + a[1] * d / 2], [x + b[0] * w / 2, y + 1, z + b[1] * d / 2], .03, mau); },
+  lancan(K, x, y, z, w, d, mau = '#2c3238') { for (const [a, b] of [[[-1, 1], [1, 1]], [[1, 1], [1, -1]], [[1, -1], [-1, -1]], [[-1, -1], [-1, 1]]]) { const A = [x + a[0] * w / 2, z + a[1] * d / 2], B = [x + b[0] * w / 2, z + b[1] * d / 2], n = Math.max(1, Math.round(Math.hypot(A[0] - B[0], A[1] - B[1]) / 1.1)); for (const q of [1, .55]) K.thanh([A[0], y + q, A[1]], [B[0], y + q, B[1]], q === 1 ? .03 : .015, mau); for (let i = 0; i < n; i++) K.hop(tron(A[0], B[0], i / n), y, tron(A[1], B[1], i / n), .05, 1, .05, mau, { vl: 'kim' }); } },
   mat(K, w, h, d, mau = '#cfc6b6') { K.hop(0, 0, 0, w, h, d, mau); },
   cua(K, x, z, w = 1.6, h = 2.6, mau = '#4a3426', y = 0) { K.hop(x, y, z, w + .3, h + .18, .14, '#e8e0d2'); K.hop(x, y, z + .05, w, h, .12, mau); K.hop(x, y + h * .42, z + .08, w * .78, h * .46, .1, '#1c262c', { vl: 'toi' }); K.hop(x, y + 1, z + .14, .04, .22, .05, '#e0b660', { vl: 'kim' }); },
 };

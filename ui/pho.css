@@ -1,0 +1,16 @@
+@import url("trinh.css");
+/* THÀNH PHỐ: một trang riêng, dùng chung cho cả năm giao diện. Trọn một màn hình, không cuộn. */
+body{padding:0!important;overflow:hidden;background:var(--dam)}#shell{display:none}#app{margin:0!important;padding:0!important}
+.tp{--duoi:0px;--tren:0px;height:100dvh!important;min-height:0}
+.tp .tph{left:0!important;right:0;top:0;width:auto!important;max-width:none!important;margin:0!important;clip-path:none!important;display:flex!important;align-items:center;gap:6px 22px;padding:9px 16px!important;text-align:left;background:#10383bf2}
+.tph h1{font-size:25px;line-height:1.05}.tph h1 small{display:block;font-size:13px;white-space:nowrap}.tph .tpv{margin:0!important}.tph ul{display:flex!important;gap:16px!important;margin:0}.tph li span{display:none}.tph>p:not(.tpv){display:none}
+.tpve{white-space:nowrap;flex:none;display:inline-flex;align-items:center;gap:8px;color:#fff;text-decoration:none;font:600 16px/1 var(--disp);min-height:46px;padding:0 14px 0 4px;border-right:1px solid #ffffff38}.tpve:hover{color:var(--gold)}
+.tph .tpx{margin:0 0 0 auto!important;flex-wrap:nowrap!important}.tph .tpx button{padding:10px 14px;font-size:16px}
+.tpl{position:fixed;z-index:30;inset:70px 16px 16px auto;width:min(880px,calc(100% - 32px));max-width:none;margin:0;overflow:auto;background:#fffdf2;padding:26px 30px;box-shadow:0 20px 60px #0008}.tpl[hidden]{display:none}.tpx0{position:absolute;top:14px;right:16px;width:46px;height:46px;z-index:2}
+.tp .tpn{top:calc(50% - 60px)}.tpc{top:78px!important}
+@media(max-width:1380px){.tpve span{display:none}.tpve{padding-right:8px}.tph .tpx button{padding:10px 11px;font-size:15px}.tph .tpx .ic{display:none}.tph li:nth-child(n+3){display:none}}
+@media(max-width:800px){.tp .tph{flex-wrap:wrap;gap:4px 12px;padding:6px 10px!important}.tph ul{display:none!important}.tph h1{font-size:20px}.tph h1 small{display:none}.tph .tpv{margin-left:auto!important}.tph .tpv b{font-size:20px}.tph .tpx{width:100%;margin:0!important;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px;padding-bottom:3px}.tph .tpx button{min-height:54px;padding:5px 2px!important;display:grid!important;white-space:normal;min-width:0;justify-items:center;align-content:center;gap:2px;font-size:12.5px;line-height:1.15;text-align:center}.tph .tpx button .ic{display:block;width:20px;height:20px;margin:0}.tpve{min-height:40px;border:0}.tpl{inset:8px;width:auto;padding:20px 18px}
+.tp:not(.di) .bdt{top:auto;bottom:16px;right:12px}.tp .tpn{top:118px;translate:none;bottom:auto}.tp .tpn button{width:42px;height:42px}.tpc{top:112px!important;bottom:auto!important;left:10px;width:calc(100% - 76px)!important}}
+
+/* Thành phố nằm trọn một màn hình, không có chân trang */
+body>footer,#chan{display:none!important}

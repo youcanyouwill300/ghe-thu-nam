@@ -45,7 +45,7 @@ export function build(INDEX, today = dayKey(), ngay) {
     while (c-- > 0 && cho.length) { const e = cho.shift(); e.xong = d.day; log.push({ t: 'sua', day: d.day, e }); }
     for (const [id, l] of Object.entries(d.lessons || {}).sort((a, b) => a[1].end - b[1].end)) {
       if (!info[id]) continue;
-      if (!nha[id]) { slot[l.subject] = (slot[l.subject] ?? -1) + 1; nha[id] = { id, s: l.subject, o: slot[l.subject], best: l.best ?? l.score, day: d.day, k: info[id].city?.[0], ten: info[id].city?.[1] || info[id].title, bai: info[id].title, y: info[id].outcome, viec: viec[id] }; log.push({ t: 'xay', day: d.day, id }); }
+      if (!nha[id]) { slot[l.subject] = (slot[l.subject] ?? -1) + 1; nha[id] = { id, s: l.subject, o: slot[l.subject], best: l.best ?? l.score, day: d.day, k: info[id].city?.[0], ten: info[id].city?.[1] || info[id].title, anh: info[id].city?.[2], bai: info[id].title, y: info[id].outcome, viec: viec[id] }; log.push({ t: 'xay', day: d.day, id }); }
       else { const cu = cap(nha[id].best); nha[id].best = Math.max(nha[id].best, l.best ?? l.score); if (cap(nha[id].best) > cu) log.push({ t: 'nang', day: d.day, id }); }
     }
     the += d.review?.n || 0; tau += Object.values(d.missions || {}).filter(m => m.done && !m.skip).length; tuong += Object.values(d.spar || {}).filter(x => x.score >= 70).length;

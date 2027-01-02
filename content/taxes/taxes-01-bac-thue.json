@@ -5,7 +5,7 @@
   "module": "Bản đồ tiền thuế",
   "title": "Tăng lương có bao giờ lỗ? Bậc thuế và vách đá",
   "minutes": 17,
-  "version": 4,
+  "version": 5,
   "verified": "2026-12-31",
   "expires": "2027-12-31",
   "hook": "Sếp mời nhận thêm $2,000 một năm, và câu trả lời là không. Minh, nhân vật minh hoạ của bài này, độc thân, lương $66,000, sợ 'nhảy bậc 22% là lỗ'. Đúng là $2,000 đó vượt vạch 22% của năm 2026. Nhưng nếu nhận, anh vẫn bỏ túi $1,271. Từ chối là trả $1,271 để giữ một niềm tin sai.",
@@ -44,6 +44,18 @@
     ],
     "note": "Đồng bonus chịu 40.25%, nhưng thuế thu nhập liên bang trên cả $90,000 chỉ khoảng 12.2%. Hai con số trả lời hai câu hỏi khác nhau."
   },
+  "media": [
+    {
+      "id": "m1",
+      "type": "phim",
+      "title": "Minh suýt từ chối tăng lương",
+      "truoc": "idea",
+      "src": "taxes-01-tang-luong.json",
+      "giay": 67,
+      "dan": "Để ý tiền đổ vào thùng nào trước, và thùng cũ có vơi đi không.",
+      "thay": "Minh độc thân, lương $66,000, sợ nhận thêm $2,000 thì lên bậc 22% và lỗ. Thuế đổ theo bậc: $500 đầu chịu 12%, $1,500 sau chịu 22%, tổng liên bang $390. Cộng California, FICA và SDI là $729, anh vẫn giữ $1,271. Số liệu năm thuế 2026."
+    }
+  ],
   "example": {
     "title": "Mổ khoản tăng $2,000 của Minh",
     "body": [
@@ -426,6 +438,7 @@
       "v": 4,
       "date": "2026-12-31",
       "note": "Sửa ngưỡng dùng Tax Table: dưới $100,000, theo hướng dẫn Form 1040 của IRS."
-    }
+    },
+    {"v": 5, "date": "2027-01-02", "note": "Thêm phim ngắn: tiền lương đổ vào từng bậc thuế."}
   ]
 }

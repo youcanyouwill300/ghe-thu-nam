@@ -1,12 +1,12 @@
 // HÀNH TRÌNH: mở app là thấy thành phố. Bài học cắm cờ trên bản đồ, đi qua từng chặng, thanh công cụ lớn ở đáy.
-import { icon, esc, five, plan, cta, news, miss, notes, event, link, pct, them, muc, han, ngu } from '../ui.js';
+import { icon, esc, five, plan, cta, news, miss, notes, event, link, pct, them, muc, han } from '../ui.js';
 import { fmt } from '../util.js';
 
 const huy = (k, c = '') => `<svg class="huy ${k} ${c}" viewBox="0 0 80 92" aria-hidden="true"><path class="v1" d="M8 90V36a32 32 0 0 1 64 0v54z"/><path class="v2" d="M15 90V37a25 25 0 0 1 50 0v53M8 76h64"/><g transform="translate(21 26) scale(1.58)">${icon(k === 'boss' ? 'city' : k).replace(/<\/?svg[^>]*>/g, '')}</g></svg>`;
 // Đường đi quanh co qua các chặng của bài
 const duong = st => { const n = st.length, W = 1000, x = i => 40 + i * (W - 80) / (n - 1), y = i => 46 + Math.sin(i * 1.25) * 24, d = st.map((_, i) => i ? `C${x(i - .5)},${y(i - 1)} ${x(i - .5)},${y(i)} ${x(i)},${y(i)}` : `M${x(0)},${y(0)}`).join(''); return `<div class="loi"><svg viewBox="0 0 1000 92" preserveAspectRatio="none" aria-hidden="true"><path d="${d}" class="l1"/><path d="${d}" class="l2" pathLength="100"/></svg>${st.map((s, i) => `<i data-buoc="${i}" data-c="${s.ex ? 'ex' : ''}" style="left:${x(i) / 10}%;top:${y(i) / .92}%" title="${esc(s.ten)}"></i>`).join('')}</div>`; };
 export default {
-  shell: N => `<nav class="de" aria-label="Chính">${N.map((n, i) => link(n, i > 4 ? 'phu' : '')).join('')}${ngu('phu')}${them(N)}</nav>`,
+  shell: N => `<nav class="de" aria-label="Chính">${N.map((n, i) => link(n, i > 4 ? 'phu' : '')).join('')}${them(N)}</nav>`,
   avatar: huy, hero: k => huy(k, 'lon1'),
   home: D => `<section class="r-m"><div class="r-c" data-city="nha" data-xa="${Math.max(92, 60 + D.K.so * 2.2)}">${D.next.map(x => `<a class="co ${x.s} ${x.lead ? 'dau1' : ''}" data-pin="${x.s}" href="${x.href}" hidden>${huy(x.s)}<span><b>${esc(x.title)}</b><small>${x.min ? x.min + ' phút' : 'đã xong'}${x.moi ? ', mới' : ''}</small></span></a>`).join('')}</div>
     <a class="r-h" href="#thanh-pho">${huy('boss')}<span><small>${esc(D.K.bac.ban)}</small><b>${esc(D.K.bac.ten)}</b><i class="tk"><i style="width:${D.K.bac.sau ? pct(D.K.so, D.K.so + D.K.bac.sau.con) : 100}%"></i></i></span></a>

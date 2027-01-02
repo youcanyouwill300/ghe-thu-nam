@@ -1,6 +1,7 @@
 // Khung app: điều hướng, trang chính, bài học, ôn, đấu tập, thành phố, nhật ký.
 import { $, $$, esc, md, paras, dayKey, addDays, viDate, ngayGiua, fmt, clamp, uid, words, getJSON, toast, dialog, daysBetween, web } from './util.js';
 import * as store from './store.js';
+import * as trang from './trang.js';
 import * as mem from './memory.js';
 import * as live from './live.js';
 import { visual, mask, fig, edgeChart } from './visuals.js';
@@ -21,6 +22,8 @@ import * as tk from './taikhoan.js';
 import * as qt from './quantri.js';
 import { chep } from './tay.js';
 import * as tn from './tn.js';
+import { datBai, dangChay } from './chidan.js';
+import { vi, usd, thuong, MON, TIEN_BAT } from './thanhpho/kinhte.js';
 
 const LIMIT = 5, SUBJ = ['sales', 'marketing', 'taxes', 'social'];
 const app = $('#app');
@@ -105,7 +108,7 @@ function home() {
     try { const r = await live.news(topic, dayKey()); if (!r.title || !/^https:\/\//.test(r.url || '')) { toast('Hôm nay không có tin nào đủ đáng tin. Giữ tin cũ.'); f.remove(); } else save(store.patchDay({ news: { title: String(r.title), body: String(r.body), use: String(r.use || ''), url: r.url } })); }
     catch (e) { toast(live.explain(e)); f.disabled = false; f.textContent = 'Tìm tin mới trên mạng'; }
   };
-  city.mount(app, D.K);
+  city.mount(app, D.K); if (!document.querySelector('dialog[open]') && !dangChay()) baoTrom(D.K);
 }
 function ghiViec(m, t) { save(Promise.all([store.patch('day_' + m.day, { missions: { [m.id]: { done: true, note: t.slice(0, 1200), doneDay: dayKey() } } }), store.patchDay({ told: { [m.id]: 1 } })])); toast('Đã ghi. Cảng của bạn có thêm một con thuyền.'); }
 function missionDialog(m) {
@@ -121,10 +124,10 @@ async function subject(s) {
   const p = P[s], done = results(), nx = nextOf(s, done), today = dayKey(), K = kingdom();
   const list = INDEX.filter(l => l.subject === s).map((l, i) => { const r = done[l.id]; return { ...l, stt: i + 1, href: '#hoc-' + l.id, r: r ? Math.max(...r.map(x => x.best ?? x.score)) : null, ke: l === nx, nha: l.city?.[1] || '', exp: l.expires && l.expires < today, moi: !r && l.moi > addDays(today, -4) }; }), left = list.filter(l => l.r == null).length;
   app.innerHTML = ui.cur().mon({ s, khu: king.QUAN[s], K, name: p.name, subject: p.subject, line: p.line, how: p.how, list, mods: [...new Set(list.map(l => l.module))].map(m => ({ m, l: list.filter(x => x.module === m) })), n: list.length - left, next: list.find(l => l.ke), nho: nhoTB(mem.allCards().filter(c => c.subject === s)), lim: left < 3 ? `<p class="lim">Còn ${left} bài bạn chưa học ở môn này. Giáo sư sẽ soạn thêm, bài mới có nhãn "Mới".</p>` : '', dau: W().withP(esc(p.name)) });
-  ui.cur().onMon?.(app); city.mount(app, K);
+  ui.cur().onMon?.(app); const xepDau = trang.mon(app); city.mount(app, K);
   Promise.resolve(tools[s]($('#tool'), p)).catch(() => ($('#tool').innerHTML = '<p>Dụng cụ này chưa tải được.</p>'));
   const sp = await sparList(s), box = $('#sps'); if (!box) return;
-  box.innerHTML = ui.cur().cas(cas(s, sp));
+  box.innerHTML = ui.cur().cas(cas(s, sp)); xepDau?.();
   const up = await getJSON(`content/${s}/_next.json`).catch(() => []);
   if ($('#nextup')) $('#nextup').innerHTML = up.length ? `<details><summary>${up.length} bài giáo sư đang chuẩn bị</summary><ul>${up.map(u => `<li><b>${esc(u.title)}</b> ${esc(u.why)}</li>`).join('')}</ul></details>` : '';
 }
@@ -231,7 +234,7 @@ function play(L, p, redo) {
       if (done) box.innerHTML = `<h2>${esc(s.ex.title)}</h2><p>Bạn đã làm bài này: <b>${done.score} điểm</b>. Đáp án và lý do ở ngay dưới.</p>${keyBox(s.ex, !old)}${nx(W().nx)}`;
       else {
         const lastEx = !st.slice(i + 1).some(x => x.k === 'ex'); box.innerHTML = `${s.cold ? `<p class="cold">${W().cold}</p>` : ''}<div class="exb"></div>`;
-        mount($('.exb', box), s.ex, { prof: p, lesson: L, i: st.slice(0, i).filter(x => x.k === 'ex').length, last: lastEx, draft: { get: () => S.w?.[s.ex.id], set: v => { (S.w ||= {})[s.ex.id] = v; keep(); } } }, r => { S.parts.push({ id: s.ex.id, type: s.ex.type, title: s.ex.title, score: r.score, hint: !!r.hinted, ...(s.cold && { cold: true }), ...(r.self && { self: true }), ...(r.pasted && { pasted: true }), ...(r.answer && { answer: r.answer }) }); fwd(lastEx ? 'Xong phần luyện' : 'Tiếp'); });
+        mount($('.exb', box), s.ex, { prof: p, lesson: L, canh: meta(L.id)?.canh, i: st.slice(0, i).filter(x => x.k === 'ex').length, last: lastEx, draft: { get: () => S.w?.[s.ex.id], set: v => { (S.w ||= {})[s.ex.id] = v; keep(); } } }, r => { S.parts.push({ id: s.ex.id, type: s.ex.type, title: s.ex.title, score: r.score, hint: !!r.hinted, ...(s.cold && { cold: true }), ...(r.self && { self: true }), ...(r.pasted && { pasted: true }), ...(r.answer && { answer: r.answer }) }); fwd(lastEx ? 'Xong phần luyện' : 'Tiếp'); });
       }
     }
     if (s.k === 'close') {
@@ -296,7 +299,17 @@ function after(L, p, sc, truoc) {
   app.innerHTML = ui.cur().closing({ s: L.subject, P, n, K, qua, score: sc, title: L.title, prof: p.name, cards: L.cards.length, due, mission: L.mission.do, h: full ? W().askFull : W().ask, say: W().say[sc >= 85 ? 0 : sc >= 60 ? 1 : 2], list: [[L.title, sc]],
     warn: tired && !full ? 'Điểm đang tụt so với đầu buổi. Có thể bạn đang mệt. Nghỉ bây giờ không mất gì.' : '',
     btns: `${due ? `<a class="btn" href="#on">${icon('on')}${W().rev}: ${due} thẻ</a>` : ''}${full ? '' : others.slice(0, 1).map(o => `<a class="btn ${due ? 'alt' : ''}" href="#hoc-${o.id}">${icon(o.subject)}${W().more}: ${esc(o.title.split(':')[0])}</a>`).join('')}<a class="btn alt" href="#nghi">${W().rest}</a>${full ? '' : `<a class="lnk" href="#ban">${W().other}</a>`}` });
-  scrollTo(0, 0); city.mount(app, K);
+  scrollTo(0, 0); city.mount(app, K); baoTien(sc, nha.best, cu?.best || 0, K);
+}
+// Học xong bài nào cũng báo tiền, và hỏi luôn có muốn vào thành phố không
+function baoTien(sc, moi, cu, K) {
+  const g = thuong(moi) - thuong(cu), V = vi(K), ke = MON.find(m => m.loai === 'nha' && ['mong', 'tuong', 'mai', 'cua'].includes(m.id) && !V.co.has(m.id));
+  dialog(`<div class="tien1"><p class="tien2">${g ? `💵 +${usd(g)}` : '💵 $0'}</p><h2>${g ? (cu ? 'Điểm cao hơn, nhận thêm phần chênh' : 'Tiền thưởng của bài này') : sc < 50 ? 'Bài này chưa có tiền thưởng' : 'Bài này đã nhận đủ tiền rồi'}</h2><p>${g ? `Bài được ${sc} điểm. Trong túi bạn đang có <b>${usd(V.con)}</b>.` : sc < 50 ? `Bài được ${sc} điểm. Từ 50 điểm trở lên mới có tiền, và luyện lại lúc nào cũng được.` : `Lần cao nhất của bạn là ${cu} điểm. Vượt qua mức đó sẽ có thêm tiền.`}</p>${g && ke ? `<p class="note">${V.con >= ke.gia ? `Đủ để xây ${ke.ten[0].toLowerCase() + ke.ten.slice(1)} cho nhà của bạn, ${usd(ke.gia)}.` : `Bước xây nhà kế tiếp cần ${usd(ke.gia)}.`}</p>` : ''}<p class="row"><button class="main" data-v>${icon('city')}Vào thành phố</button><button class="ghost" data-k>Để sau</button></p></div>`, (d, close) => { $('[data-k]', d).onclick = close; $('[data-v]', d).onclick = () => { close(); location.hash = 'thanh-pho'; }; });
+}
+// Mở web đúng ngày có trộm thì báo một lần mỗi phiên
+function baoTrom(K) {
+  if (['loading', 'dead'].includes(store.state.mode) || !city.cuopHomNay(K)) return; const k = 'ghe5:trom:' + dayKey(); try { if (sessionStorage.getItem(k)) return; sessionStorage.setItem(k, '1'); } catch { return; }
+  dialog(`<h2>Có kẻ trộm trong thành phố của bạn</h2><p>Nó đang rình một chỗ trong phố. Bắt được thì cảnh sát hỏi năm câu trong các bài, đúng từ bốn câu là nhận thưởng.</p><p class="tien2">💵 ${usd(TIEN_BAT(80))} đến ${usd(TIEN_BAT(100))}</p><p class="row"><button class="main" data-v>${icon('dan')}Xuống phố bắt trộm</button><button class="ghost" data-k>Để sau</button></p><p class="note">Để qua ngày mai thì một món trong phố sẽ bị phá.</p>`, (d, close) => { $('[data-k]', d).onclick = close; $('[data-v]', d).onclick = () => { close(); try { sessionStorage.setItem('ghe5:xuong', '1'); } catch { /* bỏ qua */ } location.hash = 'thanh-pho'; }; });
 }
 async function rest() {
   waiting(); await store.ready; if (view !== 'nghi') return;
@@ -351,7 +364,7 @@ async function sparHome() {
   waiting(); await store.ready; const all = await Promise.all(SUBJ.map(async s => ({ s, khu: king.QUAN[s], subject: P[s].subject, name: P[s].name, l: cas(s, await sparList(s)) }))); if (view !== 'dau') return;
   const tat = live.status.ai === 'off';
   app.innerHTML = ui.cur().dau({ h: W().sp.h, p: W().sp.p, all, win: kingdom().tuong, btn: tat ? '' : `<a class="btn" href="#dau-that">${icon('dau')}Chuẩn bị cuộc nói chuyện thật</a>`, lim: tat ? '<p class="lim"><b>Phần này cần Claude.</b> Lúc này chưa gọi được, thử tải lại trang.</p>' : live.status.ai === 'tay' ? '<p class="lim"><b>Đấu tập diễn ra bên Claude của bạn.</b> App chép sẵn vai và luật chơi, bạn dán vào Claude, hết ván mang kết quả về đây.</p>' : '' });
-  ui.cur().onMon?.(app);
+  ui.cur().onMon?.(app); trang.dau(app, P);
 }
 const KINDS = ['chưa từng đàm phán', 'đa nghi', 'đàm phán giỏi', 'từ chối đàm phán', 'có quyền lực', 'khách hàng khó', 'người lạ', 'bạn thân', 'luôn nghĩ mình hơn người khác'];
 async function spar(id, own) {
@@ -457,16 +470,22 @@ function marks(h = view) {
   document.body.dataset.v = h.startsWith('hoc-') || h === 'xong' ? 'hoc' : h.startsWith('dau-') ? 'van' : h === '' ? 'ban' : SUBJ.includes(h) ? 'mon' : h;
   ui.cur().onRoute?.(h, { index: INDEX, P });
 }
+// Phim mẫu: chỉ dẫn trên màn hình dùng trang này để người mới bấm thử
+async function phimMau(con) {
+  const L = await getJSON('content/sales/sales-01-batna.json'), m = L.media.find(x => x.type === 'phim'); if (!con()) return; app.innerHTML = `<section class="wrap top"><h1>${esc(m.title)}</h1><p>${md(m.dan || '')}</p><div class="trai"></div><p class="row"><a class="btn alt" href="#hoc-${L.id}">Vào bài có phim này</a></p></section>`;
+  const b = $('.trai', app); tn.ve(b, m, L, meta(L.id)?.canh); cleanup?.(); cleanup = () => b.tn?.dong?.();
+}
 async function route() {
   const h = decodeURIComponent(location.hash.slice(1)) || 'ban'; view = h; hoi.dong(true); cleanup?.(); cleanup = null; city.kill(); qt.dung();
   if (may.co()) {
     const p = may.phien(); if (!p || p.doi) { document.body.dataset.v = 'vao'; view = 'vao'; $$('[data-nav]').forEach(a => a.removeAttribute('aria-current')); scrollTo(0, 0); return p ? tk.batDoi(app, () => { ui.khung(); location.hash === '#ban' ? route() : go('ban'); }) : tk.cua(app, INDEX); }
   }
+  await ui.vaoPho(h === 'thanh-pho'); if (view !== h) return;
   const con = () => view === h, P1 = may.phien();
   if ((/^quan-tri/.test(h) && !may.laAdmin()) || (['xep-hang', 'tai-khoan'].includes(h) && !P1)) return go('ban');
   const v = P1 && h === 'xep-hang' ? () => tk.xepHang(app, con) : P1 && h === 'tai-khoan' ? () => tk.taiKhoan(app) : may.laAdmin() && h === 'quan-tri' ? () => qt.danhSach(app, con, INDEX) : may.laAdmin() && h.startsWith('quan-tri-') ? () => qt.hoSo(app, h.slice(9), INDEX, con) : h.startsWith('hoc-') ? () => learn(h.slice(4)) : h.startsWith('dau-') ? () => (h === 'dau-that' ? prep(app, P, sc => { view = 'dau-that'; spar('that', sc); scrollTo(0, 0); }) : spar(h.slice(4))) : SUBJ.includes(h) ? () => subject(h) : TABS.some(t => t[0] === h) ? () => diary(h) : {
-    on: () => review(), 'nam-phut': () => review(5), 'khoi-dong': () => review(1, true), dau: sparHome, nghi: rest, 'thuat-ngu': () => terms.page(app, P, metTerms(), INDEX.length), 'thanh-pho': async () => { waiting(); await store.ready; if (view !== h) return; const D = data(); city.page(app, D.K, { ...D, ke: ghiViec }); },
-    'huong-dan': async () => { guide(app, P, live.status.ai, store.state.mode, Math.round(INDEX.reduce((x, l) => x + l.minutes, 0) / INDEX.length)); await store.ready; if (view === h) city.mount(app, kingdom()); }, 'giao-dien': () => ui.picker(app, p => { save(p); p.then(() => { marks('giao-dien'); $$('.gd', app).forEach(b => { b.removeAttribute('aria-busy'); b.setAttribute('aria-pressed', b.dataset.ui === ui.current()); }); toast('Đã đổi giao diện.'); }, () => {}); }) }[h] || home;
+    phim: () => phimMau(con), on: () => review(), 'nam-phut': () => review(5), 'khoi-dong': () => review(1, true), dau: sparHome, nghi: rest, 'thuat-ngu': () => terms.page(app, P, metTerms(), INDEX.length), 'thanh-pho': async () => { waiting(); await store.ready; if (view !== h) return; const D = data(); city.page(app, D.K, { ...D, ke: ghiViec }); },
+    'huong-dan': async () => { guide(app, P, live.status.ai, store.state.mode, Math.round(INDEX.reduce((x, l) => x + l.minutes, 0) / INDEX.length)); await store.ready; if (view === h) city.mount(app, kingdom()); }, 'giao-dien': () => ui.picker(app, p => { save(p); p.then(() => { marks('giao-dien'); ui.thanh.oChon($('#o-tb', app), save); $$('.gd', app).forEach(b => { b.removeAttribute('aria-busy'); b.setAttribute('aria-pressed', b.dataset.ui === ui.current()); }); toast('Đã đổi giao diện.'); }, () => {}); }) }[h] || home;
   marks(h); scrollTo(0, 0);
   if (h === 'viec') { view = 'ban'; await v(); return $('#viec')?.scrollIntoView(); }
   try { await v(); } catch (e) { console.error(e); app.innerHTML = '<section class="wrap top"><h1>Trang này chưa mở được</h1><p>Kiểm tra mạng rồi tải lại. Tiến độ đã lưu không mất.</p></section>'; }
@@ -476,7 +495,7 @@ async function refresh() {
   if (may.co() && !may.phien() && view !== 'vao') return route();   // phiên hết hạn
   if (view === 'vao') { if (may.phien()?.doi === false) route(); return; }
   if (may.phien() && (may.phien().doi || !!$('[data-nav=quan-tri]') !== may.laAdmin())) { if (may.phien().doi) return route(); ui.khung(); }
-  if (!['hoc', 'van', 'on'].includes(document.body.dataset.v) && ui.nguKhac()) return location.reload();
+  if (ui.thanh.lech()) { ui.khung(); marks(); }
   const khac = ui.stale(); if (khac && !['hoc', 'van', 'on'].includes(document.body.dataset.v)) { await ui.apply(khac); marks(); if (view === 'giao-dien') route(); }
   marks();
   const bar = $('#bar'), m = store.state, bad = store.rejected();
@@ -489,14 +508,15 @@ async function refresh() {
 }
 
 const start = async () => {
-  await ui.apply(ui.saved()); ui.cur().boot?.(app);
-  [P, INDEX] = await Promise.all([getJSON('content/professors.json'), getJSON('content/index.json').then(i => i.lessons), terms.load()]); hoi.init(P);
+  await ui.apply(ui.saved()); ui.cur().boot?.(app); ui.thanh.khiDoi(() => { ui.khung(); marks(); });
+  [P, INDEX] = await Promise.all([getJSON('content/professors.json'), getJSON('content/index.json').then(i => i.lessons), terms.load()]); hoi.init(P); datBai(() => (SUBJ.map(s => nextOf(s, results())).find(Boolean) || INDEX[0]).id);
   NUG = (await Promise.all(SUBJ.map(s => getJSON(`content/${s}/_nuggets.json`).catch(() => [])))).flat(); terms.watch(app);
   let tm, sig = ''; const later = () => { clearTimeout(tm); tm = setTimeout(refresh, 60); }; store.subscribe(later);
   addEventListener('hashchange', route);
   const mm = may.co() && location.hash.match(/^#nhan-admin=([0-9a-f]{32})$/);   // link nhận quyền quản trị, dùng một lần
   if (mm) { try { sessionStorage.setItem('ghe5:ma-qt', mm[1]); } catch { /* bỏ qua */ } history.replaceState(null, '', location.pathname + '#ban'); }
-  document.addEventListener('click', e => { const b = e.target.closest?.('[data-ngu]'); if (b) { b.disabled = true; pushDrafts(); ui.doiNgu(b.dataset.ngu); } });
+  const kp = may.co() && location.hash.match(/^#khoi-phuc=([a-z0-9][a-z0-9._-]{2,23})\.([0-9a-f]{24})$/);   // link đặt lại mật khẩu, dùng một lần
+  if (kp) { history.replaceState(null, '', location.pathname + '#ban'); if (may.phien()) toast('Bạn đang đăng nhập. Đăng xuất rồi mở lại link để đặt mật khẩu mới.'); else tk.nhanKp(kp[1], kp[2]); }
   document.addEventListener('click', e => $$('.mth[open]').forEach(d => { if (!d.contains(e.target) || e.target.closest('nav a')) d.open = false; }));
   store.open(() => new Promise(xong => dialog(`<h2>Tài khoản Claude này là của ai?</h2><p>Bạn được mời vào app với quyền Editor. Nếu đây là tài khoản khác của chính bạn thì dùng chung tiến độ: điểm, thẻ ôn, thành phố và nhật ký giống hệt nhau ở mọi tài khoản.</p><p class="row"><button class="main" data-c="1">Của tôi, dùng chung</button><button class="ghost" data-c="">Người khác, học riêng</button></p>`, (d, close) => { d.dataset.hard = 1; $$('[data-c]', d).forEach(b => (b.onclick = () => { close(); xong(!!b.dataset.c); })); }))); route();   // không chờ route: trang bài học tự đợi store.ready
   live.open(later);

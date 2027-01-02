@@ -5,7 +5,7 @@
   "module": "Đọc tiền",
   "title": "Phễu chỉ kẹt ở một chỗ, và hiếm khi là quảng cáo",
   "minutes": 18,
-  "version": 6,
+  "version": 7,
   "verified": "2026-12-31",
   "hook": "Giả sử một văn phòng chi $6,000 quảng cáo một tháng, thu 480 lead, chốt 21 khách. Cả phòng họp cãi nhau suốt một tiếng về màu nút và ảnh quảng cáo. Không ai nhắc tới con số nằm giữa bảng: 65% lead chưa từng nghe máy.",
   "outcome": "Sau bài này bạn làm được: nhìn một phễu bất kỳ, chỉ ra khâu đáng sửa trước nhất và nói được sửa nó thì mỗi khách rẻ đi bao nhiêu đô.",
@@ -42,6 +42,18 @@
     ],
     "note": "312 lead đã trả tiền mà chưa ai nói chuyện được. Mỗi lead giá $12.50, tức $3,900 nằm im trong bảng tính."
   },
+  "media": [
+    {
+      "id": "m1",
+      "type": "phim",
+      "title": "Họp một tiếng về màu nút",
+      "truoc": "idea",
+      "src": "marketing-01-mau-nut.json",
+      "giay": 75,
+      "dan": "Để ý lúc cái phễu được bổ đôi: người rơi nhiều nhất ở cửa nào?",
+      "thay": "Một văn phòng chi $6,000 quảng cáo, thu 480 lead, chốt 21 khách. Cả phòng cãi nhau về màu nút. Bổ đôi cái phễu thì thấy 312 lead rơi ở cửa nghe máy. Giả sử gọi lại nhanh, tỷ lệ nghe máy từ 35% lên 60%: cùng số lead đó thành 36 khách, mỗi khách từ $286 xuống $167."
+    }
+  ],
   "example": {
     "title": "Cùng $6,000, đổi một khâu",
     "body": [
@@ -403,6 +415,7 @@
       "v": 6,
       "date": "2026-12-31",
       "note": "Thêm bài thử tay: đám đông đi qua ba cửa của phễu, sửa từng khâu trong ba tháng."
-    }
+    },
+    {"v": 7, "date": "2027-01-02", "note": "Thêm phim ngắn: bổ đôi cái phễu để thấy người rơi ở cửa nào."}
   ]
 }

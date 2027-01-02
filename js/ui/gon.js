@@ -1,5 +1,5 @@
 // GỌN: bàn làm việc ba cột. Cây bài bên trái, tài liệu ở giữa, số liệu bên phải. Ctrl K tìm mọi thứ, phím số để trả lời.
-import { icon, esc, md, plan, cta, news, miss, notes, event, link, pct, muc, han, ngu } from '../ui.js';
+import { icon, esc, md, plan, cta, news, miss, notes, event, link, pct, muc, han } from '../ui.js';
 import { all } from '../terms.js';
 import { fmt } from '../util.js';
 
@@ -32,10 +32,12 @@ function phim(e) {
   if (/^[1-9]$/.test(e.key)) { const o = [...z.querySelectorAll('.opts input:not(:disabled),.says button:not(:disabled)')][e.key - 1]; if (o) { e.preventDefault(); o.click(); } }
   if (e.key === 'Enter' && !/^(BUTTON|A|SUMMARY)$/.test(e.target.tagName) && e.target.getAttribute('role') !== 'button') { const b = z.querySelector('.go:not(:disabled):not([hidden]),.nx:not(:disabled)'); if (b) { e.preventDefault(); b.click(); } }
 }
+const dung = () => { document.addEventListener('keydown', phim); off = [() => document.removeEventListener('keydown', phim)]; };
 export default {
   feed: true, feedTop: 72,
-  shell: N => { NV = N; return `<header class="g0"><a class="brand" href="#ban">Ghế Thứ Năm</a><nav aria-label="Chính">${N.filter(n => !['giao-dien', 'tai-khoan'].includes(n[0])).map(n => link(n)).join('')}</nav><button type="button" class="timk">${icon('tim')}<span>Tìm</span><kbd>Ctrl K</kbd></button>${ngu()}<a class="mt2" href="#giao-dien" aria-label="Đổi giao diện">${icon('gd')}</a>${N.some(n => n[0] === 'tai-khoan') ? `<a class="mt2" href="#tai-khoan" aria-label="Tài khoản">${icon('tk')}</a>` : ''}<button type="button" class="mnu" aria-label="Mở danh mục" aria-expanded="false">${icon('menu')}</button></header>`; },
-  bind: s => { s.querySelector('.timk').onclick = mo; const m = s.querySelector('.mnu'), g = s.querySelector('.g0'), dat = v => { g.classList.toggle('hien', v); m.setAttribute('aria-expanded', v); }; m.onclick = () => dat(!g.classList.contains('hien')); g.querySelector('nav').onclick = () => dat(false); document.addEventListener('keydown', phim); off = [() => document.removeEventListener('keydown', phim)]; },
+  shell: N => { NV = N; return `<header class="g0"><a class="brand" href="#ban">Ghế Thứ Năm</a><nav aria-label="Chính">${N.filter(n => !['giao-dien', 'tai-khoan'].includes(n[0])).map(n => link(n)).join('')}</nav><button type="button" class="timk">${icon('tim')}<span>Tìm</span><kbd>Ctrl K</kbd></button><a class="mt2" href="#giao-dien" aria-label="Đổi giao diện">${icon('gd')}</a>${N.some(n => n[0] === 'tai-khoan') ? `<a class="mt2" href="#tai-khoan" aria-label="Tài khoản">${icon('tk')}</a>` : ''}<button type="button" class="mnu" aria-label="Mở danh mục" aria-expanded="false">${icon('menu')}</button></header>`; },
+  bind: s => { s.querySelector('.timk').onclick = mo; const m = s.querySelector('.mnu'), g = s.querySelector('.g0'), dat = v => { g.classList.toggle('hien', v); m.setAttribute('aria-expanded', v); }; m.onclick = () => dat(!g.classList.contains('hien')); g.querySelector('nav').onclick = () => dat(false); dung(); },
+  phim: dung,
   leave: () => { off.forEach(f => f()); off = []; dlg?.close(); },
   onRoute: (h, { index }) => { IX = index; },
   avatar: chu, hero: k => chu(k, 'to1'),
