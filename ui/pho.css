@@ -10,7 +10,8 @@ body{padding:0!important;overflow:hidden;background:var(--dam)}#shell{display:no
 .tp .tpn{top:calc(50% - 60px)}.tpc{top:78px!important}
 @media(max-width:1380px){.tpve span{display:none}.tpve{padding-right:8px}.tph .tpx button{padding:10px 11px;font-size:15px}.tph .tpx .ic{display:none}.tph li:nth-child(n+3){display:none}}
 @media(max-width:800px){.tp .tph{flex-wrap:wrap;gap:4px 12px;padding:6px 10px!important}.tph ul{display:none!important}.tph h1{font-size:20px}.tph h1 small{display:none}.tph .tpv{margin-left:auto!important}.tph .tpv b{font-size:20px}.tph .tpx{width:100%;margin:0!important;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px;padding-bottom:3px}.tph .tpx button{min-height:54px;padding:5px 2px!important;display:grid!important;white-space:normal;min-width:0;justify-items:center;align-content:center;gap:2px;font-size:12.5px;line-height:1.15;text-align:center}.tph .tpx button .ic{display:block;width:20px;height:20px;margin:0}.tpve{min-height:40px;border:0}.tpl{inset:8px;width:auto;padding:20px 18px}
-.tp:not(.di) .bdt{top:auto;bottom:16px;right:12px}.tp .tpn{top:118px;translate:none;bottom:auto}.tp .tpn button{width:42px;height:42px}.tpc{top:112px!important;bottom:auto!important;left:10px;width:calc(100% - 76px)!important}}
+.tp:not(.di) .bdt{top:auto;bottom:16px;right:12px}.tp:not(.di):has(#tpt:not(:empty)) .bdt{visibility:hidden}.tp .tpn{top:118px;translate:none;bottom:auto}.tp .tpn button{width:42px;height:42px}.tpc{top:112px!important;bottom:auto!important;left:10px;width:calc(100% - 76px)!important}}
 
 /* Thành phố nằm trọn một màn hình, không có chân trang */
 body>footer,#chan{display:none!important}
+.tp:not(.di) .bdc{top:auto;bottom:calc(100% + 10px)}@media(max-width:800px){.bdt.to .bdn{left:4px;bottom:-4px}}
