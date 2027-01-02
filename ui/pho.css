@@ -15,3 +15,6 @@ body{padding:0!important;overflow:hidden;background:var(--dam)}#shell{display:no
 /* Thành phố nằm trọn một màn hình, không có chân trang */
 body>footer,#chan{display:none!important}
 .tp:not(.di) .bdc{top:auto;bottom:calc(100% + 10px)}@media(max-width:800px){.bdt.to .bdn{left:4px;bottom:-4px}}
+.noi1 .ai em,.hoi1 .ai em{font-style:normal}.noi1 .ai b,.hoi1 .ai b{white-space:nowrap}
+@media(max-width:800px){.tp .db-hd{max-width:calc(100% - 172px)}}
+@media(max-width:800px){.ch nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));overflow:visible}.ch nav button{padding:6px;font-size:14.5px;line-height:1.15}}
