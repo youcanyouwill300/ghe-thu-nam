@@ -16,10 +16,20 @@ let xep = 'thay', loc = '', tab = 'nguoi', hen = 0;
 const hong = (app, e, lai) => { app.innerHTML = `<section class="wrap top"><h1>Admin</h1><p>${loi(e)}</p><p><button class="main" id="lai">Try again</button></p></section>`; $('#lai').onclick = lai; };
 export const dung = () => clearInterval(hen);
 
-export async function danhSach(app, con) {
+// Soạn bài mới: mở app Claude trên chính máy này với lời nhắn viết sẵn. Trang không giữ khoá nào; ai không có quyền vào repo thì lời nhắn này không làm được gì.
+const NHAN = 'Soạn bài mới cho web học Ghế Thứ Năm (project Education). Tôi là quản trị viên, tôi đồng ý cho đăng bài mới đạt yêu cầu lên web công khai và lưu vào GitHub. Đọc đầy đủ file ~/.kobe/commands/project-education-soanbai.md rồi làm đúng từng bước. Máy chưa có file đó thì cài hoặc cập nhật bộ lệnh trước: cần git, GitHub CLI và đăng nhập GitHub; tải https://github.com/youcanyouwill300/Kobe-Core.git vào ~/.kobe/source (có rồi thì kéo bản mới), chạy scripts/install.ps1 trong đó, rồi mở lại file.';
+function soanBai() {
+  const dt = /Android|iPhone|iPad|Mobi/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  if (!dt) location.href = 'claude://code/new?q=' + encodeURIComponent(NHAN);
+  dialog(`<h2>${dt ? 'This needs a computer' : 'Opening Claude'}</h2>${dt ? '<p>The professors write lessons in the Claude desktop app. Open this page on any computer and try again.</p>' : '<p>Your browser may ask whether to open Claude. The message is already filled in: <b>press Send once</b> and the professors get started. Two lessons can take a while, so leave Claude open.</p><p>If Claude doesn\'t open, or you use another AI app, copy the message and paste it there.</p>'}<p class="row">${dt ? '' : '<button class="main" id="sb-c">Copy message</button>'}<button class="ghost" id="sb-x">Close</button></p>`, (d, dong) => {
+    $('#sb-x', d).onclick = dong; const c = $('#sb-c', d); if (c) c.onclick = () => navigator.clipboard.writeText(NHAN).then(() => toast('Copied.'), () => toast('This browser blocks copying.'));
+  });
+}
+
+export async function danhSach(app, con, INDEX) {
   dung(); app.innerHTML = '<section class="wrap top qt"><h1>Admin</h1><p class="wait">Getting the list</p></section>';
   let r; const lay = async () => { r = await may.goi('qt-ds'); };
-  try { await lay(); } catch (e) { return con() && hong(app, e, () => danhSach(app, con)); } if (!con()) return;
+  try { await lay(); } catch (e) { return con() && hong(app, e, () => danhSach(app, con, INDEX)); } if (!con()) return;
   const than = () => {
     if (tab === 'log') return r.log.length ? `<div class="scroll"><table><thead><tr><th>Time</th><th>Account</th><th>Action</th><th>Device</th></tr></thead><tbody>${r.log.map(l => `<tr><td>${luc(l.luc)}</td><td>${r.ds.some(u => u.id === l.id) ? `<a href="#quan-tri-${esc(l.id)}">${esc(l.id)}</a>` : esc(l.id)}</td><td>${esc(ten(l.viec))}</td><td>${esc(l.may) || '–'}</td></tr>`).join('')}</tbody></table></div>` : '<p>No sign-ins yet.</p>';
     const f = COT.find(c => c[0] === xep)[2], q = loc.toLowerCase(), ds = r.ds.filter(u => !q || u.ten.toLowerCase().includes(q) || u.id.includes(q)).sort((a, b) => { const x = f(a), y = f(b); return x < y ? -1 : x > y ? 1 : 0; });
@@ -31,12 +41,13 @@ export async function danhSach(app, con) {
     $$('[data-u]', app).forEach(t => (t.onclick = e => { if (!e.target.closest('a')) location.hash = 'quan-tri-' + t.dataset.u; }));
   };
   const so = () => { const h = r.gio - 7 * 864e5; $('#qt-s').innerHTML = [['Account', r.ds.length], ['In the app now', r.ds.filter(u => u.mo).length], ['Studied in the last 7 days', r.ds.filter(u => u.n7 > 0).length], ['Created in the last 7 days', r.ds.filter(u => u.tao > h).length], ['Auto-deletes within 14 days', r.ds.filter(u => u.con != null && u.con <= 14).length]].map(([t, n]) => `<div><dt>${t}</dt><dd>${n}</dd></div>`).join(''); $('#qt-g').textContent = `Updated at ${gio(r.gio)}, refreshes every minute`; };
-  app.innerHTML = `<section class="wrap top qt"><h1>Admin</h1><dl class="data" id="qt-s"></dl><div class="tabs" role="tablist"><a href="#quan-tri" data-t="nguoi">Learner</a><a href="#quan-tri" data-t="log">Sign-in log</a></div><div class="qt-h"><input type="text" id="qt-q" placeholder="Search by name" aria-label="Learners" value="${esc(loc)}"><button class="ghost" id="qt-m">Refresh</button><small id="qt-g"></small></div><div id="qt-t"></div><p class="note">In the app now: active within the last 5 minutes. Accounts are deleted automatically, with all progress, ${r.xoaSau} days after the last sign-in or visit. Admin accounts are never deleted.</p></section>`;
+  const moi1 = INDEX.filter(l => l.added === dayKey()).length;
+  app.innerHTML = `<section class="wrap top qt"><header class="qt-d"><div><h1>Admin</h1><p>${moi1 ? `${(n => (+n === 1 ? "# new lesson" : "# new lessons").replace('#', n))(moi1)} added today.` : 'No new lessons yet today.'}</p></div><button class="main" id="qt-sb">Install new study</button></header><dl class="data" id="qt-s"></dl><div class="tabs" role="tablist"><a href="#quan-tri" data-t="nguoi">Learner</a><a href="#quan-tri" data-t="log">Sign-in log</a></div><div class="qt-h"><input type="text" id="qt-q" placeholder="Search by name" aria-label="Learners" value="${esc(loc)}"><button class="ghost" id="qt-m">Refresh</button><small id="qt-g"></small></div><div id="qt-t"></div><p class="note">In the app now: active within the last 5 minutes. Accounts are deleted automatically, with all progress, ${r.xoaSau} days after the last sign-in or visit. Admin accounts are never deleted.</p></section>`;
   const tb = () => { $$('[data-t]', app).forEach(a => (a.dataset.t === tab ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'))); $('#qt-q').hidden = tab === 'log'; };
   $$('[data-t]', app).forEach(a => (a.onclick = e => { e.preventDefault(); tab = a.dataset.t; tb(); noi(); }));
   $('#qt-q').oninput = e => { loc = e.target.value; noi(); };
   const moi = async b => { if (b) b.disabled = true; try { await lay(); if (con()) { so(); noi(); } } catch (e) { if (b) toast(loi(e)); } if (b) b.disabled = false; };
-  $('#qt-m').onclick = e => moi(e.currentTarget); so(); tb(); noi();
+  $('#qt-sb').onclick = soanBai; $('#qt-m').onclick = e => moi(e.currentTarget); so(); tb(); noi();
   hen = setInterval(() => { if (!con()) return dung(); if (!document.hidden) moi(); }, 60000);
 }
 

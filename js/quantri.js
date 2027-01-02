@@ -16,10 +16,20 @@ let xep = 'thay', loc = '', tab = 'nguoi', hen = 0;
 const hong = (app, e, lai) => { app.innerHTML = `<section class="wrap top"><h1>Quản trị</h1><p>${loi(e)}</p><p><button class="main" id="lai">Thử lại</button></p></section>`; $('#lai').onclick = lai; };
 export const dung = () => clearInterval(hen);
 
-export async function danhSach(app, con) {
+// Soạn bài mới: mở app Claude trên chính máy này với lời nhắn viết sẵn. Trang không giữ khoá nào; ai không có quyền vào repo thì lời nhắn này không làm được gì.
+const NHAN = 'Soạn bài mới cho web học Ghế Thứ Năm (project Education). Tôi là quản trị viên, tôi đồng ý cho đăng bài mới đạt yêu cầu lên web công khai và lưu vào GitHub. Đọc đầy đủ file ~/.kobe/commands/project-education-soanbai.md rồi làm đúng từng bước. Máy chưa có file đó thì cài hoặc cập nhật bộ lệnh trước: cần git, GitHub CLI và đăng nhập GitHub; tải https://github.com/youcanyouwill300/Kobe-Core.git vào ~/.kobe/source (có rồi thì kéo bản mới), chạy scripts/install.ps1 trong đó, rồi mở lại file.';
+function soanBai() {
+  const dt = /Android|iPhone|iPad|Mobi/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  if (!dt) location.href = 'claude://code/new?q=' + encodeURIComponent(NHAN);
+  dialog(`<h2>${dt ? 'Cần mở trên máy tính' : 'Đang mở Claude'}</h2>${dt ? '<p>Các giáo sư soạn bài bằng app Claude trên máy tính. Mở trang này trên máy tính nào cũng được rồi bấm lại.</p>' : '<p>Trình duyệt có thể hỏi có cho mở Claude không. Trong Claude, lời nhắn đã viết sẵn: <b>bấm Gửi một lần</b> là các giáo sư bắt đầu. Hai bài thường mất khá lâu, cứ để Claude mở.</p><p>Claude không mở, hoặc bạn dùng app AI khác: chép lời nhắn rồi dán vào đó.</p>'}<p class="row">${dt ? '' : '<button class="main" id="sb-c">Chép lời nhắn</button>'}<button class="ghost" id="sb-x">Đóng</button></p>`, (d, dong) => {
+    $('#sb-x', d).onclick = dong; const c = $('#sb-c', d); if (c) c.onclick = () => navigator.clipboard.writeText(NHAN).then(() => toast('Đã chép.'), () => toast('Trình duyệt không cho chép.'));
+  });
+}
+
+export async function danhSach(app, con, INDEX) {
   dung(); app.innerHTML = '<section class="wrap top qt"><h1>Quản trị</h1><p class="wait">Đang lấy danh sách</p></section>';
   let r; const lay = async () => { r = await may.goi('qt-ds'); };
-  try { await lay(); } catch (e) { return con() && hong(app, e, () => danhSach(app, con)); } if (!con()) return;
+  try { await lay(); } catch (e) { return con() && hong(app, e, () => danhSach(app, con, INDEX)); } if (!con()) return;
   const than = () => {
     if (tab === 'log') return r.log.length ? `<div class="scroll"><table><thead><tr><th>Lúc</th><th>Tài khoản</th><th>Việc</th><th>Máy</th></tr></thead><tbody>${r.log.map(l => `<tr><td>${luc(l.luc)}</td><td>${r.ds.some(u => u.id === l.id) ? `<a href="#quan-tri-${esc(l.id)}">${esc(l.id)}</a>` : esc(l.id)}</td><td>${esc(ten(l.viec))}</td><td>${esc(l.may) || '–'}</td></tr>`).join('')}</tbody></table></div>` : '<p>Chưa có lượt nào.</p>';
     const f = COT.find(c => c[0] === xep)[2], q = loc.toLowerCase(), ds = r.ds.filter(u => !q || u.ten.toLowerCase().includes(q) || u.id.includes(q)).sort((a, b) => { const x = f(a), y = f(b); return x < y ? -1 : x > y ? 1 : 0; });
@@ -31,12 +41,13 @@ export async function danhSach(app, con) {
     $$('[data-u]', app).forEach(t => (t.onclick = e => { if (!e.target.closest('a')) location.hash = 'quan-tri-' + t.dataset.u; }));
   };
   const so = () => { const h = r.gio - 7 * 864e5; $('#qt-s').innerHTML = [['Tài khoản', r.ds.length], ['Đang mở app', r.ds.filter(u => u.mo).length], ['Có học trong 7 ngày', r.ds.filter(u => u.n7 > 0).length], ['Mới tạo trong 7 ngày', r.ds.filter(u => u.tao > h).length], ['Sắp tự xoá (14 ngày)', r.ds.filter(u => u.con != null && u.con <= 14).length]].map(([t, n]) => `<div><dt>${t}</dt><dd>${n}</dd></div>`).join(''); $('#qt-g').textContent = `Cập nhật lúc ${gio(r.gio)}, tự làm mới mỗi phút`; };
-  app.innerHTML = `<section class="wrap top qt"><h1>Quản trị</h1><dl class="data" id="qt-s"></dl><div class="tabs" role="tablist"><a href="#quan-tri" data-t="nguoi">Người học</a><a href="#quan-tri" data-t="log">Nhật ký đăng nhập</a></div><div class="qt-h"><input type="text" id="qt-q" placeholder="Tìm theo tên" aria-label="Tìm người học" value="${esc(loc)}"><button class="ghost" id="qt-m">Làm mới</button><small id="qt-g"></small></div><div id="qt-t"></div><p class="note">Đang mở app: có tín hiệu trong 5 phút gần nhất. Tài khoản tự xoá sau ${r.xoaSau} ngày kể từ lần cuối đăng nhập hoặc mở app, cùng toàn bộ tiến độ. Tài khoản quản trị không bị xoá.</p></section>`;
+  const moi1 = INDEX.filter(l => l.added === dayKey()).length;
+  app.innerHTML = `<section class="wrap top qt"><header class="qt-d"><div><h1>Quản trị</h1><p>${moi1 ? `Hôm nay đã có ${moi1} bài mới.` : 'Hôm nay chưa có bài mới.'}</p></div><button class="main" id="qt-sb">Soạn bài mới</button></header><dl class="data" id="qt-s"></dl><div class="tabs" role="tablist"><a href="#quan-tri" data-t="nguoi">Người học</a><a href="#quan-tri" data-t="log">Nhật ký đăng nhập</a></div><div class="qt-h"><input type="text" id="qt-q" placeholder="Tìm theo tên" aria-label="Tìm người học" value="${esc(loc)}"><button class="ghost" id="qt-m">Làm mới</button><small id="qt-g"></small></div><div id="qt-t"></div><p class="note">Đang mở app: có tín hiệu trong 5 phút gần nhất. Tài khoản tự xoá sau ${r.xoaSau} ngày kể từ lần cuối đăng nhập hoặc mở app, cùng toàn bộ tiến độ. Tài khoản quản trị không bị xoá.</p></section>`;
   const tb = () => { $$('[data-t]', app).forEach(a => (a.dataset.t === tab ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'))); $('#qt-q').hidden = tab === 'log'; };
   $$('[data-t]', app).forEach(a => (a.onclick = e => { e.preventDefault(); tab = a.dataset.t; tb(); noi(); }));
   $('#qt-q').oninput = e => { loc = e.target.value; noi(); };
   const moi = async b => { if (b) b.disabled = true; try { await lay(); if (con()) { so(); noi(); } } catch (e) { if (b) toast(loi(e)); } if (b) b.disabled = false; };
-  $('#qt-m').onclick = e => moi(e.currentTarget); so(); tb(); noi();
+  $('#qt-sb').onclick = soanBai; $('#qt-m').onclick = e => moi(e.currentTarget); so(); tb(); noi();
   hen = setInterval(() => { if (!con()) return dung(); if (!document.hidden) moi(); }, 60000);
 }
 
